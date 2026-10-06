@@ -22,6 +22,9 @@
 #pragma once
 
 #include "base.h"
+#include "data/enums/talk_type.h"
+
+#include <optional>
 
 class CCharEntity;
 class CBaseEntity;
@@ -50,13 +53,13 @@ public:
 
     // Message with name constructor
     GP_SERV_COMMAND_TALKNUMWORK2(
-        CBaseEntity* PActor,
-        uint16       messageID,
-        CBaseEntity* PNameActor = nullptr,
-        int32        param0     = 0,
-        int32        param1     = 0,
-        int32        param2     = 0,
-        int32        param3     = 0,
-        int32        chatType   = 4,
-        bool         showSender = false);
+        CBaseEntity*                PActor,
+        uint16                      messageID,
+        CBaseEntity*                PNameActor = nullptr,
+        int32                       param0     = 0,
+        int32                       param1     = 0,
+        int32                       param2     = 0,
+        int32                       param3     = 0,
+        std::optional<xi::TalkType> type       = std::nullopt,
+        bool                        showSender = false);
 };

@@ -32,6 +32,7 @@ GP_SERV_COMMAND_TALKNUMNAME::GP_SERV_COMMAND_TALKNUMNAME(const CCharEntity* PCha
     packet.UniqueNo = PChar->id;
     packet.ActIndex = PChar->targid;
     packet.MesNum   = msgId + 0x8000; // TODO: This needs to be reworked
+    packet.Type     = xi::TalkType::Narration;
 
     std::memcpy(packet.sName, PChar->getName().c_str(), std::min<size_t>(PChar->getName().size(), sizeof(packet.sName)));
 }

@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../schemas/enums/_enum.schema.json
+
+# Type field of the 0x027, 0x02A, 0x036 and 0x043 message packets.
+# The client maps it to a chat mode, which chat filters work off.
+
+meta:
+  cpp:
+    underlying: uint8_t
+  lua:
+    table: xi.talkType
+
+values:
+  npc_dialog:   0 # 0x8E, named NPC line broadcast nearby
+  unused:       1 # 0xA1, not seen on retail
+  event_dialog: 2 # 0x90, named NPC line to one player
+  npc_shout:    3 # 0x91, boss shouts
+  narration:    4 # 0x92, fishing catches, battlefield narration
+  announcement: 5 # 0xA1, zone-wide notices
+  system:       6 # 0x94, unnamed lines
+  examine:      7 # 0x95, door examine

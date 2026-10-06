@@ -12,7 +12,7 @@ local CBaseEntity = {}
 ---@param p3 integer?
 ---@param showName boolean?
 ---@param turn boolean?
----@param messageType integer? Message type. Omit for the full type 0 packet. Otherwise compact unless showName is true.
+---@param messageType integer|xi.talkType?
 ---@return nil
 function CBaseEntity:showText(mob, messageID, p0, p1, p2, p3, showName, turn, messageType)
 end
@@ -20,7 +20,7 @@ end
 ---@param PLuaBaseEntity CBaseEntity
 ---@param messageID integer
 ---@param arg2 boolean|integer|table?
----@param arg3 integer?
+---@param arg3 integer|xi.talkType?
 ---@return nil
 function CBaseEntity:messageText(PLuaBaseEntity, messageID, arg2, arg3)
 end
@@ -55,7 +55,7 @@ end
 ---@param p1 integer?
 ---@param p2 integer?
 ---@param p3 integer?
----@param chat integer?
+---@param chat integer|xi.talkType?
 ---@param sender CBaseEntity? Speaker for private messages, separate from the named entity.
 ---@return nil
 function CBaseEntity:messageName(messageID, entity, p0, p1, p2, p3, chat, sender)

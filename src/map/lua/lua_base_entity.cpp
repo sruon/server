@@ -223,19 +223,26 @@ void CLuaBaseEntity::showText(CLuaBaseEntity* entity, uint16 messageID, const so
         PBaseEntity->loc.zone->UpdateEntityPacket(PBaseEntity, ENTITY_UPDATE, UPDATE_POS);
     }
 
-    const auto type = [&]() -> std::optional<uint8>
+    const auto type = [&]() -> std::optional<xi::TalkType>
     {
         if (messageType == sol::lua_nil)
         {
             return std::nullopt;
         }
 
-        return messageType.as<uint8>();
+        return messageType.as<xi::TalkType>();
     }();
 
     if (m_PBaseEntity->objtype == TYPE_PC)
     {
-        static_cast<CCharEntity*>(m_PBaseEntity)->pushPacket<GP_SERV_COMMAND_TALKNUMWORK>(PBaseEntity, messageID, param0, param1, param2, param3, showName, type);
+        // named line sent to one player
+        auto privateType = type;
+        if (!privateType.has_value() && (showName || PBaseEntity->objtype != TYPE_PC))
+        {
+            privateType = xi::TalkType::EventDialog;
+        }
+
+        static_cast<CCharEntity*>(m_PBaseEntity)->pushPacket<GP_SERV_COMMAND_TALKNUMWORK>(PBaseEntity, messageID, param0, param1, param2, param3, showName, privateType);
     }
     else if (m_PBaseEntity->loc.zone)
     {
@@ -258,9 +265,9 @@ void CLuaBaseEntity::messageText(CLuaBaseEntity* PLuaBaseEntity, uint16 messageI
         return;
     }
 
-    CBaseEntity* PTarget  = PLuaBaseEntity->m_PBaseEntity;
-    bool         showName = true;
-    uint8        mode     = 0;
+    CBaseEntity*                PTarget  = PLuaBaseEntity->m_PBaseEntity;
+    bool                        showName = true;
+    std::optional<xi::TalkType> type;
 
     bool  faceGiven = false;
     uint8 face      = 0;
@@ -274,7 +281,7 @@ void CLuaBaseEntity::messageText(CLuaBaseEntity* PLuaBaseEntity, uint16 messageI
         }
         else if (arg2.is<int>())
         {
-            mode = arg2.as<uint8>();
+            type = arg2.as<xi::TalkType>();
         }
         else if (arg2.get_type() == sol::type::table)
         {
@@ -296,13 +303,16 @@ void CLuaBaseEntity::messageText(CLuaBaseEntity* PLuaBaseEntity, uint16 messageI
             }
 
             showName = table.get_or("showName", true);
-            mode     = table.get_or("mode", mode);
+            if (auto mode = table.get<sol::object>("mode"); mode.get_type() == sol::type::number)
+            {
+                type = mode.as<xi::TalkType>();
+            }
         }
     }
 
     if (arg3 != sol::lua_nil)
     {
-        mode = arg3.as<uint8>();
+        type = arg3.as<xi::TalkType>();
     }
 
     if (faceGiven)
@@ -314,12 +324,18 @@ void CLuaBaseEntity::messageText(CLuaBaseEntity* PLuaBaseEntity, uint16 messageI
 
     if (auto player = dynamic_cast<CCharEntity*>(m_PBaseEntity))
     {
+        // named line sent to one player
+        if (!type.has_value() && showName && PTarget->objtype != TYPE_PC)
+        {
+            type = xi::TalkType::EventDialog;
+        }
+
         player->gotMessage = true;
-        player->pushPacket<GP_SERV_COMMAND_TALKNUM>(PTarget, messageID, showName, mode);
+        player->pushPacket<GP_SERV_COMMAND_TALKNUM>(PTarget, messageID, showName, type);
     }
     else
     { // broadcast in range
-        m_PBaseEntity->loc.zone->PushPacket(m_PBaseEntity, CHAR_INRANGE, std::make_unique<GP_SERV_COMMAND_TALKNUM>(PTarget, messageID, showName, mode));
+        m_PBaseEntity->loc.zone->PushPacket(m_PBaseEntity, CHAR_INRANGE, std::make_unique<GP_SERV_COMMAND_TALKNUM>(PTarget, messageID, showName, type));
     }
 }
 
@@ -503,7 +519,11 @@ void CLuaBaseEntity::messageName(uint16 messageID, const sol::object& entity, co
     int32 param2 = (p2 != sol::lua_nil) ? p2.as<int32>() : 0;
     int32 param3 = (p3 != sol::lua_nil) ? p3.as<int32>() : 0;
 
-    int32 chatType = (chat != sol::lua_nil) ? chat.as<int32>() : 4;
+    std::optional<xi::TalkType> type;
+    if (chat != sol::lua_nil)
+    {
+        type = chat.as<xi::TalkType>();
+    }
 
     if (CCharEntity* PChar = dynamic_cast<CCharEntity*>(m_PBaseEntity))
     {
@@ -518,11 +538,11 @@ void CLuaBaseEntity::messageName(uint16 messageID, const sol::object& entity, co
         }();
         CBaseEntity* PSender = PLuaSender ? PLuaSender->m_PBaseEntity : PChar;
 
-        PChar->pushPacket<GP_SERV_COMMAND_TALKNUMWORK2>(PSender, messageID, PNameEntity, param0, param1, param2, param3, chatType, PLuaSender != nullptr);
+        PChar->pushPacket<GP_SERV_COMMAND_TALKNUMWORK2>(PSender, messageID, PNameEntity, param0, param1, param2, param3, type, PLuaSender != nullptr);
     }
     else if (m_PBaseEntity->loc.zone)
     {
-        m_PBaseEntity->loc.zone->PushPacket(m_PBaseEntity, CHAR_INRANGE, std::make_unique<GP_SERV_COMMAND_TALKNUMWORK2>(m_PBaseEntity, messageID, PNameEntity, param0, param1, param2, param3, chatType));
+        m_PBaseEntity->loc.zone->PushPacket(m_PBaseEntity, CHAR_INRANGE, std::make_unique<GP_SERV_COMMAND_TALKNUMWORK2>(m_PBaseEntity, messageID, PNameEntity, param0, param1, param2, param3, type));
     }
 }
 

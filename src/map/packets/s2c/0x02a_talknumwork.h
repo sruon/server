@@ -22,6 +22,7 @@
 #pragma once
 
 #include "base.h"
+#include "data/enums/talk_type.h"
 
 #include <optional>
 
@@ -34,23 +35,23 @@ class GP_SERV_COMMAND_TALKNUMWORK final : public GP_SERV_PACKET<PacketS2C::GP_SE
 public:
     struct PacketData
     {
-        uint32_t UniqueNo;     // PS2: UniqueNo
-        int32_t  num[4];       // PS2: num
-        uint16_t ActIndex;     // PS2: ActIndex
-        uint16_t MesNum;       // PS2: MesNum
-        uint8_t  Type;         // PS2: Type
-        uint8_t  Flag;         // PS2: dummy
-        uint8_t  String[32];   // PS2: dummy2
-        uint8_t  padding3E[2]; // PS2: (New; did not exist.)
+        uint32_t     UniqueNo;     // PS2: UniqueNo
+        int32_t      num[4];       // PS2: num
+        uint16_t     ActIndex;     // PS2: ActIndex
+        uint16_t     MesNum;       // PS2: MesNum
+        xi::TalkType Type;         // PS2: Type
+        uint8_t      Flag;         // PS2: dummy
+        uint8_t      String[32];   // PS2: dummy2
+        uint8_t      padding3E[2]; // PS2: (New; did not exist.)
     };
 
     GP_SERV_COMMAND_TALKNUMWORK(
-        const CBaseEntity*   PEntity,
-        uint16               messageID,
-        uint32               param0   = 0,
-        uint32               param1   = 0,
-        uint32               param2   = 0,
-        uint32               param3   = 0,
-        bool                 ShowName = false,
-        std::optional<uint8> type     = std::nullopt);
+        const CBaseEntity*          PEntity,
+        uint16                      messageID,
+        uint32                      param0   = 0,
+        uint32                      param1   = 0,
+        uint32                      param2   = 0,
+        uint32                      param3   = 0,
+        bool                        ShowName = false,
+        std::optional<xi::TalkType> type     = std::nullopt);
 };

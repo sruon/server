@@ -23,12 +23,22 @@
 
 #include "entities/base_entity.h"
 
-GP_SERV_COMMAND_TALKNUM::GP_SERV_COMMAND_TALKNUM(CBaseEntity* PEntity, const uint16 messageID, const bool showName, const uint8 mode)
+GP_SERV_COMMAND_TALKNUM::GP_SERV_COMMAND_TALKNUM(CBaseEntity* PEntity, const uint16 messageID, const bool showName, const std::optional<xi::TalkType> type)
 {
     auto& packet = this->data();
 
     packet.UniqueNo = PEntity->id;
     packet.ActIndex = PEntity->targid;
     packet.MesNum   = (PEntity->objtype == TYPE_PC || !showName) ? (messageID + 0x8000) : messageID;
-    packet.Type     = mode;
+    packet.Type     = xi::TalkType::NpcDialog;
+
+    // unnamed lines default to system
+    if (type.has_value())
+    {
+        packet.Type = *type;
+    }
+    else if (packet.MesNum & 0x8000)
+    {
+        packet.Type = xi::TalkType::System;
+    }
 }

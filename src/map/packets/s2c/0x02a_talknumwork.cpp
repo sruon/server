@@ -24,14 +24,14 @@
 #include "entities/base_entity.h"
 
 GP_SERV_COMMAND_TALKNUMWORK::GP_SERV_COMMAND_TALKNUMWORK(
-    const CBaseEntity*         PEntity,
-    uint16                     messageID,
-    const uint32               param0,
-    const uint32               param1,
-    const uint32               param2,
-    const uint32               param3,
-    const bool                 ShowName,
-    const std::optional<uint8> type)
+    const CBaseEntity*                PEntity,
+    uint16                            messageID,
+    const uint32                      param0,
+    const uint32                      param1,
+    const uint32                      param2,
+    const uint32                      param3,
+    const bool                        ShowName,
+    const std::optional<xi::TalkType> type)
 {
     auto& packet = this->data();
 
@@ -41,7 +41,6 @@ GP_SERV_COMMAND_TALKNUMWORK::GP_SERV_COMMAND_TALKNUMWORK(
     packet.num[2]   = param2;
     packet.num[3]   = param3;
     packet.ActIndex = PEntity->targid;
-    packet.Type     = type.value_or(0);
     packet.Flag     = 0;
 
     if (ShowName)
@@ -54,9 +53,19 @@ GP_SERV_COMMAND_TALKNUMWORK::GP_SERV_COMMAND_TALKNUMWORK(
     }
 
     packet.MesNum = messageID;
+    packet.Type   = xi::TalkType::NpcDialog;
 
-    // Keep the old packet size when no type is given.
-    if (type.has_value() && !ShowName)
+    // unnamed lines default to system
+    if (type.has_value())
+    {
+        packet.Type = *type;
+    }
+    else if (messageID & 0x8000)
+    {
+        packet.Type = xi::TalkType::System;
+    }
+
+    if (!ShowName)
     {
         this->setSize(0x20);
     }

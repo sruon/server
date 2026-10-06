@@ -34,6 +34,7 @@ GP_SERV_COMMAND_TALKNUMWORK2::GP_SERV_COMMAND_TALKNUMWORK2(const CCharEntity* PC
     packet.UniqueNo = PChar->id;
     packet.ActIndex = PChar->targid;
     packet.MesNum   = messageID + 0x8000;
+    packet.Type     = std::to_underlying(xi::TalkType::Narration);
     packet.Num1[0]  = param0;
     packet.Num1[1]  = count;
 
@@ -41,26 +42,37 @@ GP_SERV_COMMAND_TALKNUMWORK2::GP_SERV_COMMAND_TALKNUMWORK2(const CCharEntity* PC
 }
 
 GP_SERV_COMMAND_TALKNUMWORK2::GP_SERV_COMMAND_TALKNUMWORK2(
-    CBaseEntity* PActor,
-    const uint16 messageID,
-    CBaseEntity* PNameActor,
-    const int32  param0,
-    const int32  param1,
-    const int32  param2,
-    const int32  param3,
-    const int32  chatType,
-    const bool   showSender)
+    CBaseEntity*                      PActor,
+    const uint16                      messageID,
+    CBaseEntity*                      PNameActor,
+    const int32                       param0,
+    const int32                       param1,
+    const int32                       param2,
+    const int32                       param3,
+    const std::optional<xi::TalkType> type,
+    const bool                        showSender)
 {
     auto& packet = this->data();
 
     packet.UniqueNo = PActor->id;
     packet.ActIndex = PActor->targid;
     packet.MesNum   = showSender ? messageID : (messageID | 0x8000);
-    packet.Type     = chatType;
-    packet.Num1[0]  = param0;
-    packet.Num1[1]  = param1;
-    packet.Num1[2]  = param2;
-    packet.Num1[3]  = param3;
+    packet.Type     = std::to_underlying(xi::TalkType::Narration);
+
+    // unnamed type depends on the message
+    if (type.has_value())
+    {
+        packet.Type = std::to_underlying(*type);
+    }
+    else if (showSender)
+    {
+        packet.Type = std::to_underlying(xi::TalkType::NpcDialog);
+    }
+
+    packet.Num1[0] = param0;
+    packet.Num1[1] = param1;
+    packet.Num1[2] = param2;
+    packet.Num1[3] = param3;
 
     CBaseEntity* PNameEntity = PNameActor ? PNameActor : PActor;
     std::memcpy(packet.String1, PNameEntity->getName().c_str(), std::min<size_t>(PNameEntity->getName().size(), sizeof(packet.String1)));
