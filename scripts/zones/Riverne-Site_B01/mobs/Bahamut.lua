@@ -83,21 +83,21 @@ entity.onMobFight = function(mob, target)
         messagePlayed == 0 and
         phase < 9
     then
-        mob:messageText(mob, ID.text.BAHAMUT_TAUNT)
+        mob:messageText(mob, ID.text.BAHAMUT_TAUNT, true, xi.talkType.NPC_SHOUT)
         mob:setLocalVar('messagePlayed', 1)
         mob:setMobAbilityEnabled(false)
         mob:setMagicCastingEnabled(false)
         mob:setAutoAttackEnabled(false)
 
         mob:timer(2000, function(mobArg)
-            mobArg:messageText(mobArg, ID.text.BAHAMUT_TAUNT + 1)
+            mobArg:messageText(mobArg, ID.text.BAHAMUT_TAUNT + 1, true, xi.talkType.NPC_SHOUT)
             mobArg:setLocalVar('messagePlayed', 2)
         end)
     elseif
         messagePlayed == 0 and
         phase == 9
     then
-        mob:messageText(mob, ID.text.BAHAMUT_TAUNT + 2)
+        mob:messageText(mob, ID.text.BAHAMUT_TAUNT + 2, true, xi.talkType.NPC_SHOUT)
         mob:setLocalVar('messagePlayed', 2)
         mob:setMobAbilityEnabled(false)
         mob:setMagicCastingEnabled(false)

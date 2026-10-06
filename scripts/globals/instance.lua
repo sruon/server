@@ -544,9 +544,9 @@ local function setInstanceLastTimeUpdateMessage(instance, players, remainingTime
     if message ~= 0 then
         for i, player in pairs(players) do
             if remainingTimeLimit >= 60 then
-                player:messageSpecial(text.TIME_REMAINING_MINUTES, message / 60)
+                player:messageName(text.TIME_REMAINING_MINUTES, nil, message / 60, 0, 0, 0, xi.talkType.ANNOUNCEMENT)
             else
-                player:messageSpecial(text.TIME_REMAINING_SECONDS, message)
+                player:messageName(text.TIME_REMAINING_SECONDS, nil, message, 0, 0, 0, xi.talkType.ANNOUNCEMENT)
             end
         end
 
@@ -581,7 +581,7 @@ xi.instance.updateInstanceTime = function(instance, elapsed, text)
 
         if wipe then
             for i, player in pairs(players) do
-                player:messageSpecial(text.PARTY_FALLEN, 3)
+                player:messageName(text.PARTY_FALLEN, nil, 3, 0, 0, 0, xi.talkType.ANNOUNCEMENT)
             end
 
             instance:setWipeTime(elapsed)

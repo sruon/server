@@ -109,26 +109,26 @@ entity.onMobFight = function(mob, target)
         mob:setMagicCastingEnabled(false)
         mob:setAutoAttackEnabled(false)
         if flarePhase < 4 then
-            mob:messageText(mob, ID.text.BAHAMUT_TAUNT)
+            mob:messageText(mob, ID.text.BAHAMUT_TAUNT, true, xi.talkType.NPC_SHOUT)
             mob:setLocalVar('messagePlayed', 1)
             mob:timer(2000, function(mobArg)
-                mobArg:messageText(mobArg, ID.text.BAHAMUT_TAUNT + 1)
+                mobArg:messageText(mobArg, ID.text.BAHAMUT_TAUNT + 1, true, xi.talkType.NPC_SHOUT)
                 mobArg:setLocalVar('messagePlayed', 2)
             end)
 
         elseif flarePhase < 9 then
-            mob:messageText(mob, ID.text.BAHAMUT_TAUNT + (math.randomInt(0, 1) == 0 and 2 or 14))
+            mob:messageText(mob, ID.text.BAHAMUT_TAUNT + (math.randomInt(0, 1) == 0 and 2 or 14), true, xi.talkType.NPC_SHOUT)
             mob:setLocalVar('messagePlayed', 2)
 
         elseif flarePhase == 9 then
-            mob:messageText(mob, ID.text.BAHAMUT_TAUNT + 3)
+            mob:messageText(mob, ID.text.BAHAMUT_TAUNT + 3, true, xi.talkType.NPC_SHOUT)
             mob:setLocalVar('messagePlayed', 1)
             mob:timer(2000, function(mobArg)
-                mobArg:messageText(mobArg, ID.text.BAHAMUT_TAUNT + 4)
+                mobArg:messageText(mobArg, ID.text.BAHAMUT_TAUNT + 4, true, xi.talkType.NPC_SHOUT)
             end)
 
             mob:timer(4000, function(mobArg)
-                mobArg:messageText(mobArg, ID.text.BAHAMUT_TAUNT + 5)
+                mobArg:messageText(mobArg, ID.text.BAHAMUT_TAUNT + 5, true, xi.talkType.NPC_SHOUT)
                 mobArg:setLocalVar('messagePlayed', 2)
             end)
         end
@@ -167,13 +167,13 @@ entity.onMobFight = function(mob, target)
         messagePlayed == 0
     then
         mob:setLocalVar('isBusy', 1)
-        mob:messageText(mob, ID.text.BAHAMUT_TAUNT + 6)
+        mob:messageText(mob, ID.text.BAHAMUT_TAUNT + 6, true, xi.talkType.NPC_SHOUT)
         mob:timer(2000, function(mobArg)
-            mobArg:messageText(mobArg, ID.text.BAHAMUT_TAUNT + 7)
+            mobArg:messageText(mobArg, ID.text.BAHAMUT_TAUNT + 7, true, xi.talkType.NPC_SHOUT)
         end)
 
         mob:timer(4000, function(mobArg)
-            mobArg:messageText(mobArg, ID.text.BAHAMUT_TAUNT + 8)
+            mobArg:messageText(mobArg, ID.text.BAHAMUT_TAUNT + 8, true, xi.talkType.NPC_SHOUT)
             mobArg:useMobAbility(xi.mobSkill.CALL_OF_THE_WYRMKING)
             mobArg:setLocalVar('isBusy', 0)
         end)
@@ -236,14 +236,14 @@ entity.onMobDeath = function(mob, player, optParams)
     end
 
     if optParams.isKiller or optParams.noKiller then
-        mob:messageText(mob, ID.text.BAHAMUT_TAUNT + 9)
+        mob:messageText(mob, ID.text.BAHAMUT_TAUNT + 9, true, xi.talkType.NPC_SHOUT)
 
         mob:timer(2000, function(mobArg)
-            mobArg:messageText(mobArg, ID.text.BAHAMUT_TAUNT + 10)
+            mobArg:messageText(mobArg, ID.text.BAHAMUT_TAUNT + 10, true, xi.talkType.NPC_SHOUT)
         end)
 
         mob:timer(4000, function(mobArg)
-            mobArg:messageText(mobArg, ID.text.BAHAMUT_TAUNT + 11)
+            mobArg:messageText(mobArg, ID.text.BAHAMUT_TAUNT + 11, true, xi.talkType.NPC_SHOUT)
         end)
 
         for i = 1, 16 do

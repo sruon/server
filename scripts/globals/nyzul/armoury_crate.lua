@@ -239,7 +239,7 @@ xi.nyzul.tempBoxFinish = function(player, csid, option, npc)
         then
             if not player:hasItem(item1, xi.inventoryLocation.TEMPITEMS) then
                 player:addTempItem(item1)
-                player:messageName(ID.text.PLAYER_OBTAINS_TEMP_ITEM, player, item1)
+                player:messageName(ID.text.PLAYER_OBTAINS_TEMP_ITEM, player, item1, 0, 0, 0, xi.talkType.SYSTEM)
                 npc:setLocalVar('itemAmount_1', npc:getLocalVar('itemAmount_1') - 1)
             else
                 player:messageSpecial(ID.text.ALREADY_HAVE_TEMP_ITEM)
@@ -252,7 +252,7 @@ xi.nyzul.tempBoxFinish = function(player, csid, option, npc)
         then
             if not player:hasItem(item2, xi.inventoryLocation.TEMPITEMS) then
                 player:addTempItem(item2)
-                player:messageName(ID.text.PLAYER_OBTAINS_TEMP_ITEM, player, item2)
+                player:messageName(ID.text.PLAYER_OBTAINS_TEMP_ITEM, player, item2, 0, 0, 0, xi.talkType.SYSTEM)
                 npc:setLocalVar('itemAmount_2', npc:getLocalVar('itemAmount_2') - 1)
             else
                 player:messageSpecial(ID.text.ALREADY_HAVE_TEMP_ITEM)
@@ -265,7 +265,7 @@ xi.nyzul.tempBoxFinish = function(player, csid, option, npc)
         then
             if not player:hasItem(item3, xi.inventoryLocation.TEMPITEMS) then
                 player:addTempItem(item3)
-                player:messageName(ID.text.PLAYER_OBTAINS_TEMP_ITEM, player, item3)
+                player:messageName(ID.text.PLAYER_OBTAINS_TEMP_ITEM, player, item3, 0, 0, 0, xi.talkType.SYSTEM)
                 npc:setLocalVar('itemAmount_3', npc:getLocalVar('itemAmount_3') - 1)
             else
                 player:messageSpecial(ID.text.ALREADY_HAVE_TEMP_ITEM)

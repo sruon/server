@@ -33,7 +33,7 @@ mission.sections =
 
                             mission:complete(player)
                         else
-                            player:messageName(pastSandoriaID.text.ITEM_CANNOT_BE_OBTAINED, nil, xi.item.CIPHER_OF_LILISETTES_ALTER_EGO_II)
+                            player:messageName(pastSandoriaID.text.ITEM_CANNOT_BE_OBTAINED, nil, xi.item.CIPHER_OF_LILISETTES_ALTER_EGO_II, 0, 0, 0, xi.talkType.SYSTEM)
                         end
 
                         return mission:noAction()

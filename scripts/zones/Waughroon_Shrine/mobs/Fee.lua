@@ -55,7 +55,7 @@ entity.onMobFight = function(mob, target)
     if currentTentacles - 1 == 0 then
         mob:messageText(mob, ID.text.ALL_TENTACLES_WOUNDED, false)
     else
-        mob:messageText(mob, ID.text.ONE_TENTACLE_WOUNDED, false)
+        mob:messageText(mob, ID.text.ONE_TENTACLE_WOUNDED, false, xi.talkType.NARRATION)
     end
 end
 

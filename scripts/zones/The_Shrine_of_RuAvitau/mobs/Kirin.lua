@@ -48,7 +48,7 @@ entity.onMobSpawn = function(mob)
     -- Add slight delay to allow Kirin to load in before the message is sent
     mob:timer(300, function(mobArg)
         if mobArg then
-            mobArg:messageText(mobArg, ID.text.KIRIN_OFFSET)
+            mobArg:messageText(mobArg, ID.text.KIRIN_OFFSET, true, xi.talkType.NPC_SHOUT)
         end
     end)
 
@@ -169,7 +169,7 @@ end
 entity.onMobDeath = function(mob, player, optParams)
     if player then
         player:addTitle(xi.title.KIRIN_CAPTIVATOR)
-        player:showText(mob, ID.text.KIRIN_OFFSET + 1)
+        player:messageText(mob, ID.text.KIRIN_OFFSET + 1, true, xi.talkType.NPC_SHOUT)
     end
 end
 

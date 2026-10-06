@@ -151,7 +151,7 @@ mission.sections =
                         not GetMobByID(psoXjaID.mob.NUNYUNUWI):isSpawned()
                     then
                         SpawnMob(psoXjaID.mob.NUNYUNUWI):updateClaim(player)
-                        player:messageName(psoXjaID.text.TRAP_ACTIVATES, player)
+                        player:messageName(psoXjaID.text.TRAP_ACTIVATES, player, 0, 0, 0, 0, xi.talkType.EXAMINE)
                         return mission:noAction()
                     elseif missionStatus == 4 then
                         if player:getZPos() < 318 then

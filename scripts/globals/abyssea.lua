@@ -1225,7 +1225,7 @@ xi.abyssea.onWardTriggerAreaLeave = function(player)
     local visitantEffect = player:getStatusEffect(xi.effect.VISITANT)
 
     if visitantEffect and visitantEffect:getIcon() == 0 then
-        player:messageName(ID.text.NO_VISITANT_WARD, nil, 10)
+        player:messageName(ID.text.NO_VISITANT_WARD, nil, 10, 0, 0, 0, xi.talkType.SYSTEM)
         player:setLocalVar('tetherTimer', 11)
     end
 end
