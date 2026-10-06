@@ -91,18 +91,18 @@ end
 -- Rytaal Functions
 -----------------------------------
 
-local function handleAssaultFinish(player, currentAssault)
+local function handleAssaultFinish(player, npc, currentAssault)
     -- Assault complete is set to 1 on assault or nyzul win
     if player:getCharVar('AssaultComplete') == 1 then
         player:messageText(player, ID.text.ASSAULT_COMPLETE)
         player:completeAssault(currentAssault)
 
     elseif currentAssault == xi.assault.mission.NYZUL_ISLE_INVESTIGATION then
-        player:messageText(player, ID.text.NYZUL_FAIL)
+        player:messageText(npc, ID.text.NYZUL_FAIL)
         player:delAssault(currentAssault)
 
     else
-        player:messageText(player, ID.text.ASSAULT_FAILED)
+        player:messageText(npc, ID.text.ASSAULT_FAILED)
         player:delAssault(currentAssault)
     end
 
@@ -231,7 +231,7 @@ xi.assault.onRytaalTrigger = function(player, npc)
         player:getCharVar('AssaultComplete') == 1 or
         player:getCharVar('AssaultFailed') == 1)
     then
-        handleAssaultFinish(player, currentAssault)
+        handleAssaultFinish(player, npc, currentAssault)
 
         return
     end
