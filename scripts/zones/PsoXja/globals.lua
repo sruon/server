@@ -56,7 +56,7 @@ psoXjaGlobal.attemptOpenDoor = function(player, npc, correctSideOfDoor)
                 player:messageSpecial(ID.text.DOOR_LOCKED)
             else
                 if math.randomInt(1, 10) <= 9 then -- Spawn Gargoyle
-                    npc:messageName(ID.text.TRAP_ACTIVATED, player)
+                    npc:messageName(ID.text.TRAP_ACTIVATES, player)
                     SpawnMob(gargoyle):updateClaim(player)
                 else
                     npc:messageName(ID.text.TRAP_FAILS, player)
