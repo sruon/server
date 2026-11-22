@@ -245,7 +245,7 @@ xi.job_utils.thief.useDespoil = function(player, target, ability, action)
 
         target:itemDespoiled(true)
 
-        -- Attempt to grab the debuff from the DB
+        -- Attempt to grab the debuff listed for the item
         -- If there isn't a debuff assigned to the item stolen, select one at random
         local debuff = player:getDespoilDebuff(despoiled)
 
