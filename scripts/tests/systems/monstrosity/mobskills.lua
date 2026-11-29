@@ -184,7 +184,7 @@ describe('Monstrosity exp curve', function()
     local player
 
     before_each(function()
-        player = helpers.spawnMonipulator(xi.zone.WEST_RONFAURE, true)
+        player = helpers.spawnMonipulator(xi.zone.WEST_RONFAURE)
     end)
 
     -- setLevel leaves the character one point short of the next level, so a single
@@ -237,7 +237,7 @@ describe('Monstrosity levelling entry', function()
     local player
 
     before_each(function()
-        player = helpers.spawnMonipulator(xi.zone.WEST_RONFAURE, true)
+        player = helpers.spawnMonipulator(xi.zone.WEST_RONFAURE)
     end)
 
     it('restores the species level on zoning rather than the last job level', function()
@@ -321,7 +321,7 @@ describe('Monstrosity level up messages', function()
     end
 
     before_each(function()
-        player = helpers.spawnMonipulator(xi.zone.WEST_RONFAURE, true)
+        player = helpers.spawnMonipulator(xi.zone.WEST_RONFAURE)
         helpers.becomeSpecies(player, xi.monstrositySpecies.CRAB, xi.monstrositySpecies.CRAB, 1)
     end)
 
@@ -374,7 +374,7 @@ describe('Monstrosity ecosystem', function()
     local player
 
     before_each(function()
-        player = helpers.spawnMonipulator(xi.zone.WEST_RONFAURE, true)
+        player = helpers.spawnMonipulator(xi.zone.WEST_RONFAURE)
     end)
 
     it('takes the ecosystem of the species rather than staying Humanoid', function()
