@@ -148,10 +148,14 @@ void CLuaClientEntityPairPackets::sendZonePackets()
 
 void CLuaClientEntityPairPackets::parseIncoming()
 {
-    if (parent_->testChar()->entity()->hasQueuedLogoutPacket())
+    for (const auto& packet : parent_->testChar()->entity()->getPacketList())
     {
-        DebugTest("Server requesting zone change");
-        sendZonePackets();
+        if (packet->getType() == std::to_underlying(PacketS2C::GP_SERV_COMMAND_LOGOUT))
+        {
+            DebugTest("Server requesting zone change");
+            sendZonePackets();
+            return;
+        }
     }
 }
 

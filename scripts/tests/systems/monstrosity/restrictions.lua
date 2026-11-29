@@ -4,6 +4,8 @@
 local ffi     = require('ffi')
 local helpers = require('scripts.tests.systems.monstrosity.helpers')
 
+local useUnkillableMob = require('scripts.tests.helpers.unkillable_mob')
+
 describe('Monstrosity restrictions', function()
     local newYearMandragora = 256 + xi.monstrosityVariant.NEW_YEAR_MANDRAGORA
     local onyxBee           = 256 + xi.monstrosityVariant.VERMILLION_AND_ONYX_BEE
@@ -12,21 +14,10 @@ describe('Monstrosity restrictions', function()
     ---@type CClientEntityPair
     local player
 
-    ---@type CTestEntity
-    local unkillableMob
-    local wasUnkillable
+    local keepAlive = useUnkillableMob()
 
     before_each(function()
-        unkillableMob = nil
-        wasUnkillable = nil
-
         player = helpers.spawnMonipulator(xi.zone.WEST_RONFAURE)
-    end)
-
-    after_each(function()
-        if unkillableMob and type(wasUnkillable) == 'boolean' then
-            unkillableMob:setUnkillable(wasUnkillable)
-        end
     end)
 
     -- Each family unlocks an instinct at 30, 60 and 90, held as a 2-bit count.
@@ -265,9 +256,7 @@ describe('Monstrosity restrictions', function()
     it('stops Relinquish when a monster uses a skill on the player', function()
         local mob = player.entities:moveTo('Wild_Rabbit')
         mob:respawn()
-        unkillableMob = mob
-        wasUnkillable = mob:getUnkillable()
-        mob:setUnkillable(true)
+        keepAlive(mob)
         player.entities:moveTo(mob:getID())
         startRelinquish()
         mob:useMobAbility(xi.mobSkill.FOOT_KICK_1, player, 0)

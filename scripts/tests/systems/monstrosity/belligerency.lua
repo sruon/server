@@ -4,6 +4,8 @@
 local ffi     = require('ffi')
 local helpers = require('scripts.tests.systems.monstrosity.helpers')
 
+local useUnkillableMob = require('scripts.tests.helpers.unkillable_mob')
+
 describe('Monstrosity Belligerency', function()
     ---@type CClientEntityPair
     local monipulator
@@ -11,20 +13,7 @@ describe('Monstrosity Belligerency', function()
     ---@type CClientEntityPair
     local gladiator
 
-    ---@type CTestEntity
-    local target
-    local wasUnkillable
-
-    before_each(function()
-        target        = nil
-        wasUnkillable = nil
-    end)
-
-    after_each(function()
-        if target and type(wasUnkillable) == 'boolean' then
-            target:setUnkillable(wasUnkillable)
-        end
-    end)
+    local keepAlive = useUnkillableMob()
 
     -- Both arrive in Buburimu Peninsula with Gestation, which shields them until it is clicked off.
     local function meet(flagged)
@@ -88,9 +77,7 @@ describe('Monstrosity Belligerency', function()
     local function spawnDhalmel()
         local mob = monipulator.entities:moveTo('Bull_Dhalmel')
         mob:respawn()
-        target        = mob
-        wasUnkillable = mob:getUnkillable()
-        mob:setUnkillable(true)
+        keepAlive(mob)
         gladiator.entities:moveTo(mob:getID())
 
         return mob

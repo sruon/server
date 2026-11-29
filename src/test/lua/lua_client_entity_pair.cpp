@@ -238,7 +238,7 @@ auto CLuaClientEntityPair::getItemInvSlot(const uint16 itemId, const uint8 quant
     return std::nullopt;
 }
 
-auto CLuaClientEntityPair::addItemStacks(const sol::table& stacks) const -> bool
+auto CLuaClientEntityPair::addItems(const sol::table& stacks) const -> bool
 {
     const auto count = stacks.size();
 
@@ -505,7 +505,7 @@ void CLuaClientEntityPair::Register()
     SOL_REGISTER("getSearchMessage", CLuaClientEntityPair::getSearchMessage);
     SOL_REGISTER("getLinkshellId", CLuaClientEntityPair::getLinkshellId);
     SOL_REGISTER("getItemInvSlot", CLuaClientEntityPair::getItemInvSlot);
-    SOL_REGISTER("addItemStacks", CLuaClientEntityPair::addItemStacks);
+    SOL_REGISTER("addItems", CLuaClientEntityPair::addItems);
     SOL_REGISTER("claimAndKillMob", CLuaClientEntityPair::claimAndKillMob);
     SOL_REGISTER("claimAndKillMobs", CLuaClientEntityPair::claimAndKillMobs);
     SOL_READONLY("actions", CLuaClientEntityPair::actions);

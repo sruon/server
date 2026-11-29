@@ -36,7 +36,7 @@ describe('HQ', function()
             for ing, count in pairs(counts) do
                 table.insert(stacks, { itemId = ing, quantity = count })
             end
-            assert(p:addItemStacks(stacks))
+            assert(p:addItems(stacks))
 
             local nqBefore = p:getItemCount(nq)
             local hqBefore = p:getItemCount(hq)

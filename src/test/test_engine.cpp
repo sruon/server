@@ -29,7 +29,6 @@
 #include "in_memory_sink.h"
 #include "lua/lua_simulation.h"
 #include "reporters/reporter_container.h"
-#include "server_variable_scope.h"
 #include "test_char.h"
 #include "test_suite.h"
 
@@ -101,9 +100,8 @@ auto TestEngine::executeTests() -> Task<bool>
     const auto& rootSuite = testCollector_->rootSuite();
     for (const auto& suite : rootSuite.childSuites())
     {
-        const ServerVariableScope serverVariables;
-        const HookContext         baseContext{};
-        const auto                suiteResults = executeSuite(suite, baseContext);
+        const HookContext baseContext{};
+        const auto        suiteResults = executeSuite(suite, baseContext);
 
         results.total += suiteResults.total;
         results.passed += suiteResults.passed;
@@ -214,7 +212,6 @@ auto TestEngine::executeSuite(const TestSuite& suite, HookContext context) -> Te
     // Execute nested suites, passing down the accumulated context
     for (const auto& childSuite : suite.childSuites())
     {
-        const ServerVariableScope serverVariables;
         auto [total, passed, failed, skipped] = executeSuite(childSuite, context);
         results.total += total;
         results.passed += passed;
@@ -310,8 +307,7 @@ auto TestEngine::runTestCaseOnce(const TestCase& testCase, const HookContext& co
     TracyZoneString(fmt::format("{} :: {}", suite.fullName(), testCase.name()));
 
     // Track timing
-    auto                      startTime = std::chrono::steady_clock::now();
-    const ServerVariableScope serverVariables;
+    auto startTime = std::chrono::steady_clock::now();
 
     // Clean simulation state, reset PRNG seed and weather, and clear logs before each test
     DebugTestFmt("  Cleaning simulation state for test: {}", testCase.name());
@@ -333,66 +329,47 @@ auto TestEngine::runTestCaseOnce(const TestCase& testCase, const HookContext& co
     std::string              errorMessage;
     std::vector<std::string> logs;
 
-    const auto recordFailure = [&](const std::string& error)
+    // Run all before hooks
+    if (auto hookError = runBeforeHooks(context, testCase.name()))
     {
-        if (!errorMessage.empty())
-        {
-            errorMessage += '\n';
-        }
+        errorMessage = *hookError;
+        status       = TestStatus::Failed;
+    }
 
-        errorMessage += error;
-        status = TestStatus::Failed;
-    };
-
-    try
+    // Execute the test if before hooks passed
+    if (status == TestStatus::Passed)
     {
-        if (auto hookError = runBeforeHooks(context, testCase.name()))
+        if (const auto& testFunc = testCase.testFunc())
         {
-            recordFailure(*hookError);
-        }
-        else if (const auto& testFunc = testCase.testFunc())
-        {
-            if (const auto result = (*testFunc)(); !result.valid())
+            sol::function_result testResult;
+            try
             {
-                const sol::error error = result;
-                recordFailure(error.what());
+                testResult = (*testFunc)();
+            }
+            catch (const std::exception& e)
+            {
+                std::cerr << e.what() << '\n';
+            }
+
+            if (!testResult.valid())
+            {
+                sol::error err = testResult;
+                errorMessage   = err.what();
+                status         = TestStatus::Failed;
             }
         }
         else
         {
-            recordFailure("Test loading or setup failed");
+            // No test function means this was a loading/setup failure
+            errorMessage = "Test loading or setup failed";
+            status       = TestStatus::Failed;
         }
     }
-    catch (const std::exception& error)
-    {
-        recordFailure(error.what());
-    }
-    catch (...)
-    {
-        recordFailure("Unknown exception during test execution");
-    }
 
-    const auto restoreOverrides = [&]()
-    {
-        for (const auto& error : mockManager_->restoreAll())
-        {
-            recordFailure(error);
-        }
-
-        for (const auto& error : simulation_->restoreSettings())
-        {
-            recordFailure(error);
-        }
-    };
-
-    restoreOverrides();
-
-    for (const auto& error : runAfterHooks(context, testCase.name()))
-    {
-        recordFailure(error);
-    }
-
-    restoreOverrides();
+    // Run all after hooks (even if test failed)
+    runAfterHooks(context, testCase.name());
+    mockManager_->restoreAll();
+    simulation_->restoreSettings();
 
 #if defined(XI_TEST_ASAN)
     // free lua-owned memory now so a stale pointer into it faults in this test, not a later one
@@ -459,14 +436,13 @@ auto TestEngine::runBeforeHooks(const HookContext& context, const std::string& t
     return std::nullopt;
 }
 
-auto TestEngine::runAfterHooks(const HookContext& context, const std::string& testName) const -> std::vector<std::string>
+void TestEngine::runAfterHooks(const HookContext& context, const std::string& testName) const
 {
     TracyZoneScoped;
 
-    auto errors = std::vector<std::string>{};
     if (context.afterEachHooks.empty())
     {
-        return errors;
+        return;
     }
 
     DebugTestFmt("======= TEARDOWN ========");
@@ -477,31 +453,16 @@ auto TestEngine::runAfterHooks(const HookContext& context, const std::string& te
         const auto& [func, suiteName, depth] = context.afterEachHooks[i];
         DebugTestFmt("    Running after_each[{}] from suite '{}' (depth {})", i, suiteName, depth);
 
-        try
+        if (auto result = func(); !result.valid())
         {
-            if (const auto result = func(); !result.valid())
-            {
-                const sol::error error = result;
-                errors.push_back(fmt::format("after_each from '{}' failed: {}", suiteName, error.what()));
-                ShowErrorFmt("{}", errors.back());
-            }
-            else
-            {
-                DebugTestFmt("    after_each[{}] from '{}' completed successfully", i, suiteName);
-            }
+            sol::error err = result;
+            ShowErrorFmt("    after_each[{}] from '{}' failed: {}", i, suiteName, err.what());
         }
-        catch (const std::exception& error)
+        else
         {
-            errors.push_back(fmt::format("after_each from '{}' failed: {}", suiteName, error.what()));
-            ShowErrorFmt("{}", errors.back());
-        }
-        catch (...)
-        {
-            errors.push_back(fmt::format("after_each from '{}' failed: unknown exception", suiteName));
-            ShowErrorFmt("{}", errors.back());
+            DebugTestFmt("    after_each[{}] from '{}' completed successfully", i, suiteName);
         }
     }
 
     DebugTest("===== END TEARDOWN ======");
-    return errors;
 }

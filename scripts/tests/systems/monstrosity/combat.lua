@@ -1,14 +1,17 @@
 -- Monipulator melee, kill exp, levelling and level unlocks.
 local helpers = require('scripts.tests.systems.monstrosity.helpers')
 
+local useUnkillableMob = require('scripts.tests.helpers.unkillable_mob')
+
 describe('Monstrosity combat', function()
     ---@type CClientEntityPair
     local player
 
-    ---@type CTestEntity
-    local mob
-    local wasUnkillable
-    local lizardKiller
+    local keepAlive = useUnkillableMob(function(mob)
+        mob:disengage()
+        mob:setAutoAttackEnabled(true)
+        mob:setMobAbilityEnabled(true)
+    end)
 
     -- Melee for a fixed span against a target that never fights back or dies.
     -- The harness swings at three quarters of the real delay.
@@ -17,12 +20,9 @@ describe('Monstrosity combat', function()
         helpers.becomeSpecies(player, family, family, 1)
         player:addStatusEffect(xi.effect.INVINCIBLE, { power = 1, duration = 120, origin = player })
 
-        mob = player.entities:get('Wild_Rabbit')
+        local mob = player.entities:get('River_Crab')
         mob:respawn()
-        wasUnkillable = mob:getUnkillable()
-        lizardKiller  = mob:getMod(xi.mod.LIZARD_KILLER)
-        mob:setMod(xi.mod.LIZARD_KILLER, 0)
-        mob:setUnkillable(true)
+        keepAlive(mob)
         mob:setAutoAttackEnabled(false)
         mob:setMobAbilityEnabled(false)
         mob:clearPath()
@@ -59,20 +59,7 @@ describe('Monstrosity combat', function()
     end
 
     before_each(function()
-        mob           = nil
-        wasUnkillable = nil
-
         player = helpers.spawnMonipulator(xi.zone.WEST_RONFAURE)
-    end)
-
-    after_each(function()
-        if mob and type(wasUnkillable) == 'boolean' then
-            mob:disengage()
-            mob:setMod(xi.mod.LIZARD_KILLER, lizardKiller)
-            mob:setAutoAttackEnabled(true)
-            mob:setMobAbilityEnabled(true)
-            mob:setUnkillable(wasUnkillable)
-        end
     end)
 
     -- Retail swings twice a round, right fist then left.

@@ -64,9 +64,9 @@ end
 function CClientEntityPair:getItemInvSlot(itemId, quantity)
 end
 
----@param stacks (integer|{ itemId: integer, quantity: integer })[]
+---@param items (integer|{ itemId: integer, quantity: integer })[]
 ---@return boolean
-function CClientEntityPair:addItemStacks(stacks)
+function CClientEntityPair:addItems(items)
 end
 
 ---Claim and kill a mob, handling death and despawn

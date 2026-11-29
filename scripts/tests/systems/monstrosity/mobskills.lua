@@ -624,30 +624,16 @@ describe('Monstrosity Bee moves', function()
     ---@type CClientEntityPair
     local player
 
-    ---@type CTestEntity
-    local mob
-    local wasUnkillable
+    local engageDummy = helpers.useDummy()
 
     before_each(function()
-        mob           = nil
-        wasUnkillable = nil
-
         player = helpers.spawnMonipulator(xi.zone.WEST_RONFAURE)
         helpers.becomeSpecies(player, xi.monstrositySpecies.BEE, xi.monstrositySpecies.BEE, 10)
     end)
 
-    after_each(function()
-        if mob and type(wasUnkillable) == 'boolean' then
-            mob:setUnkillable(wasUnkillable)
-            mob:delStatusEffect(xi.effect.PETRIFICATION)
-        end
-    end)
-
     -- JP wiki: Pollen heals a Monipulator for an eighth of its max HP.
     it('heals an eighth of max HP with Pollen', function()
-        mob           = player.entities:moveTo('Wild_Rabbit')
-        wasUnkillable = mob:getUnkillable()
-        helpers.engageDummy(player, mob)
+        engageDummy(player)
         player:setHP(1)
         player:setTP(3000)
         player.actions:useMonsterSkill(player, pollenDat)

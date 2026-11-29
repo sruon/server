@@ -2,30 +2,26 @@
 -- Trust gambits that read the mob's current cast
 -----------------------------------
 
+local useUnkillableMob = require('scripts.tests.helpers.unkillable_mob')
+
 describe('Trust gambits', function()
     local player
     local mob
-    local wasUnkillable
     local mpModifier
 
-    before_each(function()
-        wasUnkillable = nil
-        player        = xi.test.world:spawnPlayer({ zone = xi.zone.WEST_RONFAURE, job = xi.job.WAR, level = 75 })
-        mob           = player.entities:get('Wild_Rabbit')
-        mob:respawn()
-        wasUnkillable = mob:getUnkillable()
-        mpModifier    = mob:getMod(xi.mod.MP)
-        mob:setUnkillable(true)
-        mob:clearPath()
-        player.entities:moveTo(mob:getID())
+    local keepAlive = useUnkillableMob(function(mob)
+        mob:setMod(xi.mod.MP, mpModifier)
+        mob:updateHealth()
     end)
 
-    after_each(function()
-        if mob and wasUnkillable ~= nil then
-            mob:setUnkillable(wasUnkillable)
-            mob:setMod(xi.mod.MP, mpModifier)
-            mob:updateHealth()
-        end
+    before_each(function()
+        player = xi.test.world:spawnPlayer({ zone = xi.zone.WEST_RONFAURE, job = xi.job.WAR, level = 75 })
+        mob    = player.entities:get('Wild_Rabbit')
+        mob:respawn()
+        mpModifier = mob:getMod(xi.mod.MP)
+        keepAlive(mob)
+        mob:clearPath()
+        player.entities:moveTo(mob:getID())
     end)
 
     -- Amchuchu checks whether the mob's elemental cast is aimed at her.

@@ -4,6 +4,8 @@
 local ffi          = require('ffi')
 local packetReader = require('scripts.tests.helpers.packet_reader')
 
+local useUnkillableMob = require('scripts.tests.helpers.unkillable_mob')
+
 local helpers = {}
 
 -- Monstrosity data loads when a character whose main job is MON enters a zone, so the job
@@ -37,13 +39,19 @@ function helpers.becomeSpecies(player, family, speciesCode, level)
 end
 
 -- Being engaged stops the out-of-combat HP recovery, so HP checks stay exact. The rabbit can't fight back.
----@param player CClientEntityPair
----@param mob CTestEntity
-function helpers.engageDummy(player, mob)
-    mob:respawn()
-    mob:setUnkillable(true)
-    mob:addStatusEffect(xi.effect.PETRIFICATION, { power = 1, duration = 600, origin = mob })
-    player.actions:engage(mob)
+---@return fun(player: CClientEntityPair)
+function helpers.useDummy()
+    local keepAlive = useUnkillableMob(function(mob)
+        mob:delStatusEffect(xi.effect.PETRIFICATION)
+    end)
+
+    return function(player)
+        local mob = player.entities:get('Wild_Rabbit')
+        mob:respawn()
+        keepAlive(mob)
+        mob:addStatusEffect(xi.effect.PETRIFICATION, { power = 1, duration = 600, origin = mob })
+        player.actions:engage(mob)
+    end
 end
 
 -- A Monstrosity move pays its TP when it fires, after the ready time.

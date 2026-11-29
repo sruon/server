@@ -1,15 +1,15 @@
+local useUnkillableMob = require('scripts.tests.helpers.unkillable_mob')
+
 describe('Steps', function()
     ---@type CClientEntityPair
     local player
 
     ---@type CTestEntity
     local mob
-    local wasUnkillable
+
+    local keepAlive = useUnkillableMob()
 
     before_each(function()
-        mob           = nil
-        wasUnkillable = nil
-
         player = xi.test.world:spawnPlayer(
         {
             zone  = xi.zone.WEST_RONFAURE,
@@ -22,17 +22,10 @@ describe('Steps', function()
 
         mob = player.entities:moveTo('Wild_Rabbit')
         mob:respawn()
-        wasUnkillable = mob:getUnkillable()
-        mob:setUnkillable(true)
+        keepAlive(mob)
 
         player.actions:engage(mob)
         xi.test.world:tickEntity(player)
-    end)
-
-    after_each(function()
-        if mob and type(wasUnkillable) == 'boolean' then
-            mob:setUnkillable(wasUnkillable)
-        end
     end)
 
     local function useBoxStep()

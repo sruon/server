@@ -78,21 +78,7 @@ end)
 
 -- FFXIclopedia: Monipulators and adventurers cannot cure or buff each other.
 describe('Monstrosity assistance', function()
-    ---@type CTestEntity
-    local mob
-    local wasUnkillable
-
-    before_each(function()
-        mob           = nil
-        wasUnkillable = nil
-    end)
-
-    after_each(function()
-        if mob and type(wasUnkillable) == 'boolean' then
-            mob:setUnkillable(wasUnkillable)
-            mob:delStatusEffect(xi.effect.PETRIFICATION)
-        end
-    end)
+    local engageDummy = helpers.useDummy()
 
     local function spawnCurer(target)
         local curer = xi.test.world:spawnPlayer({ zone = target:getZoneID(), job = xi.job.WHM, level = 99 })
@@ -113,9 +99,7 @@ describe('Monstrosity assistance', function()
     it('stops an adventurer curing a Monipulator', function()
         local monipulator = helpers.spawnMonipulator(xi.zone.WEST_RONFAURE)
         monipulator:delStatusEffect(xi.effect.GESTATION)
-        mob           = monipulator.entities:moveTo('Wild_Rabbit')
-        wasUnkillable = mob:getUnkillable()
-        helpers.engageDummy(monipulator, mob)
+        engageDummy(monipulator)
         cure(spawnCurer(monipulator), monipulator)
 
         assert(monipulator:getHP() == 1, string.format('an adventurer cured a Monipulator to %d HP', monipulator:getHP()))
