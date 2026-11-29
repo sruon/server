@@ -105,30 +105,34 @@ describe('Monstrosity mobskills', function()
         assert(player:getTP() >= 1500, string.format('TP fell to %d', player:getTP()))
     end)
 
+    local function interruptFireball()
+        local startingTP = player:getTP()
+        local completed
+        player:addListener('WEAPONSKILL_STATE_EXIT', 'TEST_FIREBALL_EXIT', function(_, skill, executed)
+            if skill == fireballMob then
+                completed = executed
+            end
+        end)
+
+        player.actions:useMonsterSkill(target, fireballDat)
+        assert(player:getTP() == startingTP, 'TP was charged while readying')
+        assert(player:addStatusEffect(xi.effect.SLEEP_I, { power = 1, duration = 60, origin = player }))
+        xi.test.world:tick(xi.tick.TIME)
+        xi.test.world:tickEntity(player)
+        assert(completed == false, 'Fireball should have been interrupted')
+    end
+
     -- Retail takes the TP when the move fires. A move cancelled while readying costs nothing.
     it('charges nothing for an interrupted move', function()
         player:setTP(3000)
-        player.actions:useMonsterSkill(target, fireballDat)
-        assert(player:getTP() == 3000, 'TP was charged while readying')
-
-        player:addStatusEffect(xi.effect.SLEEP_I, { power = 1, duration = 60, origin = player })
-        for _ = 1, 5 do
-            xi.test.world:skipTime(3)
-        end
-
+        interruptFireball()
         assert(player:getTP() == 3000, string.format('TP=%d, expected 3000', player:getTP()))
     end)
 
     it('refunds nothing for an interrupted free move', function()
-        player:addStatusEffect(xi.effect.INVINCIBLE, { power = 1, duration = 120, origin = player })
         player:setTP(500)
         player:addStatusEffect(xi.effect.MEIKYO_SHISUI, { power = 1, duration = 30, origin = player })
-        player.actions:useMonsterSkill(target, fireballDat)
-        player:addStatusEffect(xi.effect.SLEEP_I, { power = 1, duration = 60, origin = player })
-        for _ = 1, 5 do
-            xi.test.world:skipTime(3)
-        end
-
+        interruptFireball()
         assert(player:getTP() == 500, string.format('TP=%d, expected 500', player:getTP()))
     end)
 
