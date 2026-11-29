@@ -16,7 +16,7 @@ local helpers = {}
 function helpers.spawnMonipulator(zone, hideFromMobs)
     xi.test.world:setSetting('main.ENABLE_MONSTROSITY', 1)
 
-    local player = xi.test.world:spawnPlayer({ zone = hideFromMobs and xi.zone.GM_HOME or zone })
+    local player = xi.test.world:spawnPlayer({ zone = xi.zone.GM_HOME })
     if hideFromMobs then
         player:setVisibleGMLevel(3)
     end
