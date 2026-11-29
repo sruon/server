@@ -25,9 +25,7 @@ describe('Monstrosity mobskills', function()
 
     before_each(function()
         target = nil
-        player = helpers.spawnMonipulator(xi.zone.WEST_RONFAURE)
-        -- Keep ambient aggro from changing TP during these checks.
-        player:setVisibleGMLevel(3)
+        player = helpers.spawnMonipulator(xi.zone.WEST_RONFAURE, true)
         helpers.becomeSpecies(player, lizardSpecies, lizardSpecies, 15)
 
         target = player.entities:moveTo('Wild_Rabbit')
@@ -186,7 +184,7 @@ describe('Monstrosity exp curve', function()
     local player
 
     before_each(function()
-        player = helpers.spawnMonipulator(xi.zone.WEST_RONFAURE)
+        player = helpers.spawnMonipulator(xi.zone.WEST_RONFAURE, true)
     end)
 
     -- setLevel leaves the character one point short of the next level, so a single
@@ -239,7 +237,7 @@ describe('Monstrosity levelling entry', function()
     local player
 
     before_each(function()
-        player = helpers.spawnMonipulator(xi.zone.WEST_RONFAURE)
+        player = helpers.spawnMonipulator(xi.zone.WEST_RONFAURE, true)
     end)
 
     it('restores the species level on zoning rather than the last job level', function()
@@ -323,7 +321,7 @@ describe('Monstrosity level up messages', function()
     end
 
     before_each(function()
-        player = helpers.spawnMonipulator(xi.zone.WEST_RONFAURE)
+        player = helpers.spawnMonipulator(xi.zone.WEST_RONFAURE, true)
         helpers.becomeSpecies(player, xi.monstrositySpecies.CRAB, xi.monstrositySpecies.CRAB, 1)
     end)
 
@@ -376,7 +374,7 @@ describe('Monstrosity ecosystem', function()
     local player
 
     before_each(function()
-        player = helpers.spawnMonipulator(xi.zone.WEST_RONFAURE)
+        player = helpers.spawnMonipulator(xi.zone.WEST_RONFAURE, true)
     end)
 
     it('takes the ecosystem of the species rather than staying Humanoid', function()
@@ -437,7 +435,7 @@ describe('Monstrosity Crab moves', function()
     local player
 
     before_each(function()
-        player = helpers.spawnMonipulator(xi.zone.WEST_RONFAURE)
+        player = helpers.spawnMonipulator(xi.zone.WEST_RONFAURE, true)
         helpers.becomeSpecies(player, xi.monstrositySpecies.CRAB, xi.monstrositySpecies.CRAB, 1)
     end)
 
@@ -471,7 +469,7 @@ describe('Monstrosity Spriggan moves', function()
 
     before_each(function()
         target = nil
-        player = helpers.spawnMonipulator(xi.zone.WEST_RONFAURE)
+        player = helpers.spawnMonipulator(xi.zone.WEST_RONFAURE, true)
         helpers.becomeSpecies(player, xi.monstrositySpecies.EORZEAN_SPRIGGAN, sprigganC, 30)
 
         target = player.entities:moveTo('Wild_Rabbit')
@@ -592,8 +590,7 @@ describe('Monstrosity starting family moves', function()
     }
 
     before_each(function()
-        player = helpers.spawnMonipulator(xi.zone.GM_HOME)
-        player:setVisibleGMLevel(3)
+        player = helpers.spawnMonipulator(xi.zone.GM_HOME, true)
     end)
 
     for family, list in pairs(moves) do
@@ -627,7 +624,7 @@ describe('Monstrosity Bee moves', function()
     local engageDummy = helpers.useDummy()
 
     before_each(function()
-        player = helpers.spawnMonipulator(xi.zone.WEST_RONFAURE)
+        player = helpers.spawnMonipulator(xi.zone.WEST_RONFAURE, true)
         helpers.becomeSpecies(player, xi.monstrositySpecies.BEE, xi.monstrositySpecies.BEE, 10)
     end)
 
@@ -680,8 +677,7 @@ describe('Monstrosity variant moves', function()
     }
 
     before_each(function()
-        player = helpers.spawnMonipulator(xi.zone.GM_HOME)
-        player:setVisibleGMLevel(3)
+        player = helpers.spawnMonipulator(xi.zone.GM_HOME, true)
     end)
 
     for _, variant in ipairs(variants) do
@@ -714,8 +710,7 @@ describe('Monstrosity Goobbue moves', function()
     local player
 
     before_each(function()
-        player = helpers.spawnMonipulator(xi.zone.GM_HOME)
-        player:setVisibleGMLevel(3)
+        player = helpers.spawnMonipulator(xi.zone.GM_HOME, true)
     end)
 
     local moves =
@@ -744,7 +739,7 @@ describe('Monstrosity Fighting Stance', function()
     local player
 
     before_each(function()
-        player = helpers.spawnMonipulator(xi.zone.WEST_RONFAURE)
+        player = helpers.spawnMonipulator(xi.zone.WEST_RONFAURE, true)
         helpers.becomeSpecies(player, xi.monstrositySpecies.WAMOURACAMPA, xi.monstrositySpecies.WAMOURACAMPA, 10)
     end)
 

@@ -607,14 +607,14 @@ describe('Monstrosity spellcasting', function()
     local target
 
     -- Returns how many casts went off. Out-of-combat regen refills MP, so MP can't tell.
-    local function cast(spellId, target)
+    local function cast(spellId, spellTarget)
         local casts = 0
         player:addListener('MAGIC_USE', 'TEST_MON_CAST', function()
             casts = casts + 1
         end)
 
         player:setMP(300)
-        player.actions:useSpell(target, spellId)
+        player.actions:useSpell(spellTarget, spellId)
         for _ = 1, 5 do
             xi.test.world:skipTime(2)
         end

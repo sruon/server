@@ -6,9 +6,9 @@ local function useUnkillableMob(cleanup)
 
     after_each(function()
         if mob then
-            mob:setUnkillable(unkillable)
             local target = mob
             mob = nil
+            target:setUnkillable(unkillable)
             if cleanup then
                 cleanup(target)
             end

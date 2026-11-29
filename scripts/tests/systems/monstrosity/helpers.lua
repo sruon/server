@@ -11,11 +11,16 @@ local helpers = {}
 -- Monstrosity data loads when a character whose main job is MON enters a zone, so the job
 -- change has to be followed by a zone reload.
 ---@param zone xi.zone
+---@param hideFromMobs? boolean
 ---@return CClientEntityPair
-function helpers.spawnMonipulator(zone)
+function helpers.spawnMonipulator(zone, hideFromMobs)
     xi.test.world:setSetting('main.ENABLE_MONSTROSITY', 1)
 
-    local player = xi.test.world:spawnPlayer({ zone = zone })
+    local player = xi.test.world:spawnPlayer({ zone = hideFromMobs and xi.zone.GM_HOME or zone })
+    if hideFromMobs then
+        player:setVisibleGMLevel(3)
+    end
+
     player:changeJob(xi.job.MON)
     player:gotoZone(zone)
 

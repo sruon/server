@@ -16,8 +16,7 @@ describe('Monstrosity combat', function()
     -- Melee for a fixed span against a target that never fights back or dies.
     -- The harness swings at three quarters of the real delay.
     local function fight(family, seconds)
-        player:setVisibleGMLevel(3)
-        helpers.becomeSpecies(player, family, family, 1)
+        helpers.becomeSpecies(player, family, family, 10)
         player:addStatusEffect(xi.effect.INVINCIBLE, { power = 1, duration = 120, origin = player })
 
         local mob = player.entities:get('River_Crab')
@@ -59,7 +58,7 @@ describe('Monstrosity combat', function()
     end
 
     before_each(function()
-        player = helpers.spawnMonipulator(xi.zone.WEST_RONFAURE)
+        player = helpers.spawnMonipulator(xi.zone.WEST_RONFAURE, true)
     end)
 
     -- Retail swings twice a round, right fist then left.

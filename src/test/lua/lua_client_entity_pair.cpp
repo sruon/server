@@ -41,6 +41,8 @@
 #include "test_common.h"
 #include "test_network_client.h"
 
+#include <cmath>
+#include <limits>
 #include <stdexcept>
 
 // A test player that combines client and player entity functionality
@@ -247,29 +249,37 @@ auto CLuaClientEntityPair::addItems(const sol::table& stacks) const -> bool
     for (size_t i = 1; i <= count; ++i)
     {
         const auto entry    = stacks.get<sol::object>(i);
-        auto       itemId   = uint16{};
-        auto       quantity = uint32{ 1 };
-        if (entry.is<uint16>())
+        auto       id       = entry;
+        auto       quantity = 1.0;
+        if (entry.is<sol::table>())
         {
-            itemId = entry.as<uint16>();
+            const auto        stack      = entry.as<sol::table>();
+            const sol::object countField = stack["quantity"];
+            id                           = stack.get<sol::object>("id");
+            if (countField.get_type() != sol::type::number)
+            {
+                return false;
+            }
+            quantity = countField.as<double>();
         }
-        else if (entry.is<sol::table>())
-        {
-            const auto stack = entry.as<sol::table>();
-            itemId           = stack.get_or<uint16>("itemId", 0);
-            quantity         = stack.get_or<uint32>("quantity", 1);
-        }
-        else
+
+        if (id.get_type() != sol::type::number)
         {
             return false;
         }
 
-        auto item = xi::items::spawn(itemId);
-        if (!item || quantity == 0 || quantity > item->getStackSize())
+        const double itemId = id.as<double>();
+        if (itemId != std::trunc(itemId) || itemId < 1 || itemId > std::numeric_limits<uint16>::max())
         {
             return false;
         }
-        item->setQuantity(quantity);
+
+        auto item = xi::items::spawn(static_cast<uint16>(itemId));
+        if (!item || quantity != std::trunc(quantity) || quantity < 1 || quantity > item->getStackSize())
+        {
+            return false;
+        }
+        item->setQuantity(static_cast<uint32>(quantity));
         items.push_back(std::move(item));
     }
 

@@ -34,8 +34,9 @@ describe('HQ', function()
 
             local stacks = { crystal }
             for ing, count in pairs(counts) do
-                table.insert(stacks, { itemId = ing, quantity = count })
+                table.insert(stacks, { id = ing, quantity = count })
             end
+
             assert(p:addItems(stacks))
 
             local nqBefore = p:getItemCount(nq)

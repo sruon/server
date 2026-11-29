@@ -9,9 +9,9 @@ describe('Trust gambits', function()
     local mob
     local mpModifier
 
-    local keepAlive = useUnkillableMob(function(mob)
-        mob:setMod(xi.mod.MP, mpModifier)
-        mob:updateHealth()
+    local keepAlive = useUnkillableMob(function(target)
+        target:setMod(xi.mod.MP, mpModifier)
+        target:updateHealth()
     end)
 
     before_each(function()

@@ -77,7 +77,10 @@ describe('Time Travel', function()
     end)
 
     it('can skip to next Vanadiel daily tick', function()
+        xi.test.world:setVanaTime(0, 0)
+        local startDay = VanadielUniqueDay()
         xi.test.world:tick(xi.tick.VANA_DAY)
+        assert(VanadielUniqueDay() == startDay + 1)
 
         -- Should be at the start of a Vanadiel day (hour 0)
         local vanaHour = VanadielHour()

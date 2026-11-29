@@ -64,7 +64,7 @@ end
 function CClientEntityPair:getItemInvSlot(itemId, quantity)
 end
 
----@param items (integer|{ itemId: integer, quantity: integer })[]
+---@param items (integer|{ id: integer, quantity: integer })[]
 ---@return boolean
 function CClientEntityPair:addItems(items)
 end

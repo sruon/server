@@ -249,6 +249,7 @@ TEST_CASE("pathfind: movement does not overshoot a sloped waypoint", "[pathfind]
     {
         const position_t diagonal{ 4.0f, 0.0f, 1.0f, 0, 0 };
         pathfind::stepTowards(position, diagonal, 1.25f, 0.0f);
+        CHECK(position.x > 0.0f);
         CHECK(std::abs(position.x - 4.0f * position.z) < 0.00001f);
     }
 

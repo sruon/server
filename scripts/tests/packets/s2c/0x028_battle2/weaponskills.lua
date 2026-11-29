@@ -225,9 +225,9 @@ local packets =
     },
     ['Skillchain'] =
     {
+        unkillable = true,
         test = function(player, mob)
             stub('xi.combat.physicalHitRate.getPhysicalHitRate', 1)
-            mob:setUnkillable(true)
             player:changeJob(xi.job.SAM)
             player:setLevel(99)
             player:addItem(xi.item.MASAMUNE_99)
@@ -366,10 +366,10 @@ local packets =
     },
     ['Guaranteed critical WS'] =
     {
+        unkillable = true,
         test = function(player, mob)
             stub('xi.combat.physicalHitRate.getPhysicalHitRate', 1)
             -- True Strike is guaranteed to crit
-            mob:setUnkillable(true)
             player:changeJob(xi.job.WHM)
             player:setLevel(99)
             player:setSkillLevel(xi.skill.CLUB, 1750)
@@ -447,9 +447,9 @@ local packets =
     },
     ['Eventually critical WS'] =
     {
+        unkillable = true,
         test = function(player, mob)
             stub('xi.combat.physicalHitRate.getPhysicalHitRate', 1)
-            mob:setUnkillable(true)
             player:changeJob(xi.job.MNK)
             player:setLevel(99)
             player:addItem(xi.item.VERETHRAGNA_99)
