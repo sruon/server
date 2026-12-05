@@ -29,9 +29,9 @@
 #include "data/enums/mob_type.h"
 #include "data/enums/roam_flag.h"
 #include "data/enums/species.h"
-#include "data/enums/spell.h"
 #include "data/enums/title.h"
 #include "data/shared_types/mob_attributes/yaml.h"
+#include "data/shared_types/mob_spells/yaml.h"
 #include "data/yaml/enum_token.h"
 
 #include <glaze/glaze.hpp>
@@ -87,7 +87,7 @@ struct Template
     yaml::EnumToken<xi::Species>                              species;
     std::optional<std::vector<yaml::EnumToken<xi::MobType>>>  type;
     std::optional<std::vector<yaml::EnumToken<xi::RoamFlag>>> roam;
-    std::optional<std::vector<yaml::EnumToken<xi::Spell>>>    spells;
+    std::optional<shared::MobSpells>                          spells;
     std::optional<yaml::EnumToken<xi::MobSpellList>>          spell_list;
     std::optional<uint16>                                     skill_list_id; // TODO: Bring in actual skills rather than a global list
     std::optional<shared::MobAttributes>                      attributes;
@@ -180,7 +180,7 @@ struct glz::json_schema<xi::data::datasets::zones::mobs::wire::Template>
     glz::schema species{ .description = "Species in data/ecosystems.yaml. Its attributes, and its family's and ecosystem's, are the base this template overrides." };
     glz::schema type{ .description = "Mob classification flags, such as notorious. Defaults to an empty list.", .uniqueItems = true };
     glz::schema roam{ .description = "Roaming behaviour flags. Defaults to an empty list.", .uniqueItems = true };
-    glz::schema spells{ .description = "Spells this mob casts at any level. Not used with spell_list.", .uniqueItems = true };
+    glz::schema spells{ .description = "Spells this mob casts, written as in data/mob_spell_lists.yaml. Not used with spell_list." };
     glz::schema spell_list{ .description = "Spell list from data/mob_spell_lists.yaml. Not used with spells." };
     glz::schema skill_list_id{ .description = "Mob skill list id. Defaults to 0, meaning none." };
     glz::schema attributes{ .description = "Attribute overrides applied over the species chain. Same block families and species use." };
