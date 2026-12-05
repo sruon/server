@@ -27,6 +27,7 @@
 #include "data/datasets/ecosystems/dataset.h"
 #include "data/enums/allegiance.h"
 #include "data/enums/content.h"
+#include "data/enums/mob_spell_list.h"
 #include "data/enums/mob_type.h"
 #include "data/enums/roam_flag.h"
 #include "data/enums/species.h"
@@ -64,14 +65,14 @@ struct LootData
 
 struct MobTemplateData
 {
-    uint32       Id{};        // pool id, read at runtime for modifier lookups
-    std::string  Name;        // the template's key
-    std::string  DisplayName; // packet name, sent to the client
-    xi::Species  Species{};
-    xi::MobType  Type{};
-    xi::RoamFlag RoamFlags{};
-    uint16       SpellList{};
-    uint16       SkillList{};
+    uint32           Id{};        // pool id, read at runtime for modifier lookups
+    std::string      Name;        // the template's key
+    std::string      DisplayName; // packet name, sent to the client
+    xi::Species      Species{};
+    xi::MobType      Type{};
+    xi::RoamFlag     RoamFlags{};
+    xi::MobSpellList SpellList{};
+    uint16           SkillList{};
 
     std::vector<std::string> Spells; // TODO: Replace with Spell enums
 

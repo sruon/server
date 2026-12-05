@@ -21,6 +21,7 @@
 
 // Invariants LoadMOBList relies on, checked against West Ronfaure.
 
+#include "data/enums/mob_spell_list.h"
 #include "map/data/datasets/zones/mobs/dataset.h"
 #include "map/data/loader.h"
 
@@ -224,7 +225,24 @@ spawns:
     const auto& hare    = records.Templates.at("Forest_Hare");
 
     REQUIRE(hare.Spells == std::vector<std::string>{ "stone", "stone_ii", "dia" });
-    REQUIRE(hare.SpellList == 0);
+    REQUIRE(hare.SpellList == xi::MobSpellList::None);
+}
+
+TEST_CASE("mobs: a template names a spell list", "[data][mob]")
+{
+    constexpr auto listed = R"(
+templates:
+  Forest_Hare:
+    id:         1
+    species:    rabbit
+    spell_list: beastmen_rdm
+spawns:
+  17186822: { template: Forest_Hare }
+)";
+
+    const auto records = MobsDataset::decode(listed);
+
+    REQUIRE(records.Templates.at("Forest_Hare").SpellList == xi::MobSpellList::BeastmenRdm);
 }
 
 TEST_CASE("mobs: a template names spells or a spell list, never both", "[data][mob]")
@@ -232,10 +250,10 @@ TEST_CASE("mobs: a template names spells or a spell list, never both", "[data][m
     constexpr auto both = R"(
 templates:
   Forest_Hare:
-    id:            1
-    species:       rabbit
-    spells:        [stone]
-    spell_list_id: 21
+    id:         1
+    species:    rabbit
+    spells:     [stone]
+    spell_list: beastmen_rdm
 spawns:
   17186822: { template: Forest_Hare }
 )";
