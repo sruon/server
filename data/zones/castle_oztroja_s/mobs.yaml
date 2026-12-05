@@ -1586,7 +1586,7 @@ templates:
     display_name:  Kaiser_Behemoth
     species:       behemoth
     type:          [notorious, battlefield]
-    spell_list:    casting_behemoth
+    spells:        [meteor]
     skill_list_id: 479
     attributes:
       combat:
@@ -1902,10 +1902,23 @@ templates:
         type: [scripted]
 
   Marquis_Forneus:
-    id:            2574
-    species:       kindred
-    type:          [notorious]
-    spell_list:    marquis_forneus
+    id:      2574
+    species: kindred
+    type:    [notorious]
+    spells:
+      - absorb_acc
+      - drain
+      - aspir
+      - stun
+      - absorb_str
+      - absorb_dex
+      - absorb_vit
+      - absorb_agi
+      - absorb_int
+      - absorb_mnd
+      - absorb_chr
+      - absorb_tp
+      - dread_spikes
     skill_list_id: 358
     attributes:
       combat:
@@ -2703,7 +2716,7 @@ templates:
     id:            4072
     species:       manifest
     type:          [notorious]
-    spell_list:    yagudo_smn
+    spells:        [fire_spirit, air_spirit, earth_spirit]
     skill_list_id: 360
     attributes:
       combat:
@@ -3621,7 +3634,7 @@ templates:
   Yagudo_Superior:
     id:            4452
     species:       yagudo_s
-    spell_list:    yagudo_smn
+    spells:        [fire_spirit, air_spirit, earth_spirit]
     skill_list_id: 270
     attributes:
       combat:

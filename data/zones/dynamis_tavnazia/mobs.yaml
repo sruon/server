@@ -40,7 +40,7 @@ templates:
     id:            1028
     species:       diabolos
     type:          [notorious]
-    spell_list:    diabolos_club
+    spells:        [bio_iii, drain, aspir, sleepga_ii, dispelga, blindga, death]
     skill_list_id: 35
     title:         nightmare_awakener
     attributes:
@@ -76,7 +76,7 @@ templates:
     id:            1029
     species:       diabolos
     type:          [notorious]
-    spell_list:    diabolos_diamond
+    spells:        [bio_iii, drain, aspir, sleepga_ii, blindga, death]
     skill_list_id: 35
     title:         nightmare_awakener
     attributes:
@@ -112,7 +112,7 @@ templates:
     id:            1030
     species:       diabolos
     type:          [notorious]
-    spell_list:    diabolos_heart
+    spells:        [bio_iii, drain, aspir, dispel, sleepga_ii, dispelga, blindga, death]
     skill_list_id: 35
     title:         nightmare_awakener
     attributes:
@@ -844,7 +844,7 @@ templates:
   Hydra_Summoner:
     id:            2030
     species:       hydra_fomor
-    spell_list:    avatar_smn
+    spells:        [carbuncle, ifrit, titan, leviathan, garuda, shiva, ramuh]
     skill_list_id: 359
     attributes:
       combat:
@@ -1003,10 +1003,11 @@ templates:
         mp: 1000
 
   Hydras_Hound:
-    id:            2032
-    species:       hound
-    type:          [called]
-    spell_list:    hydra_s_hound
+    id:      2032
+    species: hound
+    type:    [called]
+    spells:
+      blindga: {min_level: 10}
     skill_list_id: 143
     attributes:
       combat:

@@ -31,7 +31,7 @@ templates:
     id:            135
     species:       worm
     roam:          [worm]
-    spell_list:    anemic_aloysius
+    spells:        [stone_v, stonega_ii, stonega_iii, stonega_iv, slowga, stoneja]
     skill_list_id: 953
     attributes:
       combat:
@@ -65,7 +65,7 @@ templates:
     id:            195
     species:       khimaira
     type:          [notorious]
-    spell_list:    apademak
+    spells:        [thunder_iv, thunder_v, thundaga_iii, thundaga_iv]
     skill_list_id: 954
     attributes:
       combat:
@@ -461,7 +461,7 @@ templates:
     id:            1212
     species:       gargouille
     type:          [notorious]
-    spell_list:    empousa
+    spells:        [drain, dread_spikes, dispelga]
     skill_list_id: 961
     attributes:
       combat:
@@ -787,7 +787,7 @@ templates:
     id:            2106
     species:       black_wyrm
     type:          [notorious]
-    spell_list:    isgebind
+    spells:        [blizzard_iv, blizzard_v, blizzaga_iii, blizzaga_iv]
     skill_list_id: 965
     attributes:
       combat:
@@ -962,10 +962,25 @@ templates:
         marid_hide: 0
 
   Pantokrator:
-    id:            3092
-    species:       omega
-    type:          [notorious]
-    spell_list:    pantokrator_100_to_25
+    id:      3092
+    species: omega
+    type:    [notorious]
+    spells:
+      - fire_v
+      - blizzard_v
+      - aero_v
+      - stone_v
+      - thunder_v
+      - water_v
+      - firaga_iii
+      - blizzaga_iii
+      - aeroga_iii
+      - stonega_iii
+      - thundaga_iii
+      - waterga_iii
+      - slowga
+      - silencega
+      - graviga
     skill_list_id: 968
     attributes:
       combat:
@@ -1301,7 +1316,7 @@ templates:
     id:            4104
     species:       snoll
     type:          [notorious]
-    spell_list:    upas_kamuy
+    spells:        [blizzard_iv, blizzard_v, freeze, freeze_ii]
     skill_list_id: 972
     attributes:
       combat:
@@ -1362,7 +1377,7 @@ templates:
     id:            4223
     species:       wyvern
     type:          [notorious]
-    spell_list:    veri_selen
+    spells:        [aero_iv, aero_v, aeroga_ii, aeroga_iii, silencega]
     skill_list_id: 973
     attributes:
       combat:

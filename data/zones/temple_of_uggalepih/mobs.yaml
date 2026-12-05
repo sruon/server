@@ -6,7 +6,7 @@ templates:
     id:            6728
     species:       tonberry
     type:          [notorious]
-    spell_list:    tonberry_smn
+    spells:        [fire_spirit, water_spirit, light_spirit]
     skill_list_id: 243
     attributes:
       combat:
@@ -359,7 +359,7 @@ templates:
     id:            836
     species:       tonberry
     type:          [notorious]
-    spell_list:    tonberry_smn
+    spells:        [fire_spirit, water_spirit, light_spirit]
     skill_list_id: 243
     attributes:
       combat:
@@ -976,7 +976,7 @@ templates:
     id:            3714
     species:       tonberry
     type:          [notorious]
-    spell_list:    tonberry_smn
+    spells:        [fire_spirit, water_spirit, light_spirit]
     skill_list_id: 243
     attributes:
       combat:
@@ -1142,7 +1142,7 @@ templates:
   Tonberry_Dismayer:
     id:            3955
     species:       tonberry
-    spell_list:    tonberry_smn
+    spells:        [fire_spirit, water_spirit, light_spirit]
     skill_list_id: 243
     attributes:
       combat:
@@ -1181,7 +1181,7 @@ templates:
   Tonberry_Harrier:
     id:            3957
     species:       tonberry
-    spell_list:    tonberry_smn
+    spells:        [fire_spirit, water_spirit, light_spirit]
     skill_list_id: 243
     attributes:
       combat:
@@ -1221,7 +1221,7 @@ templates:
     id:            3961
     species:       tonberry
     type:          [notorious]
-    spell_list:    tonberry_smn
+    spells:        [fire_spirit, water_spirit, light_spirit]
     skill_list_id: 243
     attributes:
       combat:

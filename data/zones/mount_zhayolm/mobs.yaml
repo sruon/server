@@ -1190,7 +1190,7 @@ templates:
     id:            3465
     species:       cerberus
     type:          [notorious]
-    spell_list:    sarameya
+    spells:        [fire_iii, fire_iv, firaga_ii, firaga_iii, flare, flare_ii, burn, blaze_spikes]
     skill_list_id: 314
     attributes:
       combat:

@@ -83,7 +83,7 @@ templates:
     id:            319
     species:       pixie
     type:          [notorious]
-    spell_list:    baba_yaga
+    spells:        [aeroga_iii, silencega, graviga]
     skill_list_id: 810
     attributes:
       combat:
@@ -309,7 +309,7 @@ templates:
     id:            633
     species:       pixie
     type:          [notorious]
-    spell_list:    carabosse
+    spells:        [cure_v, cure_vi, protect_v, shell_v, stoneskin]
     skill_list_id: 812
     attributes:
       jobs: [whm, rdm]
@@ -1084,7 +1084,7 @@ templates:
     id:            2104
     species:       corpselight
     type:          [notorious]
-    spell_list:    irrlicht
+    spells:        [blizzaga_ii, sleepga_ii, dispelga, bindga]
     skill_list_id: 834
     attributes:
       combat:
@@ -1177,7 +1177,7 @@ templates:
     id:            2380
     species:       fly
     type:          [notorious]
-    spell_list:    la_theine_liege
+    spells:        [aeroga]
     skill_list_id: 113
     attributes:
       combat:
@@ -1318,7 +1318,7 @@ templates:
     species:       worm
     type:          [notorious]
     roam:          [worm]
-    spell_list:    megamaw_mikey
+    spells:        [stone_v, stonega_iii, quake]
     skill_list_id: 821
     attributes:
       combat:
@@ -1619,7 +1619,7 @@ templates:
     id:            3180
     species:       green_poroggo
     type:          [notorious]
-    spell_list:    poroggo_dom_juan
+    spells:        [waterga_iii, poisonga_ii]
     skill_list_id: 827
     attributes:
       combat:

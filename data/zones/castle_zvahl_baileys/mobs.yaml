@@ -183,7 +183,7 @@ templates:
     id:            917
     species:       bomb
     type:          [notorious]
-    spell_list:    dark_spark
+    spells:        [bio_iii, drain, aspir]
     skill_list_id: 56
     attributes:
       combat:
@@ -1138,7 +1138,7 @@ templates:
     id:            2414
     species:       ahriman
     type:          [notorious]
-    spell_list:    likho
+    spells:        [firaga_ii]
     skill_list_id: 53
     attributes:
       combat:

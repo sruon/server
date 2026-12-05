@@ -67,7 +67,7 @@ templates:
     id:            116
     species:       hecteye
     type:          [notorious]
-    spell_list:    amun
+    spells:        [fire_v, aero_v, firaga_iv, aeroga_iv, silencega]
     skill_list_id: 856
     attributes:
       combat:
@@ -165,7 +165,7 @@ templates:
     id:            398
     species:       slug
     type:          [notorious]
-    spell_list:    berstuk
+    spells:        [water_v, waterga_iv, graviga, waterja]
     skill_list_id: 857
     attributes:
       combat:
@@ -196,7 +196,7 @@ templates:
     id:            448
     species:       eruca
     type:          [notorious]
-    spell_list:    blazing_eruca
+    spells:        [fire_v, firaga_iv, addle]
     skill_list_id: 858
     attributes:
       combat:
@@ -421,7 +421,7 @@ templates:
     id:            1117
     species:       bhoot
     type:          [notorious]
-    spell_list:    drekavac
+    spells:        [aquaveil, rainstorm, water_v, waterga_iv, gain_mnd, waterja]
     skill_list_id: 859
     attributes:
       combat:
@@ -705,7 +705,7 @@ templates:
     id:            1789
     species:       wamouracampa
     type:          [notorious]
-    spell_list:    granite_borer
+    spells:        [fire_v, firaga_iv]
     skill_list_id: 862
     attributes:
       combat:
@@ -916,7 +916,7 @@ templates:
     id:            2109
     species:       wamoura
     type:          [notorious]
-    spell_list:    itzpapalotl
+    spells:        [firaga_iv]
     skill_list_id: 864
     title:         itzpapalotl_declawer
     attributes:
@@ -985,7 +985,7 @@ templates:
     id:            2219
     species:       draugar
     type:          [notorious]
-    spell_list:    kharon
+    spells:        [absorb_tp, dread_spikes]
     skill_list_id: 868
     attributes:
       combat:
@@ -1046,7 +1046,7 @@ templates:
     id:            2459
     species:       coeurl
     type:          [notorious]
-    spell_list:    maahes
+    spells:        [thunder_iv, thunder_v, thundaga_iii, thundaga_iv]
     skill_list_id: 869
     attributes:
       combat:
@@ -1071,7 +1071,7 @@ templates:
     id:            2650
     species:       treant
     type:          [notorious]
-    spell_list:    mielikki
+    spells:        [sandstorm, stone_v, stonega_iii, stonega_iv, addle, stoneja]
     skill_list_id: 870
     attributes:
       combat:
@@ -1224,7 +1224,7 @@ templates:
     species:       worm
     type:          [notorious]
     roam:          [worm]
-    spell_list:    pallid_percy
+    spells:        [aero_v, stone_v, aeroga_iv, stonega_iv, slowga, silencega, graviga]
     skill_list_id: 872
     attributes:
       combat:
@@ -1455,7 +1455,7 @@ templates:
     id:            3678
     species:       black_feathered
     type:          [notorious]
-    spell_list:    smok
+    spells:        [fire_v, firaga_iv, flare, addle]
     skill_list_id: 874
     attributes:
       combat:
@@ -1598,7 +1598,7 @@ templates:
   Svarbhanu:
     id:            4662
     species:       dragon
-    spell_list:    svarbhanu
+    spells:        [break, addle, slowga]
     skill_list_id: 873
     attributes:
       combat:
@@ -1664,7 +1664,7 @@ templates:
     id:            3932
     species:       corse
     type:          [notorious]
-    spell_list:    titlacauan
+    spells:        [firaga_iv, blizzaga_iv, comet, drain, paralyga, dispelga, death]
     skill_list_id: 877
     attributes:
       combat:
@@ -1731,7 +1731,7 @@ templates:
     species:       chigoe
     type:          [notorious]
     roam:          [stealth]
-    spell_list:    tunga_mode1
+    spells:        [stonega_iii, break, slowga, dispelga, breakga]
     skill_list_id: 64
     attributes:
       combat:
@@ -1763,7 +1763,7 @@ templates:
     id:            4080
     species:       sandworm
     type:          [notorious]
-    spell_list:    ulhuadshi
+    spells:        [stonega_iv, slowga, stoneja]
     skill_list_id: 878
     attributes:
       combat:
@@ -1932,7 +1932,7 @@ templates:
     id:            4400
     species:       rook
     type:          [notorious]
-    spell_list:    yaanei
+    spells:        [stone_v, thunder_v, stonega_iv, thundaga_iv, break, sleepga_ii, slowga, breakga]
     skill_list_id: 882
     title:         yaanei_crasher
     attributes:

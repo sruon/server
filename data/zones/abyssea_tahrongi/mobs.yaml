@@ -6,7 +6,7 @@ templates:
     id:            4549
     species:       eft
     type:          [notorious]
-    spell_list:    abas
+    spells:        [water_iv, waterga_iii, flood, poisonga_ii]
     skill_list_id: 830
     attributes:
       combat:
@@ -222,10 +222,21 @@ templates:
         qutrub_gorget:  0
 
   Cannered_Noz:
-    id:            4545
-    species:       corpselight
-    type:          [notorious]
-    spell_list:    cannered_noz
+    id:      4545
+    species: corpselight
+    type:    [notorious]
+    spells:
+      - blizzard_iv
+      - blizzard_v
+      - blizzaga_iii
+      - blizzaga_iv
+      - freeze
+      - freeze_ii
+      - sleepga_ii
+      - paralyga
+      - silencega
+      - graviga
+      - death
     skill_list_id: 834
     attributes:
       combat:
@@ -375,7 +386,7 @@ templates:
     id:            4559
     species:       adamantoise
     type:          [notorious]
-    spell_list:    chukwa
+    spells:        [stonega_iv, waterga_iv, quake_ii, flood_ii]
     skill_list_id: 836
     attributes:
       combat:
@@ -441,7 +452,7 @@ templates:
     id:            4557
     species:       earth_wyrm
     type:          [notorious]
-    spell_list:    cuelebre
+    spells:        [stoneskin, slowga, breakga]
     skill_list_id: 837
     attributes:
       combat:
@@ -762,7 +773,7 @@ templates:
     id:            4555
     species:       sandworm
     type:          [notorious]
-    spell_list:    glavoid
+    spells:        [stonega_iv, quake_ii, slowga]
     skill_list_id: 839
     title:         glavoid_stampeder
     attributes:
@@ -899,7 +910,7 @@ templates:
     id:            4542
     species:       clionid
     type:          [notorious]
-    spell_list:    halimede
+    spells:        [blizzaga_iii, waterga_iii, freeze, flood, poisonga_ii, paralyga]
     skill_list_id: 852
     attributes:
       combat:
@@ -1110,7 +1121,7 @@ templates:
     id:            4556
     species:       adamantoise
     type:          [notorious]
-    spell_list:    lacovie
+    spells:        [slow_ii, stone_v, quake, break]
     skill_list_id: 843
     attributes:
       combat:
@@ -1171,7 +1182,7 @@ templates:
     id:            4563
     species:       qutrub
     type:          [notorious]
-    spell_list:    manananggal
+    spells:        [blizzard_ii, bio_ii, absorb_dex, absorb_vit, absorb_tp]
     skill_list_id: 854
     attributes:
       combat:
@@ -1201,10 +1212,29 @@ templates:
           item:   bale_belt
 
   Mictlantecuhtli:
-    id:            4558
-    species:       corse
-    type:          [notorious]
-    spell_list:    mictlantecuhtli
+    id:      4558
+    species: corse
+    type:    [notorious]
+    spells:
+      - fire_iv
+      - blizzard_iv
+      - stone_iv
+      - thunder_iv
+      - water_iv
+      - firaga_iii
+      - blizzaga_iii
+      - stonega_iii
+      - thundaga_iii
+      - waterga_iii
+      - flare
+      - freeze
+      - tornado
+      - quake
+      - burst
+      - flood
+      - drain
+      - sleep_ii
+      - sleepga_ii
     skill_list_id: 844
     attributes:
       combat:
@@ -1436,7 +1466,7 @@ templates:
     id:            4562
     species:       legendary_roc
     type:          [notorious]
-    spell_list:    quetzalli
+    spells:        [fire_v, firaga_iv, flare]
     skill_list_id: 280
     attributes:
       combat:

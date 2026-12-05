@@ -249,10 +249,13 @@ templates:
           item:   earth_cluster
 
   Goblin_Collector:
-    id:            1645
-    species:       goblin
-    type:          [notorious]
-    spell_list:    goblin_collector
+    id:      1645
+    species: goblin
+    type:    [notorious]
+    spells:
+      holy:         {min_level: 45}
+      diaga_iii:    {min_level: 45}
+      banishga_iii: {min_level: 45}
     skill_list_id: 1172
     attributes:
       combat:
@@ -1315,10 +1318,12 @@ templates:
           item:   pachamacs_collar
 
   Sword_Sorcerer_Solisoq:
-    id:            6718
-    species:       goblin
-    type:          [notorious]
-    spell_list:    sword_sorcerer_solisoq
+    id:      6718
+    species: goblin
+    type:    [notorious]
+    spells:
+      holy:     {min_level: 45}
+      diaga_ii: {min_level: 45}
     skill_list_id: 133
     attributes:
       combat:

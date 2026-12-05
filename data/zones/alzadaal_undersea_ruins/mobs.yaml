@@ -212,10 +212,37 @@ templates:
     content: wotg
 
   Nepionic_Soulflayer:
-    id:            2834
-    species:       soulflayer
-    type:          [notorious]
-    spell_list:    nepionic_soulflayer
+    id:      2834
+    species: soulflayer
+    type:    [notorious]
+    spells:
+      - blizzard_iii
+      - thunder_iii
+      - water_iii
+      - blizzaga_ii
+      - stonega_iii
+      - thundaga_ii
+      - waterga_iii
+      - burst
+      - flood
+      - poisonga_ii
+      - bio_ii
+      - burn
+      - frost
+      - choke
+      - rasp
+      - shock
+      - drown
+      - drain
+      - aspir
+      - ice_spikes
+      - stun
+      - sleep
+      - blind
+      - bind
+      - sleep_ii
+      - sleepga
+      - sleepga_ii
     skill_list_id: 234
     attributes:
       combat:
@@ -300,10 +327,29 @@ templates:
           item:   tactical_processor
 
   Oupire:
-    id:            3069
-    species:       vampyr
-    type:          [notorious]
-    spell_list:    oupire
+    id:      3069
+    species: vampyr
+    type:    [notorious]
+    spells:
+      - fire_iv
+      - blizzard_iv
+      - aero_iv
+      - stone_iv
+      - thunder_iv
+      - water_iv
+      - firaga_iii
+      - blizzaga_iii
+      - aeroga_iii
+      - stonega_iii
+      - thundaga_iii
+      - waterga_iii
+      - poisonga_iii
+      - sleepga_ii
+      - dispelga
+      - blindga
+      - bindga
+      - breakga
+      - graviga
     skill_list_id: 284
     title:         oupire_impaler
     attributes:

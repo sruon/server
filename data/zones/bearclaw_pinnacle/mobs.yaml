@@ -112,7 +112,7 @@ templates:
     id:            2668
     species:       taurus
     type:          [notorious, battlefield]
-    spell_list:    mindertaur
+    spells:        [cure_v, banish_ii, flash]
     skill_list_id: 318
     attributes:
       combat:

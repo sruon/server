@@ -216,7 +216,7 @@ templates:
     id:            6856
     species:       adamantoise
     type:          [notorious]
-    spell_list:    chukwa
+    spells:        [stonega_iv, waterga_iv, quake_ii, flood_ii]
     skill_list_id: 836
     attributes:
       combat:

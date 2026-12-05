@@ -36,7 +36,7 @@ templates:
     id:            102
     species:       cerberus
     type:          [notorious]
-    spell_list:    amarok
+    spells:        [fire_iv, firaga_iii, addle]
     skill_list_id: 930
     attributes:
       combat:
@@ -76,7 +76,7 @@ templates:
     id:            161
     species:       tiger
     type:          [notorious]
-    spell_list:    ansherekh
+    spells:        [fire_iv, addle]
     skill_list_id: 242
     attributes:
       combat:
@@ -228,7 +228,7 @@ templates:
     id:            368
     species:       chariot
     type:          [notorious]
-    spell_list:    battlerigged_chariot
+    spells:        [fire_iv, firaga_iii, flare, addle]
     skill_list_id: 932
     attributes:
       combat:
@@ -482,7 +482,7 @@ templates:
     id:            859
     species:       sabotender
     type:          [notorious]
-    spell_list:    cuijatender
+    spells:        [paralyga, silencega]
     skill_list_id: 937
     attributes:
       combat:
@@ -582,7 +582,7 @@ templates:
     id:            1106
     species:       earth_wyrm
     type:          [notorious]
-    spell_list:    dragua
+    spells:        [stoneskin, stone_v, stonega_iv, slowga, stoneja]
     skill_list_id: 938
     attributes:
       combat:
@@ -892,7 +892,7 @@ templates:
     id:            1913
     species:       scorpion
     type:          [notorious]
-    spell_list:    hedjedjet_pre_50
+    spells:        [bindga]
     skill_list_id: 941
     attributes:
       combat:
@@ -1115,7 +1115,7 @@ templates:
     id:            3061
     species:       orthrus
     type:          [notorious]
-    spell_list:    orthrus
+    spells:        [fire_iii, fire_iv, fire_v, firaga_iii, firaga_iv, flare, blaze_spikes]
     skill_list_id: 944
     attributes:
       combat:
@@ -1152,7 +1152,7 @@ templates:
     id:            3071
     species:       gagana
     type:          [notorious]
-    spell_list:    ouzelum
+    spells:        [fire_iv, fire_v, aero_iv, aero_v, addle, silencega]
     skill_list_id: 125
     attributes:
       combat:
@@ -1308,7 +1308,7 @@ templates:
     id:            3585
     species:       manticore
     type:          [notorious]
-    spell_list:    sharabha_100_to_50
+    spells:        [stone_iv, stonega_iii]
     skill_list_id: 948
     attributes:
       combat:
@@ -1455,7 +1455,7 @@ templates:
     id:            4116
     species:       ladybug
     type:          [notorious]
-    spell_list:    vadleany
+    spells:        [aero_v, aeroga_iv, tornado, aeroja]
     skill_list_id: 951
     attributes:
       combat:
@@ -1488,10 +1488,18 @@ templates:
           one_of: [tantra_seal_hands, aoidos_seal_hands, lancers_seal_hands, savants_seal_hands]
 
   Waugyl:
-    id:            4316
-    species:       puk
-    type:          [notorious]
-    spell_list:    waugyl
+    id:      4316
+    species: puk
+    type:    [notorious]
+    spells:
+      - sandstorm
+      - rainstorm
+      - windstorm
+      - firestorm
+      - hailstorm
+      - thunderstorm
+      - voidstorm
+      - aurorastorm
     skill_list_id: 952
     attributes:
       combat:

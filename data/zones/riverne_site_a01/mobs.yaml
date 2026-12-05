@@ -123,7 +123,7 @@ templates:
     id:            641
     species:       fly
     type:          [notorious]
-    spell_list:    dobsonfly
+    spells:        [haste, aero_ii, slowga]
     skill_list_id: 334
     attributes:
       combat:
@@ -432,10 +432,11 @@ templates:
         hippogryph_tailfeather: 0
 
   Ouryu:
-    id:            3070
-    species:       earth_wyrm
-    type:          [notorious, battlefield]
-    spell_list:    ouryu_the_savage
+    id:      3070
+    species: earth_wyrm
+    type:    [notorious, battlefield]
+    # Ouryu (Ouryu from CoP 4-3 The Savage)
+    spells:        [stoneskin, stonega_ii, slowga]
     skill_list_id: 259
     attributes:
       combat:
@@ -493,11 +494,12 @@ templates:
             vial_of_dragon_blood: 10
 
   Ouryu_Large:
-    id:            7286
-    display_name:  Ouryu
-    species:       earth_wyrm
-    type:          [notorious, battlefield]
-    spell_list:    ouryu_the_savage
+    id:           7286
+    display_name: Ouryu
+    species:      earth_wyrm
+    type:         [notorious, battlefield]
+    # Ouryu (Ouryu from CoP 4-3 The Savage)
+    spells:        [stoneskin, stonega_ii, slowga]
     skill_list_id: 259
     title:         ouryu_overwhelmer
     attributes:

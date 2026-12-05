@@ -3,11 +3,19 @@
 templates:
 
   Ealdnarche_Apoc_Nigh:
-    id:            6641
-    display_name:  Ealdnarche
-    species:       humes
-    type:          [notorious, battlefield]
-    spell_list:    ealdnarche_apoc_nigh
+    id:           6641
+    display_name: Ealdnarche
+    species:      humes
+    type:         [notorious, battlefield]
+    spells:
+      firaga_iii:   {min_level: 75}
+      blizzaga_iii: {min_level: 75}
+      aeroga_iii:   {min_level: 75}
+      stonega_iii:  {min_level: 75}
+      thundaga_iii: {min_level: 75}
+      waterga_iii:  {min_level: 75}
+      sleepga_ii:   {min_level: 75}
+      bindga:       {min_level: 75}
     skill_list_id: 1144
     attributes:
       speed: 80
@@ -54,11 +62,16 @@ templates:
         mp: 5000
 
   Kamlanaut_Apoc_Nigh:
-    id:            6640
-    display_name:  Kamlanaut
-    species:       humes
-    type:          [notorious, battlefield]
-    spell_list:    kamlanaut_apoc_nigh
+    id:           6640
+    display_name: Kamlanaut
+    species:      humes
+    type:         [notorious, battlefield]
+    spells:
+      paralyga:  {min_level: 76}
+      slowga:    {min_level: 75}
+      silencega: {min_level: 75}
+      dispelga:  {min_level: 75}
+      graviga:   {min_level: 76}
     skill_list_id: 1143
     attributes:
       combat:
@@ -105,7 +118,7 @@ templates:
     id:            4820
     species:       promathia
     type:          [notorious, battlefield]
-    spell_list:    promathia_2
+    spells:        [meteor, comet]
     skill_list_id: 478
     attributes:
       combat:
@@ -156,7 +169,7 @@ templates:
     display_name:  Promathia
     species:       promathia
     type:          [notorious, battlefield]
-    spell_list:    promathia_1
+    spells:        [comet]
     skill_list_id: 134
     attributes:
       combat:
@@ -188,7 +201,7 @@ templates:
     display_name:  Promathia
     species:       promathia
     type:          [notorious, battlefield]
-    spell_list:    promathia_2
+    spells:        [meteor, comet]
     skill_list_id: 478
     attributes:
       combat:

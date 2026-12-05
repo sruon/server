@@ -6,7 +6,7 @@ templates:
     id:            21
     species:       aern
     type:          [notorious]
-    spell_list:    dobsonfly
+    spells:        [haste, aero_ii, slowga]
     skill_list_id: 329
     title:         virtuous_saint
     attributes:

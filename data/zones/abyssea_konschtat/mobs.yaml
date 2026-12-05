@@ -60,10 +60,25 @@ templates:
           item:   mesmeric_cape
 
   Arimaspi:
-    id:            232
-    species:       ahriman
-    type:          [notorious]
-    spell_list:    arimaspi
+    id:      232
+    species: ahriman
+    type:    [notorious]
+    spells:
+      - fire_iv
+      - fire_v
+      - blizzard_iv
+      - blizzard_v
+      - aero_iv
+      - aero_v
+      - stone_iv
+      - stone_v
+      - thunder_iv
+      - thunder_v
+      - water_iv
+      - water_v
+      - stun
+      - curse
+      - sleep_ii
     skill_list_id: 4
     attributes:
       combat:
@@ -93,7 +108,7 @@ templates:
     id:            261
     species:       soulflayer
     type:          [notorious]
-    spell_list:    ashtaerh_the_gallvexed
+    spells:        [thunder_iv, thunder_v, thundaga_iii, thundaga_iv, waterga_iii, waterga_iv]
     skill_list_id: 234
     attributes:
       combat:
@@ -112,7 +127,7 @@ templates:
     id:            326
     species:       imp
     type:          [notorious]
-    spell_list:    bakka
+    spells:        [blizzard_iv, blizzard_v, blizzaga_iii, blizzaga_iv, freeze, frost, paralyga, bindga]
     skill_list_id: 789
     attributes:
       combat:
@@ -192,10 +207,22 @@ templates:
           item:   ravagers_gorget
 
   Bloodeye_Vileberry:
-    id:            457
-    species:       tonberry
-    type:          [notorious]
-    spell_list:    bloodeye_vileberry
+    id:      457
+    species: tonberry
+    type:    [notorious]
+    spells:
+      - firaga_iii
+      - blizzaga_iii
+      - aeroga_iii
+      - stonega_iii
+      - thundaga_iii
+      - waterga_iii
+      - poisonga_iii
+      - break
+      - paralyga
+      - bindga
+      - graviga
+      - death
     skill_list_id: 792
     attributes:
       combat:
@@ -970,7 +997,7 @@ templates:
     id:            1457
     species:       treant
     type:          [notorious]
-    spell_list:    gangly_gean
+    spells:        [thunder_iv, water_iv, thundaga_iii, waterga_iii, poisonga_ii, stun, sleepga_ii]
     skill_list_id: 799
     attributes:
       combat:
@@ -1059,7 +1086,7 @@ templates:
   Guimauve:
     id:            1840
     species:       flan
-    spell_list:    guimauve
+    spells:        [blizzard_iv, aeroga, stonega_iii, paralyga, slowga, silencega]
     skill_list_id: 299
     attributes:
       combat:
@@ -1511,7 +1538,7 @@ templates:
     id:            2389
     species:       slug
     type:          [notorious]
-    spell_list:    lentor
+    spells:        [water_v, waterga_iii, waterga_iv]
     skill_list_id: 804
     attributes:
       combat:
@@ -1535,10 +1562,24 @@ templates:
           item:   missile_boots
 
   Lesser_Arimaspi:
-    id:            2395
-    species:       ahriman
-    type:          [notorious]
-    spell_list:    lesser_arimaspi
+    id:      2395
+    species: ahriman
+    type:    [notorious]
+    spells:
+      - fire_iv
+      - fire_v
+      - blizzard_iv
+      - blizzard_v
+      - aero_iv
+      - aero_v
+      - stone_iv
+      - stone_v
+      - thunder_iv
+      - thunder_v
+      - water_iv
+      - water_v
+      - break
+      - sleep_ii
     skill_list_id: 4
     attributes:
       combat:
@@ -2242,7 +2283,7 @@ templates:
     id:            3633
     species:       treant
     type:          [notorious]
-    spell_list:    siranpa_kamuy
+    spells:        [aero_iv, stone_iv, aeroga_iii, stonega_iii, silencega]
     skill_list_id: 853
     attributes:
       combat:
@@ -2423,7 +2464,7 @@ templates:
     id:            3962
     species:       tonberry
     type:          [notorious]
-    spell_list:    tonberry_lieje
+    spells:        [fire_iv, fire_v, firaga_iii, firaga_iv, flare, flare_ii]
     skill_list_id: 243
     attributes:
       combat:
