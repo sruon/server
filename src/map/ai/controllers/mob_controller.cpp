@@ -1449,9 +1449,16 @@ auto CMobController::DoCombatTick(timer::time_point tick) -> Task<void>
         }
     }
 
+    const auto previousTarget = target();
+
     HandleEnmity();
     setTarget(PMob->battleTarget().resolve<CBattleEntity>());
     PTarget = target().resolve<CBattleEntity>();
+
+    if (target() != previousTarget)
+    {
+        TapDeaggroTime();
+    }
 
     if (TryDeaggro())
     {

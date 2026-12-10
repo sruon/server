@@ -47,4 +47,27 @@ describe('Deaggro', function()
 
         assert(mob:isEngaged())
     end)
+
+    it('restarts the timer when enmity moves to a new target', function()
+        mob:setMagicCastingEnabled(false)
+        mob:addEnmity(puller, 100, 100)
+        for _ = 1, 20 do
+            puller:setPos(mob:getXPos() + 15, mob:getYPos(), mob:getZPos())
+            other:setPos(mob:getXPos() - 15, mob:getYPos(), mob:getZPos())
+            xi.test.world:skipTime(1)
+            xi.test.world:tickEntity(mob)
+        end
+
+        mob:addEnmity(other, 1000, 0)
+        for _ = 1, 10 do
+            puller:setPos(mob:getXPos() + 15, mob:getYPos(), mob:getZPos())
+            other:setPos(mob:getXPos() - 15, mob:getYPos(), mob:getZPos())
+            xi.test.world:skipTime(1)
+            xi.test.world:tickEntity(mob)
+        end
+
+        assert(mob:isEngaged())
+        assert(mob:getCE(other) > 0)
+        assert(mob:getTarget():getID() == other:getID())
+    end)
 end)
