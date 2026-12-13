@@ -214,7 +214,7 @@ auto CBaseEntity::CanSeeTarget(const position_t& targetPointBase) -> bool
         return *cached;
     }
 
-    const bool canSee = !this->loc.zone->xiMesh()->rayIntersect(src, dst);
+    const bool canSee = !this->loc.zone->xiMesh()->rayIntersect(src, dst, this->loc.zone->losIgnoresTransparentBarriers());
     losCache_.put(src, dst, zoneId, canSee, now);
     return canSee;
 }

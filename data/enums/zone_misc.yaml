@@ -21,6 +21,7 @@ values:
   auction_house:    0x0200 # Ability to use the auction house
   yell:             0x0400 # Send and receive /yell commands
   trust:            0x0800 # Ability to summon Trust NPC
-  los_player_block: 0x1000 # Players can't use magic/JAs through walls if this is set
-  los_off:          0x2000 # Zone should not have LoS checks
-  assist:           0x4000 # Send and receive /assiste, /assistj commands
+  los_player_block:  0x1000 # Players can't use magic/JAs through walls if this is set
+  los_off:           0x2000 # Zone should not have LoS checks
+  assist:            0x4000 # Send and receive /assiste, /assistj commands
+  los_barrier_block: 0x8000 # LoS raycasts treat transparent barriers (invisible walls) as solid if this is set

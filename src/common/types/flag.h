@@ -79,6 +79,7 @@ constexpr Flag<Tag> Flag<Tag>::No{ false };
 //     : inside xi::
 //
 
-using SendPacket   = xi::Flag<struct SendPacketTag>;
-using IsRecycleBin = xi::Flag<struct IsRecycleBinTag>;
-using Silence      = xi::Flag<struct SilenceTag>;
+using SendPacket                = xi::Flag<struct SendPacketTag>;
+using IsRecycleBin              = xi::Flag<struct IsRecycleBinTag>;
+using Silence                   = xi::Flag<struct SilenceTag>;
+using IgnoreTransparentBarriers = xi::Flag<struct IgnoreTransparentBarriersTag>;

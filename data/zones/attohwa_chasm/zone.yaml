@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../schemas/zone.schema.json
 
 type: [outdoors]
-misc: [fellow, mount, mazurka, tractor, pet, trust]
+misc: [fellow, mount, mazurka, tractor, pet, trust, los_barrier_block]
 music:
   battle_solo:  101
   battle_party: 219

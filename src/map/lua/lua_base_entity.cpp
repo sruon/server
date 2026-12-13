@@ -2449,7 +2449,15 @@ auto CLuaBaseEntity::canSee(const CLuaBaseEntity* PTarget, const sol::object& ig
         return false;
     }
 
-    bool flag = (ignoreInvisibleBoundaries != sol::lua_nil) ? ignoreInvisibleBoundaries.as<bool>() : true;
+    const auto ignoreBarriers = [&]
+    {
+        if (ignoreInvisibleBoundaries != sol::lua_nil)
+        {
+            return IgnoreTransparentBarriers(ignoreInvisibleBoundaries.as<bool>());
+        }
+
+        return m_PBaseEntity->loc.zone->losIgnoresTransparentBarriers();
+    }();
 
     constexpr float ENTITY_HEIGHT = 2.0f;
 
@@ -2459,7 +2467,7 @@ auto CLuaBaseEntity::canSee(const CLuaBaseEntity* PTarget, const sol::object& ig
     const auto src = Vector3{ loc.p.x, loc.p.y - ENTITY_HEIGHT, loc.p.z };
     const auto dst = Vector3{ targetPointBase.x, targetPointBase.y - ENTITY_HEIGHT, targetPointBase.z };
 
-    return !m_PBaseEntity->loc.zone->xiMesh()->rayIntersect(src, dst, IgnoreTransparentBarriers(flag));
+    return !m_PBaseEntity->loc.zone->xiMesh()->rayIntersect(src, dst, ignoreBarriers);
 }
 
 /************************************************************************

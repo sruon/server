@@ -28,8 +28,6 @@
 #include <common/types/maybe.h>
 #include <vector>
 
-using IgnoreTransparentBarriers = xi::Flag<struct IgnoreTransparentBarriersTag>;
-
 class XiMesh
 {
 public:

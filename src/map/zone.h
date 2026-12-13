@@ -205,6 +205,8 @@ public:
     virtual auto GetEntity(uint16 targid, uint8 filter = -1) -> CBaseEntity*; // Get a pointer to any entity in the zone
 
     auto CanUseMisc(xi::ZoneMisc misc) const -> bool;
+    // LOS raycasts ignore transparent barriers unless the zone sets los_barrier_block.
+    auto losIgnoresTransparentBarriers() const -> IgnoreTransparentBarriers;
     void SetWeather(xi::Weather weather);
     void UpdateWeather();
 
