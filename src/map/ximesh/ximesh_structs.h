@@ -43,7 +43,7 @@
 //   [XimeshCellEntry x entryCount]        block offset + placement offset
 //
 // Block (at blockOffset):
-//   [u16 vertexCount] [u16 triangleCount] [u16 barrierFlag] [u16 pad]
+//   [u16 vertexCount] [u16 triangleCount] [u16 blockFlag] [u16 pad]
 //   [float x vertexCount x 3]             local-space xyz
 //   [u16 x triangleCount x 3]             indices (4-byte aligned)
 //   [TriangleMeta x triangleCount]        material + barrier per tri
@@ -107,7 +107,7 @@ struct MeshBlock
     std::vector<float>        vertices;      // x,y,z interleaved (vertexCount * 3)
     std::vector<uint16>       indices;       // 3 per triangle
     std::vector<TriangleMeta> metas;         // 1 per triangle
-    bool                      hasBarriers{}; // true if any triangle in this block is a barrier
+    bool                      allBarriers{}; // every triangle is a transparent barrier, so a ray ignoring barriers can skip the block
     Vector3                   aabbMin{};     // local-space bounds, for ray broad-phase culling
     Vector3                   aabbMax{};     // local-space bounds, for ray broad-phase culling
 };

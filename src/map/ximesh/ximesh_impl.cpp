@@ -27,6 +27,7 @@
 
 #include <common/types/hash_map.h>
 
+#include <algorithm>
 #include <array>
 #include <cmath>
 #include <fstream>
@@ -323,10 +324,10 @@ auto XiMeshImpl::load(const std::string& filename) -> bool
 
         MeshBlock block;
 
+        // The block header flag at fileOffset + 4 is not read: it is also set on blocks of solid
+        // triangles, so only the per-triangle barrier bit marks a transparent barrier.
         const auto vertexCount   = readAt<uint16>(buf, fileOffset);
         const auto triangleCount = readAt<uint16>(buf, fileOffset + 2);
-        const auto barrierFlag   = readAt<uint16>(buf, fileOffset + 4);
-        block.hasBarriers        = barrierFlag > 0;
 
         const uint32 vertexBytes = vertexCount * kBytesPerVertex;
         const uint32 indexBytes  = triangleCount * kBytesPerTriangle;
@@ -374,6 +375,10 @@ auto XiMeshImpl::load(const std::string& filename) -> bool
 
         block.metas.resize(metaBytes);
         std::memcpy(block.metas.data(), buf.data() + metaOffset, metaBytes);
+        block.allBarriers = !block.metas.empty() && std::ranges::all_of(block.metas, [](const TriangleMeta& meta)
+                                                                        {
+                                                                            return meta.barrier != 0;
+                                                                        });
 
         blocks_.emplace_back(std::move(block));
         return it->second;
@@ -855,7 +860,7 @@ auto XiMeshImpl::rayIntersectCell(const Vector3& start, const Vector3& end, cons
         const auto& [blockIdx, placementIdx] = entries_[cell.offset + ref];
         const auto& block                    = blocks_[blockIdx];
 
-        if (block.hasBarriers && ignoreTransparentBarriers)
+        if (block.allBarriers && ignoreTransparentBarriers)
         {
             continue;
         }
@@ -895,6 +900,11 @@ auto XiMeshImpl::rayIntersectCell(const Vector3& start, const Vector3& end, cons
 
         for (size_t triIdx = 0; triIdx < triCount; ++triIdx)
         {
+            if (ignoreTransparentBarriers && block.metas[triIdx].barrier)
+            {
+                continue;
+            }
+
             const auto base = triIdx * 3;
             const auto va   = vertexAt(block, block.indices[base + v1Off]);
             const auto vb   = vertexAt(block, block.indices[base + 1]);
@@ -943,7 +953,7 @@ auto XiMeshImpl::rayIntersectCellHitInfo(const Vector3& start, const Vector3& en
         const auto& [blockIdx, placementIdx] = entries_[cell.offset + ref];
         const auto& block                    = blocks_[blockIdx];
 
-        if (block.hasBarriers && ignoreTransparentBarriers)
+        if (block.allBarriers && ignoreTransparentBarriers)
         {
             continue;
         }
@@ -983,6 +993,11 @@ auto XiMeshImpl::rayIntersectCellHitInfo(const Vector3& start, const Vector3& en
 
         for (size_t triIdx = 0; triIdx < triCount; ++triIdx)
         {
+            if (ignoreTransparentBarriers && block.metas[triIdx].barrier)
+            {
+                continue;
+            }
+
             const auto base = triIdx * 3;
             const auto va   = vertexAt(block, block.indices[base + v1Off]);
             const auto vb   = vertexAt(block, block.indices[base + 1]);
