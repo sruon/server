@@ -3869,7 +3869,7 @@ spells:
     content:             abyssea
     mp_cost:             418
     cast_time:           8
-    recast_time:         52
+    recast_time:         180
     targets:             [enemy]
     range:               20
     message:             magic_dmg
@@ -6258,7 +6258,7 @@ spells:
     skill:       dark_magic
     mp_cost:     666
     cast_time:   5
-    recast_time: 10
+    recast_time: 180
     targets:     [enemy]
     range:       20
     animation:   485
@@ -15057,7 +15057,7 @@ spells:
     skill:               dark_magic
     mp_cost:             2
     cast_time:           3
-    recast_time:         26
+    recast_time:         90
     targets:             [enemy]
     range:               20
     message:             magic_drain_mp
@@ -15248,7 +15248,7 @@ spells:
     skill:               healing_magic
     mp_cost:             1
     cast_time:           1.5
-    recast_time:         52
+    recast_time:         180
     targets:             [self, player_party, player_alliance, player, npc, enemy]
     range:               20
     message:             magic_recovers_hp
