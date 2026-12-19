@@ -473,22 +473,14 @@ void CalculateTraits(CCharEntity* PChar)
                 // Player is eligible for this Blue Trait
                 if (PTrait && PTrait->getCategory() == category && totalWeight >= PTrait->getPoints() && !PTrait->getJobPointsOnly())
                 {
-                    // Check all the eligible Blue Traits for conflicts
-                    for (auto it = traitsToAdd.begin(); it != traitsToAdd.end();)
-                    {
-                        auto currentTrait = *it;
+                    std::erase_if(
+                        traitsToAdd,
+                        [&](const CTrait* PAdded)
+                        {
+                            const auto* PBlueTrait = static_cast<const CBlueTrait*>(PAdded);
 
-                        // Same trait ID, trait mod, and is weaker than new trait
-                        if (currentTrait->getID() == PTrait->getID() && currentTrait->getRank() <= PTrait->getRank() && currentTrait->getMod() == PTrait->getMod())
-                        {
-                            // Erase lower tier trait
-                            it = traitsToAdd.erase(it);
-                        }
-                        else
-                        {
-                            ++it;
-                        }
-                    }
+                            return PBlueTrait->getCategory() == category && PBlueTrait->getPoints() < PTrait->getPoints();
+                        });
 
                     traitsToAdd.emplace_back((CBlueTrait*)PTrait);
                 }
