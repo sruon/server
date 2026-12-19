@@ -12132,7 +12132,8 @@ spells:
     message:     magic_gain_effect
     animation:   907
     blue_magic:
-      mods: {dex: 6}
+      set_points: 6
+      mods:       {dex: 6}
 
   tempestuous_upheaval:
     id:          701        # Capture needed
@@ -12152,7 +12153,8 @@ spells:
     message:   magic_dmg
     animation: 908
     blue_magic:
-      mods: {agi: 6}
+      set_points: 6
+      mods:       {agi: 6}
 
   rending_deluge:
     id:          702        # Capture needed
@@ -12172,7 +12174,8 @@ spells:
     message:   magic_dmg
     animation: 909
     blue_magic:
-      mods: {vit: 6}
+      set_points: 6
+      mods:       {vit: 6}
 
   embalming_earth:
     id:          703        # Capture needed
@@ -12192,7 +12195,8 @@ spells:
     message:   magic_dmg
     animation: 910
     blue_magic:
-      mods: {str: 6}
+      set_points: 6
+      mods:       {str: 6}
 
   paralyzing_triad:
     id:          704        # Capture needed
@@ -12208,7 +12212,8 @@ spells:
     message:     magic_dmg
     animation:   911
     blue_magic:
-      mods: {hp: -10, str: 4, dex: 4}
+      set_points: 6
+      mods:       {hp: -10, str: 4, dex: 4}
 
   foul_waters:
     id:          705        # Capture needed
@@ -12228,7 +12233,8 @@ spells:
     message:   magic_dmg
     animation: 912
     blue_magic:
-      mods: {hp: 10, vit: 4}
+      set_points: 4
+      mods:       {hp: 10, vit: 4}
 
   glutinous_dart:
     id:          706        # Capture needed
@@ -12244,7 +12250,8 @@ spells:
     message:     magic_dmg
     animation:   913
     blue_magic:
-      mods: {hp: 15, str: 3, dex: 3, int: -3}
+      set_points: 2
+      mods:       {hp: 15, str: 3, dex: 3, int: -3}
 
   retinal_glare:
     id:          707        # Capture needed
@@ -12264,7 +12271,8 @@ spells:
     message:   magic_dmg
     animation: 914
     blue_magic:
-      mods: {mp: 15, int: 3}
+      set_points: 5
+      mods:       {mp: 15, int: 3}
 
   subduction:
     id:          708        # Capture needed
@@ -12284,6 +12292,8 @@ spells:
     message:             magic_dmg
     magic_burst_message: magic_burst_damage
     animation:           925
+    blue_magic:
+      set_points: 6
 
   thrashing_assault:
     id:          709        # Capture needed
@@ -12298,6 +12308,8 @@ spells:
     range:       5
     message:     magic_dmg
     animation:   926
+    blue_magic:
+      set_points: 7
 
   erratic_flutter:
     id:          710               # Capture needed
@@ -12313,6 +12325,8 @@ spells:
     aoe_ability: diffusion
     message:     magic_gain_effect
     animation:   937
+    blue_magic:
+      set_points: 6
 
   restoral:
     id:          711               # Capture needed
@@ -12327,6 +12341,8 @@ spells:
     targets:     [self]
     message:     magic_recovers_hp
     animation:   940
+    blue_magic:
+      set_points: 7
 
   rail_cannon:
     id:          712        # Capture needed
@@ -12342,6 +12358,8 @@ spells:
     range:       20
     message:     magic_dmg
     animation:   941
+    blue_magic:
+      set_points: 6
 
   diffusion_ray:
     id:          713        # Capture needed
@@ -12361,6 +12379,8 @@ spells:
     message:             magic_dmg
     magic_burst_message: magic_burst_damage
     animation:           942
+    blue_magic:
+      set_points: 6
 
   sinker_drill:
     id:          714        # Capture needed
@@ -12375,6 +12395,8 @@ spells:
     range:       5
     message:     magic_dmg
     animation:   943
+    blue_magic:
+      set_points: 6
 
   molting_plumage:
     id:          715        # Capture needed
@@ -12392,6 +12414,8 @@ spells:
       cone:    {origin: front, distance: 5}
     message:   magic_dmg
     animation: 947
+    blue_magic:
+      set_points: 6
 
   nectarous_deluge:
     id:          716        # Capture needed
@@ -12409,6 +12433,8 @@ spells:
       sphere:  {origin: caster, radius: 10}
     message:   magic_dmg
     animation: 948
+    blue_magic:
+      set_points: 6
 
   sweeping_gouge:
     id:          717        # Capture needed
@@ -12422,6 +12448,8 @@ spells:
     range:       5
     message:     magic_dmg
     animation:   949
+    blue_magic:
+      set_points: 6
 
   atramentous_libations:
     id:          718        # Capture needed
@@ -12439,6 +12467,8 @@ spells:
       sphere:  {origin: caster, radius: 5}
     message:   magic_drains_hp
     animation: 950
+    blue_magic:
+      set_points: 6
 
   searing_tempest:
     id:          719        # Capture needed
@@ -12456,6 +12486,8 @@ spells:
       sphere:  {origin: caster, radius: 10}
     message:   magic_dmg
     animation: 996
+    blue_magic:
+      set_points: 8
 
   spectral_floe:
     id:          720        # Capture needed
@@ -12474,6 +12506,8 @@ spells:
     message:             magic_dmg
     magic_burst_message: magic_burst_damage
     animation:           997
+    blue_magic:
+      set_points: 8
 
   anvil_lightning:
     id:          721        # Capture needed
@@ -12491,6 +12525,8 @@ spells:
       sphere:  {origin: caster, radius: 10}
     message:   magic_dmg
     animation: 998
+    blue_magic:
+      set_points: 8
 
   entomb:
     id:          722        # Capture needed
@@ -12508,6 +12544,8 @@ spells:
       sphere:  {origin: caster, radius: 10}
     message:   magic_dmg
     animation: 999
+    blue_magic:
+      set_points: 8
 
   saurian_slide:
     id:          723        # Capture needed
@@ -12521,6 +12559,8 @@ spells:
     range:       5
     message:     magic_dmg
     animation:   1000
+    blue_magic:
+      set_points: 7
 
   palling_salvo:
     id:          724        # Capture needed
@@ -12537,6 +12577,8 @@ spells:
       affects: [hostile]
       sphere:  {origin: caster, radius: 10}
     animation: 0 # Capture needed
+    blue_magic:
+      set_points: 7
 
   blinding_fulgor:
     id:          725        # Capture needed
@@ -12554,6 +12596,8 @@ spells:
       sphere:  {origin: caster, radius: 10}
     message:   magic_dmg
     animation: 1006
+    blue_magic:
+      set_points: 8
 
   scouring_spate:
     id:          726        # Capture needed
@@ -12571,6 +12615,8 @@ spells:
       sphere:  {origin: caster, radius: 10}
     message:   magic_dmg
     animation: 1007
+    blue_magic:
+      set_points: 8
 
   silent_storm:
     id:          727        # Capture needed
@@ -12588,6 +12634,8 @@ spells:
       sphere:  {origin: caster, radius: 10}
     message:   magic_dmg
     animation: 1008
+    blue_magic:
+      set_points: 8
 
   tenebral_crush:
     id:          728        # Capture needed
@@ -12606,6 +12654,8 @@ spells:
     message:             magic_dmg
     magic_burst_message: magic_burst_damage
     animation:           1009
+    blue_magic:
+      set_points: 8
 
   thunderbolt:
     id:           736
