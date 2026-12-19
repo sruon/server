@@ -11419,7 +11419,7 @@ spells:
     content:     abyssea
     mp_cost:     88
     cast_time:   5
-    recast_time: 11
+    recast_time: 75
     targets:     [enemy]
     range:       5
     message:     magic_dmg

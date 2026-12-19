@@ -8,7 +8,7 @@
 -- Stat Bonus: HP-20 AGI+5
 -- Level: 81
 -- Casting Time: 5 seconds
--- Recast Time: 11 seconds
+-- Recast Time: 75 seconds
 -- Skillchain Element(s): Fusion
 -- Combos: Zanshin
 -----------------------------------
