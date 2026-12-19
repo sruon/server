@@ -20,7 +20,7 @@ xi.znm = xi.znm or {}
 
 -- Called during JstMidnight tick
 xi.znm.UpdateSanrakusMobs = function()
-    SetServerVariable('[ZNM][Sanraku]Interest', math.randomInt(1, #xi.znm.SANRAKUS_INTEREST))
+    SetServerVariable('[ZNM][Sanraku]Interest', math.randomInt(0, #xi.znm.SANRAKUS_INTEREST))
     SetServerVariable('[ZNM][Sanraku]Fauna', math.randomInt(1, #xi.znm.SANRAKUS_FAUNA))
     SetServerVariable('[ZNM][Sanraku]Trades', math.randomInt(0, 250))
 end
@@ -37,15 +37,7 @@ end
 
 -- Get Sanraku's 'Subject of Interest'
 xi.znm.getSanrakusInterest = function()
-    local interest = GetServerVariable('[ZNM][Sanraku]Interest')
-
-    -- Initialize the server var if it hasn't been already
-    if interest == nil or interest == 0 then
-        interest = math.randomInt(1, #xi.znm.SANRAKUS_INTEREST)
-        SetServerVariable('[ZNM][Sanraku]Interest', interest)
-    end
-
-    return interest
+    return GetServerVariable('[ZNM][Sanraku]Interest')
 end
 
 -- Get Sanraku's 'Recommended Fauna'
@@ -90,35 +82,23 @@ end
 -- Main interest objective
 
 xi.znm.isCurrentFamily = function(plateData)
-    local family          = plateData.familyId
-    local currectInterest = xi.znm.getSanrakusInterest()
-    local interestRow     = xi.znm.SANRAKUS_INTEREST[currectInterest]
+    local interestRow = xi.znm.SANRAKUS_INTEREST[xi.znm.getSanrakusInterest()]
 
-    if family == interestRow.family then
-        -- Handle elementals as all have same family
-        if currectInterest >= 45 and currectInterest <= 51 then
-            if plateData.signature ~= interestRow.name then
-                return false
-            end
-        end
-
-        return true
-    end
-
-    return false
+    return plateData.familyId == interestRow.family and
+        (not interestRow.species or plateData.speciesId == interestRow.species)
 end
 
 -- Secondary interest objective
 xi.znm.isCurrentEcosystem = function(plateData)
-    local family          = plateData.familyId
-    local currectInterest = xi.znm.getSanrakusInterest()
-    local interestRow     = xi.znm.SANRAKUS_INTEREST[currectInterest]
+    local interestRow = xi.znm.SANRAKUS_INTEREST[xi.znm.getSanrakusInterest()]
 
-    if utils.contains(family, interestRow.ecoSystem) then
+    if plateData.ecosystem == interestRow.ecosystem then
         return true
     end
 
-    return false
+    -- Demons and frogs also count as beastmen
+    return interestRow.ecosystem == xi.ecosystem.BEASTMEN and
+        (plateData.familyId == xi.mobFamily.DEMON or plateData.familyId == xi.mobFamily.FROG)
 end
 
 xi.znm.calculatePlateZeni = function(player, plateData)
@@ -221,7 +201,7 @@ xi.znm.soultrapper.onItemUse = function(target, player, item)
             plate:setExData({
                 signature   = target:getName(),
                 zoneId      = target:getZoneID(),
-                familyId    = target:getFamily(),
+                speciesId   = target:getSpecies(),
                 poolId      = target:getPool(),
                 level       = target:getMainLvl(),
                 quality     = quality,
