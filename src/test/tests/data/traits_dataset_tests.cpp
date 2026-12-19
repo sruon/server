@@ -26,6 +26,7 @@
 #include "map/utils/dataset_loader.h"
 
 #include <catch2/catch_test_macros.hpp>
+#include <catch2/generators/catch_generators.hpp>
 
 #include <algorithm>
 #include <array>
@@ -169,6 +170,31 @@ TEST_CASE("traits: blue magic Triple Attack replaces Double Attack", "[data][tra
     CHECK(steps[0].Points == 8);
     CHECK(steps[1].Id == xi::Trait::TripleAttack);
     CHECK(steps[1].Points == 16);
+}
+
+TEST_CASE("traits: blue magic ranks past max_rank need gifts", "[data][trait]")
+{
+    for (const auto& entry : traitRecords()->Blue)
+    {
+        if (entry.Category == xi::Trait::ClearMind)
+        {
+            CHECK(entry.Points == entry.Rank * 8);
+            CHECK(entry.GiftOnly == (entry.Rank > 4));
+        }
+    }
+}
+
+TEST_CASE("traits: bad blue magic ranks are rejected", "[data][trait]")
+{
+    const auto patch = GENERATE(
+        "traits: {clear_mind: {blue_magic: {max_rank: 7}}}",
+        "traits: {clear_mind: {blue_magic: {gift_max_rank: 3}}}",
+        "traits: {clear_mind: {blue_magic: {replaced_by: auto_refresh}}}",
+        "traits: {double_attack: {blue_magic: {replaced_by: stealth}}}");
+    const auto modules = std::array{ std::string{ patch } };
+
+    INFO(patch);
+    CHECK_THROWS(TraitsDataset::decode(xi::data::mergeYaml(slurp("data/traits.yaml"), modules)));
 }
 
 TEST_CASE("traits: a rank at level 0 is rejected", "[data][trait]")
