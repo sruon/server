@@ -103,6 +103,7 @@ describe('Job traits', function()
             setSpells({ xi.magic.spell.VENOM_SHELL, xi.magic.spell.POISON_BREATH })
 
             assert(player:getMod(xi.mod.MPHEAL) == 9, string.format('MP while healing is %d, expected 9', player:getMod(xi.mod.MPHEAL)))
+            assert(player:getMod(xi.mod.CLEAR_MIND) == 1, string.format('Clear Mind is %d, expected 1', player:getMod(xi.mod.CLEAR_MIND)))
         end)
 
         it('do not turn Double Attack into Triple Attack', function()
