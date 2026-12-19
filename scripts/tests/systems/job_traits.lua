@@ -45,4 +45,60 @@ describe('Job traits', function()
         assert(player:hasTrait(xi.trait.BEAST_KILLER), 'Blue Mage with Sprout Smack and Wild Oats set should have Beast Killer')
         assert(player:getMod(xi.mod.BEAST_KILLER) == 8, string.format('Beast Killer is %d, expected 8', player:getMod(xi.mod.BEAST_KILLER)))
     end)
+
+    describe('Job Trait Bonus gifts', function()
+        ---@type CClientEntityPair
+        local player
+
+        local function setSpells(spells)
+            for _, spell in ipairs(spells) do
+                player:addSpell(spell)
+            end
+
+            player.actions:setBlueSpells(spells)
+        end
+
+        before_each(function()
+            player = xi.test.world:spawnPlayer({ zone = xi.zone.WEST_RONFAURE, job = xi.job.BLU, level = 99 })
+            player:masterJob()
+        end)
+
+        it('raise a blue magic trait by two ranks', function()
+            setSpells({ xi.magic.spell.VENOM_SHELL, xi.magic.spell.POISON_BREATH })
+
+            assert(player:getMod(xi.mod.MPHEAL) == 9, string.format('MP while healing is %d, expected 9', player:getMod(xi.mod.MPHEAL)))
+        end)
+
+        it('do not turn Double Attack into Triple Attack', function()
+            setSpells({ xi.magic.spell.ACRID_STREAM, xi.magic.spell.DEMORALIZING_ROAR })
+
+            assert(player:getMod(xi.mod.DOUBLE_ATTACK) == 7, string.format('Double Attack is %d, expected 7', player:getMod(xi.mod.DOUBLE_ATTACK)))
+            assert(player:getMod(xi.mod.TRIPLE_ATTACK) == 0, string.format('Triple Attack is %d, expected 0', player:getMod(xi.mod.TRIPLE_ATTACK)))
+        end)
+
+        it('do not double Triple Attack', function()
+            setSpells(
+                {
+                    xi.magic.spell.ACRID_STREAM,
+                    xi.magic.spell.DEMORALIZING_ROAR,
+                    xi.magic.spell.EMPTY_THRASH,
+                    xi.magic.spell.HEAVY_STRIKE,
+                })
+
+            assert(player:getMod(xi.mod.TRIPLE_ATTACK) == 5, string.format('Triple Attack is %d, expected 5', player:getMod(xi.mod.TRIPLE_ATTACK)))
+        end)
+
+        it('do not turn Gilfinder into Treasure Hunter', function()
+            setSpells({ xi.magic.spell.CHARGED_WHISKER, xi.magic.spell.AMORPHIC_SPIKES })
+
+            assert(player:getMod(xi.mod.GILFINDER) == 1, string.format('Gilfinder is %d, expected 1', player:getMod(xi.mod.GILFINDER)))
+            assert(player:getMod(xi.mod.TREASURE_HUNTER) == 0, string.format('Treasure Hunter is %d, expected 0', player:getMod(xi.mod.TREASURE_HUNTER)))
+        end)
+
+        it('do not double Treasure Hunter', function()
+            setSpells({ xi.magic.spell.CHARGED_WHISKER, xi.magic.spell.AMORPHIC_SPIKES, xi.magic.spell.EVRYONES_GRUDGE })
+
+            assert(player:getMod(xi.mod.TREASURE_HUNTER) == 1, string.format('Treasure Hunter is %d, expected 1', player:getMod(xi.mod.TREASURE_HUNTER)))
+        end)
+    end)
 end)

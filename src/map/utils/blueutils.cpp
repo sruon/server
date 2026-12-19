@@ -500,46 +500,9 @@ void CalculateTraits(CCharEntity* PChar)
 
     auto isSameBluTrait = [](CBlueTrait* PBluTraitA, CBlueTrait* PBluTraitB) -> bool
     {
-        if (PBluTraitA->getCategory() != PBluTraitB->getCategory())
-        {
-            return false;
-        }
-
-        // Edge case
-        // Double Attack upgrades to Triple Attack
-        // Gilfinder upgrades to Treasure Hunter
-        if (PBluTraitA->getMod() != PBluTraitB->getMod())
-        {
-            if (PBluTraitA->getMod() == xi::Mod::DOUBLE_ATTACK && PBluTraitB->getMod() == xi::Mod::TRIPLE_ATTACK)
-            {
-                return true;
-            }
-
-            if (PBluTraitA->getMod() == xi::Mod::TRIPLE_ATTACK && PBluTraitB->getMod() == xi::Mod::DOUBLE_ATTACK)
-            {
-                return true;
-            }
-
-            if (PBluTraitA->getMod() == xi::Mod::GILFINDER && PBluTraitB->getMod() == xi::Mod::TREASURE_HUNTER)
-            {
-                return true;
-            }
-
-            if (PBluTraitA->getMod() == xi::Mod::TREASURE_HUNTER && PBluTraitB->getMod() == xi::Mod::GILFINDER)
-            {
-                return true;
-            }
-
-            return false;
-        }
-
-        // Must be after mod ID check due to edge case. They have different trait IDs. "Gilfinder" and "Treasure hunter" etc are different in the menus
-        if (PBluTraitA->getID() != PBluTraitB->getID())
-        {
-            return false;
-        }
-
-        return true;
+        return PBluTraitA->getCategory() == PBluTraitB->getCategory() &&
+               PBluTraitA->getID() == PBluTraitB->getID() &&
+               PBluTraitA->getMod() == PBluTraitB->getMod();
     };
 
     // Search for higher tier bonuses to boost them before we check if existing traits are stronger
