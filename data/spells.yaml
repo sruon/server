@@ -8931,7 +8931,7 @@ spells:
     jobs:          {blu: 8}
     content:       toau
     mp_cost:       19
-    cast_time:     3
+    cast_time:     2.5
     recast_time:   60
     targets:       [self]
     aoe_ability:   diffusion
@@ -9265,7 +9265,7 @@ spells:
     content:       toau
     mp_cost:       46
     cast_time:     3.5
-    recast_time:   56
+    recast_time:   120
     targets:       [self]
     aoe_ability:   diffusion
     message:       magic_gain_effect
@@ -9327,7 +9327,7 @@ spells:
     content:     toau
     mp_cost:     25
     cast_time:   4
-    recast_time: 26
+    recast_time: 90
     targets:     [enemy]
     range:       5
     aoe:
@@ -9350,7 +9350,7 @@ spells:
     content:             toau
     mp_cost:             20
     cast_time:           4
-    recast_time:         26
+    recast_time:         90
     targets:             [enemy]
     range:               3
     message:             magic_drains_hp
@@ -9738,7 +9738,7 @@ spells:
     content:             toau
     mp_cost:             10
     cast_time:           4
-    recast_time:         26
+    recast_time:         90
     targets:             [enemy]
     range:               3
     message:             magic_drains_hp
@@ -9782,7 +9782,7 @@ spells:
     content:     toau
     mp_cost:     48
     cast_time:   4
-    recast_time: 26
+    recast_time: 90
     targets:     [enemy]
     range:       8
     aoe_ability: diffusion
@@ -9802,7 +9802,7 @@ spells:
     content:       toau
     mp_cost:       29
     cast_time:     2
-    recast_time:   56
+    recast_time:   120
     targets:       [self]
     message:       magic_gain_effect
     animation:     731
@@ -9822,7 +9822,7 @@ spells:
     content:     toau
     mp_cost:     37
     cast_time:   0.5
-    recast_time: 56
+    recast_time: 120
     targets:     [enemy]
     range:       8
     aoe:
@@ -9910,7 +9910,7 @@ spells:
     content:     toau
     mp_cost:     72
     cast_time:   10
-    recast_time: 56
+    recast_time: 120
     targets:     [enemy]
     range:       10
     message:     magic_starts_casting_target
@@ -10045,7 +10045,7 @@ spells:
     content:     toau
     mp_cost:     66
     cast_time:   7
-    recast_time: 56
+    recast_time: 120
     targets:     [enemy]
     range:       5
     aoe:
@@ -10171,7 +10171,7 @@ spells:
     content:     toau
     mp_cost:     350
     cast_time:   12
-    recast_time: 56
+    recast_time: 120
     targets:     [enemy]
     range:       5
     aoe:
@@ -10234,7 +10234,7 @@ spells:
     content:     toau
     mp_cost:     38
     cast_time:   3
-    recast_time: 26
+    recast_time: 90
     targets:     [enemy]
     range:       5
     aoe:
@@ -10242,7 +10242,7 @@ spells:
       sphere:  {origin: caster, radius: 5}
     message:             is_paralyzed_2
     magic_burst_message: magic_burst_enfeeb_is
-    animation:           682
+    animation:           938
     enmity:              {cumulative: 320, volatile: 320}
     blue_magic:
       learned_from: [soporific]
@@ -10298,7 +10298,7 @@ spells:
     content:     toau
     mp_cost:     212
     cast_time:   8.75
-    recast_time: 56
+    recast_time: 120
     targets:     [enemy]
     range:       12
     aoe:
@@ -10401,7 +10401,7 @@ spells:
       cone:    {origin: front, distance: 5}
     message:             magic_enfeeb
     magic_burst_message: magic_burst_enfeeb
-    animation:           633
+    animation:           658
     enmity:              {cumulative: 1, volatile: 320}
     blue_magic:
       learned_from: [infrasonics_1]
@@ -10525,7 +10525,7 @@ spells:
     content:     toau
     mp_cost:     48
     cast_time:   0.5
-    recast_time: 56
+    recast_time: 120
     targets:     [enemy]
     range:       5
     aoe:
@@ -10539,7 +10539,7 @@ spells:
       learned_from: [temporal_shift]
       set_points:   5
       trait:        attack_bonus
-      mods:         {hp: 20, mp: 15}
+      mods:         {hp: 10, mp: 15}
 
   vertical_cleave:
     id:          617
@@ -10616,7 +10616,7 @@ spells:
     content:     toau
     mp_cost:     43
     cast_time:   3
-    recast_time: 26
+    recast_time: 90
     targets:     [enemy]
     range:       5
     aoe:
@@ -10771,7 +10771,7 @@ spells:
     content:     toau
     mp_cost:     99
     cast_time:   7
-    recast_time: 26
+    recast_time: 90
     targets:     [self]
     range:       10
     aoe:
@@ -10838,8 +10838,8 @@ spells:
     jobs:          {blu: 68}
     content:       toau
     mp_cost:       59
-    cast_time:     3
-    recast_time:   56
+    cast_time:     2.5
+    recast_time:   120
     targets:       [self]
     aoe_ability:   diffusion
     message:       magic_gain_effect
@@ -10943,8 +10943,8 @@ spells:
     jobs:          {blu: 70}
     content:       toau
     mp_cost:       48
-    cast_time:     4
-    recast_time:   56
+    cast_time:     3.5
+    recast_time:   120
     targets:       [self]
     range:         20
     aoe_ability:   diffusion
@@ -11047,7 +11047,7 @@ spells:
     jobs:          {blu: 65}
     content:       toau
     mp_cost:       31
-    cast_time:     4
+    cast_time:     3.5
     recast_time:   60
     targets:       [self]
     aoe_ability:   diffusion
@@ -11197,9 +11197,9 @@ spells:
     skill:         blue_magic
     jobs:          {blu: 71}
     content:       toau
-    mp_cost:       36
-    cast_time:     1.75
-    recast_time:   26
+    mp_cost:       24
+    cast_time:     0.5
+    recast_time:   90
     targets:       [self]
     aoe_ability:   diffusion
     message:       magic_gain_effect
@@ -11354,7 +11354,7 @@ spells:
     content:       abyssea
     mp_cost:       50
     cast_time:     3.5
-    recast_time:   11
+    recast_time:   75
     targets:       [self]
     aoe_ability:   diffusion
     message:       magic_gain_effect
@@ -11375,7 +11375,7 @@ spells:
     content:     abyssea
     mp_cost:     132
     cast_time:   6
-    recast_time: 1
+    recast_time: 65
     targets:     [enemy]
     range:       10
     aoe:
@@ -11469,6 +11469,7 @@ spells:
       learned_from: [vanity_dive]
       set_points:   2
       trait:        accuracy_bonus
+      skillchain:   [scission, transfixion]
       mods:         {agi: 3, chr: -2}
 
   magic_barrier:
@@ -11520,9 +11521,9 @@ spells:
     skill:       blue_magic
     jobs:        {blu: 83}
     content:     abyssea
-    mp_cost:     56
+    mp_cost:     43
     cast_time:   0.5
-    recast_time: 48
+    recast_time: 51
     targets:     [enemy]
     range:       5
     aoe:
@@ -11570,7 +11571,7 @@ spells:
     content:     abyssea
     mp_cost:     47
     cast_time:   6
-    recast_time: 56
+    recast_time: 120
     targets:     [enemy]
     range:       20
     message:     magic_drains_hp
@@ -11630,7 +11631,7 @@ spells:
     content:     abyssea
     mp_cost:     151
     cast_time:   5.5
-    recast_time: 8
+    recast_time: 72
     targets:     [enemy]
     range:       10
     aoe:
@@ -11699,7 +11700,7 @@ spells:
     content:       abyssea
     mp_cost:       138
     cast_time:     1.5
-    recast_time:   26
+    recast_time:   90
     targets:       [self]
     range:         5
     aoe_ability:   diffusion
@@ -11721,7 +11722,7 @@ spells:
     content:     abyssea
     mp_cost:     183
     cast_time:   5
-    recast_time: 23
+    recast_time: 87
     targets:     [enemy]
     range:       10
     aoe:
@@ -11787,7 +11788,7 @@ spells:
     content:     abyssea
     mp_cost:     185
     cast_time:   6
-    recast_time: 18.5
+    recast_time: 82.5
     targets:     [enemy]
     range:       20
     message:     magic_dmg
@@ -11808,7 +11809,7 @@ spells:
     content:     abyssea
     mp_cost:     84
     cast_time:   4
-    recast_time: 26
+    recast_time: 90
     targets:     [enemy]
     range:       10
     aoe:
@@ -11850,7 +11851,7 @@ spells:
     content:     abyssea
     mp_cost:     267
     cast_time:   8.5
-    recast_time: 22
+    recast_time: 150
     targets:     [enemy]
     range:       5
     message:     is_paralyzed_2
@@ -11914,7 +11915,7 @@ spells:
     content:     abyssea
     mp_cost:     124
     cast_time:   7
-    recast_time: 8
+    recast_time: 72
     targets:     [enemy]
     range:       20
     message:     magic_dmg
@@ -11998,7 +11999,7 @@ spells:
     content:     abyssea
     mp_cost:     172
     cast_time:   3
-    recast_time: 19
+    recast_time: 83
     targets:     [enemy]
     range:       12
     aoe:
@@ -12021,7 +12022,7 @@ spells:
     content:     abyssea
     mp_cost:     193
     cast_time:   7
-    recast_time: 48
+    recast_time: 112
     targets:     [enemy]
     range:       12
     aoe:
@@ -12044,7 +12045,7 @@ spells:
     content:     abyssea
     mp_cost:     18
     cast_time:   4
-    recast_time: 11
+    recast_time: 75
     targets:     [self]
     message:     magic_gain_effect
     animation:   851
@@ -12071,7 +12072,7 @@ spells:
       set_points:   4
       trait:        gilfinder
       trait_points: 6
-      skillchain:   [gravitation]
+      skillchain:   [gravitation, transfixion]
       mods:         {int: 5, mnd: 2}
 
   wind_breath:
@@ -12383,7 +12384,7 @@ spells:
     content:     abyssea
     mp_cost:     200
     cast_time:   2.5
-    recast_time: 52
+    recast_time: 180
     targets:     [enemy]
     range:       20
     message:     magic_dmg
@@ -12489,7 +12490,7 @@ spells:
     jobs:        {blu: 99}
     mp_cost:     29
     cast_time:   0.5
-    recast_time: 56
+    recast_time: 120
     targets:     [enemy]
     range:       5
     message:     magic_dmg
@@ -12509,7 +12510,7 @@ spells:
     jobs:        {blu: 99}
     mp_cost:     164
     cast_time:   4
-    recast_time: 52
+    recast_time: 180
     targets:     [enemy]
     range:       5
     aoe:
