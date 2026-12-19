@@ -748,6 +748,7 @@ traits:
       3: {silenceres: 20}
       4: {silenceres: 25}
       5: {silenceres: 30}
+    blue_magic: {max_rank: 1, gift_max_rank: 3}
     jobs:
       brd:
         1: 5
@@ -1199,6 +1200,7 @@ traits:
       2: {crit_dmg_increase:  8}
       3: {crit_dmg_increase: 11}
       4: {crit_dmg_increase: 14}
+    blue_magic: {max_rank: 1, gift_max_rank: 3}
     jobs:
       war:
         1: {level: 78, content: abyssea}
@@ -1560,6 +1562,7 @@ traits:
       4: {sleepres: 11, poisonres: 11, paralyzeres: 11, blindres: 11, silenceres: 11, virusres: 11, petrifyres: 11, bindres: 11, curseres: 11}
       5: {sleepres: 13, poisonres: 13, paralyzeres: 13, blindres: 13, silenceres: 13, virusres: 13, petrifyres: 13, bindres: 13, curseres: 13}
       6: {sleepres: 15, poisonres: 15, paralyzeres: 15, blindres: 15, silenceres: 15, virusres: 15, petrifyres: 15, bindres: 15, curseres: 15}
+    blue_magic: {max_rank: 1, gift_max_rank: 3}
     jobs:
       run:
         1: {level:  5, content: soa}
@@ -1576,6 +1579,7 @@ traits:
       2: {inquartata:  7}
       3: {inquartata:  9}
       4: {inquartata: 11}
+    blue_magic: {max_rank: 1, gift_max_rank: 3}
     jobs:
       run:
         1: {level: 15, content: soa}
@@ -1628,9 +1632,19 @@ traits:
 
   magic_accuracy_bonus:
     id: 125
+    # Rank 3 (second gift) - Capture needed
+    ranks:
+      1: {macc: 10}
+      2: {macc: 22}
+    blue_magic: {max_rank: 1, gift_max_rank: 2}
 
   magic_evasion_bonus:
     id: 126
+    # Rank 3 (second gift) - Capture needed
+    ranks:
+      1: {meva: 10}
+      2: {meva: 22}
+    blue_magic: {max_rank: 1, gift_max_rank: 2}
 
   smite:
     id: 127

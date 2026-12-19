@@ -12132,8 +12132,10 @@ spells:
     message:     magic_gain_effect
     animation:   907
     blue_magic:
-      set_points: 6
-      mods:       {dex: 6}
+      set_points:   6
+      trait:        accuracy_bonus
+      trait_points: 8
+      mods:         {dex: 6}
 
   tempestuous_upheaval:
     id:          701        # Capture needed
@@ -12153,8 +12155,10 @@ spells:
     message:   magic_dmg
     animation: 908
     blue_magic:
-      set_points: 6
-      mods:       {agi: 6}
+      set_points:   6
+      trait:        evasion_bonus
+      trait_points: 8
+      mods:         {agi: 6}
 
   rending_deluge:
     id:          702        # Capture needed
@@ -12174,8 +12178,10 @@ spells:
     message:   magic_dmg
     animation: 909
     blue_magic:
-      set_points: 6
-      mods:       {vit: 6}
+      set_points:   6
+      trait:        magic_defense_bonus
+      trait_points: 8
+      mods:         {vit: 6}
 
   embalming_earth:
     id:          703        # Capture needed
@@ -12195,8 +12201,10 @@ spells:
     message:   magic_dmg
     animation: 910
     blue_magic:
-      set_points: 6
-      mods:       {str: 6}
+      set_points:   6
+      trait:        attack_bonus
+      trait_points: 8
+      mods:         {str: 6}
 
   paralyzing_triad:
     id:          704        # Capture needed
@@ -12212,8 +12220,11 @@ spells:
     message:     magic_dmg
     animation:   911
     blue_magic:
-      set_points: 6
-      mods:       {hp: -10, str: 4, dex: 4}
+      set_points:   6
+      trait:        skillchain_bonus
+      trait_points: 8
+      skillchain:   [gravitation, scission]
+      mods:         {hp: -10, str: 4, dex: 4}
 
   foul_waters:
     id:          705        # Capture needed
@@ -12233,8 +12244,10 @@ spells:
     message:   magic_dmg
     animation: 912
     blue_magic:
-      set_points: 4
-      mods:       {hp: 10, vit: 4}
+      set_points:   4
+      trait:        resist_silence
+      trait_points: 8
+      mods:         {hp: 10, vit: 4}
 
   glutinous_dart:
     id:          706        # Capture needed
@@ -12251,6 +12264,8 @@ spells:
     animation:   913
     blue_magic:
       set_points: 2
+      trait:      max_hp_boost
+      skillchain: [fragmentation, transfixion]
       mods:       {hp: 15, str: 3, dex: 3, int: -3}
 
   retinal_glare:
@@ -12271,8 +12286,10 @@ spells:
     message:   magic_dmg
     animation: 914
     blue_magic:
-      set_points: 5
-      mods:       {mp: 15, int: 3}
+      set_points:   5
+      trait:        conserve_mp
+      trait_points: 8
+      mods:         {mp: 15, int: 3}
 
   subduction:
     id:          708        # Capture needed
@@ -12293,7 +12310,10 @@ spells:
     magic_burst_message: magic_burst_damage
     animation:           925
     blue_magic:
-      set_points: 6
+      set_points:   6
+      trait:        magic_attack_bonus
+      trait_points: 8
+      mods:         {mp: 25, vit: 6, int: 6}
 
   thrashing_assault:
     id:          709        # Capture needed
@@ -12309,7 +12329,11 @@ spells:
     message:     magic_dmg
     animation:   926
     blue_magic:
-      set_points: 7
+      set_points:   7
+      trait:        double_attack
+      trait_points: 8
+      skillchain:   [fusion, impaction]
+      mods:         {hp: 20, dex: 8}
 
   erratic_flutter:
     id:          710               # Capture needed
@@ -12326,7 +12350,10 @@ spells:
     message:     magic_gain_effect
     animation:   937
     blue_magic:
-      set_points: 6
+      set_points:   6
+      trait:        fast_cast
+      trait_points: 8
+      mods:         {hp: 15, mp: 15, agi: 5, chr: 5}
 
   restoral:
     id:          711               # Capture needed
@@ -12342,7 +12369,10 @@ spells:
     message:     magic_recovers_hp
     animation:   940
     blue_magic:
-      set_points: 7
+      set_points:   7
+      trait:        max_hp_boost
+      trait_points: 8
+      mods:         {hp: 15, mp: 15}
 
   rail_cannon:
     id:          712        # Capture needed
@@ -12359,7 +12389,10 @@ spells:
     message:     magic_dmg
     animation:   941
     blue_magic:
-      set_points: 6
+      set_points:   6
+      trait:        magic_burst_bonus
+      trait_points: 8
+      mods:         {int: 6, mnd: 6}
 
   diffusion_ray:
     id:          713        # Capture needed
@@ -12380,7 +12413,10 @@ spells:
     magic_burst_message: magic_burst_damage
     animation:           942
     blue_magic:
-      set_points: 6
+      set_points:   6
+      trait:        store_tp
+      trait_points: 8
+      mods:         {str: 5, vit: 7}
 
   sinker_drill:
     id:          714        # Capture needed
@@ -12396,7 +12432,11 @@ spells:
     message:     magic_dmg
     animation:   943
     blue_magic:
-      set_points: 6
+      set_points:   6
+      trait:        critical_attack_bonus
+      trait_points: 8
+      skillchain:   [gravitation, reverberation]
+      mods:         {str: 4, dex: 4, vit: 4}
 
   molting_plumage:
     id:          715        # Capture needed
@@ -12415,7 +12455,10 @@ spells:
     message:   magic_dmg
     animation: 947
     blue_magic:
-      set_points: 6
+      set_points:   6
+      trait:        dual_wield
+      trait_points: 8
+      mods:         {agi: 8}
 
   nectarous_deluge:
     id:          716        # Capture needed
@@ -12434,7 +12477,10 @@ spells:
     message:   magic_dmg
     animation: 948
     blue_magic:
-      set_points: 6
+      set_points:   6
+      trait:        beast_killer
+      trait_points: 8
+      mods:         {mnd: 8}
 
   sweeping_gouge:
     id:          717        # Capture needed
@@ -12449,7 +12495,11 @@ spells:
     message:     magic_dmg
     animation:   949
     blue_magic:
-      set_points: 6
+      set_points:   6
+      trait:        lizard_killer
+      trait_points: 8
+      skillchain:   [fragmentation, scission]
+      mods:         {hp: 25, vit: 5}
 
   atramentous_libations:
     id:          718        # Capture needed
@@ -12468,7 +12518,10 @@ spells:
     message:   magic_drains_hp
     animation: 950
     blue_magic:
-      set_points: 6
+      set_points:   6
+      trait:        defense_bonus
+      trait_points: 8
+      mods:         {vit: 8}
 
   searing_tempest:
     id:          719        # Capture needed
@@ -12487,7 +12540,10 @@ spells:
     message:   magic_dmg
     animation: 996
     blue_magic:
-      set_points: 8
+      set_points:   8
+      trait:        attack_bonus
+      trait_points: 8
+      mods:         {mp: 30, str: 8}
 
   spectral_floe:
     id:          720        # Capture needed
@@ -12507,7 +12563,10 @@ spells:
     magic_burst_message: magic_burst_damage
     animation:           997
     blue_magic:
-      set_points: 8
+      set_points:   8
+      trait:        magic_attack_bonus
+      trait_points: 8
+      mods:         {mp: 30, int: 8}
 
   anvil_lightning:
     id:          721        # Capture needed
@@ -12526,7 +12585,10 @@ spells:
     message:   magic_dmg
     animation: 998
     blue_magic:
-      set_points: 8
+      set_points:   8
+      trait:        accuracy_bonus
+      trait_points: 8
+      mods:         {mp: 30, dex: 8}
 
   entomb:
     id:          722        # Capture needed
@@ -12545,7 +12607,10 @@ spells:
     message:   magic_dmg
     animation: 999
     blue_magic:
-      set_points: 8
+      set_points:   8
+      trait:        defense_bonus
+      trait_points: 8
+      mods:         {mp: 30, vit: 8}
 
   saurian_slide:
     id:          723        # Capture needed
@@ -12560,7 +12625,11 @@ spells:
     message:     magic_dmg
     animation:   1000
     blue_magic:
-      set_points: 7
+      set_points:   7
+      trait:        inquartata
+      trait_points: 8
+      skillchain:   [fragmentation, distortion]
+      mods:         {hp: 50, vit: 6, int: -3}
 
   palling_salvo:
     id:          724        # Capture needed
@@ -12578,7 +12647,10 @@ spells:
       sphere:  {origin: caster, radius: 10}
     animation: 0 # Capture needed
     blue_magic:
-      set_points: 7
+      set_points:   7
+      trait:        tenacity
+      trait_points: 8
+      mods:         {dex: 6, agi: 6}
 
   blinding_fulgor:
     id:          725        # Capture needed
@@ -12597,7 +12669,10 @@ spells:
     message:   magic_dmg
     animation: 1006
     blue_magic:
-      set_points: 8
+      set_points:   8
+      trait:        magic_evasion_bonus
+      trait_points: 8
+      mods:         {hp: 40, str: 4, dex: 4, agi: 4}
 
   scouring_spate:
     id:          726        # Capture needed
@@ -12616,7 +12691,10 @@ spells:
     message:   magic_dmg
     animation: 1007
     blue_magic:
-      set_points: 8
+      set_points:   8
+      trait:        magic_defense_bonus
+      trait_points: 8
+      mods:         {mp: 30, mnd: 8}
 
   silent_storm:
     id:          727        # Capture needed
@@ -12635,7 +12713,10 @@ spells:
     message:   magic_dmg
     animation: 1008
     blue_magic:
-      set_points: 8
+      set_points:   8
+      trait:        evasion_bonus
+      trait_points: 8
+      mods:         {mp: 30, agi: 8}
 
   tenebral_crush:
     id:          728        # Capture needed
@@ -12655,7 +12736,10 @@ spells:
     magic_burst_message: magic_burst_damage
     animation:           1009
     blue_magic:
-      set_points: 8
+      set_points:   8
+      trait:        magic_accuracy_bonus
+      trait_points: 8
+      mods:         {mp: 30, vit: 4, int: 4, mnd: 4}
 
   thunderbolt:
     id:           736
