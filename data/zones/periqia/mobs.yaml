@@ -884,7 +884,7 @@ spawns:
     level:    [72, 74]
   17006597:
     template: Arrapago_Crab
-    at:       [-296.028, -15.806, 26.763, 255]
+    at:       [-296.028, -15.806, 266.763, 255]
     level:    [72, 74]
   17006598:
     template: Arrapago_Crab
