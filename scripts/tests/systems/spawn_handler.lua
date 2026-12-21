@@ -554,9 +554,6 @@ describe('Spawn Handler', function()
     end)
 
     describe('dynamic entities', function()
-        local deGroupId     = 5
-        local deGroupZoneId = 154
-
         local function insertDe(name, respawn)
             local anchor = player.entities:moveTo('Forest_Funguar')
             local zone   = GetZone(xi.zone.WEST_RONFAURE)
@@ -569,8 +566,7 @@ describe('Spawn Handler', function()
                 y                    = anchor:getYPos(),
                 z                    = anchor:getZPos(),
                 rotation             = anchor:getRotPos(),
-                groupId              = deGroupId,
-                groupZoneId          = deGroupZoneId,
+                template             = 'Wild_Rabbit',
                 minLevel             = 1,
                 maxLevel             = 1,
                 respawn              = respawn,
