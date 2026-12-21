@@ -3,11 +3,7 @@
 -- Area: Nyzul Isle
 -- Info: Floor 60 80 and 100 Boss
 -----------------------------------
-mixins =
-{
-    require('scripts/mixins/nyzul_boss_drops'),
-    require('scripts/mixins/families/hydra'),
-}
+mixins = { require('scripts/mixins/families/hydra') }
 -----------------------------------
 ---@type TMobEntity
 local entity = {}

@@ -44,7 +44,7 @@ entity.onMobDeath = function(mob, player, optParams)
                     itemID_1 = xi.item.DUSTY_POTION,
                     itemAmount_1 = 18
                 })
-                mob:setDropID(0)
+                mob:setMobMod(xi.mobMod.NO_DROPS, 1)
             elseif stage == 2 then
                 xi.salvage.spawnTempChest(mob,
                 {
@@ -80,7 +80,7 @@ entity.onMobDeath = function(mob, player, optParams)
                     local stageBoss = GetMobByID(id, instance)
                     if stageBoss and stageBoss:getLocalVar('spawned') == 0 then
                         SpawnMob(id, instance):setPos(380, -4, 389)
-                        stageBoss:setDropID(3408)
+                        xi.salvage.addBossLoot(stageBoss, xi.salvage.bossLoot.ARMOR)
                         stageBoss:setLocalVar('spawned', 1)
                     end
                 end

@@ -99,7 +99,6 @@ CMobEntity::CMobEntity()
 , m_CanSpawn(false)
 , m_RespawnTime(5min)
 , m_DropItemTime(0)
-, m_DropID(0)
 , m_minLevel(1)
 , m_maxLevel(1)
 , HPmodifier(0)
@@ -1052,12 +1051,15 @@ auto CMobEntity::GetEligibleGeodes() const -> std::vector<uint16>
 
 auto CMobEntity::dropList() const -> const DropList_t*
 {
+    // a mob without loot can still drop what its scripts add
+    static const DropList_t kEmpty;
+
     if (m_DropList)
     {
         return m_DropList;
     }
 
-    return itemutils::GetDropList(m_DropID);
+    return &kEmpty;
 }
 
 void CMobEntity::DropItems(CCharEntity* PChar)

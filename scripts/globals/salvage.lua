@@ -5,6 +5,38 @@ xi = xi or {}
 xi.salvage = xi.salvage or {}
 -----------------------------------
 
+-- What a stage boss drops, depending on which side of the floor was cleared
+xi.salvage.bossLoot =
+{
+    CELLS =
+    {
+        xi.item.HUMILUS_CELL,
+        xi.item.HUMILUS_CELL,
+        xi.item.HUMILUS_CELL,
+        xi.item.HUMILUS_CELL,
+        xi.item.HUMILUS_CELL,
+        xi.item.SPISSATUS_CELL,
+        xi.item.SPISSATUS_CELL,
+        xi.item.SPISSATUS_CELL,
+        xi.item.SPISSATUS_CELL,
+        xi.item.SPISSATUS_CELL,
+    },
+
+    ARMOR =
+    {
+        xi.item.ENYOS_GAUNTLETS,
+        xi.item.NEMAINS_CUFFS,
+    },
+}
+
+xi.salvage.addBossLoot = function(boss, items)
+    boss:addListener('ITEM_DROPS', 'SALVAGE_BOSS_LOOT', function(mob, loot)
+        for _, itemID in ipairs(items) do
+            loot:addItem(itemID, xi.drop_rate.GUARANTEED)
+        end
+    end)
+end
+
 xi.salvage.onCellItemCheck = function(target, effect, value)
     if target:getCurrentRegion() ~= xi.region.ALZADAAL then
         return xi.msg.basic.CANT_BE_USED_IN_AREA

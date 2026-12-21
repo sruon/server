@@ -61,7 +61,6 @@ entity.onMobDeath = function(mob, player, optParams)
             if instance:getStage() == 2 then
                 xi.salvage.handleSocketCells(mob, player)
             elseif mob:getID() == ID.mob.POROGGO_MADAME[4] then
-                mob:setDropID(0)
                 xi.salvage.spawnTempChest(mob, { rate = 1000 })
             end
         end

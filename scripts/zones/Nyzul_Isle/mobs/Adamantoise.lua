@@ -3,8 +3,6 @@
 -- Area: Nyzul Isle
 -- Info: Floor 20 and 40 Boss, Tortoise song dispels 3 buffs
 -----------------------------------
-mixins = { require('scripts/mixins/nyzul_boss_drops') }
------------------------------------
 ---@type TMobEntity
 local entity = {}
 
