@@ -363,8 +363,8 @@ auto Dataset::decode(const std::string_view text) -> Records
         }
         else
         {
-            const auto declared = records.Templates.find(entry.TemplateName);
-            if (declared == records.Templates.end())
+            // an overlay's file has no templates section, its spawns use the zone's templates
+            if (document.templates && !records.Templates.contains(entry.TemplateName))
             {
                 throw std::runtime_error(fmt::format("spawn {} references unknown template '{}'", key, entry.TemplateName));
             }
@@ -372,7 +372,7 @@ auto Dataset::decode(const std::string_view text) -> Records
             // Most spawns are named after their template, so the script is only written when it differs.
             if (entry.Script.empty())
             {
-                entry.Script = declared->second.Name;
+                entry.Script = entry.TemplateName;
             }
         }
 

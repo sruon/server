@@ -212,7 +212,7 @@ struct glz::json_schema<xi::data::datasets::zones::mobs::wire::Spawn>
 template <>
 struct glz::json_schema<xi::data::datasets::zones::mobs::wire::Document>
 {
-    glz::schema templates{ .description = "Templates this zone owns, keyed by name." };
+    glz::schema templates{ .description = "Templates this zone owns, keyed by name. Omitted in an overlay, which uses the templates of its zone." };
     glz::schema spawns{ .description = "Spawn points keyed by their fully qualified entity id." };
     glz::schema slots{ .description = "Mutually exclusive spawn sets. One member of each is alive at a time." };
 };
