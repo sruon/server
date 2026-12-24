@@ -33,6 +33,11 @@ describe('Instances', function()
 
         assert(alexander, 'Alexander_WTC not spawned')
 
+        -- an empty instance is cleaned up before the timer expires
+        player:setPos(0, 0, 0, 0, xi.zone.NYZUL_ISLE)
+        xi.test.world:tick()
+        player.assert:inZone(xi.zone.NYZUL_ISLE)
+
         alexander:setRespawnTime(300)
         alexander:despawn()
         alexander.assert.no:isSpawned()
