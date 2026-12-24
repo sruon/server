@@ -12468,14 +12468,14 @@ void CLuaBaseEntity::setInstance(CLuaInstance* PLuaInstance)
         return;
     }
 
-    CInstance*   PInstance   = PLuaInstance->GetInstance();
-    CCharEntity* PChar       = static_cast<CCharEntity*>(m_PBaseEntity);
-    m_PBaseEntity->PInstance = PInstance;
-
-    if (PInstance && PChar)
+    if (PLuaInstance == nullptr)
     {
-        PInstance->RegisterChar(PChar);
+        m_PBaseEntity->PInstance = nullptr;
+        return;
     }
+
+    m_PBaseEntity->PInstance = PLuaInstance->GetInstance();
+    m_PBaseEntity->PInstance->RegisterChar(static_cast<CCharEntity*>(m_PBaseEntity));
 }
 
 /************************************************************************

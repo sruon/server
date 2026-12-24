@@ -35,9 +35,9 @@
 #include "zoneutils.h"
 
 #include <algorithm>
+#include <deque>
 #include <exception>
 #include <filesystem>
-#include <queue>
 #include <stdexcept>
 
 namespace instanceutils
@@ -49,7 +49,7 @@ namespace
 HashMap<xi::ZoneId, xi::data::Instances>                  catalog;
 HashMap<xi::ZoneId, HashMap<std::string, InstanceRecord>> records;
 HashMap<xi::ZoneId, HashMap<std::string, std::string>>    scriptPaths;
-std::queue<InstanceRequest>                               requests;
+std::deque<InstanceRequest>                               requests;
 
 auto zoneName(const xi::ZoneId zoneId) -> std::string
 {
@@ -289,7 +289,13 @@ auto GetScriptPath(const xi::ZoneId zoneId, const std::string& name) -> std::str
 
 void RequestInstance(const xi::ZoneId zoneId, const std::string& name, CCharEntity* PRequester)
 {
-    requests.push({ .CharId = PRequester->id, .ZoneId = zoneId, .Name = name });
+    // Asking again before the first request is served would start a second run.
+    if (std::ranges::contains(requests, PRequester->id, &InstanceRequest::CharId))
+    {
+        return;
+    }
+
+    requests.push_back({ .CharId = PRequester->id, .ZoneId = zoneId, .Name = name });
 }
 
 // NOTE: This used to be multithreaded, but was starting to cause problems with repeated loading
@@ -303,14 +309,7 @@ auto CheckInstance(Scheduler& scheduler, MapConfig config) -> Task<void>
         co_return;
     }
 
-    const auto request    = requests.front();
-    auto*      PRequester = zoneutils::GetChar(request.CharId);
-    if (!PRequester)
-    {
-        ShowError("Encountered invalid requester id when loading instance!");
-        requests.pop();
-        co_return;
-    }
+    const auto request = requests.front();
 
     // An instance needs its zone loaded.
     const bool zoneReady = co_await zoneutils::IsZoneReady(scheduler, config, request.ZoneId);
@@ -319,7 +318,15 @@ auto CheckInstance(Scheduler& scheduler, MapConfig config) -> Task<void>
         co_return;
     }
 
-    requests.pop();
+    requests.pop_front();
+
+    // Looked up after waiting, they may have logged out by now.
+    auto* PRequester = zoneutils::GetChar(request.CharId);
+    if (!PRequester)
+    {
+        ShowInfoFmt("CheckInstance: character {} left before instance '{}' was ready", request.CharId, request.Name);
+        co_return;
+    }
 
     auto*       PZone  = zoneutils::GetZone(request.ZoneId);
     const auto* record = findRecord(request.ZoneId, request.Name);

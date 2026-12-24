@@ -93,7 +93,11 @@ void CInstance::RegisterChar(CCharEntity* PChar)
     {
         m_commander = PChar->id;
     }
-    m_registeredChars.emplace_back(PChar->id);
+
+    if (!CharRegistered(PChar))
+    {
+        m_registeredChars.emplace_back(PChar->id);
+    }
 }
 
 // Someone who never came in would be left with a pointer to a run that is gone.
