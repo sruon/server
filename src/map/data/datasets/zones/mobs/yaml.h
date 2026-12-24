@@ -24,7 +24,6 @@
 #include "common/cbasetypes.h"
 #include "data/enums/allegiance.h"
 #include "data/enums/content.h"
-#include "data/enums/drop_rate.h"
 #include "data/enums/mob_skill.h"
 #include "data/enums/mob_skill_list.h"
 #include "data/enums/mob_spell_list.h"
@@ -32,6 +31,7 @@
 #include "data/enums/roam_flag.h"
 #include "data/enums/species.h"
 #include "data/enums/title.h"
+#include "data/shared_types/loot_rolls/yaml.h"
 #include "data/shared_types/mob_attributes/yaml.h"
 #include "data/shared_types/mob_spells/yaml.h"
 #include "data/yaml/enum_token.h"
@@ -48,36 +48,12 @@
 namespace xi::data::datasets::zones::mobs::wire
 {
 
-// A drop rate can be DropRate enum
-// chance: uncommon
-//
-// Or a floating percentage
-// chance: 70.5
-using Chance = std::variant<yaml::EnumToken<xi::DropRate>, double>;
-
-// Array form for even-odds items.
-// one_of: [fire_cluster, ice_cluster]
-//
-// Map form for weighted chances. Must sum to 100. 'nothing' is a valid name.
-// one_of:
-//   fire_cluster: 80.0
-//   ice_cluster:  10.0
-//   nothing:      10.0
-using OneOf = std::variant<std::vector<std::string>, std::map<std::string, double>>;
-
 // One name, or several where the source names more than one: a few stealable items, or the regions a spawn may pick from.
 using Names = std::variant<std::string, std::vector<std::string>>;
 
 struct Loot
 {
-    struct Roll
-    {
-        Chance                     chance{};
-        std::optional<std::string> item;   // TODO: Use actual item enums
-        std::optional<OneOf>       one_of; // TODO: Use actual item enums
-    };
-
-    std::optional<std::vector<Roll>>             drops;
+    std::optional<std::vector<shared::LootRoll>> drops;
     std::optional<Names>                         steal;
     std::optional<std::map<std::string, uint16>> despoil; // TODO: This may need to move to species level
 };
@@ -133,14 +109,6 @@ struct Document
 };
 
 } // namespace xi::data::datasets::zones::mobs::wire
-
-template <>
-struct glz::json_schema<xi::data::datasets::zones::mobs::wire::Loot::Roll>
-{
-    glz::schema chance{ .description = "How often this roll yields anything: one of the drop_rate names, or a percentage between 0 and 100 when it falls between them." };
-    glz::schema item{ .description = "The item it yields. Use one_of instead when the roll picks between several." };
-    glz::schema one_of{ .description = "What the roll picks between once it fires. A list shares it evenly, a mapping gives each a percentage, and those must total 100. 'nothing' is a valid outcome." };
-};
 
 template <>
 struct glz::json_schema<xi::data::datasets::zones::mobs::wire::Loot>

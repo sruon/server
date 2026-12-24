@@ -13,6 +13,9 @@ set(DATA_CORE_SOURCES
     ${CMAKE_CURRENT_SOURCE_DIR}/shared_types/action_area/yaml.h
     ${CMAKE_CURRENT_SOURCE_DIR}/shared_types/enmity.h
     ${CMAKE_CURRENT_SOURCE_DIR}/shared_types/look.h
+    ${CMAKE_CURRENT_SOURCE_DIR}/shared_types/loot_rolls/dataset.cpp
+    ${CMAKE_CURRENT_SOURCE_DIR}/shared_types/loot_rolls/dataset.h
+    ${CMAKE_CURRENT_SOURCE_DIR}/shared_types/loot_rolls/yaml.h
     ${CMAKE_CURRENT_SOURCE_DIR}/shared_types/mob_attributes/dataset.cpp
     ${CMAKE_CURRENT_SOURCE_DIR}/shared_types/mob_attributes/dataset.h
     ${CMAKE_CURRENT_SOURCE_DIR}/shared_types/mob_attributes/yaml.h

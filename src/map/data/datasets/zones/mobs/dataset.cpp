@@ -21,6 +21,7 @@
 
 #include "data/datasets/zones/mobs/dataset.h"
 #include "data/datasets/zones/mobs/yaml.h"
+#include "data/shared_types/loot_rolls/dataset.h"
 #include "data/shared_types/mob_spells/yaml.h"
 #include "data/shared_types/position.h"
 #include "data/yaml/enum_token.h"
@@ -63,55 +64,6 @@ auto convertWeights(const std::optional<std::map<std::string, uint16>>& source)
     return entries;
 }
 
-// Shares are basis points, so a whole roll is 10000 and a percentage keeps two decimals.
-auto convertOneOf(const std::optional<wire::OneOf>& source, const std::string_view key)
-    -> std::vector<std::pair<std::string, uint16>>
-{
-    std::vector<std::pair<std::string, uint16>> members;
-    if (!source)
-    {
-        return members;
-    }
-
-    if (const auto* even = std::get_if<std::vector<std::string>>(&*source))
-    {
-        if (even->empty())
-        {
-            throw std::runtime_error(fmt::format("template '{}' has a one_of that names nothing", key));
-        }
-
-        members.reserve(even->size());
-        for (const auto& name : *even)
-        {
-            members.emplace_back(name, uint16{ 1 });
-        }
-        return members;
-    }
-
-    const auto& shares = std::get<std::map<std::string, double>>(*source);
-
-    uint32 total = 0;
-    members.reserve(shares.size());
-    for (const auto& [name, percent] : shares)
-    {
-        if (percent <= 0.0 || percent > 100.0)
-        {
-            throw std::runtime_error(fmt::format("template '{}' gives one_of member '{}' a share of {}%, outside 0-100", key, name, percent));
-        }
-
-        const auto basisPoints = static_cast<uint16>(std::lround(percent * 100.0));
-        total += basisPoints;
-        members.emplace_back(name, basisPoints);
-    }
-
-    if (total != 10000)
-    {
-        throw std::runtime_error(fmt::format("template '{}' has one_of shares totalling {}%, not 100", key, total / 100.0));
-    }
-
-    return members;
-}
-
 auto convertNames(const std::optional<wire::Names>& source) -> std::vector<std::string>
 {
     if (!source)
@@ -127,23 +79,6 @@ auto convertNames(const std::optional<wire::Names>& source) -> std::vector<std::
     return std::get<std::vector<std::string>>(*source);
 }
 
-// A name resolves straight to its per-mille rate. A percentage is the only form needing conversion.
-auto perMille(const wire::Chance& chance, const std::string_view key) -> uint16
-{
-    if (const auto* tier = std::get_if<yaml::EnumToken<xi::DropRate>>(&chance))
-    {
-        return static_cast<uint16>(yaml::resolveEnum(*tier));
-    }
-
-    const auto percent = std::get<double>(chance);
-    if (percent < 0.0 || percent > 100.0)
-    {
-        throw std::runtime_error(fmt::format("template '{}' has a loot chance of {}%, outside 0-100", key, percent));
-    }
-
-    return static_cast<uint16>(std::lround(percent * 10.0));
-}
-
 auto convertLoot(const std::optional<wire::Loot>& source, const std::string_view key) -> LootData
 {
     LootData loot;
@@ -154,20 +89,7 @@ auto convertLoot(const std::optional<wire::Loot>& source, const std::string_view
 
     if (source->drops)
     {
-        loot.Drops.reserve(source->drops->size());
-        for (const auto& roll : *source->drops)
-        {
-            if (roll.item.has_value() == roll.one_of.has_value())
-            {
-                throw std::runtime_error(fmt::format("template '{}' has a loot roll that must name either an item or a one_of", key));
-            }
-
-            loot.Drops.emplace_back(LootRollData{
-                .Chance = perMille(roll.chance, key),
-                .Item   = roll.item.value_or(std::string{}),
-                .OneOf  = convertOneOf(roll.one_of, key),
-            });
-        }
+        loot.Drops = shared::toLootRolls(*source->drops, fmt::format("template '{}'", key));
     }
 
     loot.Steal   = convertNames(source->steal);

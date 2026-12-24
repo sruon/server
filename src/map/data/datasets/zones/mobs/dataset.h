@@ -34,6 +34,7 @@
 #include "data/enums/species.h"
 #include "data/enums/title.h"
 #include "data/enums/zone.h"
+#include "data/shared_types/loot_rolls/dataset.h"
 #include "data/shared_types/mob_attributes/dataset.h"
 #include "data/shared_types/mob_spells/dataset.h"
 
@@ -44,14 +45,6 @@
 
 namespace xi::data
 {
-
-// Items stay names here; the loader resolves them once the item table exists.
-struct LootRollData
-{
-    uint16                                      Chance{};
-    std::string                                 Item;  // empty when the roll picks from OneOf
-    std::vector<std::pair<std::string, uint16>> OneOf; // name -> weight; "nothing" is reserved
-};
 
 struct LootData
 {
