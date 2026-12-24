@@ -84,8 +84,4 @@ zoneObject.onEventFinish = function(player, csid, option, npc)
     end
 end
 
-zoneObject.onInstanceLoadFailed = function()
-    return xi.zone.ALZADAAL_UNDERSEA_RUINS
-end
-
 return zoneObject

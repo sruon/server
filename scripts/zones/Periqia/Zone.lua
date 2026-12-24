@@ -40,8 +40,4 @@ zoneObject.onEventFinish = function(player, csid, option, npc)
     end
 end
 
-zoneObject.onInstanceLoadFailed = function()
-    return xi.zone.CAEDARVA_MIRE
-end
-
 return zoneObject

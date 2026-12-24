@@ -56,6 +56,9 @@ void LoadCatalog();
 // The entrances and instances of a zone, or nullptr when it has none.
 auto GetCatalog(xi::ZoneId zoneId) -> const xi::data::Instances*;
 
+// Where someone without a run leaves to: the exit into the zone they came from, or else the first exit there is.
+auto GetExit(xi::ZoneId zoneId, xi::ZoneId previousZone) -> xi::data::InstanceExitData;
+
 void LoadZone(xi::ZoneId zoneId, const xi::data::Mobs& mobs, const xi::data::Npcs& npcs);
 
 // Loads the script on first use and returns the path it is cached under. Works before the zone itself is loaded.

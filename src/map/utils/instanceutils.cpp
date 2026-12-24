@@ -212,6 +212,25 @@ auto GetCatalog(const xi::ZoneId zoneId) -> const xi::data::Instances*
     return &instances->second;
 }
 
+auto GetExit(const xi::ZoneId zoneId, const xi::ZoneId previousZone) -> xi::data::InstanceExitData
+{
+    const auto* instances = GetCatalog(zoneId);
+    if (!instances || instances->Records.empty())
+    {
+        return { .Zone = previousZone };
+    }
+
+    for (const auto& instance : instances->Records)
+    {
+        if (instance.Exit.Zone == previousZone)
+        {
+            return instance.Exit;
+        }
+    }
+
+    return instances->Records.front().Exit;
+}
+
 void LoadZone(const xi::ZoneId zoneId, const xi::data::Mobs& mobs, const xi::data::Npcs& npcs)
 {
     TracyZoneScoped;

@@ -32,9 +32,4 @@ zoneObject.onEventFinish = function(player, csid, option, npc)
     end
 end
 
-zoneObject.onInstanceLoadFailed = function()
-    -- NOTE: This instance has several connection points, and once
-    -- utilized should send the the appropriate area on load fail.
-end
-
 return zoneObject

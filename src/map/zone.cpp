@@ -45,6 +45,7 @@ constexpr uint16 kManualWeatherFade = 6;
 
 #include "zone.h"
 
+#include "common/database.h"
 #include "common/logging.h"
 #include "common/settings.h"
 #include "common/timer.h"
@@ -79,6 +80,7 @@ constexpr uint16 kManualWeatherFade = 6;
 
 #include "utils/battleutils.h"
 #include "utils/charutils.h"
+#include "utils/instanceutils.h"
 #include "utils/moduleutils.h"
 #include "utils/zoneutils.h"
 
@@ -930,28 +932,27 @@ auto CZone::rejoinInstance(CCharEntity* PChar) const -> bool
 // The run is gone, or there never was one.
 void CZone::sendToExit(CCharEntity* PChar)
 {
-    ShowWarningFmt("Failed to place {} in {} ({}). Placing them in that zone's instance exit area.", PChar->name, getName(), GetID());
+    const auto exit = instanceutils::GetExit(GetID(), PChar->loc.prevzone);
 
-    // instance no longer exists: put them outside (at exit)
-    auto zoneid = luautils::OnInstanceLoadFailed(this);
+    ShowInfoFmt("{} has no instance in {}, sending them to zone {}", PChar->getName(), getName(), exit.Zone);
 
-    CZone* PZone = zoneutils::GetZone(zoneid);
-    // At this stage, can only send the player to a zone on this map server
-    // reset position in the case of a zone crash while in an instance
-    PChar->loc.p.x = 0;
-    PChar->loc.p.y = 0;
-    PChar->loc.p.z = 0;
-    if (PZone)
+    PChar->loc.p = exit.At;
+
+    auto* PZone = zoneutils::GetZone(exit.Zone);
+    if (PZone == nullptr || PZone == this)
     {
-        PZone->IncreaseZoneCounter(PChar);
-    }
-    else
-    {
-        // if we can't get the instance failed destination zone, get their previous zone
-        zoneid = PChar->loc.prevzone;
-        zoneutils::GetZone(zoneid)->IncreaseZoneCounter(PChar);
+        // Another process runs that zone, logging in again gets them there.
+        db::preparedStmt("UPDATE chars SET pos_zone = ?, pos_rot = ?, pos_x = ?, pos_y = ?, pos_z = ? WHERE charid = ?",
+                         exit.Zone,
+                         exit.At.rotation,
+                         exit.At.x,
+                         exit.At.y,
+                         exit.At.z,
+                         PChar->id);
+        return;
     }
 
+    PZone->IncreaseZoneCounter(PChar);
     PChar->loc.prevzone = GetID();
     charutils::SaveCharPosition(PChar);
 }

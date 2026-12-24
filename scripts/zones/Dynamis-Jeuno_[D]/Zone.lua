@@ -29,8 +29,4 @@ end
 zoneObject.onEventFinish = function(player, csid, option, npc)
 end
 
-zoneObject.onInstanceLoadFailed = function()
-    return xi.zone.RULUDE_GARDENS
-end
-
 return zoneObject

@@ -5255,29 +5255,6 @@ void AfterInstanceRegister(CBaseEntity* PChar)
     callInstanceHook(PChar->PInstance, "afterInstanceRegister", PChar);
 }
 
-auto OnInstanceLoadFailed(CZone* PZone) -> xi::ZoneId
-{
-    TracyZoneScoped;
-
-    auto name = PZone->getName();
-
-    auto onInstanceLoadFailed = lua["xi"]["zones"][name]["Zone"]["onInstanceLoadFailed"];
-    if (!onInstanceLoadFailed.valid())
-    {
-        return ZONE_NO_DESTINATION;
-    }
-
-    auto result = onInstanceLoadFailed();
-    if (!result.valid())
-    {
-        sol::error err = result;
-        ShowError("luautils::onInstanceLoadFailed %s", err.what());
-        return xi::ZoneId::Unknown;
-    }
-
-    return result.get_type(0) == sol::type::number ? result.get<xi::ZoneId>(0) : xi::ZoneId::Unknown;
-}
-
 void OnInstanceTimeUpdate(CInstance* PInstance, uint32 seconds)
 {
     TracyZoneScoped;

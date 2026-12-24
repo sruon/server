@@ -19,8 +19,4 @@ end
 zoneObject.onEventFinish = function(player, csid, option, npc)
 end
 
-zoneObject.onInstanceLoadFailed = function()
-    return 72
-end
-
 return zoneObject

@@ -32,8 +32,4 @@ zoneObject.onEventFinish = function(player, csid, option, npc)
     end
 end
 
-zoneObject.onInstanceLoadFailed = function()
-    return xi.zone.RALA_WATERWAYS
-end
-
 return zoneObject

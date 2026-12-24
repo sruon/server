@@ -514,7 +514,6 @@ auto GetCachedInstanceScript(xi::ZoneId zoneId, const std::string& name) -> sol:
 
 void OnInstanceZoneIn(CCharEntity* PChar, CInstance* PInstance);
 void AfterInstanceRegister(CBaseEntity* PChar);                           // triggers after a character is registered and zoned into an instance (the first time)
-auto OnInstanceLoadFailed(CZone* PZone) -> xi::ZoneId;                    // triggers when an instance load is failed (ie. instance no longer exists)
 void OnInstanceTimeUpdate(CInstance* PInstance, uint32 seconds);          // triggers every second for an instance, with the elapsed seconds
 void OnInstanceFailure(CInstance* PInstance);                             // triggers when an instance is failed
 void OnInstanceCreatedCallback(CCharEntity* PChar, CInstance* PInstance); // triggers when an instance is created (per character - waiting outside for entry)
