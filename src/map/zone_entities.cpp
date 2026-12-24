@@ -99,10 +99,11 @@ inline auto isWithinVerticalDistance(CBaseEntity* source, CBaseEntity* target) -
 
 using CharScorePair = std::pair<float, CCharEntity*>;
 
-CZoneEntities::CZoneEntities(Scheduler& scheduler, MapConfig config, CZone* zone)
+CZoneEntities::CZoneEntities(Scheduler& scheduler, MapConfig config, CZone* zone, const uint32 runId)
 : scheduler_(scheduler)
 , config_(config)
 , m_zone(zone)
+, runId_(runId)
 , m_nextDynamicTargID(DYNAMIC_ENTITY_TARGID_RANGE_START)
 {
     // Ensure internal collections have enough capacity so they won't resize at runtime.
@@ -304,14 +305,7 @@ void CZoneEntities::InsertPET(CBaseEntity* PPet)
         return;
     }
 
-    if (PPet->PInstance)
-    {
-        PPet->PInstance->AssignDynamicTargIDandLongID(PPet);
-    }
-    else
-    {
-        m_zone->GetZoneEntities()->AssignDynamicTargIDandLongID(PPet);
-    }
+    AssignDynamicTargIDandLongID(PPet);
 
     m_petList[PPet->targid] = PPet;
 
@@ -330,14 +324,7 @@ void CZoneEntities::InsertTRUST(CBaseEntity* PTrust)
         return;
     }
 
-    if (PTrust->PInstance)
-    {
-        PTrust->PInstance->AssignDynamicTargIDandLongID(PTrust);
-    }
-    else
-    {
-        m_zone->GetZoneEntities()->AssignDynamicTargIDandLongID(PTrust);
-    }
+    AssignDynamicTargIDandLongID(PTrust);
 
     m_trustList[PTrust->targid] = PTrust;
 
@@ -637,6 +624,11 @@ void CZoneEntities::DecreaseZoneCounter(CCharEntity* PChar)
     m_charTargIds.erase(PChar->targid);
 
     ShowDebug("CZone:: %s DecreaseZoneCounter <%u> %s", m_zone->getName(), m_charList.size(), PChar->getName());
+}
+
+auto CZoneEntities::runId() const -> uint32
+{
+    return runId_;
 }
 
 auto CZoneEntities::GetNewCharTargID() -> uint16

@@ -49,7 +49,7 @@ using EntityCallback = FnRef<void(CBaseEntity*)>; // action run on a newly-spawn
 class CZoneEntities
 {
 public:
-    CZoneEntities(Scheduler& scheduler, MapConfig config, CZone* zone);
+    CZoneEntities(Scheduler& scheduler, MapConfig config, CZone* zone, uint32 runId = 0);
     ~CZoneEntities();
 
     DISALLOW_COPY_AND_MOVE(CZoneEntities);
@@ -99,6 +99,7 @@ public:
     auto ZoneServer(timer::time_point tick) -> Task<void>;
 
     auto GetZone() -> CZone*;
+    auto runId() const -> uint32; // which run of an instance this is, 0 for the zone itself
 
     auto GetEffectCheckTime() const -> timer::time_point;
     auto GetCharList() const -> const EntityList_t&;
@@ -141,6 +142,7 @@ private:
     MapConfig  config_;
 
     CZone* m_zone;
+    uint32 runId_;
 
     // NOTE: These are all keyed by targid
     EntityList_t m_mobList;

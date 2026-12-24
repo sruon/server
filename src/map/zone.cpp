@@ -43,10 +43,6 @@ constexpr uint16 kManualWeatherFade = 6;
 
 } // namespace
 
-// TODO:
-// It is necessary to divide the CZone class into basic and heirs. Already painted: Standard, Resident, Instance and Dynamis
-// Each of these zones has special behavior
-
 #include "zone.h"
 
 #include "common/logging.h"
@@ -57,9 +53,12 @@ constexpr uint16 kManualWeatherFade = 6;
 
 #include <algorithm>
 #include <filesystem>
+#include <ranges>
 
+#include "ai/ai_container.h"
 #include "battlefield.h"
 #include "enums/loot_recast.h"
+#include "instance.h"
 #include "ipc_client.h"
 #include "latent_effect_container.h"
 #include "map_engine.h"
@@ -81,6 +80,7 @@ constexpr uint16 kManualWeatherFade = 6;
 #include "utils/battleutils.h"
 #include "utils/charutils.h"
 #include "utils/moduleutils.h"
+#include "utils/zoneutils.h"
 
 #include <map/navmesh/detour_navmesh.h>
 #include <map/navmesh/navmesh.h>
@@ -267,7 +267,8 @@ auto CZone::queryEntitiesByName(const std::string& pattern) -> const QueryByName
 
     // Always ignore cache for queries explicitly looking for dynamic entities
     // TODO: make this memoization work for dynamic entities somehow?
-    if (!pattern.starts_with("DE_"))
+    // or in instances, whose entities come and go with each run
+    if (!pattern.starts_with("DE_") && instances_.empty())
     {
         // Use memoization since lookups are typically for the same mob names
         auto result = m_queryByNameResults.find(pattern);
@@ -638,22 +639,22 @@ void CZone::LoadXiMesh()
 
 void CZone::InsertMOB(CBaseEntity* PMob)
 {
-    m_zoneEntities->InsertMOB(PMob);
+    areaOf(PMob).InsertMOB(PMob);
 }
 
 void CZone::InsertNPC(CBaseEntity* PNpc)
 {
-    m_zoneEntities->InsertNPC(PNpc);
+    areaOf(PNpc).InsertNPC(PNpc);
 }
 
 void CZone::InsertPET(CBaseEntity* PPet)
 {
-    m_zoneEntities->InsertPET(PPet);
+    areaOf(PPet).InsertPET(PPet);
 }
 
 void CZone::InsertTRUST(CBaseEntity* PTrust)
 {
-    m_zoneEntities->InsertTRUST(PTrust);
+    areaOf(PTrust).InsertTRUST(PTrust);
 }
 
 void CZone::InsertTriggerArea(std::unique_ptr<ITriggerArea>&& triggerArea)
@@ -684,22 +685,30 @@ void CZone::FindPartyForMob(CBaseEntity* PEntity)
 {
     TracyZoneScoped;
 
-    m_zoneEntities->FindPartyForMob(PEntity);
+    areaOf(PEntity).FindPartyForMob(PEntity);
 }
 
 void CZone::onEntityMoved(CBaseEntity* PEntity)
 {
-    m_zoneEntities->onEntityMoved(PEntity);
+    areaOf(PEntity).onEntityMoved(PEntity);
 }
 
 void CZone::TransportDepart(const uint16 boundary, const xi::ZoneId prevZoneId, const std::string_view transport)
 {
-    m_zoneEntities->TransportDepart(boundary, prevZoneId, transport);
+    forEachArea(
+        [&](CZoneEntities& area)
+        {
+            area.TransportDepart(boundary, prevZoneId, transport);
+        });
 }
 
 void CZone::DisembarkAll(const std::string_view transport)
 {
-    m_zoneEntities->DisembarkAll(transport);
+    forEachArea(
+        [&](CZoneEntities& area)
+        {
+            area.DisembarkAll(transport);
+        });
 }
 
 void CZone::updateCharLevelRestriction(CCharEntity* PChar)
@@ -758,9 +767,14 @@ void CZone::SetWeather(const xi::Weather weather)
 
 void CZone::applyWeather(const xi::weather::WeatherChange& change)
 {
-    m_zoneEntities->WeatherChange(change.weather);
+    forEachArea(
+        [&](CZoneEntities& area)
+        {
+            area.WeatherChange(change.weather);
+        });
+
     weather_.set(change);
-    m_zoneEntities->PushPacket(nullptr, CHAR_INZONE, std::make_unique<GP_SERV_COMMAND_WEATHER>(change.startMinute, change.weather, change.fade));
+    PushPacket(nullptr, CHAR_INZONE, std::make_unique<GP_SERV_COMMAND_WEATHER>(change.startMinute, change.weather, change.fade));
 }
 
 void CZone::StartWeather(const xi::weather::WeatherSchedule& schedule)
@@ -800,14 +814,27 @@ void CZone::DecreaseZoneCounter(CCharEntity* PChar)
 {
     TracyZoneScoped;
 
-    m_zoneEntities->DecreaseZoneCounter(PChar);
+    auto& area = areaOf(PChar);
+    area.DecreaseZoneCounter(PChar);
 
-    if (!m_zoneEntities->CharListEmpty())
+    if (!area.CharListEmpty())
     {
-        m_zoneEntities->DespawnPC(PChar);
+        area.DespawnPC(PChar);
     }
 
     CharZoneOut(PChar);
+
+    // Someone leaving for an instance still has one, in another zone.
+    if (auto* PInstance = PChar->PInstance; PInstance && PInstance->GetZone() == this)
+    {
+        PChar->StatusEffectContainer->DelStatusEffectSilent(xi::StatusEffect::LevelRestriction);
+        PChar->PInstance = nullptr;
+
+        if (PInstance->CharListEmpty() && !PInstance->Failed() && !PInstance->Completed())
+        {
+            PInstance->SetWipeTime(PInstance->GetElapsedTime(timer::now()));
+        }
+    }
 }
 
 /************************************************************************
@@ -828,7 +855,21 @@ void CZone::IncreaseZoneCounter(CCharEntity* PChar)
         return;
     }
 
-    PChar->targid = m_zoneEntities->GetNewCharTargID();
+    const auto instanced = (m_zoneType & xi::ZoneType::Instanced) != xi::ZoneType::Unknown;
+    if (instanced && !rejoinInstance(PChar))
+    {
+        sendToExit(PChar);
+        return;
+    }
+
+    if (!instanced)
+    {
+        PChar->PInstance = nullptr;
+    }
+
+    auto& area = areaOf(PChar);
+
+    PChar->targid = area.GetNewCharTargID();
 
     if (PChar->targid >= 0x700)
     {
@@ -836,51 +877,140 @@ void CZone::IncreaseZoneCounter(CCharEntity* PChar)
         return;
     }
 
-    m_zoneEntities->InsertPC(PChar);
+    area.InsertPC(PChar);
 
-    PChar->StatusEffectContainer->DelStatusEffectsByFlag(xi::StatusEffectFlag::OnZonePathos, EffectNotice::Silent);
+    if (!instanced)
+    {
+        PChar->StatusEffectContainer->DelStatusEffectsByFlag(xi::StatusEffectFlag::OnZonePathos, EffectNotice::Silent);
+        CharZoneIn(PChar);
+        return;
+    }
 
+    auto* PInstance = PChar->PInstance;
+    luautils::OnInstanceZoneIn(PChar, PInstance);
     CharZoneIn(PChar);
+
+    if (PInstance->GetLevelCap() > 0)
+    {
+        PChar->StatusEffectContainer->AddStatusEffect(xi::StatusEffect::LevelRestriction, static_cast<uint16>(xi::StatusEffect::LevelRestriction), PInstance->GetLevelCap(), 0s, 0s);
+    }
+
+    if (PInstance->CheckFirstEntry(PChar->id))
+    {
+        PChar->loc.p = PInstance->GetEntryLoc();
+        PChar->PAI->QueueAction(queueAction_t(400ms, false, luautils::AfterInstanceRegister));
+    }
+}
+
+// Finds the run a player belongs in: the one they are entering, or the one they were in when they logged out.
+auto CZone::rejoinInstance(CCharEntity* PChar) const -> bool
+{
+    const auto isEntering = [&](const std::unique_ptr<CInstance>& PInstance)
+    {
+        return PInstance.get() == PChar->PInstance;
+    };
+
+    if (std::ranges::any_of(instances_, isEntering))
+    {
+        return true;
+    }
+
+    PChar->PInstance = nullptr;
+    for (const auto& PInstance : instances_)
+    {
+        if (PInstance->CharRegistered(PChar))
+        {
+            PChar->PInstance = PInstance.get();
+        }
+    }
+
+    return PChar->PInstance != nullptr;
+}
+
+// The run is gone, or there never was one.
+void CZone::sendToExit(CCharEntity* PChar)
+{
+    ShowWarningFmt("Failed to place {} in {} ({}). Placing them in that zone's instance exit area.", PChar->name, getName(), GetID());
+
+    // instance no longer exists: put them outside (at exit)
+    auto zoneid = luautils::OnInstanceLoadFailed(this);
+
+    CZone* PZone = zoneutils::GetZone(zoneid);
+    // At this stage, can only send the player to a zone on this map server
+    // reset position in the case of a zone crash while in an instance
+    PChar->loc.p.x = 0;
+    PChar->loc.p.y = 0;
+    PChar->loc.p.z = 0;
+    if (PZone)
+    {
+        PZone->IncreaseZoneCounter(PChar);
+    }
+    else
+    {
+        // if we can't get the instance failed destination zone, get their previous zone
+        zoneid = PChar->loc.prevzone;
+        zoneutils::GetZone(zoneid)->IncreaseZoneCounter(PChar);
+    }
+
+    PChar->loc.prevzone = GetID();
+    charutils::SaveCharPosition(PChar);
 }
 
 void CZone::SpawnMOBs(CCharEntity* PChar)
 {
-    m_zoneEntities->SpawnMOBs(PChar);
+    areaOf(PChar).SpawnMOBs(PChar);
 }
 
 void CZone::SpawnPETs(CCharEntity* PChar)
 {
-    m_zoneEntities->SpawnPETs(PChar);
+    areaOf(PChar).SpawnPETs(PChar);
 }
 
 void CZone::SpawnTRUSTs(CCharEntity* PChar)
 {
-    m_zoneEntities->SpawnTRUSTs(PChar);
+    areaOf(PChar).SpawnTRUSTs(PChar);
 }
 
 void CZone::SpawnNPCs(CCharEntity* PChar)
 {
-    m_zoneEntities->SpawnNPCs(PChar);
+    areaOf(PChar).SpawnNPCs(PChar);
 }
 
 void CZone::SpawnPCs(CCharEntity* PChar)
 {
-    m_zoneEntities->SpawnPCs(PChar);
+    areaOf(PChar).SpawnPCs(PChar);
 }
 
 void CZone::SpawnConditionalNPCs(CCharEntity* PChar)
 {
-    m_zoneEntities->SpawnConditionalNPCs(PChar);
+    areaOf(PChar).SpawnConditionalNPCs(PChar);
 }
 
 void CZone::SpawnTransport(CCharEntity* PChar)
 {
-    m_zoneEntities->SpawnTransport(PChar);
+    areaOf(PChar).SpawnTransport(PChar);
 }
 
 auto CZone::GetEntity(uint16 targid, uint8 filter) -> CBaseEntity*
 {
-    return m_zoneEntities->GetEntity(targid, filter);
+    if (auto* PEntity = m_zoneEntities->GetEntity(targid, filter))
+    {
+        return PEntity;
+    }
+
+    // Mobs and NPCs have the same targid in every run, so only players can be found without knowing the run.
+    if (filter & TYPE_PC)
+    {
+        for (const auto& PInstance : instances_)
+        {
+            if (auto* PEntity = PInstance->GetEntity(targid, TYPE_PC))
+            {
+                return PEntity;
+            }
+        }
+    }
+
+    return nullptr;
 }
 
 /************************************************************************
@@ -900,38 +1030,72 @@ void CZone::SavePlayTime()
 {
     TracyZoneScoped;
 
-    m_zoneEntities->SavePlayTime();
+    forEachArea(
+        [&](CZoneEntities& area)
+        {
+            area.SavePlayTime();
+        });
 }
 
 auto CZone::GetCharByName(const std::string& name) -> CCharEntity*
 {
-    return m_zoneEntities->GetCharByName(name);
+    CCharEntity* PFound = nullptr;
+    forEachArea(
+        [&](CZoneEntities& area)
+        {
+            if (!PFound)
+            {
+                PFound = area.GetCharByName(name);
+            }
+        });
+
+    return PFound;
 }
 
 auto CZone::GetCharByID(uint32 id) -> CCharEntity*
 {
-    return m_zoneEntities->GetCharByID(id);
+    CCharEntity* PFound = nullptr;
+    forEachArea(
+        [&](CZoneEntities& area)
+        {
+            if (!PFound)
+            {
+                PFound = area.GetCharByID(id);
+            }
+        });
+
+    return PFound;
 }
 
 void CZone::PushPacket(CBaseEntity* PEntity, GLOBAL_MESSAGE_TYPE message_type, const std::unique_ptr<CBasicPacket>& packet)
 {
     TracyZoneScopedN("CZone::PushPacket");
 
-    m_zoneEntities->PushPacket(PEntity, message_type, packet);
+    if (PEntity)
+    {
+        areaOf(PEntity).PushPacket(PEntity, message_type, packet);
+        return;
+    }
+
+    forEachArea(
+        [&](CZoneEntities& area)
+        {
+            area.PushPacket(nullptr, message_type, packet);
+        });
 }
 
 void CZone::UpdateEntityPacket(CBaseEntity* PEntity, ENTITYUPDATE type, uint8 updatemask, bool alwaysInclude)
 {
     TracyZoneScopedN("CZone::UpdateEntityPacket");
 
-    m_zoneEntities->UpdateEntityPacket(PEntity, type, updatemask, alwaysInclude);
+    areaOf(PEntity).UpdateEntityPacket(PEntity, type, updatemask, alwaysInclude);
 }
 
 void CZone::WideScan(CCharEntity* PChar, uint16 radius)
 {
     TracyZoneScoped;
 
-    m_zoneEntities->WideScan(PChar, radius);
+    areaOf(PChar).WideScan(PChar, radius);
 }
 
 /************************************************************************
@@ -947,6 +1111,27 @@ auto CZone::ZoneServer(timer::time_point tick) -> Task<void>
 
     co_await m_zoneEntities->ZoneServer(tick);
 
+    // By index, an instance may be created while one of them waits.
+    for (size_t index = 0; index < instances_.size(); ++index)
+    {
+        auto* PInstance = instances_[index].get();
+        co_await PInstance->ZoneServer(tick);
+        PInstance->CheckTime(tick);
+    }
+
+    const auto isOver = [](const std::unique_ptr<CInstance>& PInstance)
+    {
+        return (PInstance->Failed() || PInstance->Completed()) && PInstance->CharListEmpty();
+    };
+
+    // Finding the players goes through every instance, so none may be gone from the list yet.
+    for (const auto& PInstance : instances_ | std::views::filter(isOver))
+    {
+        PInstance->unregisterChars();
+    }
+
+    std::erase_if(instances_, isOver);
+
     if (m_BattlefieldHandler != nullptr)
     {
         m_BattlefieldHandler->HandleBattlefields(tick);
@@ -959,70 +1144,55 @@ void CZone::ForEachChar(FnRef<void(CCharEntity*)> func)
 {
     TracyZoneScoped;
 
-    m_zoneEntities->ForEachChar(func);
-}
-
-void CZone::ForEachCharInstance(CBaseEntity* PEntity, FnRef<void(CCharEntity*)> func)
-{
-    TracyZoneScoped;
-
-    ForEachChar(func);
+    forEachArea(
+        [&](CZoneEntities& area)
+        {
+            area.ForEachChar(func);
+        });
 }
 
 void CZone::ForEachMob(FnRef<void(CMobEntity*)> func)
 {
     TracyZoneScoped;
 
-    m_zoneEntities->ForEachMob(func);
-}
-
-void CZone::ForEachMobInstance(CBaseEntity* PEntity, FnRef<void(CMobEntity*)> func)
-{
-    TracyZoneScoped;
-
-    ForEachMob(func);
+    forEachArea(
+        [&](CZoneEntities& area)
+        {
+            area.ForEachMob(func);
+        });
 }
 
 void CZone::ForEachNpc(FnRef<void(CNpcEntity*)> func)
 {
     TracyZoneScoped;
 
-    m_zoneEntities->ForEachNpc(func);
-}
-
-void CZone::ForEachNpcInstance(CBaseEntity* PEntity, FnRef<void(CNpcEntity*)> func)
-{
-    TracyZoneScoped;
-
-    ForEachNpc(func);
+    forEachArea(
+        [&](CZoneEntities& area)
+        {
+            area.ForEachNpc(func);
+        });
 }
 
 void CZone::ForEachTrust(FnRef<void(CTrustEntity*)> func)
 {
     TracyZoneScoped;
 
-    m_zoneEntities->ForEachTrust(func);
-}
-
-void CZone::ForEachTrustInstance(CBaseEntity* PEntity, FnRef<void(CTrustEntity*)> func)
-{
-    TracyZoneScoped;
-
-    ForEachTrust(func);
+    forEachArea(
+        [&](CZoneEntities& area)
+        {
+            area.ForEachTrust(func);
+        });
 }
 
 void CZone::ForEachPet(FnRef<void(CPetEntity*)> func)
 {
     TracyZoneScoped;
 
-    m_zoneEntities->ForEachPet(func);
-}
-
-void CZone::ForEachPetInstance(CBaseEntity* PEntity, FnRef<void(CPetEntity*)> func)
-{
-    TracyZoneScoped;
-
-    ForEachPet(func);
+    forEachArea(
+        [&](CZoneEntities& area)
+        {
+            area.ForEachPet(func);
+        });
 }
 
 void CZone::createZoneTimers()
@@ -1109,7 +1279,6 @@ void CZone::CharZoneIn(CCharEntity* PChar)
     if (!((m_zoneType & xi::ZoneType::Instanced) != xi::ZoneType::Unknown))
     {
         charutils::ClearTempItems(PChar);
-        PChar->PInstance = nullptr;
     }
 
     if (m_BattlefieldHandler)
@@ -1294,9 +1463,54 @@ void CZone::CharZoneOut(CCharEntity* PChar)
     charutils::WriteHistory(PChar);
 }
 
-auto CZone::GetZoneEntities() -> CZoneEntities*
+auto CZone::areaOf(const CBaseEntity* PEntity) const -> CZoneEntities&
 {
-    return m_zoneEntities;
+    // A player about to enter an instance already has one, in another zone.
+    if (PEntity && PEntity->PInstance && PEntity->PInstance->GetZone() == this)
+    {
+        return *PEntity->PInstance;
+    }
+
+    return *m_zoneEntities;
+}
+
+auto CZone::areaByRunId(const uint32 runId) const -> CZoneEntities*
+{
+    if (runId == 0)
+    {
+        return m_zoneEntities;
+    }
+
+    const auto found = std::ranges::find_if(
+        instances_,
+        [runId](const std::unique_ptr<CInstance>& PInstance)
+        {
+            return PInstance->runId() == runId;
+        });
+
+    if (found == instances_.end())
+    {
+        return nullptr;
+    }
+
+    return found->get();
+}
+
+void CZone::forEachArea(FnRef<void(CZoneEntities&)> func)
+{
+    func(*m_zoneEntities);
+
+    for (size_t index = 0; index < instances_.size(); ++index)
+    {
+        func(*instances_[index]);
+    }
+}
+
+auto CZone::createInstance(const InstanceRecord& record) -> CInstance*
+{
+    TracyZoneScoped;
+
+    return instances_.emplace_back(std::make_unique<CInstance>(scheduler_, config_, this, record)).get();
 }
 
 auto CZone::CheckTriggerAreas() -> Task<void>

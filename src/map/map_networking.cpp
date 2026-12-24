@@ -921,13 +921,25 @@ void MapNetworking::flushStatistics()
 
     for (auto& [id, PZone] : g_PZoneList)
     {
-        if (!PZone->GetZoneEntities()->CharListEmpty())
+        bool active = false;
+        PZone->forEachArea(
+            [&](const CZoneEntities& area)
+            {
+                if (area.CharListEmpty())
+                {
+                    return;
+                }
+
+                active = true;
+                playerCount += area.GetCharList().size();
+                mobCount += area.GetMobList().size();
+                dynamicTargIdCount += area.GetUsedDynamicTargIDsCount();
+                dynamicTargIdCapacity += 511;
+            });
+
+        if (active)
         {
             activeZoneCount += 1;
-            playerCount += PZone->GetZoneEntities()->GetCharList().size();
-            mobCount += PZone->GetZoneEntities()->GetMobList().size();
-            dynamicTargIdCount += PZone->GetZoneEntities()->GetUsedDynamicTargIDsCount();
-            dynamicTargIdCapacity += 511;
         }
     }
 

@@ -20,8 +20,6 @@
 */
 
 #include <algorithm>
-#include <atomic>
-#include <thread>
 
 #include "instance.h"
 
@@ -29,12 +27,25 @@
 #include "entities/char_entity.h"
 #include "lua/luautils.h"
 #include "utils/instanceutils.h"
+#include "utils/zoneutils.h"
 #include "zone.h"
 
 #include "common/timer.h"
 
+namespace
+{
+
+auto nextRunId() -> uint32
+{
+    static uint32 lastRunId = 0;
+
+    return ++lastRunId;
+}
+
+} // namespace
+
 CInstance::CInstance(Scheduler& scheduler, MapConfig config, CZone* zone, const InstanceRecord& record)
-: CZoneEntities(scheduler, config, zone)
+: CZoneEntities(scheduler, config, zone, nextRunId())
 , record_(record)
 , m_timeLimit(std::chrono::minutes(record.Data.TimeLimit))
 , m_startTime(timer::now())
@@ -43,20 +54,11 @@ CInstance::CInstance(Scheduler& scheduler, MapConfig config, CZone* zone, const 
 , m_entryloc(record.Data.Start)
 {
     TracyZoneScoped;
-
-    static std::atomic<uint32> nextRunId{ 1 };
-
-    runId_ = nextRunId.fetch_add(1, std::memory_order_relaxed);
 }
 
 CInstance::~CInstance()
 {
     TracyZoneScoped;
-}
-
-auto CInstance::runId() const -> uint32
-{
-    return runId_;
 }
 
 auto CInstance::scriptPath() const -> const std::string&
@@ -92,6 +94,20 @@ void CInstance::RegisterChar(CCharEntity* PChar)
         m_commander = PChar->id;
     }
     m_registeredChars.emplace_back(PChar->id);
+}
+
+// Someone who never came in would be left with a pointer to a run that is gone.
+void CInstance::unregisterChars()
+{
+    for (const auto charId : m_registeredChars)
+    {
+        if (auto* PChar = zoneutils::GetChar(charId); PChar && PChar->PInstance == this)
+        {
+            PChar->PInstance = nullptr;
+        }
+    }
+
+    m_registeredChars.clear();
 }
 
 auto CInstance::GetLevelCap() const -> uint8

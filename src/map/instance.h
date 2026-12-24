@@ -47,8 +47,8 @@ public:
     DISALLOW_COPY_AND_MOVE(CInstance);
 
     void RegisterChar(CCharEntity*);
+    void unregisterChars();
 
-    auto runId() const -> uint32;
     auto scriptPath() const -> const std::string&;
     auto entranceZone() const -> xi::ZoneId;
 
@@ -91,7 +91,6 @@ public:
 
 private:
     const InstanceRecord& record_; // owned by instanceutils, which keeps it for the life of the process
-    uint32                runId_{ 0 };
     uint32                m_commander{ 0 };
     uint8                 m_levelcap{ 0 };
     timer::duration       m_timeLimit{ timer::duration::zero() };

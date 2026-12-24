@@ -81,10 +81,17 @@ auto durationToVanaTime = [](const uint8 vanaHour, const uint8 vanaMinute) -> ea
     return std::chrono::duration_cast<earth_time::duration>(vanaTarget - vanaNow);
 };
 
-// Instanced zones hold their players in each run, not in the zone's own entities.
+// Runs of an instance end by themselves, so an instanced zone ticks without players too.
 auto needsTick(CZone* PZone) -> bool
 {
-    return !PZone->GetZoneEntities()->CharListEmpty() || (PZone->GetTypeMask() & xi::ZoneType::Instanced) != xi::ZoneType::Unknown;
+    bool occupied = (PZone->GetTypeMask() & xi::ZoneType::Instanced) != xi::ZoneType::Unknown;
+    PZone->forEachArea(
+        [&](const CZoneEntities& area)
+        {
+            occupied = occupied || !area.CharListEmpty();
+        });
+
+    return occupied;
 }
 
 } // namespace
@@ -576,11 +583,11 @@ void CLuaSimulation::tick(const Maybe<TickType> boundary) const
             auto maxEffectCheckTime = timer::time_point::min();
             for (auto* PZone : g_PZoneList | std::views::values)
             {
-                auto effectCheckTime = PZone->GetZoneEntities()->GetEffectCheckTime();
-                if (effectCheckTime > maxEffectCheckTime)
-                {
-                    maxEffectCheckTime = effectCheckTime;
-                }
+                PZone->forEachArea(
+                    [&](const CZoneEntities& area)
+                    {
+                        maxEffectCheckTime = std::max(maxEffectCheckTime, area.GetEffectCheckTime());
+                    });
             }
 
             const auto effectDuration = std::chrono::duration_cast<std::chrono::milliseconds>(maxEffectCheckTime - timer::now());
@@ -589,11 +596,15 @@ void CLuaSimulation::tick(const Maybe<TickType> boundary) const
             const auto timePoint = timer::now();
             for (auto* PZone : g_PZoneList | std::views::values)
             {
-                if (!PZone->GetZoneEntities()->CharListEmpty())
-                {
-                    // We cannot co_await within a Lua binding - the suspension will obliterate the Lua stack.
-                    engine_->scheduler().blockOnMainThread(PZone->GetZoneEntities()->ZoneServer(timePoint));
-                }
+                PZone->forEachArea(
+                    [&](CZoneEntities& area)
+                    {
+                        if (!area.CharListEmpty())
+                        {
+                            // We cannot co_await within a Lua binding - the suspension will obliterate the Lua stack.
+                            engine_->scheduler().blockOnMainThread(area.ZoneServer(timePoint));
+                        }
+                    });
             }
         }
         break;

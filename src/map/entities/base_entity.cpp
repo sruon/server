@@ -33,7 +33,7 @@
 #include "utils/zoneutils.h"
 #include "ximesh/ximesh.h"
 #include "zone.h"
-#include "zone_instance.h"
+#include "zone_entities.h"
 
 CBaseEntity::CBaseEntity()
 : id(0)
@@ -225,14 +225,8 @@ auto CBaseEntity::GetEntity(uint16 targid, uint8 filter) const -> CBaseEntity*
     {
         return nullptr;
     }
-    else if (PInstance)
-    {
-        return PInstance->GetEntity(targid, filter);
-    }
-    else
-    {
-        return loc.zone->GetEntity(targid, filter);
-    }
+
+    return loc.zone->areaOf(this).GetEntity(targid, filter);
 }
 
 auto CBaseEntity::serial() const -> uint64

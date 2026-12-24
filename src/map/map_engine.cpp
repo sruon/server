@@ -381,7 +381,11 @@ void MapEngine::sessionCleanup() const
     zoneutils::ForEachZone(
         [](CZone* PZone)
         {
-            PZone->GetZoneEntities()->EraseStaleDynamicTargIDs();
+            PZone->forEachArea(
+                [](CZoneEntities& area)
+                {
+                    area.EraseStaleDynamicTargIDs();
+                });
         });
 }
 

@@ -31,7 +31,8 @@
 #include "entities/mob_entity.h"
 #include "entities/trust_entity.h"
 #include "status_effect_container.h"
-#include "utils/zoneutils.h"
+#include "zone.h"
+#include "zone_entities.h"
 
 CTargetFind::CTargetFind(CBattleEntity* PBattleEntity)
 : isPlayer(false)
@@ -306,21 +307,21 @@ void CTargetFind::addAllInZone(CBattleEntity* PTarget, bool withPet)
     TracyZoneScoped;
 
     // clang-format off
-    zoneutils::GetZone(PTarget->getZone())->ForEachCharInstance(PTarget, [&](CCharEntity* PChar)
+    PTarget->loc.zone->areaOf(PTarget).ForEachChar([&](CCharEntity* PChar)
     {
         if (PChar)
         {
             addEntity(PChar, withPet);
         }
     });
-    zoneutils::GetZone(PTarget->getZone())->ForEachMobInstance(PTarget, [&](CMobEntity* PMob)
+    PTarget->loc.zone->areaOf(PTarget).ForEachMob([&](CMobEntity* PMob)
     {
         if (PMob)
         {
             addEntity(PMob, withPet);
         }
     });
-    zoneutils::GetZone(PTarget->getZone())->ForEachTrustInstance(PTarget, [&](CTrustEntity* PTrust)
+    PTarget->loc.zone->areaOf(PTarget).ForEachTrust([&](CTrustEntity* PTrust)
     {
         if (PTrust)
         {
@@ -405,7 +406,7 @@ void CTargetFind::addAllInRange(CBattleEntity* PTarget, float radius, xi::Allegi
         else
         {
             // clang-format off
-            zoneutils::GetZone(PTarget->getZone())->ForEachCharInstance(PTarget, [&](CCharEntity* PChar)
+            PTarget->loc.zone->areaOf(PTarget).ForEachChar([&](CCharEntity* PChar)
             {
                 if (PChar && isWithinArea(&(PChar->loc.p)) && !PChar->isDead())
                 {

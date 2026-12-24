@@ -1797,14 +1797,7 @@ auto InstantiateAlly(const xi::ZoneId zoneId, const std::string& name, CInstance
     // Ensure dynamic targid is released on death
     PMob->m_bReleaseTargIDOnDisappear = true;
 
-    if (instance)
-    {
-        instance->AssignDynamicTargIDandLongID(PMob);
-    }
-    else
-    {
-        PZone->GetZoneEntities()->AssignDynamicTargIDandLongID(PMob);
-    }
+    PZone->areaOf(PMob).AssignDynamicTargIDandLongID(PMob);
 
     PZone->InsertMOB(PMob);
 

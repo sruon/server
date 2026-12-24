@@ -174,8 +174,6 @@ set(MAP_CORE_SOURCES
     ${CMAKE_CURRENT_SOURCE_DIR}/ximesh/ximesh_impl.h
     ${CMAKE_CURRENT_SOURCE_DIR}/zone_entities.cpp
     ${CMAKE_CURRENT_SOURCE_DIR}/zone_entities.h
-    ${CMAKE_CURRENT_SOURCE_DIR}/zone_instance.cpp
-    ${CMAKE_CURRENT_SOURCE_DIR}/zone_instance.h
     ${CMAKE_CURRENT_SOURCE_DIR}/zone.cpp
     ${CMAKE_CURRENT_SOURCE_DIR}/zone.h
 )

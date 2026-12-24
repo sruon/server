@@ -22,9 +22,9 @@
 #include "entity_id.h"
 
 #include "base_entity.h"
-#include "instance.h"
 #include "utils/zoneutils.h"
 #include "zone.h"
+#include "zone_entities.h"
 
 EntityId::EntityId(const CBaseEntity* PEntity)
 {
@@ -33,12 +33,16 @@ EntityId::EntityId(const CBaseEntity* PEntity)
         return;
     }
 
-    UniqueNo      = PEntity->id;
-    ActIndex      = PEntity->targid;
-    zoneId        = PEntity->loc.zone ? PEntity->loc.zone->GetID() : xi::ZoneId::Unknown;
-    instanceRunId = PEntity->PInstance ? Maybe<uint32>(PEntity->PInstance->runId()) : std::nullopt;
-    serial        = PEntity->serial();
-    objtype       = PEntity->objtype;
+    UniqueNo = PEntity->id;
+    ActIndex = PEntity->targid;
+    serial   = PEntity->serial();
+    objtype  = PEntity->objtype;
+
+    if (const auto* PZone = PEntity->loc.zone)
+    {
+        zoneId = PZone->GetID();
+        runId  = PZone->areaOf(PEntity).runId();
+    }
 }
 
 void EntityId::clean()
@@ -84,21 +88,13 @@ auto EntityId::resolveEntity() const -> CBaseEntity*
         return nullptr;
     }
 
-    CBaseEntity* PEntity = nullptr;
-    if (instanceRunId)
+    auto* PArea = PZone->areaByRunId(runId);
+    if (PArea == nullptr)
     {
-        auto* PInstance = zoneutils::GetInstanceByRunId(zoneId, *instanceRunId);
-        if (PInstance == nullptr)
-        {
-            return nullptr;
-        }
+        return nullptr;
+    }
 
-        PEntity = PInstance->GetEntity(ActIndex, objtype);
-    }
-    else
-    {
-        PEntity = PZone->GetEntity(ActIndex, objtype);
-    }
+    auto* PEntity = PArea->GetEntity(ActIndex, objtype);
 
     // Verify that we retrieved the exact same entity (dynamic entities).
     if (PEntity == nullptr || *this != PEntity)

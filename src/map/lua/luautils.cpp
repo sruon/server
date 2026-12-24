@@ -6353,15 +6353,8 @@ auto GenerateDynamicEntity(CZone* PZone, CInstance* PInstance, sol::table table)
 
     PEntity->allegiance = static_cast<xi::Allegiance>(table.get_or<uint8>("allegiance", PEntity->allegiance));
 
-    if (PInstance)
-    {
-        PInstance->AssignDynamicTargIDandLongID(PEntity);
-        PEntity->PInstance = PInstance;
-    }
-    else
-    {
-        PZone->GetZoneEntities()->AssignDynamicTargIDandLongID(PEntity);
-    }
+    PEntity->PInstance = PInstance;
+    PZone->areaOf(PEntity).AssignDynamicTargIDandLongID(PEntity);
 
     PEntity->loc.p.rotation = table.get_or<uint8>("rotation", 0);
     PEntity->loc.p.x        = table.get_or<float>("x", 0.01);

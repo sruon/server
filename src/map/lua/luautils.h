@@ -108,7 +108,6 @@ class CItemFurnishing;
 class CInstance;
 class CWeaponSkill;
 class CZone;
-class CZoneInstance;
 
 class CLuaAbility;
 class CLuaAction;

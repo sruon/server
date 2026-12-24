@@ -57,7 +57,7 @@
 #include "utils/dataset_loader.h"
 #include "weather/schedule.h"
 #include "weather/stream.h"
-#include "zone_instance.h"
+#include "zone_entities.h"
 
 #include <algorithm>
 #include <execution>
@@ -345,12 +345,6 @@ auto GetZone(const xi::ZoneId zoneId) -> CZone*
     }
 
     return nullptr;
-}
-
-auto GetInstanceByRunId(const xi::ZoneId zoneId, const uint32 runId) -> CInstance*
-{
-    auto* PZoneInstance = dynamic_cast<CZoneInstance*>(GetZone(zoneId));
-    return PZoneInstance ? PZoneInstance->getInstanceByRunId(runId) : nullptr;
 }
 
 auto GetNpcByName(CZone* PZone, const std::string& name) -> CNpcEntity*
@@ -702,24 +696,19 @@ auto LoadMOBList(Scheduler& scheduler, const std::vector<xi::ZoneId>& zoneIds, c
 
 auto CreateZone(Scheduler& scheduler, MapConfig config, const xi::ZoneId ZoneID) -> CZone*
 {
-    const auto make = [&](const xi::ZoneType zoneType, const uint8 restriction, const std::optional<xi::data::ZoneSettings>& settings) -> CZone*
-    {
-        if ((zoneType & xi::ZoneType::Instanced) != xi::ZoneType::Unknown)
-        {
-            return new CZoneInstance(scheduler, config, ZoneID, GetCurrentRegion(ZoneID), GetCurrentContinent(ZoneID), restriction, settings);
-        }
-
-        return new CZone(scheduler, config, ZoneID, GetCurrentRegion(ZoneID), GetCurrentContinent(ZoneID), restriction, settings);
-    };
-
     const auto settings = xi::data::loadZoneFile<ZoneSettingsDataset>(ZoneID);
 
-    if (!settings)
+    const auto restriction = [&]() -> uint8
     {
-        return make(xi::ZoneType::Unknown, uint8{}, settings);
-    }
+        if (settings)
+        {
+            return settings->LevelRestriction;
+        }
 
-    return make(settings->Type, settings->LevelRestriction, settings);
+        return 0;
+    }();
+
+    return new CZone(scheduler, config, ZoneID, GetCurrentRegion(ZoneID), GetCurrentContinent(ZoneID), restriction, settings);
 }
 
 } // namespace

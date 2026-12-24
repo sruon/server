@@ -26,26 +26,18 @@
 #include "common/vana_time.h"
 #include "data/enums/weather.h"
 #include "entities/mob_entity.h"
-#include "instance.h"
 #include "lua/luautils.h"
 #include "spawn_slot.h"
 #include "utils/zoneutils.h"
 #include "zone.h"
+#include "zone_entities.h"
 
 namespace
 {
 
 auto respawnKeyOf(const CMobEntity* PMob) -> uint64
 {
-    const auto runId = [&]() -> uint64
-    {
-        if (PMob->PInstance)
-        {
-            return PMob->PInstance->runId();
-        }
-
-        return 0;
-    }();
+    const uint64 runId = PMob->loc.zone->areaOf(PMob).runId();
 
     return (runId << 32) | PMob->id;
 }

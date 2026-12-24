@@ -31,7 +31,7 @@
 #include "instance.h"
 #include "lua/luautils.h"
 #include "mobutils.h"
-#include "zone_instance.h"
+#include "zone.h"
 #include "zoneutils.h"
 
 #include <algorithm>
@@ -135,11 +135,11 @@ auto makeRecord(const xi::ZoneId zoneId, const xi::data::InstanceData& instance,
     }
 }
 
-void createInstance(CZoneInstance* PZone, const InstanceRecord& record, CCharEntity* PRequester)
+void createInstance(CZone* PZone, const InstanceRecord& record, CCharEntity* PRequester)
 {
     TracyZoneScoped;
 
-    auto* PInstance = PZone->CreateInstance(record);
+    auto* PInstance = PZone->createInstance(record);
 
     zoneutils::InsertInstanceEntities(PInstance, record);
 
@@ -302,11 +302,11 @@ auto CheckInstance(Scheduler& scheduler, MapConfig config) -> Task<void>
 
     requests.pop();
 
-    auto*       PZone  = dynamic_cast<CZoneInstance*>(zoneutils::GetZone(request.ZoneId));
+    auto*       PZone  = zoneutils::GetZone(request.ZoneId);
     const auto* record = findRecord(request.ZoneId, request.Name);
     if (!PZone || !record)
     {
-        ShowErrorFmt("CheckInstance: zone {} is not instanced or has no instance '{}'", static_cast<uint16>(request.ZoneId), request.Name);
+        ShowErrorFmt("CheckInstance: zone {} is not loaded or has no instance '{}'", static_cast<uint16>(request.ZoneId), request.Name);
         co_return;
     }
 
