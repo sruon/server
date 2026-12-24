@@ -1,11 +1,25 @@
 # yaml-language-server: $schema=../../schemas/instances.schema.json
 
+entrances:
+
+  runic_seal:
+    zone:   alzadaal_undersea_ruins
+    npc:    _20w
+    event:  409
+    member: 411
+    area:   9
+
 instances:
 
   bhaflau_remnants:
-    entrance:   alzadaal_undersea_ruins
+    kind:       salvage
+    entrance:   runic_seal
+    slot:       2
     time_limit: 100
     start:      [340.000, 19.000, -552.000, 191]
+    outcome:
+      win:  {event: 1}
+      fail: {event: 1}
     mobs:
       - Carmine_Eruca
       - Bifrons

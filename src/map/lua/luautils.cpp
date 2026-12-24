@@ -1360,7 +1360,7 @@ void PopulateIDLookups(const xi::ZoneId zoneId, const std::string& zoneName, con
 
     // ids from overlays the zone's instances use come after the zone's own
     std::set<xi::ZoneOverlay> usedOverlays;
-    for (const auto& instance : xi::data::loadZoneFile<xi::data::datasets::zones::instances::Dataset>(zoneId).value_or(xi::data::Instances{}))
+    for (const auto& instance : xi::data::loadZoneFile<xi::data::datasets::zones::instances::Dataset>(zoneId).value_or(xi::data::Instances{}).Records)
     {
         if (instance.Overlay != xi::ZoneOverlay::None)
         {

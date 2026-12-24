@@ -1,18 +1,46 @@
 # yaml-language-server: $schema=../../schemas/instances.schema.json
 
+entrances:
+
+  runic_seal:
+    zone:   caedarva_mire
+    npc:    _273
+    event:  143
+    member: 147
+    area:   3
+
 instances:
 
   shades_of_vengeance:
-    entrance:   caedarva_mire
+    kind:       mission
+    entrance:   runic_seal
+    slot:       2
     time_limit: 30
     start:      [127.000, -15.000, -303.000]
+    outcome:
+      win:  {event: 102, progress: 10}
+      fail: {event: 102}
+    exit: {at: [-252.715, -7.666, -30.640, 128]}
     mobs:
       - K23H1-LAMIA
 
   seagull_grounded:
-    entrance:   caedarva_mire
+    kind:       assault
+    entrance:   runic_seal
+    slot:       1
     time_limit: 30
     start:      [-350.000, -15.245, 380.000]
+    outcome:
+      win:  {event: 102, manual_release: true, progress: 1}
+      fail: {event: 102}
+    exit: {at: [-252.715, -7.666, -30.640, 128]}
+    assault:
+      mission:         seagull_grounded
+      suggested_level: 70
+      points:          1100
+      release_grid:    F-11
+      rune_of_release: [-495.000, -9.695, -75.000, 0]
+      ancient_lockbox: [-495.000, -9.900, -72.000, 0]
     mobs:
       - Excaliace
       - Arrapago_Crab
@@ -37,9 +65,34 @@ instances:
       - _jk3
 
   requiem:
-    entrance:   caedarva_mire
+    kind:       assault
+    entrance:   runic_seal
+    slot:       1
     time_limit: 30
     start:      [-470.000, -9.964, -325.000, 190]
+    outcome:
+      win:  {event: 102, manual_release: true, progress: 18}
+      fail: {event: 102}
+    exit: {at: [-252.715, -7.666, -30.640, 128]}
+    assault:
+      mission:         requiem
+      suggested_level: 70
+      points:          1000
+      release_grid:    F-9
+      rune_of_release: [-490.000, -9.695, -329.000, 0]
+      ancient_lockbox: [-490.000, -9.985, -326.000, 0]
+      loot:
+        appraisal:
+          - chance: 100
+            one_of:
+              '???_box':     40
+              '???_gloves':  20
+              '???_polearm': 20
+              '???_axe':     20
+        bonus:
+          - {item: hi-potion_+3, chance: 50}
+          - {item: hi-ether_tank, chance: 10}
+          - {item: hi-reraiser, chance: 50}
     mobs:
       - Putrid_Immortal_Guard
       - Batteilant_Bhoot

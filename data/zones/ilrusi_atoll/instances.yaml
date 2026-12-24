@@ -1,11 +1,33 @@
 # yaml-language-server: $schema=../../schemas/instances.schema.json
 
+entrances:
+
+  runic_seal:
+    zone:   arrapago_reef
+    npc:    _jic
+    event:  219
+    member: 222
+    area:   4
+
 instances:
 
   golden_salvage:
-    entrance:   arrapago_reef
+    kind:       assault
+    entrance:   runic_seal
+    slot:       1
     time_limit: 30
     start:      [386.000, -12.000, 17.000, 46]
+    outcome:
+      win:  {event: 102, manual_release: true, progress: 1}
+      fail: {event: 102}
+    exit: {at: [9.304, -7.377, 620.133, 0]}
+    assault:
+      mission:         golden_salvage
+      suggested_level: 60
+      points:          1100
+      release_grid:    H-7
+      rune_of_release: [380.000, -7.885, 64.999, 0]
+      ancient_lockbox: [380.000, -7.752, 61.999, 0]
     mobs:
       - Percipient_Fish
       - Cursed_Chest
@@ -24,9 +46,18 @@ instances:
       - _jjb
 
   lamia_no_13:
-    entrance:   arrapago_reef
+    kind:       assault
+    entrance:   runic_seal
+    slot:       1
     time_limit: 30
     start:      [155.000, -7.000, -175.000, 47]
+    outcome:
+      win:  {event: 102, manual_release: true}
+      fail: {event: 102}
+    exit: {at: [9.304, -7.377, 620.133, 0]}
+    assault:
+      mission:         lamia_no_13
+      suggested_level: 70
     mobs:
       - Lamia_No13
       - Fallen_Volunteer
@@ -41,9 +72,21 @@ instances:
       - _jj2
 
   extermination:
-    entrance:   arrapago_reef
+    kind:       assault
+    entrance:   runic_seal
+    slot:       1
     time_limit: 30
     start:      [298.099, -3.943, 135.234, 149]
+    outcome:
+      win:  {event: 102, manual_release: true, progress: 20}
+      fail: {event: 102}
+    exit: {at: [9.304, -7.377, 620.133, 0]}
+    assault:
+      mission:         extermination
+      suggested_level: 70
+      release_grid:    I-8
+      rune_of_release: [290.857, -3.424, 132.339, 148]
+      ancient_lockbox: [293.637, -3.376, 130.364, 148]
     mobs:
       - Carrion_Crab
       - Carrion_Leech

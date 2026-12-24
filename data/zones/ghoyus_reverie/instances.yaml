@@ -3,6 +3,7 @@
 instances:
 
   doomvoid:
-    entrance:   batallia_downs_s
+    kind:       doomvoid
     time_limit: 60
     start:      [382.000, 0.000, -191.000, 74]
+    exit:       {zone: batallia_downs_s}

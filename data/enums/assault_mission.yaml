@@ -1,0 +1,62 @@
+# yaml-language-server: $schema=../schemas/enums/_enum.schema.json
+
+meta:
+  cpp:
+    underlying: uint8_t
+    none:       true
+  lua:
+    table: xi.assault.mission
+
+values:
+  leujaoam_cleansing:                1
+  orichalcum_survey:                 2
+  escort_professor_chanoix:          3
+  shanarha_grass_conservation:       4
+  counting_sheep:                    5
+  supplies_recovery:                 6
+  azure_experiments:                 7
+  imperial_code:                     8
+  red_versus_blue:                   9
+  bloody_rondo:                     10
+  imperial_agent_rescue:            11
+  preemptive_strike:                12
+  sagelord_elimination:             13
+  breaking_morale:                  14
+  the_double_agent:                 15
+  imperial_treasure_retrieval:      16
+  blitzkrieg:                       17
+  marids_in_the_mist:               18
+  azure_ailments:                   19
+  the_susanoo_shuffle:              20
+  excavation_duty:                  21
+  lebros_supplies:                  22
+  troll_fugitives:                  23
+  evade_and_escape:                 24
+  siegemaster_assassination:        25
+  apkallu_breeding:                 26
+  wamoura_farm_raid:                27
+  egg_conservation:                 28
+  operation_black_pearl:            29
+  better_than_one:                  30
+  seagull_grounded:                 31
+  requiem:                          32
+  saving_private_ryaaf:             33
+  shooting_down_the_baron:          34
+  building_bridges:                 35
+  stop_the_bloodshed:               36
+  defuse_the_threat:                37
+  operation_snake_eyes:             38
+  wake_the_puppet:                  39
+  the_price_is_right:               40
+  golden_salvage:                   41
+  lamia_no_13:                      42
+  extermination:                    43
+  demolition_duty:                  44
+  searat_salvation:                 45
+  apkallu_seizure:                  46
+  lost_and_found:                   47
+  deserter:                         48
+  desperately_seeking_cephalopods:  49
+  bellerophons_bliss:               50
+  nyzul_isle_investigation:         51
+  nyzul_isle_uncharted_area_survey: 52

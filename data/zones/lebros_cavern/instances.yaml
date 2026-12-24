@@ -1,11 +1,33 @@
 # yaml-language-server: $schema=../../schemas/instances.schema.json
 
+entrances:
+
+  runic_seal:
+    zone:   mount_zhayolm
+    npc:    _1p3
+    event:  203
+    member: 208
+    area:   2
+
 instances:
 
   excavation_duty:
-    entrance:   mount_zhayolm
+    kind:       assault
+    entrance:   runic_seal
+    slot:       1
     time_limit: 30
     start:      [124.999, -39.309, 19.999]
+    outcome:
+      win:  {event: 102, manual_release: true, progress: 5}
+      fail: {event: 102}
+    exit: {at: [681.950, -24.000, 369.936, 40]}
+    assault:
+      mission:         excavation_duty
+      suggested_level: 50
+      points:          1100
+      release_grid:    F-10
+      rune_of_release: [49.999, -40.837, 96.999, 0]
+      ancient_lockbox: [50.000, -40.070, 99.999, 0]
     mobs:
       - Volcanic_Bomb
       - Qiqirn_Ceramist
@@ -21,9 +43,18 @@ instances:
       - _jr1
 
   lebros_supplies:
-    entrance:   mount_zhayolm
+    kind:       assault
+    entrance:   runic_seal
+    slot:       1
     time_limit: 30
     start:      [-333.000, -9.921, -259.999, 255]
+    outcome:
+      win:  {event: 102, manual_release: true}
+      fail: {event: 102}
+    exit: {at: [681.950, -24.000, 369.936, 40]}
+    assault:
+      mission:         lebros_supplies
+      suggested_level: 60
     mobs:
       - Crimson_Eruca
     npcs:
@@ -35,9 +66,21 @@ instances:
       - _1rp
 
   troll_fugitives:
-    entrance:   mount_zhayolm
+    kind:       assault
+    entrance:   runic_seal
+    slot:       1
     time_limit: 30
     start:      [-459.912, -9.860, 342.319]
+    outcome:
+      win:  {event: 102, manual_release: true, progress: 15}
+      fail: {event: 102}
+    exit: {at: [681.950, -24.000, 369.936, 40]}
+    assault:
+      mission:         troll_fugitives
+      suggested_level: 70
+      release_grid:    I-8
+      rune_of_release: [-376.272, -9.893, 89.189, 0]
+      ancient_lockbox: [-384.097, -10.000, 84.954, 49]
     mobs:
       - Broken_Troll_Soldier
     npcs:

@@ -26,11 +26,14 @@
 #include "common/types/position.h"
 #include "data/datasets/zones/mobs/dataset.h"
 #include "data/datasets/zones/npcs/dataset.h"
+#include "data/enums/assault_mission.h"
+#include "data/enums/instance_kind.h"
 #include "data/enums/zone.h"
 #include "data/enums/zone_overlay.h"
 
 #include <string>
 #include <string_view>
+#include <utility>
 #include <vector>
 
 namespace xi::data
@@ -50,19 +53,70 @@ struct InstanceMusicData
     Maybe<uint16> BattleParty;
 };
 
+// An NPC in another zone that lets players in.
+struct InstanceEntranceData
+{
+    std::string   Name;
+    xi::ZoneId    Zone{};
+    std::string   Npc;
+    uint16        Event{};
+    uint32        Confirm{};
+    uint16        MemberEvent{};
+    uint8         Area{};
+    Maybe<uint32> ReadyStatus;
+};
+
+struct InstanceOutcomeData
+{
+    Maybe<uint16>     Event; // none sends players out at once
+    bool              Cutscene{};
+    bool              ManualRelease{};
+    Maybe<uint32>     Progress; // only for a win
+    Maybe<position_t> At;
+};
+
+struct InstanceExitData
+{
+    xi::ZoneId Zone{};
+    position_t At{}; // all zeroes leaves the spot to the exit zone's onZoneIn
+};
+
+struct InstanceAssaultData
+{
+    xi::AssaultMission        Mission{};
+    uint8                     SuggestedLevel{};
+    uint16                    Points{};
+    std::pair<uint8, uint8>   ReleaseGrid; // map grid of the Rune of Release, A and 1 are both the first
+    Maybe<position_t>         RuneOfRelease;
+    Maybe<position_t>         AncientLockbox;
+    std::vector<LootRollData> Appraisal;
+    std::vector<LootRollData> Bonus;
+};
+
 struct InstanceData
 {
     std::string                     Name;
-    xi::ZoneId                      Entrance{};
+    xi::InstanceKind                Kind{};
+    std::string                     Entrance;    // empty when only a script starts it
+    uint8                           Slot{};      // the entrance's menu option, 0 when it has no menu
+    std::vector<uint32>             Args;        // entrance event parameters, when it has no menu
     xi::ZoneOverlay                 Overlay{};   // None uses the zone's own entities
     uint8                           TimeLimit{}; // minutes
     position_t                      Start{};
+    InstanceOutcomeData             Win{};
+    InstanceOutcomeData             Fail{};
+    InstanceExitData                Exit{};
+    Maybe<InstanceAssaultData>      Assault;
     InstanceMusicData               Music{};
     std::vector<InstanceEntityData> Mobs;
     std::vector<InstanceEntityData> Npcs;
 };
 
-using Instances = std::vector<InstanceData>;
+struct Instances
+{
+    std::vector<InstanceEntranceData> Entrances;
+    std::vector<InstanceData>         Records;
+};
 
 // The entities an instance lists. Both throw when a name or an id matches nothing.
 auto pickMobs(const InstanceData& instance, const Mobs& mobs) -> std::vector<MobSpawnData>;
@@ -87,7 +141,7 @@ struct Dataset
 
     static constexpr std::string_view kDataPath{ "instances" };
     static constexpr std::string_view kTitle{ "Zone Instances" };
-    static constexpr std::string_view kDescription{ "Instances of one zone: how they start and which mobs and NPCs they contain." };
+    static constexpr std::string_view kDescription{ "Instances of one zone: where players enter, how a run ends, and which mobs and NPCs it contains." };
 
     static auto decode(std::string_view text) -> Records;
 

@@ -66,7 +66,7 @@ auto CInstance::scriptPath() const -> const std::string&
 
 auto CInstance::entranceZone() const -> xi::ZoneId
 {
-    return record_.Data.Entrance;
+    return record_.Data.Exit.Zone;
 }
 
 auto CInstance::GetProgress() const -> uint32

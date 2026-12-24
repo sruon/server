@@ -34,6 +34,7 @@
 #include "zone_instance.h"
 #include "zoneutils.h"
 
+#include <algorithm>
 #include <exception>
 #include <filesystem>
 #include <queue>
@@ -45,6 +46,7 @@ namespace instanceutils
 namespace
 {
 
+HashMap<xi::ZoneId, xi::data::Instances>                  catalog;
 HashMap<xi::ZoneId, HashMap<std::string, InstanceRecord>> records;
 HashMap<xi::ZoneId, HashMap<std::string, std::string>>    scriptPaths;
 std::queue<InstanceRequest>                               requests;
@@ -173,17 +175,54 @@ void createInstance(CZoneInstance* PZone, const InstanceRecord& record, CCharEnt
 
 } // namespace
 
+void LoadCatalog()
+{
+    TracyZoneScoped;
+
+    for (const auto& [name, zoneId] : xi::data::EnumTraits<xi::ZoneId>::kEntries)
+    {
+        auto instances = xi::data::loadZoneFile<xi::data::datasets::zones::instances::Dataset>(zoneId);
+        if (!instances)
+        {
+            continue;
+        }
+
+        for (const auto& entrance : instances->Entrances)
+        {
+            const auto npcs = xi::data::loadZoneFile<xi::data::datasets::zones::npcs::Dataset>(entrance.Zone).value_or(xi::data::Npcs{});
+            if (!std::ranges::contains(npcs, entrance.Npc, &xi::data::NpcData::Script))
+            {
+                ShowCriticalFmt("{} is not valid: entrance '{}' names NPC '{}', which is not in {}", xi::data::zoneFilePath(zoneId, "instances"), entrance.Name, entrance.Npc, xi::data::zoneFilePath(entrance.Zone, "npcs"));
+                std::exit(-1);
+            }
+        }
+
+        catalog.emplace(zoneId, std::move(*instances));
+    }
+}
+
+auto GetCatalog(const xi::ZoneId zoneId) -> const xi::data::Instances*
+{
+    const auto instances = catalog.find(zoneId);
+    if (instances == catalog.end())
+    {
+        return nullptr;
+    }
+
+    return &instances->second;
+}
+
 void LoadZone(const xi::ZoneId zoneId, const xi::data::Mobs& mobs, const xi::data::Npcs& npcs)
 {
     TracyZoneScoped;
 
-    const auto instances = xi::data::loadZoneFile<xi::data::datasets::zones::instances::Dataset>(zoneId);
+    const auto* instances = GetCatalog(zoneId);
     if (!instances)
     {
         return;
     }
 
-    for (const auto& instance : *instances)
+    for (const auto& instance : instances->Records)
     {
         if (instance.Overlay == xi::ZoneOverlay::None)
         {

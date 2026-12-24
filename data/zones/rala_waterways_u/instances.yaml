@@ -1,11 +1,27 @@
 # yaml-language-server: $schema=../../schemas/instances.schema.json
 
+entrances:
+
+  sluice_gate:
+    zone:         rala_waterways
+    npc:          Antiquated_Sluice_Gate
+    event:        5511
+    confirm:      8
+    member:       258
+    area:         8
+    ready_status: 8
+
 instances:
 
   behind_the_sluices:
-    entrance:   rala_waterways
+    kind:       mission
+    entrance:   sluice_gate
+    args:       [258, 8]
     time_limit: 30
     start:      [-153.000, -5.700, -380.000]
+    outcome:
+      win: {event: 1000, at: [-530.600, -5.700, 59.900, 128]}
+    exit: {at: [-529.361, -7.000, 59.988, 0]}
     mobs:
       - Arciela: [17838146]
       - The_Keeper

@@ -25,9 +25,12 @@
 #include "map/data/loader.h"
 
 #include <catch2/catch_test_macros.hpp>
+#include <catch2/generators/catch_generators.hpp>
+#include <fmt/format.h>
 
 #include <algorithm>
 #include <string>
+#include <utility>
 
 namespace
 {
@@ -38,8 +41,8 @@ using NpcsDataset      = xi::data::datasets::zones::npcs::Dataset;
 
 auto findInstance(const xi::data::Instances& instances, const std::string& name) -> const xi::data::InstanceData&
 {
-    const auto found = std::ranges::find(instances, name, &xi::data::InstanceData::Name);
-    REQUIRE(found != instances.end());
+    const auto found = std::ranges::find(instances.Records, name, &xi::data::InstanceData::Name);
+    REQUIRE(found != instances.Records.end());
     return *found;
 }
 
@@ -51,7 +54,12 @@ TEST_CASE("instances: settings", "[data][instance]")
     REQUIRE(instances.has_value());
 
     const auto& darkness = findInstance(*instances, "path_of_darkness");
-    CHECK(darkness.Entrance == xi::ZoneId::AlzadaalUnderseaRuins);
+    CHECK(darkness.Kind == xi::InstanceKind::Mission);
+    CHECK(darkness.Entrance == "runic_seal");
+    CHECK(darkness.Slot == 2);
+    CHECK(darkness.Exit.Zone == xi::ZoneId::AlzadaalUnderseaRuins);
+    CHECK(darkness.Fail.Event == 1);
+    CHECK_FALSE(darkness.Win.Event.has_value());
     CHECK(darkness.TimeLimit == 30);
     CHECK(darkness.Start.x == 500.0f);
     CHECK(darkness.Start.rotation == 192);
@@ -85,7 +93,7 @@ TEST_CASE("instances: every listed entity exists", "[data][instance]")
             continue;
         }
 
-        for (const auto& instance : *instances)
+        for (const auto& instance : instances->Records)
         {
             const auto mobs = xi::data::loadZoneFile<MobsDataset>(zoneId, instance.Overlay);
             const auto npcs = xi::data::loadZoneFile<NpcsDataset>(zoneId, instance.Overlay);
@@ -96,12 +104,75 @@ TEST_CASE("instances: every listed entity exists", "[data][instance]")
     }
 }
 
+TEST_CASE("instances: every entrance has its NPC", "[data][instance]")
+{
+    for (const auto& [key, zoneId] : xi::data::EnumTraits<xi::ZoneId>::kEntries)
+    {
+        for (const auto& entrance : xi::data::loadZoneFile<InstancesDataset>(zoneId).value_or(xi::data::Instances{}).Entrances)
+        {
+            INFO(key << " " << entrance.Name);
+            const auto npcs = xi::data::loadZoneFile<NpcsDataset>(entrance.Zone);
+            REQUIRE(npcs.has_value());
+            CHECK(std::ranges::contains(*npcs, entrance.Npc, &xi::data::NpcData::Script));
+        }
+    }
+}
+
+TEST_CASE("instances: assault settings", "[data][instance]")
+{
+    const auto instances = xi::data::loadZoneFile<InstancesDataset>(xi::ZoneId::Periqia);
+    REQUIRE(instances.has_value());
+    REQUIRE(instances->Entrances.size() == 1);
+
+    const auto& entrance = instances->Entrances.front();
+    CHECK(entrance.Zone == xi::ZoneId::CaedarvaMire);
+    CHECK(entrance.Npc == "_273");
+    CHECK(entrance.Confirm == 4);
+    CHECK(entrance.Area == 3);
+    CHECK_FALSE(entrance.ReadyStatus.has_value());
+
+    const auto& requiem = findInstance(*instances, "requiem");
+    CHECK(requiem.Win.Progress == 18);
+    CHECK(requiem.Win.ManualRelease);
+    REQUIRE(requiem.Assault.has_value());
+    CHECK(requiem.Assault->Mission == xi::AssaultMission::Requiem);
+    CHECK(requiem.Assault->ReleaseGrid == std::pair<uint8, uint8>{ 5, 9 });
+    CHECK(requiem.Assault->Appraisal.size() == 1);
+    CHECK(requiem.Assault->Bonus.size() == 3);
+}
+
+TEST_CASE("instances: rejects bad entrances and outcomes", "[data][instance]")
+{
+    // instance fields that make an otherwise valid instance invalid
+    const auto [reason, fields] = GENERATE(table<std::string, std::string>({
+        { "unknown entrance", "kind: mission, entrance: nowhere, slot: 1" },
+        { "no exit", "kind: mission" },
+        { "slot and args", "kind: mission, entrance: door, slot: 1, args: [1]" },
+        { "slot too high", "kind: mission, entrance: door, slot: 16" },
+        { "slot taken", "kind: mission, entrance: door, slot: 2" },
+        { "assault without its block", "kind: assault, entrance: door, slot: 1" },
+        { "bad grid", "kind: assault, entrance: door, slot: 1, assault: { mission: requiem, release_grid: F9 }" },
+        { "failing on progress", "kind: mission, entrance: door, slot: 1, outcome: { fail: { progress: 1 } }" },
+    }));
+
+    INFO(reason);
+    CHECK_THROWS(InstancesDataset::decode(fmt::format(R"(
+entrances:
+  door: {{ zone: caedarva_mire, npc: _273, event: 143, member: 147, area: 3 }}
+instances:
+  taken: {{ kind: mission, entrance: door, slot: 2, time_limit: 30, start: [1, 2, 3] }}
+  tested: {{ {}, time_limit: 30, start: [1, 2, 3] }}
+)",
+                                                      fields)));
+}
+
 TEST_CASE("instances: rejects bad entries", "[data][instance]")
 {
     CHECK_THROWS(InstancesDataset::decode(R"(
 instances:
   twice:
-    entrance: caedarva_mire
+    kind: mission
+    exit: { zone: caedarva_mire }
     time_limit: 30
     start: [1, 2, 3]
     mobs: [Crab, Crab]
@@ -110,7 +181,8 @@ instances:
     CHECK_THROWS(InstancesDataset::decode(R"(
 instances:
   no_ids:
-    entrance: caedarva_mire
+    kind: mission
+    exit: { zone: caedarva_mire }
     time_limit: 30
     start: [1, 2, 3]
     mobs:
@@ -120,24 +192,27 @@ instances:
     const auto unknown = InstancesDataset::decode(R"(
 instances:
   unknown_name:
-    entrance: caedarva_mire
+    kind: mission
+    exit: { zone: caedarva_mire }
     time_limit: 30
     start: [1, 2, 3]
     mobs: [Crab]
 )");
-    CHECK_THROWS(xi::data::pickMobs(unknown.front(), {}));
+    CHECK_THROWS(xi::data::pickMobs(unknown.Records.front(), {}));
 
     CHECK_THROWS(InstancesDataset::decode(R"(
 instances:
   no_time_limit:
-    entrance: caedarva_mire
+    kind: mission
+    exit: { zone: caedarva_mire }
     start: [1, 2, 3]
 )"));
 
     CHECK_THROWS(InstancesDataset::decode(R"(
 instances:
   zero_time_limit:
-    entrance: caedarva_mire
+    kind: mission
+    exit: { zone: caedarva_mire }
     time_limit: 0
     start: [1, 2, 3]
 )"));
@@ -167,7 +242,8 @@ TEST_CASE("overlays: an instance reads the entities of its overlay", "[data][ins
     const auto  instances = InstancesDataset::decode(R"(
 instances:
   sanitization_alpha:
-    entrance: rolanberry_fields
+    kind: mission
+    exit: { zone: rolanberry_fields }
     overlay: sanitization_alpha
     time_limit: 30
     start: [1, 2, 3]
@@ -176,7 +252,7 @@ instances:
       - Lockbox
       - Triggered_Bomb: [20873364]
 )");
-    const auto& instance  = instances.front();
+    const auto& instance  = instances.Records.front();
     CHECK(instance.Overlay == xi::ZoneOverlay::SanitizationAlpha);
     CHECK_NOTHROW(InstancesDataset::verifyZone(instances, xi::ZoneId::EverbloomHollow));
 

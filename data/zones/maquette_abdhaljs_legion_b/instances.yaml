@@ -3,6 +3,10 @@
 instances:
 
   ambuscade:
-    entrance:   mhaura
+    kind:       ambuscade
     time_limit: 30
     start:      [137.000, 12.500, -137.000, 32]
+    outcome:
+      win:  {event: 10001}
+      fail: {event: 10001}
+    exit: {zone: mhaura, at: [-34.200, -16.000, 58.000, 32]}

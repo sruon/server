@@ -1,11 +1,26 @@
 # yaml-language-server: $schema=../../schemas/instances.schema.json
 
+entrances:
+
+  runic_seal:
+    zone:         alzadaal_undersea_ruins
+    npc:          _20m
+    event:        405
+    member:       411
+    area:         5
+    ready_status: 11
+
 instances:
 
   path_of_darkness:
-    entrance:   alzadaal_undersea_ruins
+    kind:       mission
+    entrance:   runic_seal
+    slot:       2
     time_limit: 30
     start:      [500.000, 0.000, -572.000, 192]
+    outcome:
+      fail: {event: 1}
+    exit: {at: [222.798, -0.500, 19.872, 0]}
     music:
       day:          143
       night:        143
@@ -22,9 +37,14 @@ instances:
       - _k5y
 
   nashmeiras_plea:
-    entrance:   alzadaal_undersea_ruins
+    kind:       mission
+    entrance:   runic_seal
+    slot:       3
     time_limit: 45
     start:      [-444.000, -4.000, 420.000, 127]
+    outcome:
+      fail: {event: 1}
+    exit: {at: [222.798, -0.500, 19.872, 0]}
     music:
       day:          143
       night:        143
@@ -45,9 +65,15 @@ instances:
       - Alexander
 
   waking_the_colossus:
-    entrance:   alzadaal_undersea_ruins
+    kind:       quest
+    entrance:   runic_seal
+    slot:       5
     time_limit: 15
     start:      [-444.000, -4.000, 420.000, 127]
+    outcome:
+      win:  {event: 1}
+      fail: {event: 1}
+    exit: {at: [180.000, -0.050, 20.000, 0]}
     music:
       day:          187
       night:        187
@@ -67,9 +93,15 @@ instances:
       - GOAL
 
   nyzul_isle_investigation:
-    entrance:   alzadaal_undersea_ruins
+    kind:       nyzul
+    entrance:   runic_seal
+    slot:       1
     time_limit: 30
     start:      [-20.000, -4.000, -20.000, 196]
+    outcome:
+      win:  {event: 1}
+      fail: {event: 1}
+    exit: {at: [222.798, -0.500, 19.872, 0]}
     mobs:
       - Archaic_Rampart
       - Greatclaw

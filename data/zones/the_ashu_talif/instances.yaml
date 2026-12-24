@@ -1,11 +1,26 @@
 # yaml-language-server: $schema=../../schemas/instances.schema.json
 
+entrances:
+
+  cutter:
+    zone:   arrapago_reef
+    npc:    Cutter
+    event:  221
+    member: 222
+    area:   6
+
 instances:
 
   the_black_coffin:
-    entrance:   arrapago_reef
+    kind:       mission
+    entrance:   cutter
+    slot:       2
     time_limit: 30
     start:      [0.000, -22.000, 24.000, 64]
+    outcome:
+      win:  {event: 102}
+      fail: {event: 102}
+    exit: {at: [-456.000, -3.000, -405.000, 64]}
     mobs:
       - Gessho
       - Ashu_Talif_Crew_mnk
@@ -14,9 +29,15 @@ instances:
       - Ashu_Talif_Captain
 
   against_all_odds:
-    entrance:   arrapago_reef
+    kind:       mission
+    entrance:   cutter
+    slot:       3
     time_limit: 30
     start:      [-9.000, -22.000, 17.000, 252]
+    outcome:
+      win:  {event: 102}
+      fail: {event: 102}
+    exit: {at: [-456.000, -3.000, -405.000, 64]}
     mobs:
       - Gowam
       - Yazquhl

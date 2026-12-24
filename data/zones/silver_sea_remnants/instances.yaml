@@ -1,11 +1,26 @@
 # yaml-language-server: $schema=../../schemas/instances.schema.json
 
+entrances:
+
+  runic_seal:
+    zone:   alzadaal_undersea_ruins
+    npc:    _20t
+    event:  410
+    member: 411
+    area:   10
+
 instances:
 
   silver_sea_remnants:
-    entrance:   alzadaal_undersea_ruins
+    kind:       salvage
+    entrance:   runic_seal
+    slot:       2
     time_limit: 100
     start:      [340.000, 12.000, -165.500, 63]
+    outcome:
+      win:  {event: 1}
+      fail: {event: 1}
+    exit: {at: [580.000, 0.000, 500.000, 192]}
     mobs:
       - Ashu_Talif_Crew
       - Hammerblow_Majanun

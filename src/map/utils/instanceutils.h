@@ -50,6 +50,12 @@ struct InstanceRequest
     std::string Name;
 };
 
+// Reads every instances.yaml, including those of zones this process does not run. Exits when one is not valid.
+void LoadCatalog();
+
+// The entrances and instances of a zone, or nullptr when it has none.
+auto GetCatalog(xi::ZoneId zoneId) -> const xi::data::Instances*;
+
 void LoadZone(xi::ZoneId zoneId, const xi::data::Mobs& mobs, const xi::data::Npcs& npcs);
 
 // Loads the script on first use and returns the path it is cached under. Works before the zone itself is loaded.

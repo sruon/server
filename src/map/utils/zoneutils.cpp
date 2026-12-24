@@ -888,6 +888,8 @@ auto LoadZoneList(Scheduler& scheduler, MapConfig config) -> Task<void>
 // Initialize zone loading: immediate (load all now) or lazy (load on-demand)
 auto Initialize(Scheduler& scheduler, MapConfig config) -> Task<void>
 {
+    instanceutils::LoadCatalog();
+
     if (!config.lazyZones)
     {
         co_await LoadZoneList(scheduler, config);

@@ -1,11 +1,26 @@
 # yaml-language-server: $schema=../../schemas/instances.schema.json
 
+entrances:
+
+  runic_seal:
+    zone:   alzadaal_undersea_ruins
+    npc:    _20v
+    event:  407
+    member: 411
+    area:   7
+
 instances:
 
   zhayolm_remnants:
-    entrance:   alzadaal_undersea_ruins
+    kind:       salvage
+    entrance:   runic_seal
+    slot:       2
     time_limit: 100
     start:      [340.000, 0.000, -592.000, 192]
+    outcome:
+      win:  {event: 1}
+      fail: {event: 1}
+    exit: {at: [-580.000, 0.000, -433.000, 64]}
     mobs:
       - Puk
       - Mamool_Ja_Zenist
