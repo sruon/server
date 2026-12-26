@@ -181,8 +181,6 @@ quest.sections =
             return status == xi.questStatus.QUEST_ACCEPTED and vars.Prog == 4
         end,
 
-        -- Instance entry handled in instance script
-
         [xi.zone.BASTOK_MARKETS_S] =
         {
             -- Reminders
@@ -190,6 +188,23 @@ quest.sections =
             ['Engelhart'] = quest:event(18),
             ['Pagdako'] = quest:event(20),
             ['Blatherix'] = quest:event(24),
+        },
+    },
+
+    -- The key is taken a moment after arrival. Someone who logs back in does not see this again.
+    {
+        check = function(player, status, vars)
+            return status == xi.questStatus.QUEST_ACCEPTED and
+                (vars.Prog == 4 or vars.Prog == 7)
+        end,
+
+        [xi.zone.RUHOTZ_SILVERMINES] =
+        {
+            onZoneIn = function(player, prevZone)
+                if player:hasKeyItem(xi.keyItem.MINE_SHAFT_KEY) then
+                    return 4
+                end
+            end,
         },
     },
 

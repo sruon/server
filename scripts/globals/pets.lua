@@ -1,7 +1,7 @@
 -----------------------------------
 -- Pet Global Functions
 -----------------------------------
-require('scripts/globals/nyzul/pathos')
+require('scripts/globals/instance/kinds/nyzul/pathos')
 -----------------------------------
 xi = xi or {}
 xi.pet = xi.pet or {}

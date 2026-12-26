@@ -1647,8 +1647,6 @@ templates:
       behaviors:
         aggressive: true
         links:      true
-      spawn:
-        type: [scripted]
       stats:
         hp: 2500
 
@@ -1671,8 +1669,6 @@ templates:
       behaviors:
         aggressive: true
         links:      true
-      spawn:
-        type: [scripted]
       stats:
         hp: 2100
 
@@ -2145,8 +2141,11 @@ spawns:
     level:    [60, 60]
   17158202:
     template: Guivre
+    at:       [184.633, -16.036, -143.031, 73]
+    level:    [83, 83]
   17158203:
     template: Lambton_Worm
+    at:       [184.633, -16.036, -143.031, 73]
   17158204:
     template: Brass_Quadav_past
     script:   Brass_Quadav

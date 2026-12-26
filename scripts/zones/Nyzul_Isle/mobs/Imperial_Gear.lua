@@ -13,9 +13,7 @@ entity.onMobSpawn = function(mob)
         return
     end
 
-    local progress = instance:getProgress()
-
-    if progress >= 24 then
+    if instance:getStage() == 2 then
         local mobs = instance:getMobs()
 
         for i, v in pairs(mobs) do

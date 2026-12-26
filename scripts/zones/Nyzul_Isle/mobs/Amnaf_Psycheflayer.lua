@@ -43,7 +43,7 @@ entity.onMobDespawn = function(mob)
         return
     end
 
-    instance:setProgress(instance:getProgress() + 2)
+    instance:setProgress(instance:getProgress() + 1)
 end
 
 return entity

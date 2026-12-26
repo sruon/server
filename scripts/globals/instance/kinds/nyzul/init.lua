@@ -1,9 +1,11 @@
 -----------------------------------
--- Assault 51 : Nyzul Isle Investigation
+-- Instance class: Nyzul Isle
+-- The Rune of Transfer picks each floor, its layout and its objective.
+-----------------------------------
+require('scripts/globals/instance/base')
 -----------------------------------
 local ID = zones[xi.zone.NYZUL_ISLE]
 -----------------------------------
-local instanceObject = {}
 
 local function pickSetPoint(instance)
     local chars        = instance:getChars()
@@ -88,76 +90,24 @@ local function pickSetPoint(instance)
     instance:setLocalVar('menuChoice', math.randomInt(1, 20))
 end
 
--- Requirements for the first player registering the instance
-instanceObject.registryRequirements = function(player)
-    return player:hasKeyItem(xi.keyItem.NYZUL_ISLE_ASSAULT_ORDERS)
-end
+---@class TInstanceNyzul : TInstance
+InstanceNyzul = InstanceNyzul or Instance:extend()
 
--- Requirements for further players entering an already-registered instance
-instanceObject.entryRequirements = function(player)
-    return player:hasKeyItem(xi.keyItem.NYZUL_ISLE_ASSAULT_ORDERS)
-end
-
--- Called on the instance once it is created and ready
-instanceObject.onInstanceCreated = function(instance)
-end
-
--- Once the instance is ready inform the requester that it's ready
-instanceObject.onInstanceCreatedCallback = function(player, instance)
-    xi.instance.onInstanceCreatedCallback(player, instance)
-
-    -- Kill the Nyzul Isle update spam
-    for _, v in ipairs(player:getParty()) do
-        if v:getZoneID() == instance:getEntranceZoneID() then
-            v:updateEvent(405, 3, 3, 3, 3, 3, 3, 3)
-        end
-    end
-end
-
--- When the player zones into the instance
-instanceObject.afterInstanceRegister = function(player)
-    local instance = player:getInstance()
-
+function InstanceNyzul:onFirstEnter(player, instance)
     player:messageName(ID.text.COMMENCE, player, 51)
     player:messageName(ID.text.TIME_TO_COMPLETE, player, instance:getTimeLimit() / 60)
 
     player:addTempItem(xi.item.UNDERSEA_RUINS_FIREFLIES)
     player:setCharVar('assaultEntered', 1)
-    player:delKeyItem(xi.keyItem.NYZUL_ISLE_ASSAULT_ORDERS)
-    player:messageSpecial(ID.text.KEYITEM_LOST, xi.keyItem.NYZUL_ISLE_ASSAULT_ORDERS)
 end
 
--- Instance 'tick'
-instanceObject.onInstanceTimeUpdate = function(instance, elapsed)
-    xi.instance.updateInstanceTime(instance, elapsed, ID.text)
-end
-
--- On fail
-instanceObject.onInstanceFailure = function(instance)
-    local chars = instance:getChars()
-
-    for _, players in ipairs(chars) do
-        players:messageSpecial(ID.text.MISSION_FAILED, 10, 10)
-        players:startCutscene(1)
+function InstanceNyzul:onProgress(instance, progress)
+    if progress > 0 and xi.nyzul.handleProgress(instance, progress) then
+        xi.nyzul.activateRuneOfTransfer(instance)
     end
 end
 
--- When something in the instance calls: instance:setProgress(...)
-instanceObject.onInstanceProgressUpdate = function(instance, progress)
-    if progress > 0 then
-        if xi.nyzul.handleProgress(instance, progress) then
-            xi.nyzul.activateRuneOfTransfer(instance)
-        end
-    end
-end
-
--- On win
-instanceObject.onInstanceComplete = function(instance)
-end
-
--- Standard event hooks, these will take priority over everything apart from m_event.Script
--- Omitting this will fallthrough to the same calls in the Zone.lua
-instanceObject.onEventUpdate = function(player, csid, option, npc)
+function InstanceNyzul:onEventUpdate(player, csid, option, npc)
     if csid == 95 then
         local instance = player:getInstance()
 
@@ -167,22 +117,14 @@ instanceObject.onEventUpdate = function(player, csid, option, npc)
     end
 end
 
-instanceObject.onEventFinish = function(player, csid, option, npc)
+function InstanceNyzul:onEventFinish(player, csid, option, npc)
     local instance = player:getInstance()
-    local chars    = instance:getChars()
-
-    if csid == 1 then
-        for _, players in ipairs(chars) do
-            players:setPos(0, 0, 0, 0, xi.zone.ALZADAAL_UNDERSEA_RUINS)
-        end
-    elseif csid == 95 then
-        if instance:getLocalVar('runeHandler') == player:getID() then
-            xi.nyzul.prepareMobs(instance)
-            xi.nyzul.removePathos(instance)
-            xi.nyzul.addFloorPathos(instance)
-            instance:setLocalVar('runeHandler', 0)
-        end
+    if csid ~= 95 or instance:getLocalVar('runeHandler') ~= player:getID() then
+        return
     end
-end
 
-return instanceObject
+    xi.nyzul.prepareMobs(instance)
+    xi.nyzul.removePathos(instance)
+    xi.nyzul.addFloorPathos(instance)
+    instance:setLocalVar('runeHandler', 0)
+end

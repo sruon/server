@@ -4,7 +4,6 @@
 -- Notes: Displays currentFloor floor objective, activates when objective completed.
 -----------------------------------
 local ID = zones[xi.zone.NYZUL_ISLE]
-require('scripts/zones/Nyzul_Isle/instances/nyzul_isle_investigation')
 -----------------------------------
 ---@type TNpcEntity
 local entity = {}
@@ -60,11 +59,7 @@ entity.onEventFinish = function(player, csid, option, npc)
     local chars = instance:getChars()
     local mobs  = instance:getMobs()
 
-    if csid == 1 then
-        for _, players in ipairs(chars) do
-            players:setPos(0, 0, 0, 0, xi.zone.ALZADAAL_UNDERSEA_RUINS)
-        end
-    elseif
+    if
         csid == 201 and
         option ~= utils.EVENT_CANCELLED_OPTION and
         instance:getLocalVar('runeHandler') == player:getID()
@@ -115,8 +110,9 @@ entity.onEventFinish = function(player, csid, option, npc)
                 players:setCharVar('AssaultComplete', 1)
                 players:addCurrency('nyzul_isle_assault_point', tokens)
                 players:messageSpecial(ID.text.OBTAIN_TOKENS, tokens)
-                players:startCutscene(1)
             end
+
+            instance:complete()
         end
 
         if option >= 2 and npc:getLocalVar('cued') == 0 then

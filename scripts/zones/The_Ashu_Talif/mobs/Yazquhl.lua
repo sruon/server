@@ -158,12 +158,6 @@ end
 entity.onMobDeath = function(mob, player, optParams)
     if optParams.isKiller or optParams.noKiller then
         mob:showText(mob, ID.text.YAZQUHL_DEATH)
-
-        local instance = mob:getInstance()
-
-        if instance then
-            instance:setProgress(instance:getProgress() + 1)
-        end
     end
 end
 

@@ -14,16 +14,12 @@ entrances:
 instances:
 
   behind_the_sluices:
-    kind:       mission
     entrance:   sluice_gate
     args:       [258, 8]
     time_limit: 30
     start:      [-153.000, -5.700, -380.000]
-    outcome:
-      win: {event: 1000, at: [-530.600, -5.700, 59.900, 128]}
-    exit: {at: [-529.361, -7.000, 59.988, 0]}
+    exit: {at: [-529.361, -7.000, 59.988, 0], win: {event: 1000, at: [-530.600, -5.700, 59.900, 128]}}
     mobs:
       - Arciela: [17838146]
-      - The_Keeper
-      - Mistdagger
-      - The_Briars
+    groups:
+      enemies: [The_Keeper, Mistdagger, The_Briars]

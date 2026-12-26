@@ -123,8 +123,6 @@ templates:
       behaviors:
         aggressive:     true
         true_detection: true
-      spawn:
-        type: [scripted]
       stats:
         hp: 30000
 
@@ -270,8 +268,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
       stats:
         mp: 9999
       mob_mods:
@@ -3873,8 +3869,6 @@ templates:
         entity_flags: 1563
         name_prefix:    32
         hitbox:         15
-      spawn:
-        type: [scripted]
       stats:
         hp: 1000
     allegiance: player
@@ -4859,8 +4853,6 @@ templates:
       behaviors:
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Razfahd:
     id:         3332
@@ -4881,8 +4873,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
       mob_mods:
         always_aggro: 1
 

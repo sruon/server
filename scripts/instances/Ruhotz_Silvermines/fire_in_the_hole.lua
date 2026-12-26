@@ -1,6 +1,6 @@
 -----------------------------------
 -- Quest: Fire in the Hole
+-- TODO: Objective
 -----------------------------------
-local instanceObject = {}
 
-return instanceObject
+return Instance:new()

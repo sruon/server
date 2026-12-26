@@ -14,7 +14,7 @@ entity.onMobSpawn = function(mob)
     end
 
     -- Stage 2 Adjustments
-    if instance:getProgress() >= 10 then
+    if instance:getStage() == 2 then
         -- Don't let Amnaf wander back to the original spawn position
         mob:setMobMod(xi.mobMod.NO_MOVE, 1)
 
@@ -46,43 +46,23 @@ entity.onMobEngage = function(mob, target)
     -- Relax movement lock
     mob:setMobMod(xi.mobMod.NO_MOVE, 0)
 
-    -- Stage AI flags
-    local form       = mob:getLocalVar('SegmentChanged')
-    local form1Gears = mob:getLocalVar('Form1Gears')
-    local form2Gears = mob:getLocalVar('Form2Gears')
-
-    -- 4 gears spawn on Stage 1 of the Fight
-    if form1Gears == 0 then
-        mob:showText(mob, ID.text.FORMATION_GELINCIK)
-        SpawnMob(ID.mob.IMPERIAL_GEAR_OFFSET, instance):updateEnmity(target)
-        SpawnMob(ID.mob.IMPERIAL_GEAR_OFFSET + 1, instance):updateEnmity(target)
-        SpawnMob(ID.mob.IMPERIAL_GEAR_OFFSET + 2, instance):updateEnmity(target)
-        SpawnMob(ID.mob.IMPERIAL_GEAR_OFFSET + 3, instance):updateEnmity(target)
-        mob:setLocalVar('Form1Gears', 1)
+    if mob:getLocalVar('gearsCalled') == 1 then
+        return
     end
 
-    -- 4 more gears spawn on Stage 2 of the Fight
-    if
-        form == 1 and
-        form2Gears == 0
-    then
+    mob:setLocalVar('gearsCalled', 1)
+
+    if mob:getLocalVar('SegmentChanged') == 0 then
+        mob:showText(mob, ID.text.FORMATION_GELINCIK)
+    else
         mob:showText(mob, ID.text.SURRENDER)
+    end
 
-        local gearList =
-        {
-            ID.mob.IMPERIAL_GEAR_OFFSET,
-            ID.mob.IMPERIAL_GEAR_OFFSET + 1,
-            ID.mob.IMPERIAL_GEAR_OFFSET + 2,
-            ID.mob.IMPERIAL_GEAR_OFFSET + 3,
-        }
-
-        for _, gearId in ipairs(gearList) do
-            local gear = SpawnMob(gearId, instance)
-
-            if gear then
-                gear:updateEnmity(target)
-                gear:setLocalVar('Form2Gears', 1)
-            end
+    -- Four gears join him in both stages.
+    for gearId = ID.mob.IMPERIAL_GEAR_OFFSET, ID.mob.IMPERIAL_GEAR_OFFSET + 3 do
+        local gear = SpawnMob(gearId, instance)
+        if gear then
+            gear:updateEnmity(target)
         end
     end
 end
@@ -113,7 +93,7 @@ entity.onMobFight = function(mob, target)
                 return
             end
 
-            instance:setProgress(instance:getProgress() + 10)
+            DespawnMob(mob:getID(), instance)
         end
     end
 end
@@ -134,7 +114,7 @@ entity.onMobDespawn = function(mob)
         return
     end
 
-    instance:setProgress(instance:getProgress() + 10)
+    instance:setProgress(instance:getProgress() + 1)
 end
 
 return entity

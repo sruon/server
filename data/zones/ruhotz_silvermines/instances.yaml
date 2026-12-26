@@ -18,25 +18,29 @@ entrances:
 
 instances:
 
+  doomvoid:
+    time_limit: 60
+    start:      [219.627, -15.308, -179.140, 190]
+    exit: {zone: north_gustaberg_s, event: 10000, at: [-81.264, -0.191, -13.855, 188]}
+    mobs:
+      - Guivre
+      - Lambton_Worm
+
   light_in_the_darkness:
-    kind:       quest
     entrance:   corroded_door
     args:       [0, 0, 19]
+    needs:      {key_item: mine_shaft_key}
     time_limit: 30
     start:      [-22.500, 1.600, 40.000, 192]
-    outcome:
-      win: {event: 10000}
-    exit: {at: [-385.602, 21.970, 456.359, 0]}
-    mobs:
-      - Sapphirine_Quadav
-      - Sapphire_Quadav
+    exit: {at: [-385.602, 21.970, 456.359, 0], win: {event: 10000}}
+    groups:
+      quadav: [Sapphirine_Quadav, Sapphire_Quadav]
     npcs:
       - blank: [17158394, 17158395, 17158396]
       - Volker
       - csnpc
 
   fire_in_the_hole:
-    kind:       quest
     entrance:   stonehoused_adit
     args:       [0, 0, 36]
     time_limit: 30

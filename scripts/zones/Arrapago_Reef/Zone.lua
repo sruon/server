@@ -113,20 +113,6 @@ zoneObject.onEventUpdate = function(player, csid, option, npc)
 end
 
 zoneObject.onEventFinish = function(player, csid, option, npc)
-    -- Enter instance: Illrusi Atoll
-    if csid == 108 then
-        player:setPos(0, 0, 0, 0, 55)
-
-    -- Party member entry cutscene, shared by Black Coffin and Ilrusi assaults.
-    elseif csid == 222 then
-        -- Only zone the player here for Black Coffin (The Ashu Talif).
-        -- Ilrusi assault members are teleported by the leader's confirm event (xi.instance.onEventFinish);
-        -- zoning them here too caused a double teleport to the wrong destination.
-        local instance = player:getInstance()
-        if instance and instance:getZone():getID() == xi.zone.THE_ASHU_TALIF then
-            player:setPos(0, 0, 0, 0, xi.zone.THE_ASHU_TALIF)
-        end
-    end
 end
 
 return zoneObject
