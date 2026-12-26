@@ -73,6 +73,22 @@ end
 function InstanceAssault:onTrigger(player, npc)
     if npc:getName() == 'Ancient_Lockbox' then
         xi.assault.onLockboxTrigger(player, npc)
+    elseif
+        npc:getName() == 'Rune_of_Release' and
+        npc:getInstance():completed()
+    then
+        player:startEvent(100, xi.assault.missionToArea[self.assault.mission])
+    end
+end
+
+function InstanceAssault:onEventFinish(player, csid, option, npc)
+    local instance = player:getInstance()
+    if
+        csid == 100 and
+        option == 1 and
+        instance:completed()
+    then
+        self:pay(instance)
     end
 end
 
@@ -98,7 +114,11 @@ function InstanceAssault:onComplete(instance)
     GetNPCByID(ID.npc.ANCIENT_LOCKBOX, instance):setStatus(xi.status.NORMAL)
 
     for _, player in pairs(instance:getChars()) do
-        player:messageSpecial(ID.text.RUNE_UNLOCKED_POS, grid.x, grid.z)
+        if grid then
+            player:messageSpecial(ID.text.RUNE_UNLOCKED_POS, grid.x, grid.z)
+        else
+            player:messageSpecial(ID.text.RUNE_UNLOCKED)
+        end
     end
 end
 
@@ -114,24 +134,34 @@ function InstanceAssault:onFail(instance)
 end
 
 -----------------------------------
--- The Rune of Release pays everyone and lets them out.
+-- For scripts
 -----------------------------------
-xi.assault.onRuneOfReleaseFinish = function(player, csid, option)
-    local instance = player:getInstance()
-    if
-        csid ~= 100 or
-        option ~= 1 or
-        not instance or
-        not instance:completed()
-    then
-        return
+
+-- What the run is worth to each of up to three players. For those where it depends on how it went.
+function InstanceAssault:getPoints(instance)
+    return self.assault.points
+end
+
+-- Returns false when they have one.
+function InstanceAssault:giveTempItem(player, itemId)
+    if not player:addTempItem(itemId) then
+        return false
     end
 
-    local assault    = instance:getAssault()
-    local area       = xi.assault.missionToArea[assault.mission]
-    local text       = zones[player:getZoneID()].text
+    player:messageSpecial(zones[player:getZoneID()].text.TEMP_ITEM, itemId)
+
+    return true
+end
+
+-----------------------------------
+-- The Rune of Release pays everyone and lets them out.
+-----------------------------------
+function InstanceAssault:pay(instance)
+    local mission    = self.assault.mission
+    local area       = xi.assault.missionToArea[mission]
+    local text       = zones[instance:getZone():getID()].text
     local members    = instance:getChars()
-    local basePoints = assault.points * (1 - math.max((#members - 3) * 0.1, 0))
+    local basePoints = self:getPoints(instance) * (1 - math.max((#members - 3) * 0.1, 0))
 
     for _, member in pairs(members) do
         if member:getLocalVar('AssaultPointsAwarded') == 0 then
@@ -146,7 +176,7 @@ xi.assault.onRuneOfReleaseFinish = function(player, csid, option)
             end
 
             -- First win
-            if not member:hasCompletedAssault(assault.mission) then
+            if not member:hasCompletedAssault(mission) then
                 points    = points * 1.5
                 promotion = 5
             end
