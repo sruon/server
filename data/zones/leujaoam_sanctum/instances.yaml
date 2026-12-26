@@ -53,17 +53,357 @@ instances:
     entrance:   runic_seal
     slot:       1
     time_limit: 30
-    start:      [-432.000, -27.627, 169.000, 131]
+    start:      [-432.000, -27.627, 169.000, 129]
     assault:
       mission:         orichalcum_survey
       suggested_level: 50
+      points:          1200
+      release_grid:    H-8
+      rune_of_release: [-432.000, -27.627, 169.000, 129]
+      ancient_lockbox: [-432.000, -27.588, 167.000, 129]
+      loot:
+        appraisal:
+          - chance: 100
+            one_of:
+              '???_box':      54
+              '???_necklace': 38
+              '???_gloves':   8
+        bonus:
+          - {item: remedy, chance: 85}
+          - {item: hi-potion_+3, chance: 77}
     mobs:
       - Qiqirn_Miner
-      - Mineral_Eater
+    groups:
+      worms: [Mineral_Eater]
     npcs:
       - Ancient_Lockbox
       - Rune_of_Release
       - Mining_Point: [17060016, 17060017, 17060018, 17060019, 17060020, 17060021, 17060022, 17060023, 17060024, 17060025]
       - Mulwahah
-      - _1xa
-      - _1xk
+    doors:
+      open: [_1xo]
+      shut: [_1xd, _1xe, _1xq, _jxd]
+    places:
+      mining_points:
+        - [-530.490, -52.122, 238.786, 0]
+        - [-519.909, -52.000, 208.974, 0]
+        - [-544.057, -51.183, 203.844, 0]
+        - [-511.113, -52.423, 209.684, 0]
+        - [-539.741, -52.000, 279.225, 0]
+        - [-423.545, -23.738, 242.953, 0]
+        - [-445.910, -24.132, 247.140, 0]
+        - [-352.866, -28.076, 219.433, 0]
+        - [-423.000, -32.000, 317.828, 0]
+        - [-418.707, -32.009, 315.509, 0]
+        - [-432.254, -51.836, 235.488, 0]
+        - [-520.115, -52.500, 237.503, 0]
+        - [-464.399, -27.816, 337.341, 0]
+        - [-441.551, -24.500, 240.683, 0]
+        - [-331.361, 3.788, 178.428, 0]
+        - [-361.864, 3.588, 148.353, 0]
+        - [-310.441, -0.066, 224.163, 0]
+        - [-452.512, -23.847, 61.769, 0]
+        - [-484.077, -28.000, 100.516, 0]
+        - [-414.012, -32.564, 308.767, 0]
+        - [-316.589, -27.882, 247.578, 0]
+        - [-551.561, -51.654, 207.978, 0]
+        - [-508.033, -41.811, 300.959, 0]
+        - [-437.788, -24.031, 247.165, 0]
+        - [-423.198, -23.501, 234.525, 0]
+        - [-333.055, 4.643, 173.436, 0]
+        - [-340.608, 3.322, 179.463, 0]
+        - [-325.655, 0.000, 201.256, 0]
+        - [-460.288, -28.030, 86.522, 0]
+        - [-383.191, -0.531, 103.977, 0]
+        - [-371.402, -28.000, 181.017, 0]
+        - [-385.141, -28.105, 180.089, 0]
+        - [-425.876, -32.587, 331.704, 0]
+        - [-448.272, -55.868, 151.771, 0]
+        - [-327.724, -27.453, 235.233, 0]
+
+  shanarha_grass_conservation:
+    entrance:   runic_seal
+    slot:       1
+    time_limit: 30
+    start:      [258.776, -3.499, -239.379, 4]
+    assault:
+      mission:         shanarha_grass_conservation
+      suggested_level: 50
+      release_grid:    I-9
+      rune_of_release: [258.776, -3.499, -239.379, 4]
+      ancient_lockbox: [260.789, -2.785, -233.754, 235]
+      loot:
+        appraisal:
+          - chance: 100
+            one_of:
+              '???_sash': 67
+              '???_box':  33
+        bonus:
+          - {item: reraiser, chance: 1}
+          - {item: hi-reraiser, chance: 1}
+          - {item: hi-potion_+3, chance: 71}
+          - {item: remedy, chance: 83}
+    groups:
+      coneys: [Coney]
+    npcs:
+      - Ancient_Lockbox
+      - Rune_of_Release
+      - Vegetation
+    doors:
+      open: [_1xc, _1xz, _jx6, _jx7]
+      shut: [_1x7, _1x8, _1x9, _1xa, _1xb, _1xl, _1xm, _1xv]
+
+  counting_sheep:
+    entrance:   runic_seal
+    slot:       1
+    time_limit: 15
+    start:      [-59.543, -3.499, 197.311, 193]
+    assault:
+      mission:         counting_sheep
+      suggested_level: 60
+      release_grid:    I-9
+      rune_of_release: [-59.543, -3.499, 197.311, 193]
+      ancient_lockbox: [-56.188, -3.500, 190.055, 75]
+      loot:
+        appraisal:
+          - chance: 100
+            one_of:
+              '???_dagger': 63
+              '???_box':    37
+        bonus:
+          - {item: hi-potion_+2, chance: 100}
+          - {item: hi-potion_tank, chance: 47}
+          - {item: hi-ether_tank, chance: 1}
+          - {item: reraiser, chance: 32}
+    npcs:
+      - Ancient_Lockbox
+      - Rune_of_Release
+      - Ice_Cage: [17059914, 17059915]
+      - Qiqirn_Shepherd: [17059924, 17059926]
+      - Qiqirn_Mine: [17059925]
+      - Qiqirn_Mine_Baron
+      - Qiqirn_Greengrocer
+      - Qiqirn_Dealer
+      - Karakul: [17059934, 17059935]
+      - Mining_Point: [17060067, 17060068, 17060069, 17060070, 17060071, 17060072, 17060073, 17060074, 17060075, 17060076, 17060077, 17060078]
+      - Harvesting_Point: [17060088, 17060089, 17060090, 17060091, 17060092, 17060093, 17060094, 17060095, 17060096, 17060097, 17060098, 17060099]
+    doors:
+      open: [_jxh]
+      shut: [_1xk, _1xs, _jxi, _jxj]
+    places:
+      mining_points:
+        - [-87.082, -4.293, 263.852, 0]
+        - [-91.359, -4.571, 186.000, 0]
+        - [-61.185, -3.790, 177.339, 0]
+        - [-55.428, -4.211, 214.502, 0]
+        - [-70.749, -4.649, 185.956, 0]
+        - [-54.447, -4.000, 195.965, 0]
+        - [-64.264, -4.064, 193.810, 0]
+        - [-55.562, -4.056, 186.334, 0]
+        - [-59.460, -3.284, 193.321, 0]
+        - [-59.391, -3.809, 185.533, 0]
+        - [-60.358, -3.633, 182.587, 0]
+        - [-65.109, -4.008, 204.257, 0]
+        - [18.671, -3.403, 195.619, 0]
+      harvesting_points:
+        - [-94.703, -3.590, 256.424, 0]
+        - [-58.818, -3.443, 185.530, 0]
+        - [-60.733, -3.132, 183.344, 0]
+        - [-5.976, -2.975, 203.176, 0]
+        - [-101.447, -3.500, 233.018, 0]
+        - [-137.617, -3.866, 257.097, 0]
+
+  supplies_recovery:
+    entrance:   runic_seal
+    slot:       1
+    time_limit: 30
+    start:      [182.691, -3.364, 141.424, 135]
+    assault:
+      mission:         supplies_recovery
+      suggested_level: 70
+      points:          1000
+      release_grid:    J-7
+      rune_of_release: [182.691, -3.364, 141.424, 135]
+      ancient_lockbox: [183.691, -3.364, 141.424, 135]
+      loot:
+        appraisal:
+          - chance: 100
+            one_of:
+              '???_dagger': 50
+              '???_box':    38
+              '???_gloves': 12
+        bonus:
+          - {item: hi-potion_+3, chance: 88}
+          - {item: hi-reraiser, chance: 50}
+          - {item: hi-potion_tank, chance: 62}
+          - {item: hi-ether_tank, chance: 38}
+    mobs:
+      - Gasharyad
+      - Salimuhl
+    groups:
+      imps: [Imp]
+    npcs:
+      - Ancient_Lockbox
+      - Rune_of_Release
+      - Kuihlud
+    doors:
+      open: [_1xh, _1xj]
+      shut: [_1xg, _1xi, _1xk, _1xl, _1xm, _1xu, _jxa]
+
+  azure_experiments:
+    entrance:   runic_seal
+    slot:       1
+    time_limit: 30
+    start:      [82.787, -3.086, 323.746, 145]
+    assault:
+      mission:         azure_experiments
+      suggested_level: 70
+      points:          1000
+      release_grid:    G-7
+      rune_of_release: [82.787, -3.086, 323.746, 145]
+      ancient_lockbox: [83.787, -3.086, 323.746, 145]
+      loot:
+        appraisal:
+          - chance: 100
+            one_of:
+              '???_box':      39
+              '???_ring':     32
+              '???_footwear': 27
+              '???_sword':    2
+        bonus:
+          - {item: hi-potion_+3, chance: 100}
+          - {item: hi-ether_tank, chance: 28}
+          - {item: hi-potion_tank, chance: 20}
+          - {item: hi-reraiser, chance: 28}
+    groups:
+      west:
+        - Lamia_Prosector: [17059948]
+        - Lamia_Bowyer: [17059949]
+        - Lamia_Sharper: [17059956]
+      north_west:
+        - Lamia_Sharper: [17059950]
+        - Lamia_Prosector: [17059951]
+      east:
+        - Lamia_Prosector: [17059954]
+        - Lamia_Bowyer: [17059955]
+      south:
+        - Lamia_Bowyer: [17059952]
+        - Lamia_Sharper: [17059953]
+        - Lamia_Prosector: [17059957]
+    npcs:
+      - Ancient_Lockbox
+      - Rune_of_Release
+      - Nareema
+    doors:
+      shut: [_1xm, _1xs, _1xt, _1xu]
+
+  imperial_code:
+    entrance:   runic_seal
+    slot:       1
+    time_limit: 30
+    start:      [-320.000, -4.000, -440.700, 142]
+    assault:
+      mission:         imperial_code
+      suggested_level: 70
+      points:          1333
+      release_grid:    G-8
+      rune_of_release: [-326.000, 3.970, -287.000, 192]
+      ancient_lockbox: [-323.000, 4.300, -287.000, 192]
+      loot:
+        appraisal:
+          - chance: 100
+            one_of:
+              '???_ring':     39
+              '???_box':      32
+              '???_necklace': 29
+        bonus:
+          - {item: hi-ether_tank, chance: 22}
+          - {item: hi-potion_+3, chance: 60}
+          - {item: hi-potion_tank, chance: 15}
+          - {item: hi-reraiser, chance: 18}
+    mobs:
+      - Kusa
+      - Kudagitsune
+    groups:
+      spies: [Saizo, Oko, Danzo]
+    npcs:
+      - Ancient_Lockbox
+      - Rune_of_Release
+      - qm0
+    doors:
+      open: [_1xx]
+      shut: [_1x3]
+
+  red_versus_blue:
+    entrance:   runic_seal
+    slot:       1
+    time_limit: 30
+    start:      [19.990, -7.500, -363.797, 172]
+    assault:
+      mission:         red_versus_blue
+      suggested_level: 70
+      release_grid:    G-9
+      rune_of_release: [20.023, -7.500, -356.723, 59]
+      ancient_lockbox: [20.023, -7.500, -358.723, 59]
+      loot:
+        appraisal:
+          - chance: 100
+            one_of:
+              '???_box':     46
+              '???_sash':    29
+              '???_earring': 24
+              '???_sword':   1
+        bonus:
+          - {item: hi-potion_+3, chance: 90}
+          - {item: hi-reraiser, chance: 27}
+          - {item: hi-ether_tank, chance: 24}
+          - {item: hi-potion_tank, chance: 30}
+    mobs:
+      - Shailham
+      - Dhiadjhar
+      - Zhadjaraf
+      - Ganmuul
+      - Jalyaat
+      - Rahdjab
+      - Ghahnis
+      - Tahbmar
+      - Rhushouf
+    groups:
+      vanguard: [Shayaam, Habraheem, Bashdeel, Wharadi, Hkadouf, Afrhaad]
+      raubahn: [Raubahn, Ghayaraan, Krinahal, Varajahl, Mareyamad, Qudeen, Salyhaar, Sharayaan, Ubdeen]
+      ambush: [Nareema, Udhaaman, Yhalbin]
+    npcs:
+      - Ancient_Lockbox
+      - Rune_of_Release
+    doors:
+      open: [_jxk]
+      shut: [_1x6, _1x9, _1xa, _jx5]
+
+  bloody_rondo:
+    entrance:   runic_seal
+    slot:       1
+    time_limit: 30
+    start:      [424.000, 4.300, -341.000, 0]
+    assault:
+      mission:         bloody_rondo
+      suggested_level: 70
+      points:          1500
+      rune_of_release: [506.000, 4.700, -302.000, 128]
+      ancient_lockbox: [504.000, 4.700, -302.000, 128]
+      loot:
+        appraisal:
+          - chance: 100
+            one_of:
+              '???_box':    60
+              '???_gloves': 40
+        bonus:
+          - {item: hi-potion_+3, chance: 100}
+          - {item: hi-reraiser, chance: 20}
+          - {item: hi-potion_tank, chance: 40}
+          - {item: hi-ether_tank, chance: 40}
+    groups:
+      count: [Count_Dracula]
+      doppelganger: [Cursed_Doppelganger]
+    npcs:
+      - Ancient_Lockbox
+      - Rune_of_Release

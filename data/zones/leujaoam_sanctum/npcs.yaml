@@ -8,9 +8,9 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
-      moving: 32768
-    status:   status_7
+        model: 1580
+      entity_flags: 2179
+    status:   normal
     widescan: true
 
   17059912:
@@ -19,9 +19,9 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
-      moving: 32768
-    status:   status_7
+        model: 1580
+      entity_flags: 2179
+    status:   normal
     widescan: true
 
   17059913:
@@ -30,31 +30,33 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
-      moving: 32768
-    status:   status_7
+        model: 1580
+      entity_flags: 2179
+    status:   normal
     widescan: true
 
   17059914:
     script:       Ice_Cage
     display_name: Ice Cage
+    at:           [-99.903, -7.344, 240.145, 0]
     render:
       look:
         type:  standard
-        model: 50
-      moving: 32768
-    status:   status_7
+        model: 1580
+      entity_flags: 2179
+    status:   normal
     widescan: true
 
   17059915:
     script:       Ice_Cage
     display_name: Ice Cage
+    at:           [-40.141, -8.330, 220.409, 0]
     render:
       look:
         type:  standard
-        model: 50
-      moving: 32768
-    status:   status_7
+        model: 1580
+      entity_flags: 2179
+    status:   normal
     widescan: true
 
   17059916:
@@ -63,8 +65,9 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1735
+      entity_flags: 133
+    status:   normal
     widescan: true
 
   17059917:
@@ -73,8 +76,10 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
-    status:   status_7
+        model: 1790
+      entity_flags: 641
+      animation_sub: 8
+    status:   disappear
     widescan: true
 
   17059918:
@@ -83,8 +88,9 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1735
+      entity_flags: 133
+    status:   normal
     widescan: true
 
   17059919:
@@ -93,8 +99,10 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
-    status:   status_7
+        model: 1790
+      entity_flags: 641
+      animation_sub: 8
+    status:   normal
     widescan: true
 
   17059920:
@@ -103,8 +111,9 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1735
+      entity_flags: 133
+    status:   normal
     widescan: true
 
   17059921:
@@ -113,8 +122,10 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
-    status:   status_7
+        model: 1790
+      entity_flags: 641
+      animation_sub: 8
+    status:   disappear
     widescan: true
 
   17059922:
@@ -123,8 +134,9 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1735
+      entity_flags: 133
+    status:   normal
     widescan: true
 
   17059923:
@@ -133,38 +145,47 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
-    status:   status_7
+        model: 1790
+      entity_flags: 641
+      animation_sub: 8
+    status:   normal
     widescan: true
 
   17059924:
     script:       Qiqirn_Shepherd
     display_name: Qiqirn Shepherd
+    at:           [-80.219, -4.000, 183.303, 242]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1735
+      entity_flags: 133
+    status:   normal
     widescan: true
 
   17059925:
     script:       Qiqirn_Mine
     display_name: Qiqirn Mine
+    at:           [-40.236, -5.997, 220.059, 241]
     render:
       look:
         type:  standard
-        model: 50
-    status:   status_7
+        model: 1790
+      entity_flags: 641
+      animation_sub: 8
+    status:   disappear
     widescan: true
 
   17059926:
     script:       Qiqirn_Shepherd
     display_name: Qiqirn Shepherd
+    at:           [0.989, -4.477, 198.988, 157]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1735
+      entity_flags: 133
+    status:   normal
     widescan: true
 
   17059927:
@@ -173,38 +194,46 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
-    status:   status_7
+        model: 1790
+      entity_flags: 641
+      animation_sub: 8
+    status:   normal
     widescan: true
 
   17059928:
     script:       Qiqirn_Mine_Baron
     display_name: Qiqirn Mine Baron
+    at:           [-67.035, -4.266, 185.602, 222]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1735
+      entity_flags: 133
+    status:   normal
     widescan: true
 
   17059929:
     script:       Qiqirn_Greengrocer
     display_name: Qiqirn Greengrocer
+    at:           [-68.060, -4.572, 181.483, 48]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1735
+      entity_flags: 133
+    status:   normal
     widescan: true
 
   17059930:
     script:       Qiqirn_Dealer
     display_name: Qiqirn Dealer
+    at:           [-71.080, -4.727, 183.832, 139]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1735
+      entity_flags: 133
+    status:   normal
     widescan: true
 
   17059931:
@@ -213,8 +242,10 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 341
+      entity_flags: 131
+      animation_sub: 20
+    status:   normal
     widescan: true
 
   17059932:
@@ -223,8 +254,10 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 341
+      entity_flags: 131
+      animation_sub: 20
+    status:   normal
     widescan: true
 
   17059933:
@@ -233,28 +266,36 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 341
+      entity_flags: 131
+      animation_sub: 20
+    status:   normal
     widescan: true
 
   17059934:
     script:       Karakul
     display_name: Karakul
+    at:           [-92.998, -4.101, 259.074, 54]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 341
+      entity_flags: 131
+      animation_sub: 20
+    status:   normal
     widescan: true
 
   17059935:
     script:       Karakul
     display_name: Karakul
+    at:           [59.524, -4.573, 185.902, 251]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 341
+      entity_flags: 131
+      animation_sub: 20
+    status:   normal
     widescan: true
 
   17060013:
@@ -305,7 +346,7 @@ npcs:
         type:  standard
         model: 52
       moving: 7
-    status:  cutscene_only
+    status:  normal
     content: toau
 
   17060017:
@@ -317,7 +358,7 @@ npcs:
         type:  standard
         model: 52
       moving: 7
-    status:  cutscene_only
+    status:  normal
     content: toau
 
   17060018:
@@ -329,7 +370,7 @@ npcs:
         type:  standard
         model: 52
       moving: 7
-    status:  cutscene_only
+    status:  normal
     content: toau
 
   17060019:
@@ -341,7 +382,7 @@ npcs:
         type:  standard
         model: 52
       moving: 7
-    status:  cutscene_only
+    status:  normal
     content: toau
 
   17060020:
@@ -353,7 +394,7 @@ npcs:
         type:  standard
         model: 52
       moving: 7
-    status:  cutscene_only
+    status:  normal
     content: toau
 
   17060021:
@@ -365,7 +406,7 @@ npcs:
         type:  standard
         model: 52
       moving: 7
-    status:  cutscene_only
+    status:  normal
     content: toau
 
   17060022:
@@ -377,7 +418,7 @@ npcs:
         type:  standard
         model: 52
       moving: 7
-    status:  cutscene_only
+    status:  normal
     content: toau
 
   17060023:
@@ -389,7 +430,7 @@ npcs:
         type:  standard
         model: 52
       moving: 7
-    status:  cutscene_only
+    status:  normal
     content: toau
 
   17060024:
@@ -401,7 +442,7 @@ npcs:
         type:  standard
         model: 52
       moving: 7
-    status:  cutscene_only
+    status:  normal
     content: toau
 
   17060025:
@@ -413,7 +454,7 @@ npcs:
         type:  standard
         model: 52
       moving: 7
-    status:  cutscene_only
+    status:  normal
     content: toau
 
   17060026:
@@ -434,7 +475,7 @@ npcs:
         sub:   28672
       entity_flags: 27
       name_prefix:  32
-    status:   cutscene_only
+    status:   normal
     widescan: true
     content:  toau
 
@@ -872,11 +913,12 @@ npcs:
   17060067:
     script:       Mining_Point
     display_name: Mining Point
+    at:           [-87.082, -4.293, 263.852, 0]
     render:
       look:
         type:  standard
         model: 52
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17060068:
@@ -886,7 +928,7 @@ npcs:
       look:
         type:  standard
         model: 52
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17060069:
@@ -896,47 +938,51 @@ npcs:
       look:
         type:  standard
         model: 52
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17060070:
     script:       Mining_Point
     display_name: Mining Point
+    at:           [-91.359, -4.571, 186.000, 0]
     render:
       look:
         type:  standard
         model: 52
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17060071:
     script:       Mining_Point
     display_name: Mining Point
+    at:           [-54.447, -4.000, 195.965, 0]
     render:
       look:
         type:  standard
         model: 52
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17060072:
     script:       Mining_Point
     display_name: Mining Point
+    at:           [-59.460, -3.284, 193.321, 0]
     render:
       look:
         type:  standard
         model: 52
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17060073:
     script:       Mining_Point
     display_name: Mining Point
+    at:           [18.671, -3.403, 195.619, 0]
     render:
       look:
         type:  standard
         model: 52
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17060074:
@@ -946,7 +992,7 @@ npcs:
       look:
         type:  standard
         model: 52
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17060075:
@@ -956,7 +1002,7 @@ npcs:
       look:
         type:  standard
         model: 52
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17060076:
@@ -966,7 +1012,7 @@ npcs:
       look:
         type:  standard
         model: 52
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17060077:
@@ -976,7 +1022,7 @@ npcs:
       look:
         type:  standard
         model: 52
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17060078:
@@ -986,7 +1032,7 @@ npcs:
       look:
         type:  standard
         model: 52
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17060079:
@@ -1082,11 +1128,12 @@ npcs:
   17060088:
     script:       Harvesting_Point
     display_name: Harvesting Point
+    at:           [-94.703, -3.590, 256.424, 0]
     render:
       look:
         type:  standard
         model: 52
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17060089:
@@ -1096,7 +1143,7 @@ npcs:
       look:
         type:  standard
         model: 52
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17060090:
@@ -1106,47 +1153,51 @@ npcs:
       look:
         type:  standard
         model: 52
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17060091:
     script:       Harvesting_Point
     display_name: Harvesting Point
+    at:           [-58.818, -3.443, 185.530, 0]
     render:
       look:
         type:  standard
         model: 52
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17060092:
     script:       Harvesting_Point
     display_name: Harvesting Point
+    at:           [-60.733, -3.132, 183.344, 0]
     render:
       look:
         type:  standard
         model: 52
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17060093:
     script:       Harvesting_Point
     display_name: Harvesting Point
+    at:           [-60.733, -3.132, 183.344, 0]
     render:
       look:
         type:  standard
         model: 52
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17060094:
     script:       Harvesting_Point
     display_name: Harvesting Point
+    at:           [-5.976, -2.975, 203.176, 0]
     render:
       look:
         type:  standard
         model: 52
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17060095:
@@ -1156,7 +1207,7 @@ npcs:
       look:
         type:  standard
         model: 52
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17060096:
@@ -1166,37 +1217,40 @@ npcs:
       look:
         type:  standard
         model: 52
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17060097:
     script:       Harvesting_Point
     display_name: Harvesting Point
+    at:           [-101.447, -3.500, 233.018, 0]
     render:
       look:
         type:  standard
         model: 52
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17060098:
     script:       Harvesting_Point
     display_name: Harvesting Point
+    at:           [-137.617, -3.866, 257.097, 0]
     render:
       look:
         type:  standard
         model: 52
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17060099:
     script:       Harvesting_Point
     display_name: Harvesting Point
+    at:           [-137.617, -3.866, 257.097, 0]
     render:
       look:
         type:  standard
         model: 52
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17060100:
@@ -1224,7 +1278,7 @@ npcs:
         sub:   28672
       entity_flags: 27
       name_prefix:  32
-    status:  cutscene_only
+    status:  normal
     content: toau
 
   17060102:
@@ -1245,7 +1299,7 @@ npcs:
         sub:   28672
       entity_flags: 155
       name_prefix:   32
-    status:          cutscene_only
+    status:   normal
     speed:           40
     animation_speed: 40
     widescan:        true
@@ -1258,7 +1312,7 @@ npcs:
       look:
         type:  standard
         model: 52
-    status:  cutscene_only
+    status:  disappear
     content: toau
 
   17060104:

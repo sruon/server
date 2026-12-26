@@ -69,6 +69,7 @@ templates:
         hitbox:     12
       spawn:
         type: [scripted]
+    allegiance: player
 
   Coney:
     id:         774
@@ -167,8 +168,7 @@ templates:
         entity_flags: 155
         model_size:     1
         hitbox:        17
-      spawn:
-        type: [scripted]
+    allegiance: player
 
   Frozen_Bones:
     id:         1433
@@ -202,8 +202,7 @@ templates:
         entity_flags: 155
         model_size:     1
         hitbox:        17
-      spawn:
-        type: [scripted]
+    allegiance: player
 
   Gasharyad:
     id:         1474
@@ -221,8 +220,7 @@ templates:
         entity_flags: 155
         model_size:     1
         hitbox:        17
-      spawn:
-        type: [scripted]
+    allegiance: player
 
   Gelid_Bhoot:
     id:         1489
@@ -258,8 +256,7 @@ templates:
         entity_flags: 155
         model_size:     1
         hitbox:        17
-      spawn:
-        type: [scripted]
+    allegiance: player
 
   Ghayaraan:
     id:         1512
@@ -369,8 +366,7 @@ templates:
         entity_flags: 155
         model_size:     1
         hitbox:        17
-      spawn:
-        type: [scripted]
+    allegiance: player
 
   Krinahal:
     id:         2288
@@ -415,8 +411,6 @@ templates:
         hitbox:         8
       behaviors:
         aggressive: true
-      spawn:
-        type: [scripted]
       stats:
         mp: 9999
 
@@ -441,8 +435,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Lamia_Bowyer:
     id:         2325
@@ -635,8 +627,7 @@ templates:
         entity_flags: 131
         model_size:     1
         hitbox:        12
-      spawn:
-        type: [scripted]
+    allegiance: player
 
   Qudeen:
     id:         3279
@@ -675,8 +666,7 @@ templates:
         entity_flags: 155
         model_size:     1
         hitbox:        17
-      spawn:
-        type: [scripted]
+    allegiance: player
 
   Raubahn_redvsbl:
     id:         5751
@@ -716,8 +706,7 @@ templates:
         entity_flags: 155
         model_size:     1
         hitbox:        17
-      spawn:
-        type: [scripted]
+    allegiance: player
 
   Saizo:
     id:         3443
@@ -755,8 +744,7 @@ templates:
         entity_flags:  3
         model_size:    1
         hitbox:       17
-      spawn:
-        type: [scripted]
+    allegiance: player
 
   Salyhaar:
     id:         3447
@@ -796,8 +784,7 @@ templates:
         entity_flags: 155
         model_size:     1
         hitbox:        17
-      spawn:
-        type: [scripted]
+    allegiance: player
 
   Sharayaan:
     id:         3586
@@ -860,8 +847,7 @@ templates:
         entity_flags: 155
         model_size:     1
         hitbox:        17
-      spawn:
-        type: [scripted]
+    allegiance: player
 
   Ubdeen:
     id:         4073
@@ -992,8 +978,7 @@ templates:
         entity_flags: 155
         model_size:     1
         hitbox:        17
-      spawn:
-        type: [scripted]
+    allegiance: player
 
 spawns:
   17059841:
@@ -1059,27 +1044,35 @@ spawns:
   17059856:
     template: Qiqirn_Miner
     at:       [-519.519, -52.068, 196.745, 113]
+    level:    [81, 82]
   17059857:
     template: Qiqirn_Miner
     at:       [-538.091, -48.863, 294.327, 108]
+    level:    [81, 82]
   17059858:
     template: Qiqirn_Miner
     at:       [-414.927, -24.107, 247.502, 252]
+    level:    [81, 82]
   17059859:
     template: Qiqirn_Miner
     at:       [-318.907, 3.821, 159.317, 193]
+    level:    [81, 82]
   17059860:
     template: Qiqirn_Miner
     at:       [-312.961, -0.335, 217.331, 23]
+    level:    [81, 82]
   17059861:
     template: Qiqirn_Miner
     at:       [-428.855, -17.967, 59.715, 241]
+    level:    [81, 82]
   17059862:
     template: Qiqirn_Miner
     at:       [-378.242, -28.197, 178.675, 209]
+    level:    [81, 82]
   17059863:
     template: Qiqirn_Miner
     at:       [-417.615, -32.208, 323.733, 184]
+    level:    [81, 82]
   17059864:
     template: Mineral_Eater
     at:       [-424.166, -32.041, 335.851, 54]
@@ -1173,63 +1166,83 @@ spawns:
     level:    [76, 77]
   17059891:
     template: Coney
+    at:       [258.342, -4.015, -249.279, 0]
     level:    [50, 50]
   17059892:
     template: Coney
+    at:       [284.345, -4.015, -265.396, 0]
     level:    [50, 50]
   17059893:
     template: Coney
+    at:       [273.194, -4.104, -265.698, 0]
     level:    [50, 50]
   17059894:
     template: Coney
+    at:       [297.645, -3.835, -256.407, 0]
     level:    [50, 50]
   17059895:
     template: Coney
+    at:       [282.741, -4.435, -252.259, 0]
     level:    [50, 50]
   17059896:
     template: Coney
+    at:       [282.967, -4.000, -223.063, 0]
     level:    [50, 50]
   17059897:
     template: Coney
+    at:       [263.194, -3.642, -260.055, 0]
     level:    [50, 50]
   17059898:
     template: Coney
+    at:       [301.134, -4.000, -209.266, 0]
     level:    [50, 50]
   17059899:
     template: Coney
+    at:       [271.058, -3.356, -258.581, 0]
     level:    [50, 50]
   17059900:
     template: Coney
+    at:       [264.258, -3.688, -227.933, 0]
     level:    [50, 50]
   17059901:
     template: Coney
+    at:       [290.673, -4.118, -219.547, 0]
     level:    [50, 50]
   17059902:
     template: Coney
+    at:       [272.411, -3.854, -256.586, 0]
     level:    [50, 50]
   17059903:
     template: Coney
+    at:       [298.088, -3.597, -259.521, 0]
     level:    [50, 50]
   17059904:
     template: Coney
+    at:       [289.580, -4.575, -212.871, 0]
     level:    [50, 50]
   17059905:
     template: Coney
+    at:       [263.539, -3.819, -227.214, 0]
     level:    [50, 50]
   17059906:
     template: Coney
+    at:       [273.133, -3.563, -257.308, 0]
     level:    [50, 50]
   17059907:
     template: Coney
+    at:       [284.886, -4.022, -219.957, 0]
     level:    [50, 50]
   17059908:
     template: Coney
+    at:       [270.783, -4.750, -225.186, 0]
     level:    [50, 50]
   17059909:
     template: Coney
+    at:       [268.093, -4.081, -216.983, 0]
     level:    [50, 50]
   17059910:
     template: Coney
+    at:       [300.731, -3.899, -265.420, 0]
     level:    [50, 50]
   17059936:
     template: Imp
@@ -1281,33 +1294,43 @@ spawns:
     level:    [75, 75]
   17059948:
     template: Lamia_Prosector
+    at:       [-5.942, -3.948, 334.831, 113]
     level:    [75, 75]
   17059949:
     template: Lamia_Bowyer
+    at:       [-6.226, -3.516, 337.863, 146]
     level:    [75, 75]
   17059950:
     template: Lamia_Sharper
+    at:       [-7.968, -4.063, 283.081, 44]
     level:    [75, 75]
   17059951:
     template: Lamia_Prosector
+    at:       [2.307, -4.004, 291.444, 242]
     level:    [75, 75]
   17059952:
     template: Lamia_Bowyer
+    at:       [96.640, 0.165, 261.483, 226]
     level:    [75, 75]
   17059953:
     template: Lamia_Sharper
+    at:       [99.334, 0.146, 261.803, 140]
     level:    [75, 75]
   17059954:
     template: Lamia_Prosector
+    at:       [141.525, 0.453, 339.785, 177]
     level:    [75, 75]
   17059955:
     template: Lamia_Bowyer
+    at:       [136.444, 0.341, 340.244, 189]
     level:    [75, 75]
   17059956:
     template: Lamia_Sharper
+    at:       [1.430, -3.143, 334.604, 19]
     level:    [75, 75]
   17059957:
     template: Lamia_Prosector
+    at:       [102.435, 0.029, 256.453, 66]
     level:    [75, 75]
   17059958:
     template: Kusa
@@ -1420,35 +1443,35 @@ spawns:
   17059985:
     template: Dhiadjhar
     at:       [21.500, -8.055, -366.000, 192]
-    level:    [75, 75]
+    level:    [73, 73]
   17059986:
     template: Zhadjaraf
     at:       [18.500, -8.041, -366.000, 192]
-    level:    [75, 75]
+    level:    [73, 73]
   17059987:
     template: Ganmuul
     at:       [22.500, -8.000, -363.000, 64]
-    level:    [75, 75]
+    level:    [73, 73]
   17059988:
     template: Jalyaat
     at:       [17.500, -8.000, -363.000, 64]
-    level:    [75, 75]
+    level:    [73, 73]
   17059989:
     template: Rahdjab
     at:       [22.500, -8.000, -361.000, 64]
-    level:    [75, 75]
+    level:    [73, 73]
   17059990:
     template: Ghahnis
     at:       [22.500, -8.000, -359.000, 64]
-    level:    [75, 75]
+    level:    [73, 73]
   17059991:
     template: Tahbmar
     at:       [17.500, -8.000, -361.000, 64]
-    level:    [75, 75]
+    level:    [73, 73]
   17059992:
     template: Rhushouf
     at:       [17.500, -8.000, -359.000, 64]
-    level:    [75, 75]
+    level:    [73, 73]
   17059993:
     template: Raubahn_redvsbl
     script:   Raubahn
@@ -1457,75 +1480,76 @@ spawns:
   17059994:
     template: Ghayaraan
     at:       [139.000, -8.689, -147.000, 64]
-    level:    [75, 75]
+    level:    [78, 78]
   17059995:
     template: Krinahal
     at:       [141.000, -8.569, -147.000, 64]
-    level:    [75, 75]
+    level:    [78, 78]
   17059996:
     template: Varajahl
     at:       [138.000, -8.413, -149.000, 64]
-    level:    [75, 75]
+    level:    [77, 77]
   17059997:
     template: Mareyamad
     at:       [142.000, -8.211, -149.000, 64]
-    level:    [75, 75]
+    level:    [77, 77]
   17059998:
     template: Shayaam
     at:       [59.000, -4.408, -264.000, 64]
-    level:    [75, 75]
+    level:    [77, 77]
   17059999:
     template: Habraheem
     at:       [63.000, -4.492, -264.000, 64]
-    level:    [75, 75]
+    level:    [77, 77]
   17060000:
     template: Qudeen
     at:       [139.000, -8.455, -151.000, 64]
-    level:    [75, 75]
+    level:    [77, 77]
   17060001:
     template: Salyhaar
     at:       [137.000, -8.238, -151.000, 64]
-    level:    [75, 75]
+    level:    [77, 77]
   17060002:
     template: Sharayaan
     at:       [143.000, -7.962, -151.000, 64]
-    level:    [75, 75]
+    level:    [77, 77]
   17060003:
     template: Ubdeen
     at:       [141.000, -8.297, -151.000, 64]
-    level:    [75, 75]
+    level:    [77, 77]
   17060004:
     template: Bashdeel
     at:       [58.000, -4.724, -265.500, 64]
-    level:    [75, 75]
+    level:    [77, 77]
   17060005:
     template: Wharadi
     at:       [60.000, -4.437, -265.500, 64]
-    level:    [75, 75]
+    level:    [77, 77]
   17060006:
     template: Hkadouf
     at:       [64.000, -5.035, -265.500, 64]
-    level:    [75, 75]
+    level:    [77, 77]
   17060007:
     template: Afrhaad
     at:       [62.000, -4.496, -265.500, 64]
-    level:    [75, 75]
+    level:    [77, 77]
   17060008:
     template: Nareema
     at:       [20.071, -8.186, -372.310, 175]
-    level:    [75, 75]
+    level:    [80, 80]
   17060009:
     template: Udhaaman
     at:       [19.589, -8.200, -370.930, 203]
-    level:    [75, 75]
+    level:    [77, 77]
   17060010:
     template: Yhalbin
     at:       [20.680, -8.117, -373.536, 205]
-    level:    [75, 75]
+    level:    [77, 77]
   17060011:
     template: Count_Dracula
     at:       [499.000, 4.563, -298.000, 96]
     level:    [78, 80]
   17060012:
     template: Cursed_Doppelganger
+    at:       [495.734, 4.554, -300.302, 150]
     level:    [70, 70]
