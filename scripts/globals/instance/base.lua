@@ -25,6 +25,8 @@
 -- onLeave(player, instance)          They leave through the exit. Not when they warp or log out.
 -- onStep(instance, step)             A step began. setGoal() can change here what it takes.
 -- onStepDone(instance, step)         A step is done.
+-- onMobSpawn(instance, mob)          A mob came up, also when it comes back. For what the settings change about it.
+-- onMobDefeated(instance, mob)       A mob fell, whoever brought it up.
 -- onGroupDefeated(instance, group)   Every mob of a group that instance:spawnGroup() brought up is down.
 -- onTick(instance, elapsed)          Every second until the run is won or lost.
 -- onTimeWarning(instance, seconds)   At 600, 300, 60, 30 and 10 seconds left.
@@ -294,6 +296,14 @@ function Instance:isAnyAlive(instance, mobNames)
     end
 
     return false
+end
+
+function Instance:openDoor(instance, name)
+    for _, npc in pairs(instance:getNpcs()) do
+        if npc:getName() == name then
+            npc:setAnimation(xi.animation.OPEN_DOOR)
+        end
+    end
 end
 
 -- For the update of an event in which the client moves on its own, and tells us where it went.

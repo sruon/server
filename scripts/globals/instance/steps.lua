@@ -16,6 +16,9 @@
 -- groups       The groups that come up instead, when it is not the one with the step's name.
 -- count        How many of the mobs have to fall. All of them when left out.
 -- warp         The warp in the YAML that everyone is moved to.
+-- opens        A door that opens, or a list of them. The YAML has it in doors.
+-- keep         What the steps before brought up stays, and has to fall too.
+-- timeLimit    Seconds until the next step begins, whatever is still up.
 -- addedTime    Seconds.
 -- exits        The steps players can go to from here, by what they pick. A list means one of them at random.
 --              With exits, even none, nothing begins until a script calls takeExit().
@@ -89,7 +92,10 @@ local function begin(content, instance, index)
     local step = getSteps(content, instance)[index]
     local data = instance:getData()
 
-    instance:despawnGroups()
+    if not step.keep then
+        instance:despawnGroups()
+        data.stepMobs = {}
+    end
 
     instance:setLocalVar('step', index)
     instance:setStage(step.stage or index)
@@ -106,7 +112,10 @@ local function begin(content, instance, index)
         end
     end
 
-    data.stepMobs = {}
+    for _, door in ipairs(toList(step.opens or {})) do
+        content:openDoor(instance, door)
+    end
+
     for _, group in ipairs(step.groups) do
         for _, mobId in ipairs(instance:spawnGroup(group)) do
             table.insert(data.stepMobs, mobId)
@@ -114,6 +123,7 @@ local function begin(content, instance, index)
     end
 
     data.isStepDone = false
+    data.stepBegan  = nil
     content:setGoal(instance, content:areDown(data.stepMobs, step.count))
 
     if step.warp then
@@ -166,14 +176,23 @@ function Instance:startSteps(instance)
     end
 end
 
-function Instance:checkStep(instance)
+function Instance:checkStep(instance, elapsed)
     local data = instance:getData()
     local step = self:getStep(instance)
     if
         not step or
         data.isStepDone or
         instance:completed() or
-        instance:failed() or
+        instance:failed()
+    then
+        return
+    end
+
+    data.stepBegan = data.stepBegan or elapsed
+
+    local isTimeUp = step.timeLimit and elapsed - data.stepBegan >= step.timeLimit
+    if
+        not isTimeUp and
         not data.goal(instance)
     then
         return
@@ -196,7 +215,7 @@ function Instance:checkStep(instance)
 end
 
 -- Returns what is wrong with a script, or nil. The engine calls this when it starts.
-function Instance:findMistake(groups, warps)
+function Instance:findMistake(groups, warps, doors)
     if self.needsBlock and not self[self.needsBlock] then
         return string.format('the instance has no \'%s\' in the YAML', self.needsBlock)
     end
@@ -224,6 +243,12 @@ function Instance:findMistake(groups, warps)
         for _, group in ipairs(step.groups) do
             if not groups[group] then
                 return string.format('step \'%s\' brings up \'%s\', which is no group', step.name, group)
+            end
+        end
+
+        for _, door in ipairs(toList(step.opens or {})) do
+            if not doors[door] then
+                return string.format('step \'%s\' opens \'%s\', which is not in doors', step.name, door)
             end
         end
 

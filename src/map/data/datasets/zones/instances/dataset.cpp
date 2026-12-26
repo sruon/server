@@ -129,7 +129,7 @@ auto pickGroups(const InstanceData& instance, const Mobs& mobs) -> std::map<std:
 
 auto pickNpcs(const InstanceData& instance, const Npcs& npcs) -> Npcs
 {
-    return pick(
+    auto picked = pick(
         instance,
         instance.Npcs,
         npcs,
@@ -137,6 +137,35 @@ auto pickNpcs(const InstanceData& instance, const Npcs& npcs) -> Npcs
         {
             return true;
         });
+
+    for (const auto& [name, isOpen] : instance.Doors)
+    {
+        const auto doors = pick(
+            instance,
+            std::vector{ InstanceEntityData{ .Name = name, .Ids = {} } },
+            npcs,
+            [](const NpcData& npc)
+            {
+                return npc.DoorId.has_value();
+            });
+
+        for (auto door : doors)
+        {
+            door.Animation = [&]
+            {
+                if (isOpen)
+                {
+                    return xi::Animation::OpenDoor;
+                }
+
+                return xi::Animation::CloseDoor;
+            }();
+
+            picked.emplace_back(std::move(door));
+        }
+    }
+
+    return picked;
 }
 
 } // namespace xi::data
@@ -397,6 +426,22 @@ auto convertInstance(const std::string& name, const wire::Instance& source, cons
         };
     }();
 
+    std::map<std::string, bool> doors;
+    const auto                  addDoors = [&](const std::optional<std::vector<std::string>>& names, const bool isOpen)
+    {
+        for (const auto& door : names.value_or(std::vector<std::string>{}))
+        {
+            if (!doors.emplace(door, isOpen).second)
+            {
+                throw std::runtime_error(fmt::format("{} lists door '{}' twice", context, door));
+            }
+        }
+    };
+
+    const auto listedDoors = source.doors.value_or(wire::Doors{});
+    addDoors(listedDoors.open, true);
+    addDoors(listedDoors.shut, false);
+
     std::map<std::string, position_t> warps;
     for (const auto& [warp, at] : source.warps.value_or(std::map<std::string, std::vector<float>>{}))
     {
@@ -430,6 +475,7 @@ auto convertInstance(const std::string& name, const wire::Instance& source, cons
         },
         .Mobs   = convertEntities(source.mobs, name),
         .Npcs   = convertEntities(source.npcs, name),
+        .Doors  = std::move(doors),
         .Groups = std::move(groups),
         .Warps  = std::move(warps),
     };

@@ -112,8 +112,9 @@ function CInstance:setEntryPos(at)
 end
 
 ---@param name string
----@return integer[] ids of its mobs
-function CInstance:spawnGroup(name)
+---@param count integer? that many of them at random, or all
+---@return integer[] ids of those that came up
+function CInstance:spawnGroup(name, count)
 end
 
 -- Takes down every group that is up.

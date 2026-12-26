@@ -536,6 +536,8 @@ void OnInstanceTimeWarning(CInstance* PInstance, uint32 seconds);   // the secon
 void OnInstanceWipe(CInstance* PInstance);
 void OnInstanceProgress(CInstance* PInstance);
 void OnInstanceGroupDefeated(CInstance* PInstance, const std::string& group);
+void OnInstanceMobSpawn(CMobEntity* PMob);
+void OnInstanceMobDefeated(CMobEntity* PMob);
 void OnInstanceLeave(CCharEntity* PChar, CInstance* PInstance);
 void OnInstanceGone(const CInstance* PInstance); // drops what scripts stored for the run
 auto GetInstanceData(const CInstance* PInstance) -> sol::table;

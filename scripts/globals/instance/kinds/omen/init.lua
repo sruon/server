@@ -141,20 +141,7 @@ function InstanceOmen:onStep(instance, step)
     end
 
     for _, mobId in ipairs(self:getStepMobs(instance)) do
-        local mob = GetMobByID(mobId, instance)
-
-        charges.watchMob(mob)
-        mob:addListener('DEATH', 'OMEN_KILL', function(mobArg)
-            -- TODO: 666 leads to a floor with treasure
-            local omens = math.randomInt(0, 999)
-            for _, player in pairs(instance:getChars()) do
-                player:messageSpecial(ID.text.OMENS_FROM_YOUR_FOES, omens)
-            end
-
-            if step.killMerit then
-                addMerit(instance, step.killMerit)
-            end
-        end)
+        charges.watchMob(GetMobByID(mobId, instance))
     end
 
     if step.floor then
@@ -162,6 +149,19 @@ function InstanceOmen:onStep(instance, step)
             player:messageSpecial(ID.text.STAY_EXTENDED, step.addedTime / 60)
             player:startEvent(event.WARP, step.floor)
         end
+    end
+end
+
+function InstanceOmen:onMobDefeated(instance, mob)
+    -- TODO: 666 leads to a floor with treasure
+    local omens = math.randomInt(0, 999)
+    for _, player in pairs(instance:getChars()) do
+        player:messageSpecial(ID.text.OMENS_FROM_YOUR_FOES, omens)
+    end
+
+    local step = self:getStep(instance)
+    if step.killMerit then
+        addMerit(instance, step.killMerit)
     end
 end
 

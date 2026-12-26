@@ -68,7 +68,7 @@ public:
     auto getSettings() -> sol::table;
     auto getWarp(const std::string& name) -> sol::table;
     void setEntryPos(const sol::table& at);
-    auto spawnGroup(const std::string& name) -> sol::table;
+    auto spawnGroup(const std::string& name, sol::optional<uint8> count) -> sol::table;
     void despawnGroups();
     auto getData() -> sol::table;
     void setProgress(uint32 progress);

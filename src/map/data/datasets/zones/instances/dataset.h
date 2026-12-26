@@ -131,6 +131,7 @@ struct InstanceData
     InstanceMusicData               Music{};
     std::vector<InstanceEntityData> Mobs;
     std::vector<InstanceEntityData> Npcs;
+    std::map<std::string, bool>     Doors; // whether each is open when the run begins
 
     std::map<std::string, std::vector<InstanceEntityData>> Groups; // mobs that stay down until the script brings up their group
     std::map<std::string, position_t>                      Warps;

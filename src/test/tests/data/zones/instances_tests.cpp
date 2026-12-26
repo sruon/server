@@ -302,6 +302,30 @@ TEST_CASE("instances: groups", "[data][instance]")
     CHECK_THROWS(xi::data::pickMobs(instance, mobs));
 }
 
+TEST_CASE("instances: doors", "[data][instance]")
+{
+    const auto decode = [](const std::string_view doors)
+    {
+        return InstancesDataset::decode(fmt::format("instances:\n  tested: {{ time_limit: 30, start: [1, 2, 3], exit: {{ zone: caedarva_mire }}, doors: {{ {} }} }}\n", doors));
+    };
+
+    const auto instances = decode("open: [_7i1], shut: [_pi5]");
+
+    const xi::data::Npcs npcs{
+        { .Id = 1, .Script = "_7i1", .Animation = xi::Animation::CloseDoor, .DoorId = 10 },
+        { .Id = 2, .Script = "_pi5", .Animation = xi::Animation::OpenDoor, .DoorId = 11 },
+        { .Id = 3, .Script = "_pi6", .Animation = xi::Animation::OpenDoor, .DoorId = 12 },
+    };
+
+    const auto picked = xi::data::pickNpcs(instances.Records.front(), npcs);
+    REQUIRE(picked.size() == 2);
+    CHECK(picked[0].Animation == xi::Animation::OpenDoor);
+    CHECK(picked[1].Animation == xi::Animation::CloseDoor);
+
+    CHECK_THROWS(decode("open: [_7i1], shut: [_7i1]"));
+    CHECK_THROWS(xi::data::pickNpcs(decode("open: [Moogle]").Records.front(), { { .Id = 4, .Script = "Moogle" } }));
+}
+
 TEST_CASE("instances: exits", "[data][instance]")
 {
     const auto instances = InstancesDataset::decode(R"(

@@ -330,12 +330,26 @@ auto CInstance::groupMobs(const std::string& name) -> std::vector<CMobEntity*>
     return mobs;
 }
 
-auto CInstance::spawnGroup(const std::string& name) -> std::vector<uint32>
+auto CInstance::spawnGroup(const std::string& name, const Maybe<uint8> count) -> std::vector<uint32>
 {
     TracyZoneScoped;
 
+    auto mobs = groupMobs(name);
+    if (count)
+    {
+        std::erase_if(
+            mobs,
+            [](const CMobEntity* PMob)
+            {
+                return PMob->PAI->IsSpawned();
+            });
+
+        xirand::ShuffleInPlace(mobs);
+        mobs.resize(std::min<size_t>(*count, mobs.size()));
+    }
+
     std::vector<uint32> mobIds;
-    for (auto* PMob : groupMobs(name))
+    for (auto* PMob : mobs)
     {
         PMob->m_AllowRespawn = PMob->m_RespawnTime > 0s;
 

@@ -5403,6 +5403,12 @@ auto FindInstanceMistake(const xi::ZoneId zoneId, const InstanceRecord& record) 
         warps[name] = true;
     }
 
+    auto doors = lua.create_table();
+    for (const auto& [name, isOpen] : record.Data.Doors)
+    {
+        doors[name] = true;
+    }
+
     const auto definition  = getInstanceDefinition(zoneId, record.Data);
     const auto findMistake = definition.get<sol::optional<sol::protected_function>>("findMistake");
     if (!findMistake)
@@ -5410,7 +5416,7 @@ auto FindInstanceMistake(const xi::ZoneId zoneId, const InstanceRecord& record) 
         return "it does not return an Instance";
     }
 
-    const auto result = (*findMistake)(definition, groups, warps);
+    const auto result = (*findMistake)(definition, groups, warps, doors);
     if (!result.valid())
     {
         const sol::error error = result;
@@ -5487,7 +5493,7 @@ void OnInstanceTick(CInstance* PInstance, const uint32 seconds)
     TracyZoneScoped;
 
     runInstanceHook(PInstance, "onTick", PInstance, seconds);
-    callInstance(PInstance, "checkStep", PInstance);
+    callInstance(PInstance, "checkStep", PInstance, seconds);
 }
 
 void OnInstanceTimeWarning(CInstance* PInstance, const uint32 seconds)
@@ -5516,6 +5522,20 @@ void OnInstanceGroupDefeated(CInstance* PInstance, const std::string& group)
     TracyZoneScoped;
 
     runInstanceHook(PInstance, "onGroupDefeated", PInstance, group);
+}
+
+void OnInstanceMobSpawn(CMobEntity* PMob)
+{
+    TracyZoneScoped;
+
+    runInstanceHook(PMob->PInstance, "onMobSpawn", PMob->PInstance, PMob);
+}
+
+void OnInstanceMobDefeated(CMobEntity* PMob)
+{
+    TracyZoneScoped;
+
+    runInstanceHook(PMob->PInstance, "onMobDefeated", PMob->PInstance, PMob);
 }
 
 auto GetInstanceData(const CInstance* PInstance) -> sol::table

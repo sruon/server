@@ -246,10 +246,16 @@ void CLuaInstance::setEntryPos(const sol::table& at)
  *  Purpose : Spawns the mobs of a group from instances.yaml
  *  Example : instance:spawnGroup('second_floor')
  *  Notes   : Returns their ids. onGroupDefeated runs once all of them are down
+ *          : With a number after the name, only that many of them come up, at random
  ************************************************************************/
 
-auto CLuaInstance::spawnGroup(const std::string& name) -> sol::table
+auto CLuaInstance::spawnGroup(const std::string& name, const sol::optional<uint8> count) -> sol::table
 {
+    if (count)
+    {
+        return toTable(m_PLuaInstance->spawnGroup(name, *count));
+    }
+
     return toTable(m_PLuaInstance->spawnGroup(name));
 }
 

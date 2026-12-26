@@ -91,7 +91,7 @@ public:
 
     // Mobs that share a name in instances.yaml. Scripts hear when the last mob of a spawned group is down.
     auto inGroup(uint32 mobId) const -> bool;
-    auto spawnGroup(const std::string& name) -> std::vector<uint32>; // the ids of its mobs
+    auto spawnGroup(const std::string& name, Maybe<uint8> count = std::nullopt) -> std::vector<uint32>; // the ids of those it spawned, a random few when there is a count
     void despawnGroups();
 
     // Plays the exit event of a decided run. Players leave when it ends.

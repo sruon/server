@@ -115,6 +115,12 @@ struct Assault
     std::optional<Loot>                 loot;
 };
 
+struct Doors
+{
+    std::optional<std::vector<std::string>> open;
+    std::optional<std::vector<std::string>> shut;
+};
+
 struct Instance
 {
     std::optional<std::string>                      entrance;
@@ -135,6 +141,7 @@ struct Instance
     std::optional<Music>                            music;
     Entities                                        mobs;
     Entities                                        npcs;
+    std::optional<Doors>                            doors;
 
     std::optional<std::map<std::string, std::vector<Entity>>> groups;
     std::optional<std::map<std::string, std::vector<float>>>  warps;
@@ -222,6 +229,13 @@ struct glz::json_schema<xi::data::datasets::zones::instances::wire::Assault>
 };
 
 template <>
+struct glz::json_schema<xi::data::datasets::zones::instances::wire::Doors>
+{
+    glz::schema open{ .description = "Open when the run begins." };
+    glz::schema shut{ .description = "Shut when the run begins." };
+};
+
+template <>
 struct glz::json_schema<xi::data::datasets::zones::instances::wire::Instance>
 {
     glz::schema entrance{ .description = "Key of the entrance players use. Omitted means a script starts it." };
@@ -242,6 +256,7 @@ struct glz::json_schema<xi::data::datasets::zones::instances::wire::Instance>
     glz::schema music{ .description = "Music that replaces the zone's. Omitted slots keep the zone's music." };
     glz::schema mobs{ .description = "Mobs in this instance, by script name. A name takes every placed spawn in mobs.yaml with that name. List ids under the name to take only some." };
     glz::schema npcs{ .description = "NPCs in this instance, by script name. A name takes every NPC in npcs.yaml with that name. List ids under the name to take only some." };
+    glz::schema doors{ .description = "Doors in this instance, by script name, as in npcs.yaml. A step can open more." };
     glz::schema groups{ .description = "More mobs, by the name of a group. They stay down until the script brings the group up, with a step or by itself." };
     glz::schema warps{ .description = "Places a script can move players to, by name, as x, y, z and optionally a facing of 0-255." };
 };

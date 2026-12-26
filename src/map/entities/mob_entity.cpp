@@ -805,6 +805,11 @@ void CMobEntity::Spawn()
     m_DespawnTimer = timer::time_point::min();
     luautils::OnMobSpawn(this);
 
+    if (PInstance)
+    {
+        luautils::OnInstanceMobSpawn(this);
+    }
+
     // Set the despawn time if the mob has a non-zero idle despawn time modifier.
     // This is used to despawn mobs that are not engaged in combat after a certain time.
     if (getMobMod(xi::MobMod::IdleDespawn) > 0)
@@ -1482,6 +1487,11 @@ void CMobEntity::Die()
     }
     PAI->Internal_Die(15s);
     CBattleEntity::Die();
+
+    if (PInstance && !PInstance->Completed() && !PInstance->Failed())
+    {
+        luautils::OnInstanceMobDefeated(this);
+    }
 
     // clang-format off
     PAI->QueueAction(queueAction_t(m_DropItemTime, false, [this](CBaseEntity* PEntity)
