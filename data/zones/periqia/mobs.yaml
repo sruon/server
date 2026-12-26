@@ -140,8 +140,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
       stats:
         hp: 9000
         mp: 9999
@@ -197,8 +195,6 @@ templates:
       behaviors:
         aggressive:     true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Darkling_Draugar:
     id:         905
@@ -382,8 +378,6 @@ templates:
       behaviors:
         aggressive:     true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Experimental_Undead_thf:
     id:         1274
@@ -403,8 +397,6 @@ templates:
       behaviors:
         aggressive:     true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   K23H1-LAMIA:
     id:         2175
@@ -445,8 +437,7 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
+    allegiance: player
 
   King_Goldemar:
     id:         2257
@@ -603,8 +594,6 @@ templates:
           type:  automaton
           model: 1982
         entity_flags: 3
-      spawn:
-        type: [scripted]
     allegiance: player
 
   Maymun_21:
@@ -620,8 +609,6 @@ templates:
           type:  automaton
           model: 1977
         entity_flags: 3
-      spawn:
-        type: [scripted]
     allegiance: player
 
   Maymun_27:
@@ -637,8 +624,6 @@ templates:
           type:  automaton
           model: 1994
         entity_flags: 3
-      spawn:
-        type: [scripted]
     allegiance: player
 
   Maymun_33:
@@ -654,8 +639,6 @@ templates:
           type:  automaton
           model: 1977
         entity_flags: 3
-      spawn:
-        type: [scripted]
     allegiance: player
 
   Maymun_53:
@@ -733,8 +716,6 @@ templates:
       behaviors:
         aggressive: true
         links:      true
-      spawn:
-        type: [scripted]
 
   Periqia_Pugil:
     id:         3119
@@ -787,8 +768,6 @@ templates:
         entity_flags: 131
         model_size:     1
         hitbox:        12
-      spawn:
-        type: [scripted]
 
   Qutrub_drk:
     id:           3294
@@ -829,8 +808,6 @@ templates:
         hitbox:       17
       behaviors:
         aggressive: true
-      spawn:
-        type: [scripted]
 
   Wight_war:
     id:         4337
@@ -1158,213 +1135,235 @@ spawns:
   17006682:
     template: Augmented_Chigoe
     at:       [-128.546, -16.479, 64.309, 63]
-    level:    [50, 50]
+    level:    [72, 74]
   17006683:
     template: Augmented_Chigoe
     at:       [-129.369, -16.063, 71.737, 18]
-    level:    [50, 50]
+    level:    [72, 74]
   17006684:
     template: Augmented_Chigoe
     at:       [-132.681, -15.846, -65.781, 103]
-    level:    [50, 50]
+    level:    [72, 74]
   17006685:
     template: Augmented_Chigoe
     at:       [-142.793, -15.804, -61.389, 205]
-    level:    [50, 50]
+    level:    [72, 74]
   17006686:
     template: Augmented_Chigoe
     at:       [-139.826, -15.761, -140.167, 35]
-    level:    [50, 50]
+    level:    [72, 74]
   17006687:
     template: Augmented_Chigoe
     at:       [-134.999, -15.822, -140.428, 55]
-    level:    [50, 50]
+    level:    [72, 74]
   17006688:
     template: Augmented_Chigoe
     at:       [-341.600, -15.805, -132.953, 122]
-    level:    [50, 50]
+    level:    [72, 74]
   17006689:
     template: Augmented_Chigoe
     at:       [-334.122, -16.086, -129.748, 10]
-    level:    [50, 50]
+    level:    [72, 74]
   17006690:
     template: Augmented_Chigoe
     at:       [-336.140, -15.764, 54.631, 44]
-    level:    [50, 50]
+    level:    [72, 74]
   17006691:
     template: Augmented_Chigoe
     at:       [-340.278, -15.723, 63.228, 218]
-    level:    [50, 50]
+    level:    [72, 74]
   17006692:
     template: Augmented_Chigoe
     at:       [-146.186, -15.862, -56.502, 114]
-    level:    [50, 50]
+    level:    [72, 74]
   17006693:
     template: Augmented_Chigoe
     at:       [-347.477, -15.872, -130.561, 169]
-    level:    [50, 50]
+    level:    [72, 74]
   17006694:
     template: Augmented_Chigoe
     at:       [-344.007, -15.783, -131.518, 29]
-    level:    [50, 50]
+    level:    [72, 74]
   17006695:
     template: Augmented_Chigoe
     at:       [-340.204, -15.768, 60.693, 174]
-    level:    [50, 50]
+    level:    [72, 74]
   17006696:
     template: Augmented_Chigoe
     at:       [-139.168, -15.789, -63.475, 31]
-    level:    [50, 50]
+    level:    [72, 74]
   17006697:
     template: Augmented_Chigoe
     at:       [-133.249, -15.815, -135.986, 121]
-    level:    [50, 50]
+    level:    [72, 74]
   17006698:
     template: Augmented_Chigoe
     at:       [-137.336, -15.831, -58.285, 156]
-    level:    [50, 50]
+    level:    [72, 74]
   17006699:
     template: Augmented_Chigoe
     at:       [-134.904, -16.569, -65.963, 19]
-    level:    [50, 50]
+    level:    [72, 74]
   17006700:
     template: Augmented_Chigoe
     at:       [-343.417, -15.436, 61.838, 87]
-    level:    [50, 50]
+    level:    [72, 74]
   17006701:
     template: Augmented_Chigoe
     at:       [-148.117, -15.821, -62.849, 82]
-    level:    [50, 50]
+    level:    [72, 74]
   17006702:
     template: Augmented_Chigoe
     at:       [-350.577, -16.036, 12.746, 192]
-    level:    [50, 50]
+    level:    [72, 74]
   17006703:
     template: Augmented_Chigoe
     at:       [-182.307, -16.180, -48.529, 135]
-    level:    [50, 50]
+    level:    [72, 74]
   17006704:
     template: Augmented_Chigoe
     at:       [-176.098, -16.465, -58.110, 120]
-    level:    [50, 50]
+    level:    [72, 74]
   17006705:
     template: Augmented_Chigoe
     at:       [-340.059, -16.342, -101.209, 253]
-    level:    [50, 50]
+    level:    [72, 74]
   17006706:
     template: Augmented_Chigoe
     at:       [-345.686, -16.180, -90.627, 210]
-    level:    [50, 50]
+    level:    [72, 74]
   17006707:
     template: Augmented_Chigoe
     at:       [-341.711, -16.084, 19.521, 146]
-    level:    [50, 50]
+    level:    [72, 74]
   17006708:
     template: Augmented_Chigoe
     at:       [-140.078, -16.151, 17.857, 174]
-    level:    [50, 50]
+    level:    [72, 74]
   17006709:
     template: Augmented_Chigoe
     at:       [-338.043, -16.492, 14.267, 160]
-    level:    [50, 50]
+    level:    [72, 74]
   17006710:
     template: Augmented_Chigoe
     at:       [-184.623, -16.227, -131.506, 215]
-    level:    [50, 50]
+    level:    [72, 74]
   17006711:
     template: Augmented_Chigoe
     at:       [-137.168, -16.278, 12.312, 45]
-    level:    [50, 50]
+    level:    [72, 74]
   17006712:
     template: Augmented_Chigoe
     at:       [-265.630, -8.866, 20.279, 74]
-    level:    [50, 50]
+    level:    [72, 74]
   17006713:
     template: Augmented_Chigoe
     at:       [-347.977, -16.230, -153.537, 68]
-    level:    [50, 50]
+    level:    [72, 74]
   17006714:
     template: Augmented_Chigoe
     at:       [-265.888, -9.024, 20.311, 46]
-    level:    [50, 50]
+    level:    [72, 74]
   17006715:
     template: Augmented_Chigoe
     at:       [-244.385, -4.500, -69.328, 73]
-    level:    [50, 50]
+    level:    [72, 74]
   17006716:
     template: Augmented_Chigoe
     at:       [-351.623, -19.565, -146.644, 31]
-    level:    [50, 50]
+    level:    [72, 74]
   17006732:
     template: Qiqirn_Miner
-    level:    [68, 68]
+    at:       [-61.043, -5.603, -229.042, 186]
+    level:    [67, 69]
   17006733:
     template: Qiqirn_Miner
-    level:    [68, 68]
+    at:       [-30.095, -3.800, -228.654, 192]
+    level:    [67, 69]
   17006734:
     template: Qiqirn_Miner
-    level:    [68, 68]
+    at:       [-220.710, -5.396, -292.741, 186]
+    level:    [67, 69]
   17006735:
     template: Qiqirn_Miner
-    level:    [68, 68]
+    at:       [-224.087, -4.154, -320.189, 166]
+    level:    [67, 69]
   17006736:
     template: Qiqirn_Miner
-    level:    [68, 68]
+    at:       [-124.511, -16.231, -300.530, 255]
+    level:    [67, 69]
   17006737:
     template: Qiqirn_Miner
-    level:    [68, 68]
+    at:       [-101.143, -16.013, -78.860, 64]
+    level:    [67, 69]
   17006738:
     template: Qiqirn_Miner
-    level:    [68, 68]
+    at:       [-30.490, -15.823, -135.651, 220]
+    level:    [67, 69]
   17006739:
     template: Qutrub_drk
     script:   Qutrub
-    level:    [75, 75]
+    at:       [-338.507, -15.736, 140.733, 214]
+    level:    [73, 74]
   17006740:
     template: Qutrub_drk
     script:   Qutrub
-    level:    [75, 75]
+    at:       [-353.486, -15.834, 139.924, 75]
+    level:    [73, 74]
   17006741:
     template: Qutrub_drk
     script:   Qutrub
-    level:    [75, 75]
+    at:       [-305.490, -16.365, 135.374, 16]
+    level:    [73, 74]
   17006742:
     template: Qutrub_drk
     script:   Qutrub
-    level:    [75, 75]
+    at:       [-383.983, -16.383, 93.892, 83]
+    level:    [73, 74]
   17006743:
     template: Qutrub_drk
     script:   Qutrub
-    level:    [75, 75]
+    at:       [-366.784, -15.889, 141.090, 16]
+    level:    [73, 74]
   17006744:
     template: Merrow_Shadowdancer
-    level:    [75, 75]
+    at:       [-334.591, -16.298, 219.239, 6]
+    level:    [77, 78]
   17006745:
     template: Merrow_Shadowdancer
-    level:    [75, 75]
+    at:       [-342.641, -16.245, 258.367, 128]
+    level:    [77, 78]
   17006746:
     template: Merrow_Shadowdancer
-    level:    [75, 75]
+    at:       [-336.162, -16.658, 298.480, 3]
+    level:    [77, 78]
   17006747:
     template: Merrow_Shadowdancer
-    level:    [75, 75]
+    at:       [-338.807, -16.167, 231.918, 60]
+    level:    [77, 78]
   17006748:
     template: Merrow_Shadowdancer
-    level:    [75, 75]
+    at:       [-338.695, -16.311, 269.384, 57]
+    level:    [77, 78]
   17006749:
     template: Merrow_No16
+    at:       [-377.472, -15.787, 259.302, 250]
     level:    [75, 75]
   17006750:
     template: Karazahm
+    at:       [-372.667, -15.791, 259.920, 122]
     level:    [75, 75]
   17006751:
     template: Lamia_No14
-    level:    [75, 75]
+    at:       [-301.201, -16.150, 345.323, 140]
+    level:    [77, 77]
   17006752:
     template: Umarid
+    at:       [-348.000, -15.779, 380.000, 128]
     level:    [75, 75]
   17006753:
     template: Lamia_No17
+    at:       [-344.812, -15.618, 380.963, 14]
     level:    [75, 75]
   17006754:
     template: K23H1-LAMIA
@@ -1408,146 +1407,184 @@ spawns:
     level:    [71, 73]
   17006764:
     template: Maymun_33
+    at:       [-211.809, -15.887, 469.204, 76]
+    level:    [60, 60]
   17006765:
     template: Maymun_09
+    at:       [-225.078, -15.785, 460.122, 6]
+    level:    [70, 70]
   17006766:
     template: Maymun_74
   17006767:
     template: Maymun_53
   17006768:
     template: Maymun_21
+    at:       [108.566, -19.750, 446.502, 135]
+    level:    [60, 60]
   17006769:
     template: Maymun_27
+    at:       [95.747, -15.769, 466.873, 55]
+    level:    [50, 50]
   17006770:
     template: Wight_war
     script:   Wight
-    level:    [66, 66]
+    at:       [-60.825, -16.337, 534.352, 255]
+    level:    [65, 65]
   17006771:
     template: Wight_war
     script:   Wight
-    level:    [66, 66]
+    at:       [-64.150, -16.360, 547.024, 47]
+    level:    [65, 65]
   17006772:
     template: Wight_war
     script:   Wight
-    level:    [66, 66]
+    at:       [-105.496, -15.536, 537.771, 176]
+    level:    [65, 65]
   17006773:
     template: Wight_war
     script:   Wight
-    level:    [66, 66]
+    at:       [-95.398, -16.115, 506.361, 198]
+    level:    [65, 65]
   17006774:
     template: Wight_war
     script:   Wight
-    level:    [66, 66]
+    at:       [-138.518, -16.175, 485.920, 226]
+    level:    [65, 65]
   17006775:
     template: Wight_war
     script:   Wight
-    level:    [66, 66]
+    at:       [-140.876, -16.286, 500.172, 222]
+    level:    [65, 65]
   17006776:
     template: Wight_war
     script:   Wight
-    level:    [66, 66]
+    at:       [-184.848, -16.197, 467.684, 209]
+    level:    [65, 65]
   17006777:
     template: Wight_war
     script:   Wight
-    level:    [66, 66]
+    at:       [-180.966, -16.363, 460.972, 187]
+    level:    [65, 65]
   17006778:
     template: Wight_war
     script:   Wight
-    level:    [66, 66]
+    at:       [-131.961, -16.028, 423.472, 199]
+    level:    [65, 65]
   17006779:
     template: Wight_war
     script:   Wight
-    level:    [66, 66]
+    at:       [-102.795, -16.268, 408.445, 115]
+    level:    [65, 65]
   17006780:
     template: Wight_war
     script:   Wight
-    level:    [66, 66]
+    at:       [-96.989, -16.019, 433.400, 247]
+    level:    [65, 65]
   17006781:
     template: Wight_war
     script:   Wight
-    level:    [66, 66]
+    at:       [-92.344, -16.037, 381.008, 199]
+    level:    [65, 65]
   17006782:
     template: Wight_war
     script:   Wight
-    level:    [66, 66]
+    at:       [-70.539, -16.121, 379.323, 168]
+    level:    [65, 65]
   17006783:
     template: Wight_war
     script:   Wight
-    level:    [66, 66]
+    at:       [-54.906, -16.386, 373.095, 135]
+    level:    [65, 65]
   17006784:
     template: Wight_war
     script:   Wight
-    level:    [66, 66]
+    level:    [65, 65]
   17006785:
     template: Wight_war
     script:   Wight
-    level:    [66, 66]
+    at:       [57.062, -16.258, 389.535, 201]
+    level:    [65, 65]
   17006786:
     template: Wight_war
     script:   Wight
-    level:    [66, 66]
+    at:       [16.252, -16.055, 427.514, 152]
+    level:    [65, 65]
   17006787:
     template: Wight_war
     script:   Wight
-    level:    [66, 66]
+    at:       [-22.579, -16.019, 406.924, 103]
+    level:    [65, 65]
   17006788:
     template: Wight_war
     script:   Wight
-    level:    [66, 66]
+    at:       [-14.170, -16.207, 430.696, 180]
+    level:    [65, 65]
   17006789:
     template: Wight_war
     script:   Wight
-    level:    [66, 66]
+    at:       [60.743, -16.292, 458.658, 93]
+    level:    [65, 65]
   17006790:
     template: Wight_war
     script:   Wight
-    level:    [66, 66]
+    at:       [59.730, -16.203, 475.983, 209]
+    level:    [65, 65]
   17006791:
     template: Wight_war
     script:   Wight
-    level:    [66, 66]
+    at:       [57.367, -16.356, 499.205, 236]
+    level:    [65, 65]
   17006792:
     template: Wight_war
     script:   Wight
-    level:    [66, 66]
+    at:       [15.393, -15.922, 507.334, 98]
+    level:    [65, 65]
   17006793:
     template: Wight_war
     script:   Wight
-    level:    [66, 66]
+    level:    [65, 65]
   17006794:
     template: Wight_war
     script:   Wight
-    level:    [66, 66]
+    at:       [-15.706, -16.206, 511.086, 177]
+    level:    [65, 65]
   17006795:
     template: Wight_war
     script:   Wight
-    level:    [66, 66]
+    at:       [-16.986, -16.208, 491.550, 80]
+    level:    [65, 65]
   17006796:
     template: Wight_war
     script:   Wight
-    level:    [66, 66]
+    at:       [-22.811, -16.193, 462.313, 26]
+    level:    [65, 65]
   17006797:
     template: Wight_war
     script:   Wight
-    level:    [66, 66]
+    at:       [-62.236, -16.103, 459.675, 180]
+    level:    [65, 65]
   17006798:
     template: Wight_war
     script:   Wight
-    level:    [66, 66]
+    at:       [-59.020, -16.164, 459.633, 17]
+    level:    [65, 65]
   17006799:
     template: Wight_war
     script:   Wight
-    level:    [66, 66]
+    at:       [-57.278, -16.400, 463.549, 1]
+    level:    [65, 65]
   17006800:
     template: Wight_war
     script:   Wight
-    level:    [66, 66]
+    at:       [-61.956, -16.339, 463.672, 192]
+    level:    [65, 65]
   17006801:
     template: King_Goldemar
     at:       [356.000, -2.193, 76.000, 224]
     level:    [80, 82]
   17006802:
     template: Bloody_Daggers
+    at:       [372.000, -5.221, 76.000, 0]
     level:    [76, 78]
   17006803:
     template: Bloody_Daggers

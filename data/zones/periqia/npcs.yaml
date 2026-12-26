@@ -5,301 +5,406 @@ npcs:
   17006664:
     script:       Lamia_Necromancer
     display_name: Lamia Necromancer
+    at:           [-173.157, -16.150, 339.317]
     render:
       look:
-        type:  standard
-        model: 50
-    status:   cutscene_only
+        type:  misc
+        model: 1647
+      entity_flags: 515
+      animation_sub: 8
+    speed:    75
+    status:   normal
     widescan: true
 
   17006665:
     script:       Lamia_Toxophilite
     display_name: Lamia Toxophilite
+    at:           [-99.387, -16.329, 409.083, 82]
     render:
       look:
-        type:  standard
-        model: 50
-    status:   cutscene_only
+        type:  misc
+        model: 1653
+      entity_flags: 515
+      animation_sub: 8
+    speed:    75
+    status:   normal
     widescan: true
 
   17006666:
     script:       Lamia_Chaukidar
     display_name: Lamia Chaukidar
+    at:           [-180.935, -16.161, 488.367, 56]
     render:
       look:
-        type:  standard
-        model: 50
-    status:   cutscene_only
+        type:  misc
+        model: 1655
+      entity_flags: 515
+      animation_sub: 8
+    speed:    75
+    status:   normal
     widescan: true
 
   17006667:
     script:       Lamia_Fatedealer
     display_name: Lamia Fatedealer
+    at:           [-138.873, -15.692, 419.412, 0]
     render:
       look:
-        type:  standard
-        model: 50
-    status:   cutscene_only
+        type:  misc
+        model: 1654
+      entity_flags: 515
+      animation_sub: 8
+    speed:    75
+    status:   normal
     widescan: true
 
   17006668:
     script:       Lamia_Necromancer
     display_name: Lamia Necromancer
+    at:           [-140.934, -16.186, 478.889, 65]
     render:
       look:
-        type:  standard
-        model: 50
-    status:   cutscene_only
+        type:  misc
+        model: 1647
+      entity_flags: 515
+      animation_sub: 8
+    speed:    75
+    status:   normal
     widescan: true
 
   17006669:
     script:       Lamia_Toxophilite
     display_name: Lamia Toxophilite
+    at:           [-102.201, -16.244, 530.242, 59]
     render:
       look:
-        type:  standard
-        model: 50
-    status:   cutscene_only
+        type:  misc
+        model: 1653
+      entity_flags: 515
+      animation_sub: 8
+    speed:    75
+    status:   normal
     widescan: true
 
   17006670:
     script:       Lamia_Chaukidar
     display_name: Lamia Chaukidar
+    at:           [-97.958, -15.838, 499.432, 192]
     render:
       look:
-        type:  standard
-        model: 50
-    status:   cutscene_only
+        type:  misc
+        model: 1655
+      entity_flags: 515
+      animation_sub: 8
+    speed:    75
+    status:   normal
     widescan: true
 
   17006671:
     script:       Lamia_Fatedealer
     display_name: Lamia Fatedealer
+    at:           [-21.536, -16.196, 457.981, 190]
     render:
       look:
-        type:  standard
-        model: 50
-    status:   cutscene_only
+        type:  misc
+        model: 1654
+      entity_flags: 515
+      animation_sub: 8
+    speed:    75
+    status:   normal
     widescan: true
 
   17006672:
     script:       Lamia_Necromancer
     display_name: Lamia Necromancer
+    at:           [17.552, -15.847, 500.338, 128]
     render:
       look:
-        type:  standard
-        model: 50
-    status:   cutscene_only
+        type:  misc
+        model: 1647
+      entity_flags: 515
+      animation_sub: 8
+    speed:    75
+    status:   normal
     widescan: true
 
   17006673:
     script:       Lamia_Toxophilite
     display_name: Lamia Toxophilite
+    at:           [-15.111, -16.142, 348.551, 158]
     render:
       look:
-        type:  standard
-        model: 50
-    status:   cutscene_only
+        type:  misc
+        model: 1653
+      entity_flags: 515
+      animation_sub: 8
+    speed:    75
+    status:   normal
     widescan: true
 
   17006674:
     script:       Lamia_Chaukidar
     display_name: Lamia Chaukidar
+    at:           [-18.868, -16.129, 407.549, 77]
     render:
       look:
-        type:  standard
-        model: 50
-    status:   cutscene_only
+        type:  misc
+        model: 1655
+      entity_flags: 515
+      animation_sub: 8
+    speed:    75
+    status:   normal
     widescan: true
 
   17006675:
     script:       Lamia_Fatedealer
     display_name: Lamia Fatedealer
+    at:           [-47.953, -15.651, 341.841, 192]
     render:
       look:
-        type:  standard
-        model: 50
-    status:   cutscene_only
+        type:  misc
+        model: 1654
+      entity_flags: 515
+      animation_sub: 8
+    speed:    75
+    status:   normal
     widescan: true
 
   17006676:
     script:       Lamia_Necromancer
     display_name: Lamia Necromancer
+    at:           [58.472, -16.125, 501.787, 158]
     render:
       look:
-        type:  standard
-        model: 50
-    status:   cutscene_only
+        type:  misc
+        model: 1647
+      entity_flags: 515
+      animation_sub: 8
+    speed:    75
+    status:   normal
     widescan: true
 
   17006677:
     script:       Lamia_Toxophilite
     display_name: Lamia Toxophilite
+    at:           [-98.615, -16.558, 409.812, 79]
     render:
       look:
-        type:  standard
-        model: 50
-    status:   cutscene_only
+        type:  misc
+        model: 1653
+      entity_flags: 515
+      animation_sub: 8
+    speed:    75
+    status:   normal
     widescan: true
 
   17006678:
     script:       Lamia_Chaukidar
     display_name: Lamia Chaukidar
+    at:           [-262.294, -16.047, 410.379, 26]
     render:
       look:
-        type:  standard
-        model: 50
-    status:   cutscene_only
+        type:  misc
+        model: 1655
+      entity_flags: 515
+      animation_sub: 8
+    speed:    75
+    status:   normal
     widescan: true
 
   17006717:
     script:       Qiqirn_Mine
     display_name: Qiqirn Mine
+    at:           [-40.708, -8.289, -212.731, 0]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1791
+      entity_flags: 2691
+      animation_sub: 8
+    status:   disappear
     widescan: true
 
   17006718:
     script:       Qiqirn_Mine
     display_name: Qiqirn Mine
+    at:           [-40.486, -4.133, -223.335, 0]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1791
+      entity_flags: 2691
+      animation_sub: 8
+    status:   disappear
     widescan: true
 
   17006719:
     script:       Qiqirn_Mine
     display_name: Qiqirn Mine
+    at:           [-61.167, -6.117, -245.311, 0]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1791
+      entity_flags: 2691
+      animation_sub: 8
+    status:   disappear
     widescan: true
 
   17006720:
     script:       Qiqirn_Mine
     display_name: Qiqirn Mine
+    at:           [-242.220, -4.208, -337.071, 0]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1791
+      entity_flags: 2691
+      animation_sub: 8
+    status:   disappear
     widescan: true
 
   17006721:
     script:       Qiqirn_Mine
     display_name: Qiqirn Mine
+    at:           [-248.281, -7.183, -344.470, 0]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1791
+      entity_flags: 2691
+      animation_sub: 8
+    status:   disappear
     widescan: true
 
   17006722:
     script:       Qiqirn_Mine
     display_name: Qiqirn Mine
+    at:           [-103.516, -15.894, -310.660, 0]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1791
+      entity_flags: 2691
+      animation_sub: 8
+    status:   disappear
     widescan: true
 
   17006723:
     script:       Qiqirn_Mine
     display_name: Qiqirn Mine
+    at:           [-21.627, -15.775, -147.037, 0]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1791
+      entity_flags: 2691
+      animation_sub: 8
+    status:   disappear
     widescan: true
 
   17006724:
     script:       Qiqirn_Mine
     display_name: Qiqirn Mine
+    at:           [-182.815, -16.266, -252.570, 0]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1791
+      entity_flags: 2691
+      animation_sub: 8
+    status:   disappear
     widescan: true
 
   17006725:
     script:       Qiqirn_Mine
     display_name: Qiqirn Mine
+    at:           [-134.382, -16.507, -341.444, 0]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1791
+      entity_flags: 2691
+      animation_sub: 8
+    status:   disappear
     widescan: true
 
   17006726:
     script:       Qiqirn_Mine
     display_name: Qiqirn Mine
+    at:           [-54.410, -16.289, -129.457, 0]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1791
+      entity_flags: 2691
+      animation_sub: 8
+    status:   disappear
     widescan: true
 
   17006727:
     script:       Qiqirn_Mine
     display_name: Qiqirn Mine
+    at:           [-90.443, -16.109, -98.402, 0]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1791
+      entity_flags: 2691
+      animation_sub: 8
+    status:   disappear
     widescan: true
 
   17006728:
     script:       Qiqirn_Mine
     display_name: Qiqirn Mine
+    at:           [-73.589, -16.195, -110.300, 0]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1791
+      entity_flags: 2691
+      animation_sub: 8
+    status:   disappear
     widescan: true
 
   17006729:
     script:       Qiqirn_Mine
     display_name: Qiqirn Mine
+    at:           [-106.585, -15.738, -66.935, 0]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1791
+      entity_flags: 2691
+      animation_sub: 8
+    status:   disappear
     widescan: true
 
   17006730:
     script:       Qiqirn_Mine
     display_name: Qiqirn Mine
+    at:           [70.824, -15.860, -148.960, 0]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1791
+      entity_flags: 2691
+      animation_sub: 8
+    status:   disappear
     widescan: true
 
   17006731:
     script:       Qiqirn_Mine
     display_name: Qiqirn Mine
+    at:           [-68.231, -15.797, -99.380, 0]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1791
+      entity_flags: 2691
+      animation_sub: 8
+    status:   disappear
     widescan: true
 
   17006808:
@@ -358,7 +463,7 @@ npcs:
       entity_flags: 2075
       name_vis:       72
       name_prefix:    32
-    status:   cutscene_only
+    status:   normal
     widescan: true
     content:  toau
 
@@ -381,7 +486,7 @@ npcs:
       entity_flags: 2075
       name_vis:       72
       name_prefix:    32
-    status:   cutscene_only
+    status:   normal
     widescan: true
     content:  toau
 
@@ -404,7 +509,7 @@ npcs:
       entity_flags: 2075
       name_vis:       72
       name_prefix:    32
-    status:   cutscene_only
+    status:   normal
     widescan: true
     content:  toau
 
@@ -419,7 +524,7 @@ npcs:
       entity_flags: 27
       name_vis:     32
       name_prefix:  32
-    status:   cutscene_only
+    status:   normal
     widescan: true
     content:  toau
 
@@ -434,7 +539,7 @@ npcs:
       entity_flags: 27
       name_vis:     32
       name_prefix:  32
-    status:   cutscene_only
+    status:   normal
     widescan: true
     content:  toau
 
@@ -449,7 +554,7 @@ npcs:
       entity_flags: 27
       name_vis:     32
       name_prefix:  32
-    status:   cutscene_only
+    status:   normal
     widescan: true
     content:  toau
 
@@ -464,7 +569,7 @@ npcs:
       entity_flags: 27
       name_vis:     32
       name_prefix:  32
-    status:   cutscene_only
+    status:   normal
     widescan: true
     content:  toau
 
@@ -518,7 +623,7 @@ npcs:
         sub:   28672
       entity_flags: 155
       name_prefix:   32
-    status:          cutscene_only
+    status:   normal
     speed:           40
     animation_speed: 40
     widescan:        true
