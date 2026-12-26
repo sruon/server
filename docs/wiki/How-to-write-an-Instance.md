@@ -237,6 +237,25 @@ end
 
 What the players pick there arrives in `onEventUpdate` and `onEventFinish`.
 
+`onEmote(player, emote, target)` runs when someone uses an emote, as in `wake_the_puppet`. `onFishingCheck(player, areaId)` returns what can bite, as in `desperately_seeking_cephalopods`. A mob that bites also needs a line in `sql/fishing_mob.sql`.
+
+### Put things at random places
+
+`places` has every place something can be at:
+
+```yaml
+    places:
+      mines:
+        - [-100.500, -16.000, -180.250]
+        - [-60.000, -16.000, -140.750]
+```
+
+`self:scatter(instance, 'Qiqirn_Mine', 'mines')` in `onCreated` puts each of them at another one, and takes away those left over. `instance:getPlaces(name)` returns the list, for anything else. A patrol is a list of places in order.
+
+### Have someone walk with the players
+
+These are for `onTick`. `self:walkAfter(walker, player, distance)` lets a mob or an NPC follow a player. `self:march(instance, mobIds, at, seesFrom)` sends enemies to a place, and they fight whoever they meet. An NPC needs `initNpcAi()` in `onCreated` first.
+
 ### Go from wave to wave, or floor to floor
 
 The script lists them in `steps`, in order. Each one brings up the group with its name, and takes the last one's away.
@@ -331,9 +350,23 @@ Every section says what to copy, what you write, and what the class already does
 
 **You write** the `assault` block, a group with what has to fall, and a step for it.
 
-Another objective, such as the escort in Seagull Grounded, needs a script that calls `instance:complete()`.
+Any other objective needs a script that calls `instance:complete()`. Start from the one that is most like it:
 
-**The class does** the orders, the armband, the level cap, points, promotion, the Rune of Release and the lockbox.
+| Objective | Look at |
+|---|---|
+| Bring something to someone | `imperial_treasure_retrieval`, `breaking_morale` |
+| Mine or harvest | `orichalcum_survey`, with `self:gather()` |
+| Take someone along | `searat_salvation`, `apkallu_breeding` |
+| Protect someone | `egg_conservation`, `operation_black_pearl` |
+| Do not get caught | `building_bridges` |
+| Find something hidden | `defuse_the_threat`, `lost_and_found` |
+| Use switches | `evade_and_escape` |
+
+When the points depend on how it went, leave `points` out of the YAML and write `getPoints(instance)`. It returns what each player gets before the bonuses, which is a third of the total on the wikis.
+
+`onTick` stops when the run is won. What goes on after that, such as the second wave of `blitzkrieg`, needs `onTrigger`, `onMobDefeated` or a timer.
+
+**The class does** the orders, the armband, the level cap, points, promotion, the Rune of Release and the lockbox. `self:giveTempItem(player, itemId)` hands out a temporary item with its message.
 
 All assaults of an area use `slot: 1`. The orders decide which one opens.
 
