@@ -11,7 +11,9 @@ itemObject.onItemCheck = function(target, item, caster)
 end
 
 itemObject.onItemUse = function(target)
-    target:startEvent(10000, 0, 0, 0, 0, 0, 0, 0, 2)
+    local reached = target:getInstance():getData().reached or 0
+
+    target:startEvent(reached > 0 and 305 or 302, 0, 0, 0, 0, 0, 0, 0, 1)
 end
 
 return itemObject

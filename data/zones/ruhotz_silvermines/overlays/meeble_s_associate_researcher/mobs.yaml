@@ -4,35 +4,305 @@ spawns:
 
   20922369:
     template: Ignoble_Ghoisdos
-    at:       [-14.300, -24.100, 148.900]
-    level:    [99, 99]
+    at:       [-55.150, -25.630, 145.630, 135]
+    level:    [91, 91]
 
   20922370:
     template: Ignoble_Ghoisdos
-    at:       [-34.400, -23.000, 130.200]
-    level:    [99, 99]
+    at:       [-34.370, -23.060, 130.240, 159]
+    level:    [91, 91]
 
   20922371:
     template: Ignoble_Ghoisdos
-    at:       [-17.200, -23.400, 154.400]
-    level:    [99, 99]
+    at:       [3.240, -23.500, 162.280, 146]
+    level:    [91, 91]
 
   20922372:
     template: Shambling_Marolith
-    at:       [-20.000, -22.300, 136.100]
+    at:       [-21.910, -24.650, 104.120, 69]
+    level:    [95, 95]
+
+  20922373:
+    template: Ignoble_Ghoisdos
+    at:       [83.550, -23.590, 132.360, 126]
+    level:    [91, 91]
+
+  20922374:
+    template: Ignoble_Ghoisdos
+    at:       [91.430, -23.520, 116.080, 222]
+    level:    [91, 91]
+
+  20922375:
+    template: Ignoble_Ghoisdos
+    at:       [56.280, -24.660, 222.470, 146]
+    level:    [91, 91]
+
+  20922376:
+    template: Ignoble_Ghoisdos
+    at:       [64.090, -24.410, 213.970, 226]
+    level:    [91, 91]
+
+  20922377:
+    template: Ignoble_Ghoisdos
+    at:       [179.460, -24.200, 228.030, 166]
+    level:    [91, 91]
+
+  20922378:
+    template: Ignoble_Ghoisdos
+    at:       [176.910, -24.730, 220.820, 172]
+    level:    [91, 91]
+
+  20922379:
+    template: Ignoble_Ghoisdos
+    at:       [216.800, -24.940, 180.860, 225]
+    level:    [91, 91]
+
+  20922380:
+    template: Ignoble_Ghoisdos
+    at:       [201.280, -24.040, 179.290, 99]
+    level:    [91, 91]
+
+  20922381:
+    template: Nefarious_Ghoisdos
+    at:       [-15.810, -2.930, 179.100, 190]
     level:    [99, 99]
+
+  20922382:
+    template: Nefarious_Ghoisdos
+    at:       [138.910, -0.040, 213.300, 189]
+    level:    [99, 99]
+
+  20922383:
+    template: Nefarious_Ghoisdos
+    at:       [90.250, 0.190, 270.330, 228]
+    level:    [99, 99]
+
+  20922384:
+    template: Nefarious_Ghoisdos
+    at:       [35.010, 0.650, 283.680, 155]
+    level:    [99, 99]
+
+  20922385:
+    template: Nefarious_Ghoisdos
+    at:       [89.900, 0.460, 281.890, 235]
+    level:    [99, 99]
+
+  20922386:
+    template: Shambling_Marolith
+    at:       [53.510, 0.510, 277.480, 69]
+    level:    [95, 95]
 
   20922387:
     template: Skeleton_Aggressor
-    at:       [-214.400, -24.200, 101.700]
-    level:    [99, 99]
+    at:       [-214.380, -24.180, 101.650, 139]
+    level:    [90, 90]
 
   20922388:
     template: Skeleton_Aggressor
-    at:       [-200.500, -24.200, 101.400]
-    level:    [99, 99]
+    at:       [-200.510, -24.240, 101.370, 250]
+    level:    [90, 90]
+
+  20922389:
+    template: Skeleton_Aggressor
+    at:       [-175.010, -24.460, 97.000, 20]
+    level:    [90, 90]
+
+  20922390:
+    template: Skeleton_Aggressor
+    at:       [-219.760, -24.870, 101.060, 140]
+    level:    [90, 90]
 
   20922391:
     template: Skeleton_Aggressor
-    at:       [-213.200, -24.500, 95.600]
+    at:       [-213.200, -24.530, 95.630, 126]
+    level:    [90, 90]
+
+  20922392:
+    template: Skeleton_Aggressor
+    at:       [-253.320, -24.260, 147.270, 34]
+    level:    [90, 90]
+
+  20922393:
+    template: Skeleton_Aggressor
+    at:       [-198.670, -22.950, 176.010, 115]
+    level:    [90, 90]
+
+  20922394:
+    template: Skeleton_Aggressor
+    at:       [-194.360, -23.420, 206.080, 9]
+    level:    [90, 90]
+
+  20922395:
+    template: Skeleton_Aggressor
+    at:       [-219.290, -23.340, 145.190, 39]
+    level:    [90, 90]
+
+  20922396:
+    template: Skeleton_Aggressor
+    at:       [-192.580, -23.430, 162.940, 58]
+    level:    [90, 90]
+
+  20922397:
+    template: Skeleton_Aggressor
+    at:       [-227.790, -22.870, 188.410, 153]
+    level:    [90, 90]
+
+  20922398:
+    template: Skeleton_Aggressor
+    at:       [-202.460, -23.110, 194.860, 211]
+    level:    [90, 90]
+
+  20922399:
+    template: Skeleton_Aggressor
+    at:       [-234.040, -22.830, 169.110, 196]
+    level:    [90, 90]
+
+  20922400:
+    template: Skeleton_Aggressor
+    at:       [-235.440, -22.870, 179.110, 204]
+    level:    [90, 90]
+
+  20922401:
+    template: Skeleton_Aggressor
+    at:       [-183.430, -24.660, 178.100, 144]
+    level:    [90, 90]
+
+  20922402:
+    template: Skeleton_Aggressor
+    at:       [-238.150, -23.490, 202.790, 215]
+    level:    [90, 90]
+
+  20922403:
+    template: Skeleton_Aggressor
+    at:       [-180.590, -24.890, 173.040, 15]
+    level:    [90, 90]
+
+  20922404:
+    template: Skeleton_Aggressor
+    at:       [-222.990, -23.410, 150.510, 168]
+    level:    [90, 90]
+
+  20922405:
+    template: Skeleton_Aggressor
+    at:       [-218.180, -24.310, 213.930, 71]
+    level:    [90, 90]
+
+  20922406:
+    template: Skeleton_Aggressor
+    at:       [-188.630, -23.580, 169.470, 252]
+    level:    [90, 90]
+
+  20922407:
+    template: Skeleton_Aggressor
+    at:       [-197.520, -24.270, 216.410, 63]
+    level:    [90, 90]
+
+  20922408:
+    template: Skeleton_Aggressor
+    at:       [-206.380, -22.990, 174.510, 248]
+    level:    [90, 90]
+
+  20922409:
+    template: Skeleton_Aggressor
+    at:       [-211.150, -23.190, 201.460, 242]
+    level:    [90, 90]
+
+  20922410:
+    template: Skeleton_Aggressor
+    at:       [-208.200, -23.450, 154.120, 49]
+    level:    [90, 90]
+
+  20922411:
+    template: Skeleton_Aggressor
+    at:       [-234.800, -22.880, 171.300, 69]
+    level:    [90, 90]
+
+  20922412:
+    template: Hulking_Marolith
+    at:       [-239.900, -23.000, 175.830, 69]
+    level:    [95, 95]
+
+  20922413:
+    template: Hulking_Marolith
+    at:       [-208.990, -24.370, 143.110, 69]
+    level:    [95, 95]
+
+  20922414:
+    template: Hulking_Marolith
+    at:       [-198.250, -22.750, 181.770, 69]
+    level:    [95, 95]
+
+  20922415:
+    template: Skeleton_Skirmisher
+    at:       [-211.460, -23.960, 213.290, 120]
     level:    [99, 99]
+
+  20922416:
+    template: Skeleton_Skirmisher
+    at:       [-243.250, -23.400, 153.920, 136]
+    level:    [99, 99]
+
+  20922417:
+    template: Skeleton_Skirmisher
+    at:       [-234.890, -22.830, 185.590, 106]
+    level:    [99, 99]
+
+  20922418:
+    template: Skeleton_Skirmisher
+    at:       [-130.220, -24.260, 213.460, 146]
+    level:    [99, 99]
+
+  20922419:
+    template: Skeleton_Skirmisher
+    at:       [-111.410, -23.580, 196.150, 2]
+    level:    [99, 99]
+
+  20922420:
+    template: Skeleton_Skirmisher
+    at:       [-127.250, -23.430, 192.480, 254]
+    level:    [99, 99]
+
+  20922421:
+    template: Skeleton_Skirmisher
+    at:       [-108.140, -23.500, 201.930, 64]
+    level:    [99, 99]
+
+  20922422:
+    template: Skeleton_Skirmisher
+    at:       [-121.110, -23.500, 194.410, 68]
+    level:    [99, 99]
+
+  20922423:
+    template: Hulking_Marolith
+    at:       [-133.360, -24.310, 192.550, 69]
+    level:    [95, 95]
+
+  20922424:
+    template: Skeleton_Skirmisher
+    at:       [-14.640, -25.380, 220.540, 172]
+    level:    [99, 99]
+
+  20922425:
+    template: Skeleton_Skirmisher
+    at:       [-58.560, -24.370, 221.100, 248]
+    level:    [99, 99]
+
+  20922426:
+    template: Skeleton_Skirmisher
+    at:       [-20.550, -25.600, 217.840, 54]
+    level:    [99, 99]
+
+  20922427:
+    template: Skeleton_Skirmisher
+    at:       [-20.700, -24.350, 225.600, 53]
+    level:    [99, 99]
+
+  20922428:
+    template: Skeleton_Skirmisher
+    at:       [-21.120, -24.580, 229.290, 233]
+    level:    [99, 99]
+
+  20922429:
+    template: Hulking_Marolith
+    at:       [-45.810, -24.380, 219.740, 69]
+    level:    [95, 95]

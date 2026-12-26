@@ -2539,6 +2539,7 @@ xi.item =
     VALKYRIES_TEAR                      = 3856,
     VALKYRIES_WING                      = 3867,
     VALKYRIES_SOUL                      = 3868,
+    BURROW_WORM                         = 3873,
     DILIGENCE_GRIMOIRE                  = 3875,
     SANCTITY_GRIMOIRE                   = 3879,
     COPY_OF_MELODIOUS_PLANS             = 3885,

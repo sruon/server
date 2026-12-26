@@ -42,6 +42,7 @@ zones[xi.zone.EVERBLOOM_HOLLOW] =
         DOOMVOID_NM        = GetFirstID('King_Arthro'),
         LAMBTON_WORM       = GetFirstID('Lambton_Worm'),
         KNIGHT_CRAB_OFFSET = GetFirstID('Knight_Crab'),
+        MEEBLE_KRAKEN      = GetFirstID('Cave_Kraken', 'meeble_s_researcher'),
     },
     npc =
     {

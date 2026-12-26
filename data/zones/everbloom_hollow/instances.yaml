@@ -49,6 +49,14 @@ entrances:
     event:  200
     member: 201
 
+  # Leads to three zones, so it is listed in each of them.
+  utrig:
+    zone:         sauromugue_champaign
+    npc:          Utrig
+    event:        5502
+    member:       5505
+    ready_status: 8
+
 instances:
 
   doomvoid:
@@ -181,3 +189,37 @@ instances:
       - Royal_Infantry: [17129494]
     groups:
       crab: [{Trained_Crab: [17129497]}]
+
+  researcher_sauromugue:
+    entrance:   utrig
+    client_id:  1013
+    args:       [120, 5]
+    overlay:    meeble_s_researcher
+    needs:      {key_item: moblin_pheromone_sack}
+    time_limit: 15
+    start:      [-200.970, 1.250, 219.670, 121]
+    exit: {at: [274.000, 24.000, 130.000, 64], win: {event: 305}, fail: {event: 302}}
+    groups:
+      expedition_1: [Tunnel_Crab, Dendigger_Crab, Cornucopieyes]
+      # Fished up at the ??? in the lake.
+      kraken: [Cave_Kraken]
+      expedition_2: [Hirudinid, Stagdella]
+    npcs:
+      - qm1
+      - Speleological_Handbook
+      - Soothing_Strongbox
+    doors:
+      shut: [_2e8, _2e9, _2ej]
+    warps:
+      expedition_1: [-200.970, 1.250, 219.670, 121]
+      expedition_2: [71.190, 15.820, 457.570, 38]
+    places:
+      handbook_1:
+        - [-199.060, 1.250, 219.920, 249]
+      strongbox_1:
+        - [-200.990, 9.900, 132.260, 77]
+      handbook_2:
+        - [70.310, 16.650, 459.500, 166]
+      strongbox_2:
+        - [196.600, 29.920, 347.510, 175]
+        - [27.020, 10.190, 331.270, 151]

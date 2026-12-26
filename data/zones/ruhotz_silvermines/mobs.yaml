@@ -1013,14 +1013,16 @@ templates:
     id:      7675
     species: marolith
     type:    [battlefield]
+    skill_list: marolith
     attributes:
       combat:
         skill: hand_to_hand
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 1940
+        entity_flags: 2179
+        animation_sub: 5
       behaviors:
         aggressive:     true
         links:          true
@@ -1032,14 +1034,15 @@ templates:
     id:      7676
     species: ghost
     type:    [battlefield]
+    skill_list: ghost
     attributes:
       combat:
         skill: hand_to_hand
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 368
+        entity_flags: 1155
       behaviors:
         aggressive:     true
         links:          true
@@ -1279,14 +1282,15 @@ templates:
     id:      7684
     species: ghost
     type:    [battlefield]
+    skill_list: ghost
     attributes:
       combat:
         skill: hand_to_hand
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 368
+        entity_flags: 131
       behaviors:
         aggressive:     true
         links:          true
@@ -1674,14 +1678,16 @@ templates:
     id:      7696
     species: marolith
     type:    [battlefield]
+    skill_list: marolith
     attributes:
       combat:
         skill: hand_to_hand
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 1940
+        entity_flags: 2179
+        animation_sub: 5
       behaviors:
         aggressive:     true
         links:          true
@@ -1693,14 +1699,15 @@ templates:
     id:      7697
     species: skeleton
     type:    [battlefield]
+    skill_list: skeleton
     attributes:
       combat:
         skill: hand_to_hand
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 572
+        entity_flags: 131
       behaviors:
         aggressive:     true
         links:          true
@@ -1712,14 +1719,15 @@ templates:
     id:      7698
     species: skeleton
     type:    [battlefield]
+    skill_list: skeleton
     attributes:
       combat:
         skill: hand_to_hand
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 564
+        entity_flags: 131
       behaviors:
         aggressive:     true
         links:          true

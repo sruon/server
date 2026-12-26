@@ -127,14 +127,15 @@ templates:
     id:      7712
     species: slime
     type:    [battlefield]
+    skill_list: slime_2
     attributes:
       combat:
         skill: hand_to_hand
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 292
+        entity_flags: 131
       behaviors:
         aggressive:     true
         links:          true
@@ -152,8 +153,9 @@ templates:
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 1972
+        entity_flags: 133
+        animation_sub: 4
       behaviors:
         aggressive:     true
         links:          true
@@ -171,8 +173,8 @@ templates:
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 1350
+        entity_flags: 133
       behaviors:
         aggressive:     true
         links:          true
@@ -759,14 +761,15 @@ templates:
     id:      7727
     species: crab
     type:    [battlefield]
+    skill_list: crab_3
     attributes:
       combat:
         skill: hand_to_hand
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 356
+        entity_flags: 131
       behaviors:
         aggressive:     true
         links:          true
@@ -930,16 +933,18 @@ templates:
 
   Extirpating_Weapon:
     id:      7733
-    species: unclassified
+    species: evil_weapon
     type:    [battlefield]
+    skill_list: evil_weapon
     attributes:
       combat:
         skill: hand_to_hand
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 451
+        entity_flags: 1667
+        animation_sub: 8
       behaviors:
         aggressive:     true
         links:          true
@@ -1003,14 +1008,15 @@ templates:
     id:      7735
     species: eft
     type:    [battlefield]
+    skill_list: eft
     attributes:
       combat:
         skill: hand_to_hand
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 1349
+        entity_flags: 131
       behaviors:
         aggressive:     true
         links:          true
@@ -1022,14 +1028,15 @@ templates:
     id:      7736
     species: slime
     type:    [battlefield]
+    skill_list: slime_2
     attributes:
       combat:
         skill: hand_to_hand
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 292
+        entity_flags: 133
       behaviors:
         aggressive:     true
         links:          true
@@ -1041,14 +1048,16 @@ templates:
     id:      7737
     species: evil_weapon
     type:    [battlefield]
+    skill_list: evil_weapon
     attributes:
       combat:
         skill: hand_to_hand
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 451
+        entity_flags: 643
+        animation_sub: 8
       behaviors:
         aggressive:     true
         links:          true
@@ -1299,14 +1308,15 @@ templates:
     id:      7747
     species: ladybug
     type:    [battlefield]
+    skill_list: ladybug_day
     attributes:
       combat:
         skill: hand_to_hand
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 2019
+        entity_flags: 671
       behaviors:
         aggressive:     true
         links:          true
@@ -1400,8 +1410,9 @@ templates:
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 1972
+        entity_flags: 1155
+        animation_sub: 4
       behaviors:
         aggressive:     true
         links:          true
@@ -1585,16 +1596,17 @@ templates:
 
   Lair_Lizard:
     id:      7760
-    species: unclassified  # need captures
+    species: hill_lizard
     type:    [battlefield]
+    skill_list: lizard
     attributes:
       combat:
         skill: hand_to_hand
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 328
+        entity_flags: 133
       behaviors:
         aggressive:     true
         links:          true
@@ -1853,14 +1865,15 @@ templates:
     id:      7771
     species: moblin
     type:    [battlefield]
+    skill_list: moblin
     attributes:
       combat:
         skill: hand_to_hand
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 691
+        entity_flags: 131
       behaviors:
         aggressive:     true
         links:          true
@@ -1872,14 +1885,15 @@ templates:
     id:      7772
     species: moblin
     type:    [battlefield]
+    skill_list: moblin
     attributes:
       combat:
         skill: hand_to_hand
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 682
+        entity_flags: 131
       behaviors:
         aggressive:     true
         links:          true
@@ -1891,14 +1905,15 @@ templates:
     id:      7773
     species: moblin
     type:    [battlefield]
+    skill_list: moblin
     attributes:
       combat:
         skill: hand_to_hand
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 686
+        entity_flags: 131
       behaviors:
         aggressive:     true
         links:          true
@@ -1910,14 +1925,15 @@ templates:
     id:      7774
     species: slime
     type:    [battlefield]
+    skill_list: slime_2
     attributes:
       combat:
         skill: hand_to_hand
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 292
+        entity_flags: 135
       behaviors:
         aggressive:     true
         links:          true
@@ -2026,14 +2042,16 @@ templates:
     id:      7780
     species: obdella
     type:    [battlefield]
+    skill_list: leech_1
     attributes:
       combat:
         skill: hand_to_hand
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 1934
+        entity_flags: 1667
+        animation_sub: 8
       behaviors:
         aggressive:     true
         links:          true
@@ -2261,52 +2279,57 @@ templates:
     id:      7784
     species: worm
     type:    [battlefield]
+    skill_list: worm
     attributes:
       combat:
         skill: hand_to_hand
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 424
+        entity_flags: 1157
       behaviors:
         aggressive:     true
         links:          true
         true_detection: true
       spawn:
-        type: [scripted]
+        type:    [scripted]
+        respawn: 180
 
   Ore_Devourer:
     id:      7785
     species: worm
     type:    [battlefield]
+    skill_list: worm
     attributes:
       combat:
         skill: hand_to_hand
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 424
+        entity_flags: 1157
       behaviors:
         aggressive:     true
         links:          true
         true_detection: true
       spawn:
-        type: [scripted]
+        type:    [scripted]
+        respawn: 180
 
   Osteoguard:
     id:      7786
     species: skeleton
     type:    [battlefield]
+    skill_list: skeleton
     attributes:
       combat:
         skill: hand_to_hand
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 572
+        entity_flags: 1155
       behaviors:
         aggressive:     true
         links:          true
@@ -2318,14 +2341,15 @@ templates:
     id:      7787
     species: cockatrice
     type:    [battlefield]
+    skill_list: cockatrice
     attributes:
       combat:
         skill: hand_to_hand
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 288
+        entity_flags: 131
       behaviors:
         aggressive:     true
         links:          true
@@ -2375,14 +2399,15 @@ templates:
     id:      7791
     species: eft
     type:    [battlefield]
+    skill_list: eft
     attributes:
       combat:
         skill: hand_to_hand
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 1349
+        entity_flags: 133
       behaviors:
         aggressive:     true
         links:          true
@@ -2484,8 +2509,9 @@ templates:
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 1972
+        entity_flags: 131
+        animation_sub: 4
       behaviors:
         aggressive:     true
         links:          true
@@ -2715,8 +2741,9 @@ templates:
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 1939
+        entity_flags: 159
+        animation_sub: 4
       behaviors:
         aggressive:     true
         links:          true
@@ -2830,8 +2857,9 @@ templates:
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 1972
+        entity_flags: 133
+        animation_sub: 4
       behaviors:
         aggressive:     true
         links:          true
@@ -2881,14 +2909,16 @@ templates:
     id:      7809
     species: marolith
     type:    [battlefield]
+    skill_list: marolith
     attributes:
       combat:
         skill: hand_to_hand
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 1940
+        entity_flags: 2179
+        animation_sub: 5
       behaviors:
         aggressive:     true
         links:          true
@@ -2963,8 +2993,9 @@ templates:
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 2412
+        entity_flags: 129
+        animation_sub: 4
       behaviors:
         aggressive:     true
         links:          true
@@ -3014,14 +3045,15 @@ templates:
     id:      7816
     species: red_golems
     type:    [battlefield]
+    skill_list: golem
     attributes:
       combat:
         skill: hand_to_hand
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 433
+        entity_flags: 159
       behaviors:
         aggressive:     true
         links:          true
@@ -3090,20 +3122,22 @@ templates:
     id:      7821
     species: eft
     type:    [battlefield]
+    skill_list: eft
     attributes:
       combat:
         skill: hand_to_hand
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 1350
+        entity_flags: 133
       behaviors:
         aggressive:     true
         links:          true
         true_detection: true
       spawn:
-        type: [scripted]
+        type:    [scripted]
+        respawn: 60
 
   Tellus:
     id:      7822
@@ -3128,14 +3162,16 @@ templates:
     id:      7823
     species: bat
     type:    [battlefield]
+    skill_list: bat
     attributes:
       combat:
         skill: hand_to_hand
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 256
+        entity_flags: 643
+        animation_sub: 8
       behaviors:
         aggressive:     true
         links:          true
@@ -3212,14 +3248,15 @@ templates:
     id:      7825
     species: worm
     type:    [battlefield]
+    skill_list: worm
     attributes:
       combat:
         skill: hand_to_hand
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 424
+        entity_flags: 133
       behaviors:
         aggressive:     true
         links:          true
@@ -3269,20 +3306,22 @@ templates:
     id:      7828
     species: eft
     type:    [battlefield]
+    skill_list: eft
     attributes:
       combat:
         skill: hand_to_hand
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 1349
+        entity_flags: 133
       behaviors:
         aggressive:     true
         links:          true
         true_detection: true
       spawn:
-        type: [scripted]
+        type:    [scripted]
+        respawn: 60
 
   Ventus:
     id:      7829

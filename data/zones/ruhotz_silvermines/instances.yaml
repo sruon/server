@@ -82,15 +82,31 @@ instances:
     overlay:    meeble_s_associate_researcher
     needs:      {key_item: moblin_pheromone_sack}
     time_limit: 15
-    start:      [-20.000, -23.000, 170.000]
-    exit: {event: 10000, manual_release: true, at: [260.000, 23.000, 136.000, 64]}
+    start:      [-70.550, -23.820, 100.010, 5]
+    exit: {at: [274.000, 24.000, 130.000, 64], win: {event: 305}, fail: {event: 302}}
     groups:
-      expedition_1: [Ignoble_Ghoisdos, Shambling_Marolith]
-      expedition_2: [Skeleton_Aggressor]
-    # Capture needed
+      expedition_1: [Ignoble_Ghoisdos, Nefarious_Ghoisdos, Shambling_Marolith]
+      expedition_2: [Hulking_Marolith, Skeleton_Aggressor, Skeleton_Skirmisher]
+    npcs:
+      - Speleological_Handbook
+      - Soothing_Strongbox
+      - Point_3
+      - Point_1
+      - Point_2
+    doors:
+      shut: [_2l2, _2l3, _2l4, _2l5, _2l6, _2l7, _2l8, _2l9, _2la, _2lc, _2ld, _2le, _klb, _klc, _kld, _kle, _klf, _klg, _klh]
     warps:
-      expedition_1: [-20.000, -23.000, 170.000]
-      expedition_2: [-214.000, -24.000, 115.000]
+      expedition_1: [-70.550, -23.820, 100.010, 5]
+      expedition_2: [-140.510, -23.820, 90.650, 179]
+    places:
+      handbook_1:
+        - [-73.540, -23.820, 100.570, 133]
+      strongbox_1:
+        - [62.110, -0.210, 336.880, 77]
+      handbook_2:
+        - [-140.080, -23.790, 89.220, 51]
+      strongbox_2:
+        - [-119.580, -23.660, 215.190, 59]
 
   distorter_of_time:
     entrance:   regal_pawprints_9

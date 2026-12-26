@@ -1,0 +1,524 @@
+# yaml-language-server: $schema=../../../../schemas/mobs.schema.json
+
+spawns:
+
+  20918273:
+    template: Stoic_Marolith
+    at:       [-159.890, -0.420, 193.680, 69]
+    level:    [95, 95]
+
+  20918274:
+    template: Stoic_Marolith
+    at:       [-107.690, -0.930, 195.480, 69]
+    level:    [95, 95]
+
+  20918278:
+    template: Stoic_Marolith
+    at:       [87.020, -0.130, 122.590, 69]
+    level:    [95, 95]
+
+  20918279:
+    template: Stoic_Marolith
+    at:       [105.310, -0.360, 145.270, 69]
+    level:    [95, 95]
+
+  20918280:
+    template: Stoic_Marolith
+    at:       [100.110, -0.690, 150.150, 69]
+    level:    [95, 95]
+
+  20918282:
+    template: Stoic_Marolith
+    at:       [318.830, 29.500, 278.930, 69]
+    level:    [95, 95]
+
+  20918283:
+    template: Varaneft
+    at:       [-361.500, 30.600, 211.910, 202]
+    level:    [95, 95]
+
+  20918284:
+    template: Varaneft
+    at:       [-347.260, 29.260, 203.620, 199]
+    level:    [95, 95]
+
+  20918285:
+    template: Varaneft
+    at:       [-356.640, 30.000, 204.580, 139]
+    level:    [95, 95]
+
+  20918286:
+    template: Varaneft
+    at:       [-374.310, 29.270, 203.550, 180]
+    level:    [95, 95]
+
+  20918287:
+    template: Varaneft
+    at:       [-347.390, 29.550, 200.530, 54]
+    level:    [95, 95]
+
+  20918288:
+    template: Tectochuk
+    at:       [-275.040, 30.330, 330.170, 152]
+    level:    [95, 95]
+
+  20918289:
+    template: Tectochuk
+    at:       [-265.480, 30.090, 317.950, 53]
+    level:    [95, 95]
+
+  20918290:
+    template: Tectochuk
+    at:       [-289.890, 29.930, 332.160, 172]
+    level:    [95, 95]
+
+  20918291:
+    template: Tectochuk
+    at:       [-283.450, 30.140, 334.520, 149]
+    level:    [95, 95]
+
+  20918292:
+    template: Tectochuk
+    at:       [-293.230, 29.670, 316.330, 88]
+    level:    [95, 95]
+
+  20918293:
+    template: Lair_Lizard
+    at:       [-178.500, -0.500, -105.470, 69]
+    level:    [80, 80]
+
+  20918294:
+    template: Lair_Lizard
+    at:       [-176.810, -0.610, -107.160, 69]
+    level:    [80, 80]
+
+  20918295:
+    template: Lair_Lizard
+    at:       [-140.450, -0.220, -81.220, 64]
+    level:    [80, 80]
+
+  20918296:
+    template: Lair_Lizard
+    at:       [-138.620, -0.420, -82.510, 76]
+    level:    [80, 80]
+
+  20918297:
+    template: Lair_Lizard
+    at:       [-180.560, -0.810, -106.950, 69]
+    level:    [80, 80]
+
+  20918298:
+    template: Lair_Lizard
+    at:       [-187.230, -0.440, -103.650, 69]
+    level:    [80, 80]
+
+  20918299:
+    template: Lair_Lizard
+    at:       [-138.960, -0.220, -82.350, 65]
+    level:    [80, 80]
+
+  20918300:
+    template: Lair_Lizard
+    at:       [-141.640, -0.530, -84.300, 69]
+    level:    [80, 80]
+
+  20918301:
+    template: Lair_Lizard
+    at:       [-178.380, -0.650, -104.770, 69]
+    level:    [80, 80]
+
+  20918302:
+    template: Lair_Lizard
+    at:       [-193.010, -0.590, -99.940, 69]
+    level:    [80, 80]
+
+  20918303:
+    template: Lair_Lizard
+    at:       [-138.630, -0.140, -87.220, 69]
+    level:    [80, 80]
+
+  20918304:
+    template: Lair_Lizard
+    at:       [-138.600, -0.130, -86.940, 69]
+    level:    [80, 80]
+
+  20918305:
+    template: Lair_Lizard
+    at:       [-177.940, -0.510, -106.080, 154]
+    level:    [80, 80]
+
+  20918306:
+    template: Lair_Lizard
+    at:       [-177.950, -0.500, -106.020, 208]
+    level:    [80, 80]
+
+  20918307:
+    template: Lair_Lizard
+    at:       [-177.950, -0.880, -104.020, 146]
+    level:    [80, 80]
+
+  20918308:
+    template: Lair_Lizard
+    at:       [-143.760, -0.520, -92.520, 214]
+    level:    [80, 80]
+
+  20918309:
+    template: Lair_Lizard
+    at:       [-140.310, -0.850, -96.030, 196]
+    level:    [80, 80]
+
+  20918310:
+    template: Lair_Lizard
+    at:       [-139.280, -0.210, -77.790, 65]
+    level:    [80, 80]
+
+  20918311:
+    template: Lair_Lizard
+    at:       [-178.070, -0.770, -104.450, 173]
+    level:    [80, 80]
+
+  20918312:
+    template: Lair_Lizard
+    at:       [-190.970, -0.670, -98.600, 12]
+    level:    [80, 80]
+
+  20918313:
+    template: Lair_Lizard
+    at:       [-193.470, -0.780, -99.130, 6]
+    level:    [80, 80]
+
+  20918314:
+    template: Lair_Lizard
+    at:       [-141.890, -2.630, -60.710, 137]
+    level:    [80, 80]
+
+  20918315:
+    template: Lair_Lizard
+    at:       [-147.220, -2.060, -58.580, 127]
+    level:    [80, 80]
+
+  20918316:
+    template: Lair_Lizard
+    at:       [-138.820, -0.530, -75.480, 182]
+    level:    [80, 80]
+
+  20918317:
+    template: Lair_Lizard
+    at:       [-177.750, -0.520, -106.220, 69]
+    level:    [80, 80]
+
+  20918318:
+    template: Lair_Lizard
+    at:       [-177.410, -0.550, -106.560, 69]
+    level:    [80, 80]
+
+  20918319:
+    template: Lair_Lizard
+    at:       [-183.800, -0.500, -103.660, 69]
+    level:    [80, 80]
+
+  20918320:
+    template: Lair_Lizard
+    at:       [-139.990, -0.680, -86.750, 80]
+    level:    [80, 80]
+
+  20918321:
+    template: Lair_Lizard
+    at:       [-143.330, -0.170, -84.680, 65]
+    level:    [80, 80]
+
+  20918322:
+    template: Lair_Lizard
+    at:       [-142.460, -0.140, -88.020, 68]
+    level:    [80, 80]
+
+  20918323:
+    template: Lair_Lizard
+    # Capture needed for the place
+    at:       [-164.450, -0.220, -81.220]
+    level:    [80, 80]
+
+  20918324:
+    template: Lair_Lizard
+    # Capture needed for the place
+    at:       [-114.620, -0.420, -82.510]
+    level:    [80, 80]
+
+  20918325:
+    template: Lair_Lizard
+    # Capture needed for the place
+    at:       [-205.500, -0.500, -105.470]
+    level:    [80, 80]
+
+  20918326:
+    template: Lair_Lizard
+    # Capture needed for the place
+    at:       [-149.810, -0.610, -107.160]
+    level:    [80, 80]
+
+  20918327:
+    template: Lair_Lizard
+    # Capture needed for the place
+    at:       [-167.450, -0.220, -81.220]
+    level:    [80, 80]
+
+  20918328:
+    template: Lair_Lizard
+    # Capture needed for the place
+    at:       [-111.620, -0.420, -82.510]
+    level:    [80, 80]
+
+  20918329:
+    template: Lair_Lizard
+    # Capture needed for the place
+    at:       [-208.500, -0.500, -105.470]
+    level:    [80, 80]
+
+  20918330:
+    template: Lair_Lizard
+    # Capture needed for the place
+    at:       [-146.810, -0.610, -107.160]
+    level:    [80, 80]
+
+  20918331:
+    template: Lair_Lizard
+    # Capture needed for the place
+    at:       [-170.450, -0.220, -81.220]
+    level:    [80, 80]
+
+  20918332:
+    template: Lair_Lizard
+    # Capture needed for the place
+    at:       [-108.620, -0.420, -82.510]
+    level:    [80, 80]
+
+  20918333:
+    template: Lair_Lizard
+    # Capture needed for the place
+    at:       [-211.500, -0.500, -105.470]
+    level:    [80, 80]
+
+  20918334:
+    template: Lair_Lizard
+    # Capture needed for the place
+    at:       [-143.810, -0.610, -107.160]
+    level:    [80, 80]
+
+  20918335:
+    template: Lair_Lizard
+    # Capture needed for the place
+    at:       [-173.450, -0.220, -81.220]
+    level:    [80, 80]
+
+  20918336:
+    template: Lair_Lizard
+    # Capture needed for the place
+    at:       [-105.620, -0.420, -82.510]
+    level:    [80, 80]
+
+  20918337:
+    template: Lair_Lizard
+    # Capture needed for the place
+    at:       [-214.500, -0.500, -105.470]
+    level:    [80, 80]
+
+  20918338:
+    template: Lair_Lizard
+    # Capture needed for the place
+    at:       [-140.810, -0.610, -107.160]
+    level:    [80, 80]
+
+  20918339:
+    template: Lair_Lizard
+    # Capture needed for the place
+    at:       [-176.450, -0.220, -81.220]
+    level:    [80, 80]
+
+  20918340:
+    template: Lair_Lizard
+    # Capture needed for the place
+    at:       [-102.620, -0.420, -82.510]
+    level:    [80, 80]
+
+  20918341:
+    template: Lair_Lizard
+    # Capture needed for the place
+    at:       [-217.500, -0.500, -105.470]
+    level:    [80, 80]
+
+  20918342:
+    template: Lair_Lizard
+    # Capture needed for the place
+    at:       [-137.810, -0.610, -107.160]
+    level:    [80, 80]
+
+  20918343:
+    template: Lair_Lizard
+    # Capture needed for the place
+    at:       [-179.450, -0.220, -81.220]
+    level:    [80, 80]
+
+  20918344:
+    template: Lair_Lizard
+    # Capture needed for the place
+    at:       [-99.620, -0.420, -82.510]
+    level:    [80, 80]
+
+  20918345:
+    template: Lair_Lizard
+    # Capture needed for the place
+    at:       [-220.500, -0.500, -105.470]
+    level:    [80, 80]
+
+  20918346:
+    template: Lair_Lizard
+    # Capture needed for the place
+    at:       [-134.810, -0.610, -107.160]
+    level:    [80, 80]
+
+  20918347:
+    template: Lair_Lizard
+    # Capture needed for the place
+    at:       [-182.450, -0.220, -81.220]
+    level:    [80, 80]
+
+  20918348:
+    template: Lair_Lizard
+    # Capture needed for the place
+    at:       [-96.620, -0.420, -82.510]
+    level:    [80, 80]
+
+  20918349:
+    template: Lair_Lizard
+    # Capture needed for the place
+    at:       [-223.500, -0.500, -105.470]
+    level:    [80, 80]
+
+  20918350:
+    template: Lair_Lizard
+    # Capture needed for the place
+    at:       [-131.810, -0.610, -107.160]
+    level:    [80, 80]
+
+  20918351:
+    template: Lair_Lizard
+    # Capture needed for the place
+    at:       [-185.450, -0.220, -81.220]
+    level:    [80, 80]
+
+  20918352:
+    template: Lair_Lizard
+    # Capture needed for the place
+    at:       [-93.620, -0.420, -82.510]
+    level:    [80, 80]
+
+  20918353:
+    template: Lair_Lizard
+    # Capture needed for the place
+    at:       [-226.500, -0.500, -105.470]
+    level:    [80, 80]
+
+  20918354:
+    template: Lair_Lizard
+    # Capture needed for the place
+    at:       [-128.810, -0.610, -107.160]
+    level:    [80, 80]
+
+  20918355:
+    template: Lair_Lizard
+    # Capture needed for the place
+    at:       [-188.450, -0.220, -81.220]
+    level:    [80, 80]
+
+  20918356:
+    template: Lair_Lizard
+    # Capture needed for the place
+    at:       [-90.620, -0.420, -82.510]
+    level:    [80, 80]
+
+  20918357:
+    template: Lair_Lizard
+    # Capture needed for the place
+    at:       [-229.500, -0.500, -105.470]
+    level:    [80, 80]
+
+  20918358:
+    template: Lair_Lizard
+    # Capture needed for the place
+    at:       [-125.810, -0.610, -107.160]
+    level:    [80, 80]
+
+  20918359:
+    template: Befouled_Slime
+    at:       [-403.910, -0.280, -126.650, 138]
+    level:    [95, 95]
+
+  20918360:
+    template: Befouled_Slime
+    at:       [-404.100, -0.400, -131.530, 48]
+    level:    [95, 95]
+
+  20918361:
+    template: Befouled_Slime
+    at:       [-395.660, -0.670, -124.980, 241]
+    level:    [95, 95]
+
+  20918362:
+    template: Befouled_Slime
+    at:       [-398.550, -0.230, -113.530, 202]
+    level:    [95, 95]
+
+  20918363:
+    template: Befouled_Slime
+    at:       [-405.490, -0.100, -117.420, 123]
+    level:    [95, 95]
+
+  20918364:
+    template: Fetid_Slime
+    at:       [-444.950, 0.240, -77.820, 216]
+    level:    [99, 99]
+
+  20918365:
+    template: Fetid_Slime
+    at:       [-443.470, 0.070, -81.920, 30]
+    level:    [99, 99]
+
+  20918366:
+    template: Fetid_Slime
+    at:       [-431.770, 0.240, -96.530, 56]
+    level:    [99, 99]
+
+  20918367:
+    template: Fetid_Slime
+    at:       [-430.190, -0.570, -84.340, 250]
+    level:    [99, 99]
+
+  20918368:
+    template: Fetid_Slime
+    at:       [-447.840, 0.310, -85.780, 1]
+    level:    [99, 99]
+
+  20918369:
+    template: Mucid_Slime
+    at:       [-297.410, 0.310, -15.250, 87]
+    level:    [103, 103]
+
+  20918370:
+    template: Mucid_Slime
+    at:       [-299.890, 0.750, -17.590, 39]
+    level:    [103, 103]
+
+  20918371:
+    template: Mucid_Slime
+    at:       [-289.080, -0.240, -20.580, 221]
+    level:    [103, 103]
+
+  20918372:
+    template: Mucid_Slime
+    at:       [-293.880, 0.090, -17.020, 134]
+    level:    [103, 103]
+
+  20918374:
+    template: Surtr
+    at:       [458.790, -0.080, 412.710, 64]
+    level:    [105, 105]

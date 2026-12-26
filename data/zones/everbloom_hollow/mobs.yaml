@@ -133,13 +133,14 @@ templates:
     id:      7610
     species: sea_monk
     type:    [battlefield]
+    skill_list: sea_monk
     attributes:
       combat:
         skill: hand_to_hand
       render:
         look:
           type:  standard
-          model: 0
+          model: 50
         entity_flags: 3
       behaviors:
         aggressive:     true
@@ -176,14 +177,15 @@ templates:
     id:      7611
     species: hecteye
     type:    [battlefield]
+    skill_list: hecteyes
     attributes:
       combat:
         skill: hand_to_hand
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 384
+        entity_flags: 131
       behaviors:
         aggressive:     true
         links:          true
@@ -214,14 +216,16 @@ templates:
     id:      7613
     species: crab
     type:    [battlefield]
+    skill_list: crab_3
     attributes:
       combat:
         skill: hand_to_hand
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 356
+        entity_flags: 131
+        animation_sub: 8
       behaviors:
         aggressive:     true
         links:          true
@@ -531,14 +535,15 @@ templates:
     id:      7623
     species: leech
     type:    [battlefield]
+    skill_list: leech_1
     attributes:
       combat:
         skill: hand_to_hand
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 276
+        entity_flags: 643
       behaviors:
         aggressive:     true
         links:          true
@@ -1293,8 +1298,9 @@ templates:
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 1972
+        entity_flags: 131
+        animation_sub: 4
       behaviors:
         aggressive:     true
         links:          true
@@ -1606,14 +1612,16 @@ templates:
     id:      7640
     species: leech
     type:    [battlefield]
+    skill_list: leech_1
     attributes:
       combat:
         skill: hand_to_hand
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 1934
+        entity_flags: 643
+        animation_sub: 8
       behaviors:
         aggressive:     true
         links:          true
@@ -1690,14 +1698,16 @@ templates:
     id:      7642
     species: crab
     type:    [battlefield]
+    skill_list: crab_3
     attributes:
       combat:
         skill: hand_to_hand
       render:
         look:
           type:  standard
-          model: 0
-        entity_flags: 3
+          model: 356
+        entity_flags: 131
+        animation_sub: 8
       behaviors:
         aggressive:     true
         links:          true

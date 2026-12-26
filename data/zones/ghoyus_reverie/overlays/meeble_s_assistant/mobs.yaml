@@ -4,85 +4,366 @@ spawns:
 
   20914177:
     template: Fiendish_Weapon
-    at:       [-20.300, -0.100, 370.300]
+    at:       [-72.060, -0.460, 260.800, 125]
     level:    [99, 99]
 
   20914178:
     template: Fiendish_Weapon
-    at:       [-15.000, 0.500, 381.900]
+    at:       [-14.990, 0.470, 381.890, 205]
+    level:    [99, 99]
+
+  20914179:
+    template: Fiendish_Weapon
+    at:       [-68.580, -0.610, 261.820, 124]
     level:    [99, 99]
 
   20914180:
     template: Extirpating_Weapon
-    at:       [22.500, 0.400, 396.000]
-    level:    [99, 99]
+    at:       [22.480, -0.480, 396.020, 63]
+    level:    [105, 105]
+
+  20914181:
+    template: Extirpating_Weapon
+    at:       [218.170, 16.750, 312.900, 87]
+    level:    [105, 105]
 
   20914182:
     template: Extirpating_Weapon
-    at:       [22.400, 0.700, 407.900]
-    level:    [99, 99]
+    at:       [-29.610, 0.740, 380.900, 110]
+    level:    [105, 105]
+
+  20914183:
+    template: Extirpating_Weapon
+    at:       [214.760, 15.170, 309.630, 221]
+    level:    [105, 105]
 
   20914184:
     template: Tenebrous_Bat
-    at:       [167.200, -0.500, -205.400]
-    level:    [99, 99]
+    at:       [167.210, -0.490, -205.370, 109]
+    level:    [100, 100]
 
   20914185:
     template: Tenebrous_Bat
-    at:       [161.900, -0.500, -207.800]
-    level:    [99, 99]
+    at:       [161.880, -0.520, -207.760, 43]
+    level:    [100, 100]
 
   20914186:
     template: Tenebrous_Bat
-    at:       [136.600, -0.500, -138.400]
-    level:    [99, 99]
+    at:       [136.630, -0.460, -138.390, 241]
+    level:    [100, 100]
+
+  20914187:
+    template: Tenebrous_Bat
+    at:       [137.610, -0.500, -142.120, 51]
+    level:    [100, 100]
+
+  20914188:
+    template: Tenebrous_Bat
+    at:       [103.450, 9.800, -99.630, 138]
+    level:    [100, 100]
+
+  20914189:
+    template: Tenebrous_Bat
+    at:       [93.970, 9.630, -102.660, 56]
+    level:    [100, 100]
+
+  20914190:
+    template: Tenebrous_Bat
+    at:       [78.140, -0.540, 2.720, 167]
+    level:    [100, 100]
+
+  20914191:
+    template: Tenebrous_Bat
+    at:       [76.500, -0.500, -1.140, 41]
+    level:    [100, 100]
+
+  20914192:
+    template: Tenebrous_Bat
+    at:       [77.220, 0.020, 23.140, 113]
+    level:    [100, 100]
+
+  20914193:
+    template: Tenebrous_Bat
+    at:       [83.140, -0.850, 31.730, 49]
+    level:    [100, 100]
 
   20914194:
     template: Befuddled_Meeble
-    at:       [83.500, -0.200, 6.800]
-    level:    [99, 99]
+    at:       [83.540, -0.230, 6.790, 194]
+    level:    [105, 105]
+
+  20914195:
+    template: Befuddled_Meeble
+    at:       [72.390, -0.570, 33.000, 5]
+    level:    [105, 105]
 
   20914196:
     template: Osteoguard
-    at:       [87.100, -0.400, -363.000]
-    level:    [99, 99]
+    at:       [87.060, -0.380, -362.950, 23]
+    level:    [97, 97]
+
+  20914197:
+    template: Osteoguard
+    at:       [103.700, 0.890, -404.190, 244]
+    level:    [97, 97]
+
+  20914198:
+    template: Osteoguard
+    at:       [87.100, 0.430, -408.730, 241]
+    level:    [97, 97]
+
+  20914199:
+    template: Osteoguard
+    at:       [128.710, 0.390, -402.070, 24]
+    level:    [97, 97]
+
+  20914200:
+    template: Osteoguard
+    at:       [118.310, -0.530, -413.880, 125]
+    level:    [97, 97]
+
+  20914201:
+    template: Osteoguard
+    at:       [120.960, -0.060, -409.950, 87]
+    level:    [97, 97]
+
+  20914202:
+    template: Osteoguard
+    at:       [54.690, 0.240, -371.870, 91]
+    level:    [97, 97]
+
+  20914203:
+    template: Osteoguard
+    at:       [89.970, -0.360, -406.260, 91]
+    level:    [97, 97]
 
   20914204:
     template: Osteoguard
-    at:       [80.900, 0.500, -370.900]
-    level:    [99, 99]
+    at:       [80.900, 0.540, -370.860, 100]
+    level:    [97, 97]
 
   20914205:
     template: Osteoguard
-    at:       [81.200, 0.300, -371.300]
-    level:    [99, 99]
+    at:       [81.230, 0.260, -371.280, 254]
+    level:    [97, 97]
+
+  20914206:
+    template: Osteoguard
+    at:       [97.990, 0.140, -395.870, 130]
+    level:    [97, 97]
+
+  20914207:
+    template: Osteoguard
+    at:       [122.230, -0.450, -412.940, 93]
+    level:    [97, 97]
+
+  20914208:
+    template: Osteoguard
+    at:       [118.560, -0.540, -413.040, 105]
+    level:    [97, 97]
+
+  20914209:
+    template: Osteoguard
+    at:       [130.180, -0.150, -389.690, 187]
+    level:    [97, 97]
+
+  20914210:
+    template: Osteoguard
+    at:       [77.250, 0.100, -388.920, 217]
+    level:    [97, 97]
+
+  20914211:
+    template: Osteoguard
+    at:       [84.500, 0.000, -368.950, 69]
+    level:    [97, 97]
+
+  20914212:
+    template: Osteoguard
+    at:       [65.630, -1.070, -393.410, 61]
+    level:    [97, 97]
+
+  20914213:
+    template: Osteoguard
+    at:       [77.780, 0.050, -393.640, 216]
+    level:    [97, 97]
+
+  20914214:
+    template: Osteoguard
+    at:       [115.590, -0.180, -410.730, 213]
+    level:    [97, 97]
+
+  20914215:
+    template: Osteoguard
+    at:       [73.590, 0.040, -402.790, 81]
+    level:    [97, 97]
+
+  20914216:
+    template: Osteoguard
+    at:       [117.510, -0.560, -412.680, 90]
+    level:    [97, 97]
+
+  20914217:
+    template: Osteoguard
+    at:       [131.570, 0.070, -401.670, 120]
+    level:    [97, 97]
+
+  20914218:
+    template: Osteoguard
+    at:       [51.210, 0.230, -369.530, 24]
+    level:    [97, 97]
+
+  20914219:
+    template: Osteoguard
+    at:       [74.900, 0.210, -397.090]
+    level:    [97, 97]
+
+  20914220:
+    template: Osteoguard
+    at:       [101.300, 0.880, -400.580, 78]
+    level:    [97, 97]
 
   20914221:
     template: Snarling_Meeble
-    at:       [82.600, 0.000, -370.700]
-    level:    [99, 99]
+    at:       [82.630, 0.020, -370.700, 197]
+    level:    [97, 97]
+
+  20914222:
+    template: Snarling_Meeble
+    at:       [79.130, 0.940, -383.410, 184]
+    level:    [97, 97]
+
+  20914223:
+    template: Snarling_Meeble
+    at:       [73.050, 0.370, -397.410, 182]
+    level:    [97, 97]
+
+  20914224:
+    template: Osteoguard
+    # Capture needed for the place
+    at:       [51.690, 0.240, -371.870]
+    level:    [97, 97]
+
+  20914225:
+    template: Osteoguard
+    # Capture needed for the place
+    at:       [84.230, 0.260, -371.280]
+    level:    [97, 97]
+
+  20914226:
+    template: Osteoguard
+    # Capture needed for the place
+    at:       [48.210, 0.230, -369.530]
+    level:    [97, 97]
 
   20914227:
     template: Ore_Cruncher
-    at:       [229.000, -0.700, -226.600]
-    level:    [99, 99]
+    at:       [229.000, -0.700, -226.590, 229]
+    level:    [95, 95]
 
   20914228:
     template: Ore_Cruncher
-    at:       [249.300, -0.500, -214.700]
-    level:    [99, 99]
+    at:       [249.330, -0.500, -214.720, 69]
+    level:    [95, 95]
+
+  20914229:
+    template: Ore_Cruncher
+    at:       [323.480, -0.590, -205.700, 69]
+    level:    [95, 95]
+
+  20914230:
+    template: Ore_Cruncher
+    at:       [313.500, -0.330, -224.010, 69]
+    level:    [95, 95]
+
+  20914231:
+    template: Ore_Cruncher
+    at:       [299.650, -0.140, -204.440, 69]
+    level:    [95, 95]
 
   20914232:
     template: Ore_Cruncher
-    at:       [232.200, -0.200, -220.500]
-    level:    [99, 99]
+    at:       [232.220, -0.250, -220.540, 254]
+    level:    [95, 95]
+
+  20914233:
+    template: Ore_Cruncher
+    at:       [314.610, -0.040, -212.450, 69]
+    level:    [95, 95]
+
+  20914234:
+    template: Ore_Cruncher
+    at:       [291.910, 0.450, -204.200, 69]
+    level:    [95, 95]
+
+  20914235:
+    template: Ore_Cruncher
+    at:       [317.380, -0.500, -200.370, 69]
+    level:    [95, 95]
+
+  20914236:
+    template: Ore_Cruncher
+    at:       [310.050, -0.940, -185.890, 69]
+    level:    [95, 95]
 
   20914237:
     template: Ore_Devourer
-    at:       [308.900, -4.500, -322.300]
+    at:       [308.870, -4.550, -322.300, 193]
+    level:    [99, 99]
+
+  20914238:
+    template: Ore_Devourer
+    # Capture needed for the place
+    at:       [323.860, -5.190, -308.820]
+    level:    [99, 99]
+
+  20914239:
+    template: Ore_Devourer
+    # Capture needed for the place
+    at:       [298.870, -4.550, -322.300]
+    level:    [99, 99]
+
+  20914240:
+    template: Ore_Devourer
+    # Capture needed for the place
+    at:       [328.860, -5.190, -308.820]
+    level:    [99, 99]
+
+  20914241:
+    template: Ore_Devourer
+    # Capture needed for the place
+    at:       [293.870, -4.550, -322.300]
+    level:    [99, 99]
+
+  20914242:
+    template: Ore_Devourer
+    # Capture needed for the place
+    at:       [333.860, -5.190, -308.820]
+    level:    [99, 99]
+
+  20914243:
+    template: Ore_Devourer
+    # Capture needed for the place
+    at:       [288.870, -4.550, -322.300]
+    level:    [99, 99]
+
+  20914244:
+    template: Ore_Devourer
+    # Capture needed for the place
+    at:       [338.860, -5.190, -308.820]
+    level:    [99, 99]
+
+  20914245:
+    template: Ore_Devourer
+    # Capture needed for the place
+    at:       [283.870, -4.550, -322.300]
+    level:    [99, 99]
+
+  20914246:
+    template: Ore_Devourer
+    at:       [318.860, -5.190, -308.820, 214]
     level:    [99, 99]
 
   20914247:
     template: Silagilith
-    at:       [458.800, -0.100, 412.700]
-    level:    [99, 99]
+    at:       [458.790, -0.080, 412.710, 64]
+    level:    [105, 105]

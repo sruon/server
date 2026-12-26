@@ -86,21 +86,46 @@ instances:
     overlay:    meeble_s_assistant
     needs:      {key_item: moblin_pheromone_sack}
     time_limit: 15
-    start:      [-20.000, 0.000, 360.000]
-    exit: {event: 10000, manual_release: true, at: [260.000, 23.000, 136.000, 64]}
+    start:      [19.130, -2.670, 306.390, 149]
+    exit: {at: [274.000, 24.000, 130.000, 64], win: {event: 305}, fail: {event: 302}}
     groups:
-      expedition_1: [Fiendish_Weapon, Extirpating_Weapon]
-      expedition_2: [Tenebrous_Bat, Befuddled_Meeble]
+      expedition_1: [Extirpating_Weapon, Fiendish_Weapon]
+      expedition_2: [Befuddled_Meeble, Tenebrous_Bat]
       expedition_3: [Osteoguard, Snarling_Meeble]
       expedition_4: [Ore_Cruncher, Ore_Devourer]
       expedition_5: [Silagilith]
-    # Capture needed
+    npcs:
+      - Speleological_Handbook
+      - qm1
+      - qm5
+      - Goal
+      - Soothing_Strongbox
+      - qm4
+      - Ollek
+      - Mining_Point
+    doors:
+      shut: [_3l3, _3l4, _3l5, _3l6, _3l7, _3lh, _3lj, _3lt, _ll9, _lla, _llb, _llc, _lld, _lli, _lln, _llo, _llq, _llr]
     warps:
-      expedition_1: [-20.000, 0.000, 360.000]
-      expedition_2: [165.700, 0.000, -150.000]
-      expedition_3: [72.000, 0.000, -270.000]
-      expedition_4: [210.000, 0.000, -226.000]
-      expedition_5: [445.000, 0.000, 412.000]
+      expedition_1: [19.130, -2.670, 306.390, 149]
+      expedition_2: [167.590, 0.000, -262.430, 246]
+      expedition_3: [138.630, 0.000, -362.310, 52]
+      expedition_4: [287.460, -0.140, -150.010, 72]
+      expedition_5: [459.280, 0.000, 363.880, 193]
+    places:
+      handbook_1:
+        - [20.130, -2.730, 305.800, 21]
+      handbook_2:
+        - [165.740, 0.000, -263.000, 125]
+      handbook_3:
+        - [137.740, -0.080, -359.460, 192]
+      strongbox_3:
+        - [72.030, -0.010, -383.620, 17]
+      handbook_4:
+        - [287.460, -0.220, -147.110, 200]
+      strongbox_4:
+        - [255.040, -6.240, -264.170, 2]
+      handbook_5:
+        - [459.230, 0.000, 362.020, 65]
 
   # Bare: two floors, or three with the rune for more.
   sanitization_gamma:
@@ -268,3 +293,127 @@ instances:
       - Syu_Befrathi
     warps:
       way_out: [-216.500, 0.000, 180.200]
+
+  adjunct_sauromugue:
+    entrance:   utrig
+    client_id:  1009
+    args:       [120, 1]
+    overlay:    meeble_s_adjunct
+    needs:      {key_item: moblin_pheromone_sack}
+    time_limit: 15
+    start:      [218.770, 19.960, 354.890, 62]
+    exit: {at: [274.000, 24.000, 130.000, 64], win: {event: 305}, fail: {event: 302}}
+    groups:
+      expedition_1: [Crusted_Pincer, Odious_Obdella, Tumultuous_Worm]
+      expedition_2: [Bellicose_Tarichuk, Feeble_Eft, Pugnacious_Eft]
+      expedition_3: [Peckish_Cockatrice, Rambunctious_Meeble]
+      expedition_4:
+        - Subterranean_Safepoint
+        - Incited_Meeble
+        - Moblin_Arcanist: [20910132, 20910140, 20910148, 20910156, 20910162, 20910168]
+        - Moblin_Miscreant: [20910133, 20910141, 20910149, 20910157, 20910163, 20910169]
+        - Moblin_Militant: [20910134, 20910142, 20910150, 20910158, 20910164, 20910170]
+      reinforcements:
+        - Moblin_Arcanist: [20910145, 20910153, 20910165, 20910171]
+        - Moblin_Miscreant: [20910146, 20910154, 20910166, 20910172]
+        - Moblin_Militant: [20910147, 20910155, 20910167, 20910173]
+      expedition_5: [Goldwing]
+    npcs:
+      - Speleological_Handbook
+      - Soothing_Strongbox
+      - qm7
+      - qm1
+      - qm2
+      - qm3
+      - qm4
+      - qm6
+      - qm8
+    doors:
+      shut: [_3l6, _3l7, _3li, _3ll, _3lm, _3lv, _3lw, _ll1, _ll2, _ll3, _ll6, _ll7, _ll8, _ll9, _llb, _llc, _lld, _lll, _llm, _lln, _lls]
+    warps:
+      expedition_1: [218.770, 19.960, 354.890, 62]
+      expedition_2: [-101.100, 0.090, -268.370, 187]
+      expedition_3: [2.460, -3.460, -216.890]
+      expedition_4: [443.960, 19.980, -275.930, 221]
+      expedition_5: [459.280, 0.000, 363.880, 193]
+    places:
+      handbook_1:
+        - [218.220, 20.000, 357.480, 192]
+      strongbox_1:
+        - [311.720, 29.960, 182.690]
+      handbook_2:
+        - [-100.890, -0.030, -270.000, 64]
+      handbook_3:
+        - [2.510, -3.520, -218.900, 128]
+      handbook_4:
+        - [440.950, 20.000, -279.210, 160]
+      strongbox_4:
+        - [455.400, 20.220, -186.340, 160]
+      handbook_5:
+        - [459.230, 0.000, 362.020, 65]
+
+  instructor_sauromugue:
+    entrance:   utrig
+    client_id:  1011
+    args:       [120, 3]
+    overlay:    meeble_s_instructor
+    needs:      {key_item: moblin_pheromone_sack}
+    time_limit: 15
+    start:      [330.920, 30.150, 157.660, 159]
+    exit: {at: [274.000, 24.000, 130.000, 64], win: {event: 305}, fail: {event: 302}}
+    groups:
+      expedition_1: [Stoic_Marolith]
+      expedition_2: [Tectochuk, Varaneft]
+      wave_1:
+        - Lair_Lizard: [20918293, 20918294, 20918295, 20918296]
+      wave_2:
+        - Lair_Lizard: [20918297, 20918298, 20918299, 20918300]
+      wave_3:
+        - Lair_Lizard: [20918301, 20918302, 20918303, 20918304]
+      wave_4:
+        - Lair_Lizard: [20918305, 20918306, 20918307, 20918308, 20918309, 20918310]
+      wave_5:
+        - Lair_Lizard: [20918311, 20918312, 20918313, 20918314, 20918315, 20918316]
+      wave_6:
+        - Lair_Lizard: [20918317, 20918318, 20918319, 20918320, 20918321, 20918322]
+      wave_7:
+        - Lair_Lizard: [20918323, 20918324, 20918325, 20918326, 20918327, 20918328, 20918329, 20918330]
+      wave_8:
+        - Lair_Lizard: [20918331, 20918332, 20918333, 20918334, 20918335, 20918336, 20918337, 20918338]
+      wave_9:
+        - Lair_Lizard: [20918339, 20918340, 20918341, 20918342, 20918343, 20918344, 20918345, 20918346, 20918347, 20918348]
+      wave_10:
+        - Lair_Lizard: [20918349, 20918350, 20918351, 20918352, 20918353, 20918354, 20918355, 20918356, 20918357, 20918358]
+      expedition_4: [Befouled_Slime, Fetid_Slime, Mucid_Slime]
+      expedition_5: [Surtr]
+    npcs:
+      - Speleological_Handbook
+      - Goal
+      - Soothing_Strongbox
+    doors:
+      shut: [_3l1, _3l2, _3l3, _3l6, _3l7, _3l8, _3l9, _3la, _3lb, _3lc, _3ld, _3le, _3lh, _3li, _3lj, _3lk, _3ll, _3lm, _3lo, _3lp, _3lv, _3lw, _3lx, _3ly, _3lz, _ll0, _ll1, _ll3, _ll4]
+    warps:
+      expedition_1: [330.920, 30.150, 157.660, 159]
+      expedition_2: [-334.670, 30.020, 308.800, 199]
+      expedition_3: [-159.540, 0.500, -129.780, 181]
+      expedition_4: [-320.680, 0.000, -121.420, 186]
+      expedition_5: [459.280, 0.000, 363.880, 193]
+    places:
+      handbook_1:
+        - [333.110, 30.150, 157.660, 32]
+      handbook_2:
+        - [-334.670, 29.670, 306.740, 71]
+      strongbox_2:
+        - [-370.030, 24.990, 316.980, 49]
+        - [-310.550, 25.060, 237.330, 144]
+      handbook_3:
+        - [-159.280, 0.180, -131.190, 53]
+      strongbox_3:
+        - [-165.090, 0.000, -129.580, 208]
+      handbook_4:
+        - [-320.440, 0.000, -122.860, 64]
+      strongbox_4:
+        - [-417.220, 0.010, -112.110, 54]
+        - [-326.890, -0.180, -123.540, 213]
+      handbook_5:
+        - [459.230, 0.000, 362.020, 65]

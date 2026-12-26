@@ -110,6 +110,8 @@ INSERT INTO `fishing_area` VALUES (65,2,'Other Waterside',0,0,0,NULL,0.000,0.000
 INSERT INTO `fishing_area` VALUES (68,1,'Whole Zone',0,0,0,NULL,0.000,0.000,0.000);
 -- Caedarva Mire
 INSERT INTO `fishing_area` VALUES (79,1,'Whole Zone',0,0,0,NULL,0.000,0.000,0.000);
+-- Everbloom Hollow
+INSERT INTO `fishing_area` VALUES (86,1,'Whole Zone',0,0,0,NULL,0.000,0.000,0.000);
 -- West Ronfaure
 INSERT INTO `fishing_area` VALUES (100,1,'Knightwell',0,0,0,'',0.000,0.000,0.000);
 -- East Ronfaure

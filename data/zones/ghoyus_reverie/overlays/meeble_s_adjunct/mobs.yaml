@@ -1,0 +1,443 @@
+# yaml-language-server: $schema=../../../../schemas/mobs.schema.json
+
+spawns:
+
+  20910081:
+    template: Tumultuous_Worm
+    at:       [254.130, 19.350, 333.920, 69]
+    level:    [90, 90]
+
+  20910082:
+    template: Tumultuous_Worm
+    at:       [253.310, 19.690, 334.750, 69]
+    level:    [90, 90]
+
+  20910083:
+    template: Tumultuous_Worm
+    at:       [260.680, 19.350, 332.390, 69]
+    level:    [90, 90]
+
+  20910084:
+    template: Tumultuous_Worm
+    at:       [314.750, 29.650, 279.250, 178]
+    level:    [90, 90]
+
+  20910085:
+    template: Tumultuous_Worm
+    at:       [298.510, 28.350, 324.760, 69]
+    level:    [90, 90]
+
+  20910086:
+    template: Tumultuous_Worm
+    at:       [321.990, 29.530, 291.730, 194]
+    level:    [90, 90]
+
+  20910087:
+    template: Tumultuous_Worm
+    at:       [323.160, 29.520, 282.890, 56]
+    level:    [90, 90]
+
+  20910088:
+    template: Tumultuous_Worm
+    at:       [315.980, 29.730, 274.210, 177]
+    level:    [90, 90]
+
+  20910089:
+    template: Tumultuous_Worm
+    at:       [305.580, 29.330, 299.300, 45]
+    level:    [90, 90]
+
+  20910090:
+    template: Crusted_Pincer
+    at:       [322.350, 29.510, 170.650, 47]
+    level:    [90, 90]
+
+  20910091:
+    template: Crusted_Pincer
+    at:       [317.540, 29.740, 152.490, 203]
+    level:    [90, 90]
+
+  20910092:
+    template: Crusted_Pincer
+    at:       [323.870, 29.840, 191.700, 65]
+    level:    [90, 90]
+
+  20910093:
+    template: Crusted_Pincer
+    at:       [319.100, 29.500, 163.260, 195]
+    level:    [90, 90]
+
+  20910094:
+    template: Crusted_Pincer
+    at:       [275.430, 29.730, 152.480, 245]
+    level:    [90, 90]
+
+  20910095:
+    template: Crusted_Pincer
+    at:       [283.650, 29.830, 167.160, 229]
+    level:    [90, 90]
+
+  20910096:
+    template: Crusted_Pincer
+    at:       [323.600, 29.530, 163.830, 153]
+    level:    [90, 90]
+
+  20910097:
+    template: Crusted_Pincer
+    at:       [275.720, 29.760, 152.310, 1]
+    level:    [90, 90]
+
+  20910098:
+    template: Crusted_Pincer
+    at:       [291.280, 30.230, 166.070, 90]
+    level:    [90, 90]
+
+  20910099:
+    template: Crusted_Pincer
+    at:       [307.340, 29.710, 148.160, 250]
+    level:    [90, 90]
+
+  20910100:
+    template: Crusted_Pincer
+    at:       [329.070, 29.690, 158.120, 13]
+    level:    [90, 90]
+
+  20910101:
+    template: Odious_Obdella
+    at:       [218.760, 30.110, 131.160, 201]
+    level:    [105, 105]
+
+  20910102:
+    template: Odious_Obdella
+    at:       [223.270, 29.150, 145.760, 222]
+    level:    [105, 105]
+
+  20910103:
+    template: Pugnacious_Eft
+    at:       [-148.270, -0.170, -240.770, 129]
+    level:    [95, 95]
+
+  20910104:
+    template: Feeble_Eft
+    at:       [-112.140, -0.330, -249.540, 9]
+    level:    [95, 95]
+
+  20910105:
+    template: Feeble_Eft
+    at:       [-181.030, 0.100, -200.240, 29]
+    level:    [95, 95]
+
+  20910106:
+    template: Feeble_Eft
+    at:       [-142.200, 0.130, -239.290, 34]
+    level:    [95, 95]
+
+  20910107:
+    template: Feeble_Eft
+    at:       [-127.890, 0.230, -245.900, 155]
+    level:    [95, 95]
+
+  20910108:
+    template: Bellicose_Tarichuk
+    at:       [-239.250, -0.220, -107.500, 152]
+    level:    [95, 95]
+
+  20910109:
+    template: Feeble_Eft
+    at:       [-244.180, -0.060, -129.350, 104]
+    level:    [95, 95]
+
+  20910110:
+    template: Feeble_Eft
+    at:       [-238.340, -0.320, -131.610, 189]
+    level:    [95, 95]
+
+  20910111:
+    template: Feeble_Eft
+    at:       [-239.490, -0.050, -110.070]
+    level:    [95, 95]
+
+  20910112:
+    template: Feeble_Eft
+    at:       [-249.650, -0.760, -111.130, 157]
+    level:    [95, 95]
+
+  20910113:
+    template: Peckish_Cockatrice
+    at:       [37.970, 0.410, -99.830, 9]
+    level:    [99, 99]
+
+  20910114:
+    template: Peckish_Cockatrice
+    at:       [37.240, -0.110, -78.610, 215]
+    level:    [99, 99]
+
+  20910115:
+    template: Peckish_Cockatrice
+    at:       [34.160, -0.280, -84.390, 226]
+    level:    [99, 99]
+
+  20910116:
+    template: Peckish_Cockatrice
+    at:       [-37.980, -0.060, -196.380, 146]
+    level:    [99, 99]
+
+  20910117:
+    template: Peckish_Cockatrice
+    at:       [-29.050, 0.300, -197.850, 47]
+    level:    [99, 99]
+
+  20910118:
+    template: Peckish_Cockatrice
+    at:       [24.570, -0.740, -178.100, 152]
+    level:    [99, 99]
+
+  20910119:
+    template: Peckish_Cockatrice
+    at:       [41.120, -0.420, -208.610, 107]
+    level:    [99, 99]
+
+  20910120:
+    template: Peckish_Cockatrice
+    at:       [16.400, -0.010, -182.110, 249]
+    level:    [99, 99]
+
+  20910121:
+    template: Peckish_Cockatrice
+    at:       [83.040, -0.060, -160.940, 212]
+    level:    [99, 99]
+
+  20910122:
+    template: Peckish_Cockatrice
+    at:       [25.940, 0.310, -197.410, 251]
+    level:    [99, 99]
+
+  20910123:
+    template: Peckish_Cockatrice
+    at:       [-7.630, -3.780, -170.110, 96]
+    level:    [99, 99]
+
+  20910124:
+    template: Rambunctious_Meeble
+    at:       [3.530, -2.470, -170.650, 89]
+    level:    [103, 103]
+
+  20910125:
+    template: Rambunctious_Meeble
+    at:       [-0.540, -2.980, -163.170, 29]
+    level:    [103, 103]
+
+  20910126:
+    template: Peckish_Cockatrice
+    at:       [-38.970, 0.270, -332.200, 69]
+    level:    [99, 99]
+
+  20910127:
+    template: Peckish_Cockatrice
+    at:       [-17.620, -0.480, -254.380, 230]
+    level:    [99, 99]
+
+  20910128:
+    template: Peckish_Cockatrice
+    at:       [-36.920, -0.200, -313.080, 139]
+    level:    [99, 99]
+
+  20910129:
+    template: Peckish_Cockatrice
+    at:       [3.250, -0.230, -242.630, 38]
+    level:    [99, 99]
+
+  20910130:
+    template: Peckish_Cockatrice
+    at:       [-2.070, -0.090, -241.850, 210]
+    level:    [99, 99]
+
+  20910131:
+    template: Rambunctious_Meeble
+    at:       [3.270, 0.240, -263.370, 14]
+    level:    [103, 103]
+
+  20910132:
+    template: Moblin_Arcanist
+    at:       [463.410, 19.170, -194.710, 16]
+    level:    [95, 95]
+
+  20910133:
+    template: Moblin_Miscreant
+    at:       [463.620, 19.210, -194.650, 22]
+    level:    [95, 95]
+
+  20910134:
+    template: Moblin_Militant
+    at:       [462.590, 19.730, -190.260, 171]
+    level:    [95, 95]
+
+  20910135:
+    template: Incited_Meeble
+    at:       [458.970, 19.850, -194.360, 188]
+    level:    [103, 103]
+
+  20910136:
+    template: Subterranean_Safepoint
+    at:       [477.940, 19.790, -203.460, 69]
+    level:    [95, 95]
+
+  20910140:
+    template: Moblin_Arcanist
+    at:       [459.160, 19.910, -169.800, 106]
+    level:    [95, 95]
+
+  20910141:
+    template: Moblin_Miscreant
+    at:       [484.390, 20.200, -174.570, 215]
+    level:    [95, 95]
+
+  20910142:
+    template: Moblin_Militant
+    at:       [458.870, 19.990, -169.170, 83]
+    level:    [95, 95]
+
+  20910143:
+    template: Incited_Meeble
+    at:       [479.230, 20.430, -174.170, 200]
+    level:    [103, 103]
+
+  20910144:
+    template: Subterranean_Safepoint
+    at:       [480.310, 20.100, -157.250, 69]
+    level:    [95, 95]
+
+  20910145:
+    template: Moblin_Arcanist
+    at:       [461.670, 19.480, -178.400, 159]
+    level:    [95, 95]
+
+  20910146:
+    template: Moblin_Miscreant
+    at:       [487.650, 19.740, -159.040, 30]
+    level:    [95, 95]
+
+  20910147:
+    template: Moblin_Militant
+    at:       [458.060, 20.460, -159.150, 13]
+    level:    [95, 95]
+
+  20910148:
+    template: Moblin_Arcanist
+    at:       [447.510, 19.830, -166.600, 31]
+    level:    [95, 95]
+
+  20910149:
+    template: Moblin_Miscreant
+    at:       [441.070, 19.500, -166.920, 165]
+    level:    [95, 95]
+
+  20910150:
+    template: Moblin_Militant
+    at:       [435.910, 20.270, -177.270, 8]
+    level:    [95, 95]
+
+  20910151:
+    template: Incited_Meeble
+    at:       [436.470, 20.210, -176.130, 38]
+    level:    [103, 103]
+
+  20910152:
+    template: Subterranean_Safepoint
+    at:       [425.960, 19.500, -171.140, 69]
+    level:    [95, 95]
+
+  20910153:
+    template: Moblin_Arcanist
+    at:       [430.810, 20.030, -195.630, 86]
+    level:    [95, 95]
+
+  20910154:
+    template: Moblin_Miscreant
+    at:       [444.400, 19.500, -157.790, 226]
+    level:    [95, 95]
+
+  20910155:
+    template: Moblin_Militant
+    at:       [448.620, 19.740, -170.250, 60]
+    level:    [95, 95]
+
+  20910156:
+    template: Moblin_Arcanist
+    at:       [479.330, 19.500, -196.560, 192]
+    level:    [95, 95]
+
+  20910157:
+    template: Moblin_Miscreant
+    at:       [467.960, 19.440, -185.250, 181]
+    level:    [95, 95]
+
+  20910158:
+    template: Moblin_Militant
+    at:       [468.940, 20.150, -199.590, 145]
+    level:    [95, 95]
+
+  20910162:
+    template: Moblin_Arcanist
+    at:       [482.240, 19.790, -168.880, 122]
+    level:    [95, 95]
+
+  20910163:
+    template: Moblin_Miscreant
+    at:       [476.380, 19.520, -163.290, 131]
+    level:    [95, 95]
+
+  20910164:
+    template: Moblin_Militant
+    at:       [457.240, 19.860, -171.280, 187]
+    level:    [95, 95]
+
+  20910165:
+    template: Moblin_Arcanist
+    at:       [477.330, 20.420, -177.100, 197]
+    level:    [95, 95]
+
+  20910166:
+    template: Moblin_Miscreant
+    at:       [481.260, 19.910, -169.430, 89]
+    level:    [95, 95]
+
+  20910167:
+    template: Moblin_Militant
+    at:       [475.990, 19.500, -161.780, 223]
+    level:    [95, 95]
+
+  20910168:
+    template: Moblin_Arcanist
+    at:       [430.530, 19.550, -171.240, 67]
+    level:    [95, 95]
+
+  20910169:
+    template: Moblin_Miscreant
+    at:       [440.240, 19.510, -167.830, 1]
+    level:    [95, 95]
+
+  20910170:
+    template: Moblin_Militant
+    at:       [439.830, 19.420, -167.140, 162]
+    level:    [95, 95]
+
+  20910171:
+    template: Moblin_Arcanist
+    at:       [439.510, 20.340, -186.840, 27]
+    level:    [95, 95]
+
+  20910172:
+    template: Moblin_Miscreant
+    at:       [444.450, 19.800, -175.260, 190]
+    level:    [95, 95]
+
+  20910173:
+    template: Moblin_Militant
+    at:       [438.530, 19.240, -161.920, 55]
+    level:    [95, 95]
+
+  20910174:
+    template: Goldwing
+    at:       [458.790, -0.080, 412.710, 69]
+    level:    [105, 105]

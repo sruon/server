@@ -1,0 +1,312 @@
+# yaml-language-server: $schema=../../../../schemas/mobs.schema.json
+
+spawns:
+
+  20926465:
+    template: Cave_Kraken
+    at:       [1.000, 1.000, 1.000]
+    level:    [107, 107]
+
+  20926471:
+    template: Tunnel_Crab
+    at:       [-288.450, -1.380, 144.540, 100]
+    level:    [99, 99]
+
+  20926472:
+    template: Tunnel_Crab
+    at:       [-195.750, 9.860, 128.560, 179]
+    level:    [99, 99]
+
+  20926473:
+    template: Tunnel_Crab
+    at:       [-249.190, 0.150, 137.200, 170]
+    level:    [99, 99]
+
+  20926474:
+    template: Tunnel_Crab
+    at:       [-254.450, -0.290, 167.740, 140]
+    level:    [99, 99]
+
+  20926475:
+    template: Tunnel_Crab
+    at:       [-172.460, 0.560, 178.400, 161]
+    level:    [99, 99]
+
+  20926476:
+    template: Tunnel_Crab
+    at:       [-262.870, 0.810, 156.610, 182]
+    level:    [99, 99]
+
+  20926481:
+    template: Dendigger_Crab
+    at:       [-296.610, -0.040, 61.230, 249]
+    level:    [105, 105]
+
+  20926482:
+    template: Dendigger_Crab
+    at:       [-341.150, 0.420, 80.890, 80]
+    level:    [105, 105]
+
+  20926483:
+    template: Dendigger_Crab
+    at:       [-302.130, -0.160, 55.850, 101]
+    level:    [105, 105]
+
+  20926484:
+    template: Dendigger_Crab
+    at:       [-332.890, 5.830, 94.550, 109]
+    level:    [105, 105]
+
+  20926485:
+    template: Dendigger_Crab
+    at:       [-302.140, -0.370, 61.770, 75]
+    level:    [105, 105]
+
+  20926491:
+    template: Cornucopieyes
+    at:       [-228.990, -1.840, 40.380, 187]
+    level:    [105, 105]
+
+  20926492:
+    template: Cornucopieyes
+    at:       [-208.050, 9.990, 80.510, 80]
+    level:    [105, 105]
+
+  20926493:
+    template: Cornucopieyes
+    at:       [-177.440, -0.120, 15.950, 11]
+    level:    [105, 105]
+
+  20926494:
+    template: Cornucopieyes
+    at:       [-210.260, -1.860, 41.880, 70]
+    level:    [105, 105]
+
+  20926495:
+    template: Cornucopieyes
+    at:       [-197.100, 0.180, 15.240, 206]
+    level:    [105, 105]
+
+  20926496:
+    template: Cornucopieyes
+    at:       [-200.640, 0.820, 23.030, 245]
+    level:    [105, 105]
+
+  20926500:
+    template: Hirudinid
+    at:       [12.150, 8.600, 362.870, 125]
+    level:    [95, 95]
+
+  20926501:
+    template: Hirudinid
+    # Capture needed for the place
+    at:       [65.300, 8.930, 381.310]
+    level:    [95, 95]
+
+  20926502:
+    template: Hirudinid
+    at:       [62.300, 8.930, 381.310, 197]
+    level:    [95, 95]
+
+  20926503:
+    template: Hirudinid
+    at:       [22.910, 9.810, 364.800, 213]
+    level:    [95, 95]
+
+  20926504:
+    template: Hirudinid
+    at:       [47.150, 8.460, 345.920, 174]
+    level:    [95, 95]
+
+  20926505:
+    template: Hirudinid
+    at:       [29.050, 9.130, 330.300, 241]
+    level:    [95, 95]
+
+  20926506:
+    template: Hirudinid
+    # Capture needed for the place
+    at:       [6.150, 8.600, 362.870]
+    level:    [95, 95]
+
+  20926507:
+    template: Hirudinid
+    # Capture needed for the place
+    at:       [68.300, 8.930, 381.310]
+    level:    [95, 95]
+
+  20926508:
+    template: Hirudinid
+    # Capture needed for the place
+    at:       [16.910, 9.810, 364.800]
+    level:    [95, 95]
+
+  20926509:
+    template: Hirudinid
+    # Capture needed for the place
+    at:       [53.150, 8.460, 345.920]
+    level:    [95, 95]
+
+  20926510:
+    template: Hirudinid
+    # Capture needed for the place
+    at:       [23.050, 9.130, 330.300]
+    level:    [95, 95]
+
+  20926511:
+    template: Hirudinid
+    # Capture needed for the place
+    at:       [16.880, 10.030, 337.490]
+    level:    [95, 95]
+
+  20926512:
+    template: Hirudinid
+    # Capture needed for the place
+    at:       [3.150, 8.600, 362.870]
+    level:    [95, 95]
+
+  20926513:
+    template: Hirudinid
+    # Capture needed for the place
+    at:       [71.300, 8.930, 381.310]
+    level:    [95, 95]
+
+  20926514:
+    template: Hirudinid
+    at:       [10.880, 10.030, 337.490, 100]
+    level:    [95, 95]
+
+  20926515:
+    template: Hirudinid
+    # Capture needed for the place
+    at:       [56.150, 8.460, 345.920]
+    level:    [95, 95]
+
+  20926516:
+    template: Hirudinid
+    # Capture needed for the place
+    at:       [20.050, 9.130, 330.300]
+    level:    [95, 95]
+
+  20926517:
+    template: Hirudinid
+    # Capture needed for the place
+    at:       [19.880, 10.030, 337.490]
+    level:    [95, 95]
+
+  20926518:
+    template: Hirudinid
+    # Capture needed for the place
+    at:       [0.150, 8.600, 362.870]
+    level:    [95, 95]
+
+  20926519:
+    template: Hirudinid
+    # Capture needed for the place
+    at:       [74.300, 8.930, 381.310]
+    level:    [95, 95]
+
+  20926520:
+    template: Stagdella
+    at:       [139.820, 26.640, 451.040, 223]
+    level:    [95, 95]
+
+  20926521:
+    template: Stagdella
+    at:       [133.090, 26.690, 298.700, 227]
+    level:    [95, 95]
+
+  20926522:
+    template: Stagdella
+    at:       [168.920, 20.900, 346.790, 20]
+    level:    [95, 95]
+
+  20926523:
+    template: Stagdella
+    at:       [202.520, 29.500, 358.020, 223]
+    level:    [95, 95]
+
+  20926524:
+    template: Stagdella
+    at:       [161.790, 18.310, 348.680, 129]
+    level:    [95, 95]
+
+  20926525:
+    template: Stagdella
+    at:       [156.590, 29.520, 400.100, 34]
+    level:    [95, 95]
+
+  20926526:
+    template: Stagdella
+    at:       [107.920, 18.490, 434.370, 69]
+    level:    [95, 95]
+
+  20926527:
+    template: Stagdella
+    at:       [213.520, 23.050, 307.200, 65]
+    level:    [95, 95]
+
+  20926528:
+    template: Stagdella
+    at:       [164.130, 29.950, 416.200, 195]
+    level:    [95, 95]
+
+  20926529:
+    template: Stagdella
+    at:       [134.260, 21.260, 289.230, 119]
+    level:    [95, 95]
+
+  20926530:
+    template: Stagdella
+    at:       [158.390, 29.580, 436.100, 44]
+    level:    [95, 95]
+
+  20926531:
+    template: Stagdella
+    at:       [144.490, 22.210, 295.870, 249]
+    level:    [95, 95]
+
+  20926532:
+    template: Stagdella
+    at:       [184.880, 27.250, 273.920, 120]
+    level:    [95, 95]
+
+  20926533:
+    template: Stagdella
+    at:       [192.050, 29.900, 278.520, 103]
+    level:    [95, 95]
+
+  20926534:
+    template: Stagdella
+    at:       [159.890, 29.520, 436.820, 94]
+    level:    [95, 95]
+
+  20926535:
+    template: Stagdella
+    # Capture needed for the place
+    at:       [151.820, 26.640, 451.040]
+    level:    [95, 95]
+
+  20926536:
+    template: Stagdella
+    # Capture needed for the place
+    at:       [156.920, 20.900, 346.790]
+    level:    [95, 95]
+
+  20926537:
+    template: Stagdella
+    # Capture needed for the place
+    at:       [173.790, 18.310, 348.680]
+    level:    [95, 95]
+
+  20926538:
+    template: Stagdella
+    # Capture needed for the place
+    at:       [95.920, 18.490, 434.370]
+    level:    [95, 95]
+
+  20926539:
+    template: Stagdella
+    # Capture needed for the place
+    at:       [176.130, 29.950, 416.200]
+    level:    [95, 95]

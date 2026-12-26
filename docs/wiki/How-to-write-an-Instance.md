@@ -620,21 +620,27 @@ There is one instance, `sinister_reign`.
 
 ### Meeble Burrows
 
-**Copy** `associate_researcher_sauromugue`. There is one instance for each course.
+**Copy** `adjunct_sauromugue`. There is one instance for each course, and a run is one of its expeditions.
 
-**You write** a group, a warp and a step for each expedition, in order:
+**You write** a group, a warp and a step for each expedition, in order. The step names its goal, and what it takes to reach each of the three:
 
 ```lua
-content.steps =
-{
-    { name = 'expedition_1', warp = 'expedition_1' },
-    { name = 'expedition_2', warp = 'expedition_2' },
-}
+    {
+        name   = 'expedition_1',
+        warp   = 'expedition_1',
+        opens  = '_3lm',
+        goal   = 'VANQUISH',
+        text   = 'VANQUISH_ALL',
+        counts = { 10, 20, 22 },
+        marks  = { 700, 1500, 2000 },
+    },
 ```
 
-The second number of `args` is the course. Courses are in different zones, so list the entrance the same way in each zone's file.
+The goals are in `goals.lua` next to the class, with the fields of each: vanquish, examine, arrive, feed, alternate, pairs, survive, points and the boss. A new kind of goal is a new entry there. What only one expedition has, such as the waves of `instructor_sauromugue`, stays in the script of the course.
 
-**The class does** the registration, the pick of the expedition, the whistles and what counts as done.
+The YAML has the places of the handbook and the strongboxes for each expedition. The second number of `args` is the course. Courses are in different zones, so list the entrance the same way in each zone's file.
+
+**The class does** the registration, the pick of the expedition, the whistles, the messages, and the marks and worms for those who leave with one. The grimoire is not there yet.
 
 ### Moblin Maze Mongers
 

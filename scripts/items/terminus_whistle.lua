@@ -11,7 +11,7 @@ itemObject.onItemCheck = function(target, item, caster)
 end
 
 itemObject.onItemUse = function(target)
-    target:getInstance():release()
+    target:getInstance():complete()
 end
 
 return itemObject

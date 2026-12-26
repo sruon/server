@@ -14,186 +14,302 @@ npcs:
   20918384:
     script:       _3l0
     display_name: _3l0
+    at:           [-358.000, -3.500, -399.088]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      812397407
+      entity_flags: 6147
+      animation:    open_door
+      moving:       1
+    status:   normal
+    widescan: true
 
   20918385:
     script:       _3l1
     display_name: _3l1
+    at:           [-220.000, 27.000, 280.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      829174623
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20918386:
     script:       _3l2
     display_name: _3l2
+    at:           [-140.000, -3.000, 240.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      845951839
+      entity_flags: 6147
+      animation:    open_door
+      moving:       1
+    status: normal
 
   20918387:
     script:       _3l3
     display_name: _3l3
+    at:           [-80.000, -3.000, 260.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      862729055
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20918388:
     script:       _3l4
     display_name: _3l4
+    at:           [100.000, -3.000, 400.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      879506271
+      entity_flags: 6147
+      animation:    open_door
+      moving:       1
+    status: normal
 
   20918389:
     script:       _3l5
     display_name: _3l5
+    at:           [80.000, -3.000, 260.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      896283487
+      entity_flags: 6147
+      animation:    open_door
+      moving:       1
+    status: normal
 
   20918390:
     script:       _3l6
     display_name: _3l6
+    at:           [220.000, 17.500, 320.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      913060703
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20918391:
     script:       _3l7
     display_name: _3l7
+    at:           [260.000, -17.500, 320.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      929837919
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20918392:
     script:       _3l8
     display_name: _3l8
+    at:           [-380.000, 28.000, 160.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      946615135
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20918393:
     script:       _3l9
     display_name: _3l9
+    at:           [-320.000, 28.000, 180.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      963392351
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20918394:
     script:       _3la
     display_name: _3la
+    at:           [-220.000, -2.000, 200.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1634480991
+      entity_flags: 6147
+      animation:    open_door
+      moving:       1
+    status: normal
 
   20918395:
     script:       _3lb
     display_name: _3lb
+    at:           [-220.000, -2.000, 160.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1651258207
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20918396:
     script:       _3lc
     display_name: _3lc
+    at:           [-200.000, -2.000, 140.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1668035423
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20918397:
     script:       _3ld
     display_name: _3ld
+    at:           [-140.000, -2.000, 160.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1684812639
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20918398:
     script:       _3le
     display_name: _3le
+    at:           [-60.000, -12.000, 200.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1701589855
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20918399:
     script:       _3lf
     display_name: _3lf
+    at:           [-20.000, -2.000, 120.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1718367071
+      entity_flags: 6147
+      animation:    open_door
+      moving:       1
+    status: normal
 
   20918400:
     script:       _3lg
     display_name: _3lg
+    at:           [40.000, -2.000, 100.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1735144287
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20918401:
     script:       _3lh
     display_name: _3lh
+    at:           [60.000, -2.000, 200.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1751921503
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20918402:
     script:       _3li
     display_name: _3li
+    at:           [160.000, -2.000, 140.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1768698719
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20918403:
     script:       _3lj
     display_name: _3lj
+    at:           [180.000, -2.000, 240.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1785475935
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20918404:
     script:       _3lk
     display_name: _3lk
+    at:           [240.000, 18.000, 260.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1802253151
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20918405:
     script:       _3ll
     display_name: _3ll
+    at:           [280.000, 28.000, 220.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1819030367
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20918406:
     script:       _3lm
     display_name: _3lm
+    at:           [340.000, 28.000, 240.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1835807583
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20918407:
     script:       _3ln
@@ -206,42 +322,67 @@ npcs:
   20918408:
     script:       _3lo
     display_name: _3lo
+    at:           [-280.000, -2.000, 60.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1869362015
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20918409:
     script:       _3lp
     display_name: _3lp
+    at:           [-240.000, -2.000, 60.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1886139231
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20918410:
     script:       _3lq
     display_name: _3lq
+    at:           [-160.000, -2.000, 60.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1902916447
+      entity_flags: 6147
+      animation:    open_door
+      moving:       1
+    status: normal
 
   20918411:
     script:       _3lr
     display_name: _3lr
+    at:           [-100.000, -2.000, 40.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1919693663
+      entity_flags: 6147
+      animation:    open_door
+      moving:       1
+    status: normal
 
   20918412:
     script:       _3ls
     display_name: _3ls
+    at:           [-60.000, -2.000, 40.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1936470879
+      entity_flags: 6147
+      animation:    open_door
+      moving:       1
+    status: normal
 
   20918413:
     script:       _3lt
@@ -262,122 +403,198 @@ npcs:
   20918415:
     script:       _3lv
     display_name: _3lv
+    at:           [220.000, 28.000, 120.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1986802527
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20918416:
     script:       _3lw
     display_name: _3lw
+    at:           [300.000, 28.000, 120.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      2003579743
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20918417:
     script:       _3lx
     display_name: _3lx
+    at:           [-460.000, -2.000, -40.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      2020356959
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20918418:
     script:       _3ly
     display_name: _3ly
+    at:           [-360.000, -2.000, -100.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      2037134175
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20918419:
     script:       _3lz
     display_name: _3lz
+    at:           [-320.000, -2.000, -60.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      2053911391
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20918420:
     script:       _ll0
     display_name: _ll0
+    at:           [-280.000, -2.000, -60.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      812411999
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20918421:
     script:       _ll1
     display_name: _ll1
+    at:           [-280.000, -2.000, -140.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      829189215
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20918422:
     script:       _ll2
     display_name: _ll2
+    at:           [-220.000, -2.000, -160.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      845966431
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20918423:
     script:       _ll3
     display_name: _ll3
+    at:           [-200.000, -2.000, -100.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      862743647
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20918424:
     script:       _ll4
     display_name: _ll4
+    at:           [-160.000, -2.000, -60.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      879520863
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20918425:
     script:       _ll5
     display_name: _ll5
+    at:           [-120.000, -2.000, -180.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      896298079
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
 
   20918426:
     script:       _ll6
     display_name: _ll6
+    at:           [-80.000, -2.000, -140.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      913075295
+      entity_flags: 6147
+      animation:    open_door
+      moving:       1
+    status: normal
 
   20918427:
     script:       _ll7
     display_name: _ll7
+    at:           [-20.000, -2.000, -80.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      929852511
+      entity_flags: 6147
+      animation:    open_door
+      moving:       1
+    status: normal
 
   20918428:
     script:       _ll8
     display_name: _ll8
+    at:           [0.000, -2.000, -100.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      946629727
+      entity_flags: 6147
+      animation:    open_door
+      moving:       1
+    status: normal
 
   20918429:
     script:       _ll9
     display_name: _ll9
+    at:           [60.000, -2.000, -40.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      963406943
+      entity_flags: 6147
+      animation:    open_door
+      moving:       1
+    status: normal
 
   20918430:
     script:       _lla
@@ -398,10 +615,15 @@ npcs:
   20918432:
     script:       _llc
     display_name: _llc
+    at:           [120.000, -2.000, -140.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1668050015
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20918433:
     script:       _lld
@@ -478,18 +700,29 @@ npcs:
   20918442:
     script:       _llm
     display_name: _llm
+    at:           [-100.000, -2.000, -280.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1835822175
+      entity_flags: 6147
+      animation:    open_door
+      moving:       1
+    status: normal
 
   20918443:
     script:       _lln
     display_name: _lln
+    at:           [0.000, -2.000, -340.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1852599391
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
 
   20918444:
     script:       _llo
@@ -534,34 +767,50 @@ npcs:
   20918449:
     script:       Speleological_Handbook
     display_name: Speleological Handbook
+    at:           [333.110, 30.150, 157.660, 32]
     render:
       look:
         type:  standard
-        model: 50
+        model: 2290
+      entity_flags: 3
+      animation_sub: 16
+    status: normal
 
   20918450:
     script:       Soothing_Strongbox
     display_name: Soothing Strongbox
+    at:           [-370.030, 24.990, 316.980, 49]
     render:
       look:
         type:  standard
-        model: 50
+        model: 965
+      entity_flags: 643
+      animation_sub: 8
+    status: normal
 
   20918451:
     script:       Soothing_Strongbox
     display_name: Soothing Strongbox
+    at:           [-310.550, 25.060, 237.330, 144]
     render:
       look:
         type:  standard
-        model: 50
+        model: 965
+      entity_flags: 643
+      animation_sub: 8
+    status: normal
 
   20918452:
     script:       Goal
     display_name: Goal
+    at:           [-416.230, 30.570, 299.110]
     render:
       look:
         type:  standard
-        model: 50
+        model: 2290
+      entity_flags: 3
+      animation_sub: 16
+    status: normal
 
   20918453:
     script:       qm1

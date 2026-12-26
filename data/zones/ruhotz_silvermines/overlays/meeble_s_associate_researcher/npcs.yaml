@@ -6,26 +6,35 @@ npcs:
   20922475:
     script:       Point_1
     display_name: Point 1
+    at:           [-212.240, -22.350, 194.170]
     render:
       look:
         type:  standard
-        model: 50
+        model: 2290
+      entity_flags: 27
+    status: normal
 
   20922476:
     script:       Point_2
     display_name: Point 2
+    at:           [-120.730, -23.180, 195.620]
     render:
       look:
         type:  standard
-        model: 50
+        model: 2290
+      entity_flags: 27
+    status: normal
 
   20922477:
     script:       Point_3
     display_name: Point 3
+    at:           [-32.600, -24.020, 221.140]
     render:
       look:
         type:  standard
-        model: 50
+        model: 2290
+      entity_flags: 27
+    status: normal
 
   20922478:
     script:       Achieve_Master
@@ -54,74 +63,119 @@ npcs:
   20922487:
     script:       _2l2
     display_name: _2l2
+    at:           [-160.000, -26.950, 220.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      845951583
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20922488:
     script:       _2l3
     display_name: _2l3
+    at:           [-80.000, -26.950, 180.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      862728799
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20922489:
     script:       _2l4
     display_name: _2l4
+    at:           [0.000, -26.950, 260.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      879506015
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20922490:
     script:       _2l5
     display_name: _2l5
+    at:           [60.000, -26.950, 160.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      896283231
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20922491:
     script:       _2l6
     display_name: _2l6
+    at:           [140.000, -26.950, 200.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      913060447
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20922492:
     script:       _2l7
     display_name: _2l7
+    at:           [220.000, -26.950, 160.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      929837663
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20922493:
     script:       _2l8
     display_name: _2l8
+    at:           [-183.530, -24.990, 174.750]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      946614879
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20922494:
     script:       _2l9
     display_name: _2l9
+    at:           [-14.750, -26.130, 176.430]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      963392095
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20922495:
     script:       _2la
     display_name: _2la
+    at:           [-25.250, -24.990, 103.530]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1634480735
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20922496:
     script:       _2lb
@@ -134,26 +188,41 @@ npcs:
   20922497:
     script:       _2lc
     display_name: _2lc
+    at:           [-140.000, -26.950, 80.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1668035167
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20922498:
     script:       _2ld
     display_name: _2ld
+    at:           [-80.000, -26.950, 100.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1684812383
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20922499:
     script:       _2le
     display_name: _2le
+    at:           [40.000, -26.950, 100.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1701589599
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20922500:
     script:       _2lf
@@ -214,18 +283,30 @@ npcs:
   20922507:
     script:       _2lm
     display_name: _2lm
+    at:           [340.000, -26.955, -39.998]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1835807327
+      entity_flags: 6147
+      animation:    open_door
+      moving:       1
+    status:  normal
+    content: wotg
 
   20922508:
     script:       _2ln
     display_name: _2ln
+    at:           [340.000, -26.955, 0.001]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1852584543
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:  normal
+    content: wotg
 
   20922509:
     script:       _2lo
@@ -246,26 +327,44 @@ npcs:
   20922511:
     script:       _2lq
     display_name: _2lq
+    at:           [180.000, -18.955, -160.001]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1902916191
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:  normal
+    content: wotg
 
   20922512:
     script:       _2lr
     display_name: _2lr
+    at:           [240.001, -18.955, -140.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1919693407
+      entity_flags: 6147
+      animation:    open_door
+      moving:       1
+    status:  normal
+    content: wotg
 
   20922513:
     script:       _2ls
     display_name: _2ls
+    at:           [280.002, -26.955, -100.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1936470623
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:  normal
+    content: wotg
 
   20922514:
     script:       _2lt
@@ -334,18 +433,30 @@ npcs:
   20922522:
     script:       _kl1
     display_name: _kl1
+    at:           [-145.500, -2.275, 3.999]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      829188959
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:  normal
+    content: wotg
 
   20922523:
     script:       _kl2
     display_name: _kl2
+    at:           [-145.500, -2.275, -20.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      845966175
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:  normal
+    content: wotg
 
   20922524:
     script:       _kl3
@@ -382,26 +493,44 @@ npcs:
   20922528:
     script:       _kl7
     display_name: _kl7
+    at:           [145.500, -2.275, -36.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      929852255
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:  normal
+    content: wotg
 
   20922529:
     script:       _kl8
     display_name: _kl8
+    at:           [145.500, -2.275, -60.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      946629471
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:  normal
+    content: wotg
 
   20922530:
     script:       _kl9
     display_name: _kl9
+    at:           [145.500, -2.275, -84.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      963406687
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:  normal
+    content: wotg
 
   20922531:
     script:       _kla
@@ -414,58 +543,94 @@ npcs:
   20922532:
     script:       _klb
     display_name: _klb
+    at:           [-20.000, -2.950, 240.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1651272543
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20922533:
     script:       _klc
     display_name: _klc
+    at:           [0.000, -2.950, 340.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1668049759
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20922534:
     script:       _kld
     display_name: _kld
+    at:           [-140.000, -2.955, 159.998]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1684826975
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:  normal
+    content: wotg
 
   20922535:
     script:       _kle
     display_name: _kle
+    at:           [40.000, -2.950, 220.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1701604191
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20922536:
     script:       _klf
     display_name: _klf
+    at:           [140.000, -2.950, 200.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1718381407
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20922537:
     script:       _klg
     display_name: _klg
+    at:           [180.000, -2.950, 240.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1735158623
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20922538:
     script:       _klh
     display_name: _klh
+    at:           [100.000, -2.950, 120.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1751935839
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status: normal
 
   20922539:
     script:       _kli
@@ -478,18 +643,30 @@ npcs:
   20922540:
     script:       _klj
     display_name: _klj
+    at:           [-100.000, -2.955, -0.001]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1785490271
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:  normal
+    content: wotg
 
   20922541:
     script:       _klk
     display_name: _klk
+    at:           [79.998, -2.955, 20.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1802267487
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:  normal
+    content: wotg
 
   20922542:
     script:       _kll
@@ -566,18 +743,26 @@ npcs:
   20922551:
     script:       Speleological_Handbook
     display_name: Speleological Handbook
+    at:           [-73.540, -23.820, 100.570, 133]
     render:
       look:
         type:  standard
-        model: 50
+        model: 2290
+      entity_flags: 3
+      animation_sub: 16
+    status: normal
 
   20922552:
     script:       Soothing_Strongbox
     display_name: Soothing Strongbox
+    at:           [62.110, -0.210, 336.880, 77]
     render:
       look:
         type:  standard
-        model: 50
+        model: 965
+      entity_flags: 643
+      animation_sub: 8
+    status: normal
 
   20922553:
     script:       Soothing_Strongbox
