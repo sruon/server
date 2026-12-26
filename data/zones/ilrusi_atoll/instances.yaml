@@ -18,7 +18,7 @@ instances:
     entrance:   runic_seal
     slot:       1
     time_limit: 30
-    start:      [386.000, -12.000, 17.000, 46]
+    start:      [384.999, -12.071, 14.999, 192]
     assault:
       mission:         golden_salvage
       suggested_level: 60
@@ -81,14 +81,14 @@ instances:
     entrance:   runic_seal
     slot:       1
     time_limit: 30
-    start:      [298.099, -3.943, 135.234, 149]
+    start:      [299.999, -3.963, 134.999, 64]
     assault:
       mission:         extermination
       suggested_level: 70
       points:          1100
-      release_grid:    I-8
-      rune_of_release: [290.857, -3.424, 132.339, 148]
-      ancient_lockbox: [293.637, -3.376, 130.364, 148]
+      release_grid:    H-8
+      rune_of_release: [296.000, -3.694, 132.000, 192]
+      ancient_lockbox: [294.000, -3.609, 132.000, 192]
       loot:
         appraisal:
           - chance: 100
