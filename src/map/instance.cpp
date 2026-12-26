@@ -337,6 +337,8 @@ auto CInstance::spawnGroup(const std::string& name) -> std::vector<uint32>
     std::vector<uint32> mobIds;
     for (auto* PMob : groupMobs(name))
     {
+        PMob->m_AllowRespawn = PMob->m_RespawnTime > 0s;
+
         if (!PMob->PAI->IsSpawned())
         {
             PMob->Spawn();
@@ -357,6 +359,8 @@ void CInstance::despawnGroups()
     {
         for (auto* PMob : groupMobs(name))
         {
+            PMob->m_AllowRespawn = false;
+
             if (PMob->PAI->IsSpawned())
             {
                 PMob->PAI->Despawn();

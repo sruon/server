@@ -237,6 +237,7 @@ void createInstance(CZone* PZone, const InstanceRecord& record, std::map<std::st
         {
             if (PMob->m_SpawnType == xi::SpawnType::Normal && !PMob->PAI->IsSpawned() && !PInstance->inGroup(PMob->id))
             {
+                PMob->m_AllowRespawn = PMob->m_RespawnTime > 0s;
                 PMob->Spawn();
             }
         });
