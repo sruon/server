@@ -77,7 +77,6 @@ end
 -- TODO: Capture what the energy does to the monsters. The JP wiki has evasion for Ceizak, ice spikes for Foret, attack for Morimar.
 function InstanceDelve:onTick(instance, elapsed)
     if
-        elapsed > 0 and
         elapsed % pulseEvery == 0 and
         not self:getStep(instance).isBoss
     then

@@ -124,6 +124,7 @@ private:
     timer::time_point             lastStanding_; // when someone was last in here and alive
     bool                          wipeAnnounced_{ false };
     size_t                        warningsGiven_{ 0 };
+    uint32                        secondsTicked_{ 0 };
     bool                          released_{ false };
     uint32                        m_progress{ 0 };
     uint32                        m_stage{ 0 };

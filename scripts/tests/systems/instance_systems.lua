@@ -26,8 +26,10 @@ describe('Instance entrances', function()
         end
     end
 
+    -- A tick takes time too.
     local function wait(seconds)
-        for _ = 1, seconds do
+        local finish = xi.test.world:getSteadyTime() + seconds
+        while xi.test.world:getSteadyTime() < finish do
             xi.test.world:skipTime(1)
         end
     end
@@ -663,11 +665,17 @@ describe('Instance entrances', function()
             assert(up(instance)['Soaring_Corse'] and not up(instance)['Soaring_Strigoi'], 'Wrong wave')
             assert(math.abs(instance:getTimeLeft() - 35 * 60) < 30, 'Wrong time')
 
-            clear(instance)
+            for _, mob in pairs(instance:getMobs()) do
+                if mob:isAlive() then
+                    mob:setHP(0)
+                end
+            end
+
+            wait(2)
             assert(party[2]:getCurrency('legion_point') == 60, 'No points')
-            wait(40)
+            wait(50)
             assert(next(up(instance)) == nil, next(up(instance)))
-            wait(22)
+            wait(12)
             assert(up(instance)['Soaring_Strigoi'], 'No second wave')
         end)
 
@@ -677,6 +685,7 @@ describe('Instance entrances', function()
             xi.test.world:skipTime(30 * 60)
             wait(3)
             assert(next(up(instance)) == nil and not instance:failed(), 'It goes on')
+            assert(party[1]:getCurrency('legion_point') == 0, 'Points for a wave nobody beat')
             party[1].events:updateWithPosition(10018, 0, { x = 1, y = 2, z = 3, rot = 0 })
             party[1].events:finish(10018, 1008)
             assert(party[1]:getZPos() < -260, 'Not back')

@@ -125,7 +125,7 @@ function content:onTick(instance, elapsed)
     end
 
     instance:setLocalVar('isOver', 1)
-    instance:despawnGroups()
+    self:stopSteps(instance)
 
     for _, player in pairs(instance:getChars()) do
         player:messageSpecial(ID.text.TIME_EXPIRED)

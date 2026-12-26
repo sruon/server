@@ -28,8 +28,10 @@ describe('High-Tier Mission Battlefield: Maiden of the Dusk', function()
         return player
     end
 
+    -- A tick takes time too.
     local function wait(seconds)
-        for _ = 1, seconds do
+        local finish = xi.test.world:getSteadyTime() + seconds
+        while xi.test.world:getSteadyTime() < finish do
             xi.test.world:skipTime(1)
         end
     end
@@ -167,7 +169,7 @@ describe('High-Tier Mission Battlefield: Maiden of the Dusk', function()
         member:setPos(ring:getXPos(), ring:getYPos(), ring:getZPos() + 3)
         member:setHP(member:getMaxHP())
         local struck = stub('xi.actions.mobskills.gyves_attack.onMobWeaponSkill', 1)
-        wait(14)
+        wait(18)
         struck:called(2)
     end)
 

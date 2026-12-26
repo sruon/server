@@ -171,6 +171,15 @@ function Instance:takeExit(instance, key)
     return false
 end
 
+-- Takes down what is up, and no step begins on its own any more. The run itself goes on.
+function Instance:stopSteps(instance)
+    local data = instance:getData()
+    data.isStepDone = true
+    data.nextStep   = nil
+
+    instance:despawnGroups()
+end
+
 -- The engine calls these two, the second one every second.
 function Instance:startSteps(instance)
     if #getSteps(self, instance) > 0 then

@@ -257,6 +257,7 @@ void CInstance::CheckTime(timer::time_point tick)
 
     const auto elapsed  = GetElapsedTime(tick);
     const auto timeLeft = m_timeLimit - elapsed;
+    const auto seconds  = static_cast<uint32>(timer::count_seconds(elapsed));
     if (timeLeft <= 0s || tick - lastStanding_ >= kWipeTimeout)
     {
         // A run that is already won ends as one.
@@ -267,6 +268,7 @@ void CInstance::CheckTime(timer::time_point tick)
 
     if (m_status != INSTANCE_NORMAL || m_enteredChars.empty())
     {
+        secondsTicked_ = seconds;
         return;
     }
 
@@ -291,12 +293,12 @@ void CInstance::CheckTime(timer::time_point tick)
     }
 
     checkGroups();
-    if (m_status != INSTANCE_NORMAL)
-    {
-        return;
-    }
 
-    luautils::OnInstanceTick(this, static_cast<uint32>(timer::count_seconds(elapsed)));
+    // Zone ticks don't fall on whole seconds, and scripts must not miss one.
+    while (m_status == INSTANCE_NORMAL && secondsTicked_ < seconds)
+    {
+        luautils::OnInstanceTick(this, ++secondsTicked_);
+    }
 }
 
 auto CInstance::inGroup(const uint32 mobId) const -> bool
@@ -528,7 +530,8 @@ void CInstance::onEventEnd(CCharEntity* PChar, const int32 eventId)
 {
     if (PChar->loc.zone == GetZone())
     {
-        if (outcome().Event == eventId)
+        // Someone can leave a run that goes on with the event of a win.
+        if (record_.Data.Win.Event == eventId || record_.Data.Fail.Event == eventId)
         {
             sendOut(PChar);
         }

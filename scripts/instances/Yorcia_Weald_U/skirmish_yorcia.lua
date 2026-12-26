@@ -32,10 +32,7 @@ local waves =
 local pairEvery = 30
 
 function content:onTick(instance, elapsed)
-    if
-        elapsed > 0 and
-        elapsed % 60 == 0
-    then
+    if elapsed % 60 == 0 then
         self:addProgress(instance, 1)
     end
 
