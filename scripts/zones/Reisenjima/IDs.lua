@@ -18,6 +18,13 @@ zones[xi.zone.REISENJIMA] =
         LOGIN_NUMBER                  = 7008, -- In celebration of your most recent login (login no. <number>), we have provided you with <number> points! You currently have a total of <number> points.
         MEMBERS_LEVELS_ARE_RESTRICTED = 7028, -- Your party is unable to participate because certain members' levels are restricted.
         YOU_HAVE_USED                 = 7623, -- You have used <item>.
+        MEMBER_NO_REQS                = 8076, -- Not all of your party members meet the prerequisites for this objective.
+        AREA_FULL                     = 8078, -- The area is currently full. Please try again later.
+        APPLIED_TO_ENTER              = 8080, -- You have applied to enter <destination>.
+        WAIT_FOR_BATTLEFIELD          = 8081, -- Please wait in <area> while the battle is being prepared. Your registration number is <number>.
+        BATTLE_COMMENCES              = 8082, -- The battle commences! Enter via the earthly concrescence by <time>.
+        INSTANCE_BEING_SET_UP         = 8087, -- The battlefield is currently being set up.
+        AUTO_TRANSPORT                = 8100, -- Auto-transport has been [disabled/enabled].
     },
     mob =
     {

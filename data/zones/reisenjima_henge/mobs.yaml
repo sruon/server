@@ -101,125 +101,1155 @@ templates:
       spawn:
         type: [scripted]
 
+  Sweetwater_Tiger:
+    id:      8195
+    species: tiger
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 308
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+      stats:
+        hp: 18735
+    loot:
+      # Seen in 337 kills.
+      drops:
+        - chance: uncommon
+          item:   sacred_kindreds_crest
+        - chance: rare
+          item:   crystal_of_swart_astral_detritus
+        - chance: very_rare
+          item:   high_kindreds_crest
+
+  Sweetwater_Fly:
+    id:      8207
+    species: fly
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 448
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+      stats:
+        hp: 18738
+    loot:
+      # Seen in 337 kills.
+      drops:
+        - chance: uncommon
+          item:   sacred_kindreds_crest
+        - chance: rare
+          item:   crystal_of_swart_astral_detritus
+        - chance: very_rare
+          item:   high_kindreds_crest
+
+  Sweetwater_Leech:
+    id:      8210
+    species: leech
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 276
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+      stats:
+        hp: 18725
+    loot:
+      # Seen in 337 kills.
+      drops:
+        - chance: uncommon
+          item:   sacred_kindreds_crest
+        - chance: rare
+          item:   crystal_of_swart_astral_detritus
+        - chance: very_rare
+          item:   high_kindreds_crest
+
+  Sweetwater_Beetle:
+    id:      8192
+    species: beetle
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 410
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+      stats:
+        hp: 18157
+    loot:
+      # Seen in 337 kills.
+      drops:
+        - chance: uncommon
+          item:   sacred_kindreds_crest
+        - chance: rare
+          item:   crystal_of_swart_astral_detritus
+        - chance: very_rare
+          item:   high_kindreds_crest
+
+  Sweetwater_Chapuli:
+    id:      8193
+    species: chapuli
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2545
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+      stats:
+        hp: 18700
+    loot:
+      # Seen in 337 kills.
+      drops:
+        - chance: uncommon
+          item:   sacred_kindreds_crest
+        - chance: rare
+          item:   crystal_of_swart_astral_detritus
+        - chance: very_rare
+          item:   high_kindreds_crest
+
+  Sweetwater_Treant:
+    id:      8213
+    species: treant
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 388
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+      stats:
+        hp: 18694
+    loot:
+      # Seen in 337 kills.
+      drops:
+        - chance: uncommon
+          item:   sacred_kindreds_crest
+        - chance: rare
+          item:   crystal_of_swart_astral_detritus
+        - chance: very_rare
+          item:   high_kindreds_crest
+
+  Sweetwater_Mantis:
+    id:      8214
+    species: green_mantid
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2104
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+      stats:
+        hp: 17659
+    loot:
+      # Seen in 337 kills.
+      drops:
+        - chance: uncommon
+          item:   sacred_kindreds_crest
+        - chance: rare
+          item:   crystal_of_swart_astral_detritus
+        - chance: very_rare
+          item:   high_kindreds_crest
+
+  Sweetwater_Doomed:
+    id:      8215
+    species: doomed
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 320
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+      stats:
+        hp: 18685
+    loot:
+      # Seen in 337 kills.
+      drops:
+        - chance: uncommon
+          item:   sacred_kindreds_crest
+        - chance: rare
+          item:   crystal_of_swart_astral_detritus
+        - chance: very_rare
+          item:   high_kindreds_crest
+
+  Sweetwater_Rabbit:
+    id:      8194
+    species: rabbit
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 268
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+      stats:
+        hp: 18737
+    loot:
+      # Seen in 337 kills.
+      drops:
+        - chance: uncommon
+          item:   sacred_kindreds_crest
+        - chance: rare
+          item:   crystal_of_swart_astral_detritus
+        - chance: very_rare
+          item:   high_kindreds_crest
+
+  Sweetwater_Mandragora:
+    id:      8216
+    species: mandragora
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 300
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+      stats:
+        hp: 18288
+    loot:
+      # Seen in 337 kills.
+      drops:
+        - chance: uncommon
+          item:   sacred_kindreds_crest
+        - chance: rare
+          item:   crystal_of_swart_astral_detritus
+        - chance: very_rare
+          item:   high_kindreds_crest
+
+  Sweetwater_Lizard:
+    id:      8217
+    species: hill_lizard
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 328
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+      stats:
+        hp: 18637
+    loot:
+      # Seen in 337 kills.
+      drops:
+        - chance: uncommon
+          item:   sacred_kindreds_crest
+        - chance: rare
+          item:   crystal_of_swart_astral_detritus
+        - chance: very_rare
+          item:   high_kindreds_crest
+
+  Sweetwater_Vulture:
+    id:      8218
+    species: bird
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 445
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+      stats:
+        hp: 18615
+    loot:
+      # Seen in 337 kills.
+      drops:
+        - chance: uncommon
+          item:   sacred_kindreds_crest
+        - chance: rare
+          item:   crystal_of_swart_astral_detritus
+        - chance: very_rare
+          item:   high_kindreds_crest
+
+  Sweetwater_Ladybug:
+    id:      8219
+    species: ladybug
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2018
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+      stats:
+        hp: 17515
+    loot:
+      # Seen in 337 kills.
+      drops:
+        - chance: uncommon
+          item:   sacred_kindreds_crest
+        - chance: rare
+          item:   crystal_of_swart_astral_detritus
+        - chance: very_rare
+          item:   high_kindreds_crest
+
+  Sweetwater_Porxie:
+    id:      8220
+    species: porxie
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2928
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+      stats:
+        hp: 17506
+    loot:
+      # Seen in 337 kills.
+      drops:
+        - chance: uncommon
+          item:   sacred_kindreds_crest
+        - chance: rare
+          item:   crystal_of_swart_astral_detritus
+        - chance: very_rare
+          item:   high_kindreds_crest
+
+  Sweetwater_Panopt:
+    id:      8221
+    species: panopt
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 517
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+      stats:
+        hp: 16282
+    loot:
+      # Seen in 337 kills.
+      drops:
+        - chance: uncommon
+          item:   sacred_kindreds_crest
+        - chance: rare
+          item:   crystal_of_swart_astral_detritus
+        - chance: very_rare
+          item:   high_kindreds_crest
+
+  Sweetwater_Unseelie:
+    id:      8222
+    species: pixie
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2032
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+      stats:
+        hp: 18700
+    loot:
+      # Seen in 337 kills.
+      drops:
+        - chance: uncommon
+          item:   sacred_kindreds_crest
+        - chance: rare
+          item:   crystal_of_swart_astral_detritus
+        - chance: very_rare
+          item:   high_kindreds_crest
+
+  Transcended_Tiger:
+    id:      8208
+    species: tiger
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 308
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+      stats:
+        hp: 58000
+    loot:
+      # Seen in 54 kills.
+      drops:
+        - chance: uncommon
+          item:   sacred_kindreds_crest
+        - chance: very_rare
+          item:   crystal_of_swart_astral_detritus
+        - chance: very_rare
+          item:   high_kindreds_crest
+
+  Transcended_Fly:
+    id:      8209
+    species: fly
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 448
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+      stats:
+        hp: 58000
+    loot:
+      # Seen in 54 kills.
+      drops:
+        - chance: uncommon
+          item:   sacred_kindreds_crest
+        - chance: very_rare
+          item:   crystal_of_swart_astral_detritus
+        - chance: very_rare
+          item:   high_kindreds_crest
+
+  Transcended_Leech:
+    id:      8212
+    species: leech
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 276
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+      stats:
+        hp: 59374
+    loot:
+      # Seen in 54 kills.
+      drops:
+        - chance: uncommon
+          item:   sacred_kindreds_crest
+        - chance: very_rare
+          item:   crystal_of_swart_astral_detritus
+        - chance: very_rare
+          item:   high_kindreds_crest
+
+  Transcended_Beetle:
+    id:      8211
+    species: beetle
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 410
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+      stats:
+        hp: 57394
+    loot:
+      # Seen in 54 kills.
+      drops:
+        - chance: uncommon
+          item:   sacred_kindreds_crest
+        - chance: very_rare
+          item:   crystal_of_swart_astral_detritus
+        - chance: very_rare
+          item:   high_kindreds_crest
+
+  Transcended_Chapuli:
+    id:      8223
+    species: chapuli
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2545
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+      stats:
+        hp: 58000
+    loot:
+      # Seen in 54 kills.
+      drops:
+        - chance: uncommon
+          item:   sacred_kindreds_crest
+        - chance: very_rare
+          item:   crystal_of_swart_astral_detritus
+        - chance: very_rare
+          item:   high_kindreds_crest
+
+  Transcended_Treant:
+    id:      8224
+    species: treant
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 388
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+      stats:
+        hp: 58000
+    loot:
+      # Seen in 54 kills.
+      drops:
+        - chance: uncommon
+          item:   sacred_kindreds_crest
+        - chance: very_rare
+          item:   crystal_of_swart_astral_detritus
+        - chance: very_rare
+          item:   high_kindreds_crest
+
+  Transcended_Mantis:
+    id:      8225
+    species: green_mantid
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2104
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+      stats:
+        hp: 58000
+    loot:
+      # Seen in 54 kills.
+      drops:
+        - chance: uncommon
+          item:   sacred_kindreds_crest
+        - chance: very_rare
+          item:   crystal_of_swart_astral_detritus
+        - chance: very_rare
+          item:   high_kindreds_crest
+
+  Transcended_Doomed:
+    id:      8226
+    species: doomed
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 320
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+      stats:
+        hp: 58000
+    loot:
+      # Seen in 54 kills.
+      drops:
+        - chance: uncommon
+          item:   sacred_kindreds_crest
+        - chance: very_rare
+          item:   crystal_of_swart_astral_detritus
+        - chance: very_rare
+          item:   high_kindreds_crest
+
+  Transcended_Rabbit:
+    id:      8227
+    species: rabbit
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 268
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+      stats:
+        hp: 58000
+    loot:
+      # Seen in 54 kills.
+      drops:
+        - chance: uncommon
+          item:   sacred_kindreds_crest
+        - chance: very_rare
+          item:   crystal_of_swart_astral_detritus
+        - chance: very_rare
+          item:   high_kindreds_crest
+
+  Transcended_Mandragora:
+    id:      8228
+    species: mandragora
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 300
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+      stats:
+        hp: 58000
+    loot:
+      # Seen in 54 kills.
+      drops:
+        - chance: uncommon
+          item:   sacred_kindreds_crest
+        - chance: very_rare
+          item:   crystal_of_swart_astral_detritus
+        - chance: very_rare
+          item:   high_kindreds_crest
+
+  Transcended_Lizard:
+    id:      8229
+    species: hill_lizard
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 328
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+      stats:
+        hp: 58000
+    loot:
+      # Seen in 54 kills.
+      drops:
+        - chance: uncommon
+          item:   sacred_kindreds_crest
+        - chance: very_rare
+          item:   crystal_of_swart_astral_detritus
+        - chance: very_rare
+          item:   high_kindreds_crest
+
+  Transcended_Vulture:
+    id:      8230
+    species: bird
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 445
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+      stats:
+        hp: 58000
+    loot:
+      # Seen in 54 kills.
+      drops:
+        - chance: uncommon
+          item:   sacred_kindreds_crest
+        - chance: very_rare
+          item:   crystal_of_swart_astral_detritus
+        - chance: very_rare
+          item:   high_kindreds_crest
+
+  Transcended_Ladybug:
+    id:      8231
+    species: ladybug
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2018
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+      stats:
+        hp: 58000
+    loot:
+      # Seen in 54 kills.
+      drops:
+        - chance: uncommon
+          item:   sacred_kindreds_crest
+        - chance: very_rare
+          item:   crystal_of_swart_astral_detritus
+        - chance: very_rare
+          item:   high_kindreds_crest
+
+  Transcended_Porxie:
+    id:      8232
+    species: porxie
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2928
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+      stats:
+        hp: 58000
+    loot:
+      # Seen in 54 kills.
+      drops:
+        - chance: uncommon
+          item:   sacred_kindreds_crest
+        - chance: very_rare
+          item:   crystal_of_swart_astral_detritus
+        - chance: very_rare
+          item:   high_kindreds_crest
+
+  Transcended_Panopt:
+    id:      8233
+    species: panopt
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 517
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+      stats:
+        hp: 58000
+    loot:
+      # Seen in 54 kills.
+      drops:
+        - chance: uncommon
+          item:   sacred_kindreds_crest
+        - chance: very_rare
+          item:   crystal_of_swart_astral_detritus
+        - chance: very_rare
+          item:   high_kindreds_crest
+
+  Transcended_Unseelie:
+    id:      8234
+    species: pixie
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2032
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+      stats:
+        hp: 58000
+    loot:
+      # Seen in 54 kills.
+      drops:
+        - chance: uncommon
+          item:   sacred_kindreds_crest
+        - chance: very_rare
+          item:   crystal_of_swart_astral_detritus
+        - chance: very_rare
+          item:   high_kindreds_crest
+
+  Glassy_Craver:
+    id:      8235
+    species: craver
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1139
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+    loot:
+      drops:
+        # Capture needed: the FFO wiki lists these.
+        - chance: always
+          item:   hope_crystal
+        - chance: always
+          one_of: [nusku_shield, anu_torque, sherida_earring]
+
+  Glassy_Gorger:
+    id:      8196
+    species: gorger
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1133
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+    loot:
+      drops:
+        - chance: always
+          item:   fulfillment_crystal
+        # Capture needed: one kill, it had the ring.
+        - chance: always
+          one_of: [enki_strap, erra_pendant, kishar_ring]
+
+  Kyou:
+    id:      8197
+    species: unclassified
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2213
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+      stats:
+        # From one fight, with healing in between.
+        hp: 1327000
+    loot:
+      drops:
+        - chance: always
+          item:   kyous_scale
+        - chance: always
+          item:   kyous_scale
+        # Capture needed: one kill, it had the cloth and none of the others.
+        - chance: always
+          item:   bolt_of_moonbow_cloth
+        - chance: rare
+          one_of: [udug_jacket, iskur_gorget, enmerkar_earring]
+
 spawns:
   17973249:
-    script: Sweetwater_Tiger
-    at:     [-740.595, -439.953, -777.042, 156]
-    level:  [127, 127]
+    template: Sweetwater_Tiger
+    at:       [-735.754, -440.049, -776.264, 0]
+    level:    [127, 127]
   17973250:
-    script: Sweetwater_Tiger
-    at:     [-732.382, -439.874, -782.994, 100]
-    level:  [127, 127]
+    template: Sweetwater_Tiger
+    at:       [-726.736, -440.007, -784.779, 194]
+    level:    [127, 127]
   17973251:
-    script: Sweetwater_Tiger
-    at:     [-733.981, -439.982, -772.595, 74]
-    level:  [127, 127]
+    template: Sweetwater_Tiger
+    at:       [-725.773, -439.935, -783.655, 220]
+    level:    [127, 127]
   17973252:
-    script: Sweetwater_Tiger
-    at:     [-719.102, -439.845, -783.255, 219]
-    level:  [127, 127]
+    template: Sweetwater_Tiger
+    at:       [-730.130, -439.916, -783.406, 134]
+    level:    [127, 127]
   17973253:
-    script: Sweetwater_Tiger
-    at:     [-721.258, -439.625, -774.018, 4]
-    level:  [127, 127]
+    template: Sweetwater_Tiger
+    at:       [-732.830, -439.832, -782.531, 129]
+    level:    [127, 127]
   17973254:
-    script: Sweetwater_Tiger
-    at:     [-725.743, -440.013, -783.544, 156]
-    level:  [127, 127]
+    template: Sweetwater_Tiger
+    at:       [-731.477, -440.089, -771.042, 100]
+    level:    [127, 127]
   17973255:
-    script: Sweetwater_Tiger
-    at:     [-734.084, -440.092, -789.825, 127]
-    level:  [127, 127]
+    template: Sweetwater_Tiger
+    at:       [-725.967, -439.826, -776.705, 214]
+    level:    [127, 127]
   17973256:
-    script: Sweetwater_Fly
-    at:     [-743.282, -439.971, -786.593, 183]
-    level:  [127, 127]
+    template: Sweetwater_Fly
+    at:       [-720.596, -439.943, -784.305, 203]
+    level:    [127, 127]
   17973257:
-    script: Sweetwater_Fly
-    at:     [-734.492, -439.819, -767.588, 152]
-    level:  [127, 127]
+    template: Sweetwater_Fly
+    at:       [-730.215, -439.944, -775.431, 229]
+    level:    [127, 127]
   17973258:
-    script: Sweetwater_Fly
-    at:     [-734.926, -440.057, -772.865, 103]
-    level:  [127, 127]
+    template: Sweetwater_Fly
+    at:       [-729.928, -440.012, -782.244, 163]
+    level:    [127, 127]
   17973259:
-    script: Sweetwater_Fly
-    at:     [-721.508, -440.162, -788.026, 56]
-    level:  [127, 127]
+    template: Sweetwater_Fly
+    at:       [-735.245, -440.041, -775.911, 156]
+    level:    [127, 127]
   17973260:
-    script: Sweetwater_Fly
-    at:     [-731.735, -440.031, -767.102, 248]
-    level:  [127, 127]
+    template: Sweetwater_Fly
+    at:       [-731.045, -440.043, -786.611, 105]
+    level:    [127, 127]
   17973261:
-    script: Sweetwater_Fly
-    at:     [-732.028, -439.987, -774.952, 254]
-    level:  [127, 127]
+    template: Sweetwater_Fly
+    at:       [-735.792, -440.068, -775.566, 0]
+    level:    [127, 127]
   17973262:
-    script: Sweetwater_Fly
-    at:     [-721.961, -439.777, -772.835, 58]
-    level:  [127, 127]
+    template: Sweetwater_Fly
+    at:       [-733.932, -439.811, -781.750, 0]
+    level:    [127, 127]
   17973263:
-    script: Transcended_Tiger
-    at:     [-729.074, -440.030, -788.077, 184]
-    level:  [129, 129]
+    template: Transcended_Tiger
+    at:       [-733.535, -440.084, -789.089, 215]
+    level:    [129, 129]
   17973264:
-    script: Transcended_Fly
-    at:     [-727.724, -439.923, -783.467, 118]
-    level:  [129, 129]
+    template: Transcended_Fly
+    at:       [-728.273, -439.972, -785.515, 74]
+    level:    [129, 129]
   17973265:
-    script: Sweetwater_Leech
-    level:  [127, 127]
+    template: Sweetwater_Leech
+    at:       [-1096.828, -431.876, -822.455, 11]
+    level:    [127, 127]
   17973266:
-    script: Sweetwater_Leech
-    level:  [127, 127]
+    template: Sweetwater_Leech
+    at:       [-1096.439, -431.894, -810.665, 74]
+    level:    [127, 127]
   17973267:
-    script: Sweetwater_Leech
-    level:  [127, 127]
+    template: Sweetwater_Leech
+    at:       [-1102.405, -431.900, -824.195, 215]
+    level:    [127, 127]
   17973268:
-    script: Sweetwater_Leech
-    level:  [127, 127]
+    template: Sweetwater_Leech
+    at:       [-1097.855, -431.789, -827.726, 197]
+    level:    [127, 127]
   17973269:
-    script: Sweetwater_Leech
-    level:  [127, 127]
+    template: Sweetwater_Leech
+    at:       [-1094.339, -431.835, -821.370, 165]
+    level:    [127, 127]
   17973270:
-    script: Sweetwater_Leech
-    level:  [127, 127]
+    template: Sweetwater_Leech
+    at:       [-1097.300, -431.893, -825.058, 0]
+    level:    [127, 127]
   17973271:
-    script: Sweetwater_Leech
-    level:  [127, 127]
+    template: Sweetwater_Leech
+    at:       [-1096.457, -431.861, -822.693, 190]
+    level:    [127, 127]
   17973272:
-    script: Sweetwater_Beetle
-    level:  [127, 127]
+    template: Sweetwater_Beetle
+    at:       [-1102.033, -431.862, -821.609, 172]
+    level:    [127, 127]
   17973273:
-    script: Sweetwater_Beetle
-    level:  [127, 127]
+    template: Sweetwater_Beetle
+    at:       [-1103.576, -431.816, -823.531, 0]
+    level:    [127, 127]
   17973274:
-    script: Sweetwater_Beetle
-    level:  [127, 127]
+    template: Sweetwater_Beetle
+    at:       [-1108.898, -432.124, -810.239, 252]
+    level:    [127, 127]
   17973275:
-    script: Sweetwater_Beetle
-    level:  [127, 127]
+    template: Sweetwater_Beetle
+    at:       [-1088.860, -432.000, -825.191, 55]
+    level:    [127, 127]
   17973276:
-    script: Sweetwater_Beetle
-    level:  [127, 127]
+    template: Sweetwater_Beetle
+    at:       [-1098.099, -431.994, -816.346, 168]
+    level:    [127, 127]
   17973277:
-    script: Sweetwater_Beetle
-    level:  [127, 127]
+    template: Sweetwater_Beetle
+    at:       [-1089.157, -431.921, -821.420, 214]
+    level:    [127, 127]
   17973278:
-    script: Sweetwater_Beetle
-    level:  [127, 127]
+    template: Sweetwater_Beetle
+    at:       [-1087.718, -431.978, -824.343, 0]
+    level:    [127, 127]
   17973279:
-    script: Transcended_Beetle
-    level:  [129, 129]
+    template: Transcended_Beetle
+    at:       [-1103.755, -431.821, -823.314, 200]
+    level:    [129, 129]
   17973280:
-    script: Transcended_Leech
-    level:  [129, 129]
+    template: Transcended_Leech
+    at:       [-1104.115, -431.988, -815.770, 164]
+    level:    [129, 129]
   17973281:
     script: Glassy_Thinker
   17973282:
-    script: Glassy_Craver
+    template: Glassy_Craver
+    at:       [-219.000, -372.090, -935.000, 89]
+    level:    [134, 134]
   17973283:
-    script: Glassy_Gorger
+    template: Glassy_Gorger
+    at:       [-219.000, -372.090, -935.000, 89]
+    level:    [134, 134]
   17973284:
     script: Sweetwater_Hippogryph
     level:  [127, 127]
@@ -509,101 +1539,135 @@ spawns:
     script: Transcended_Worm
     level:  [129, 129]
   17973380:
-    script: Sweetwater_Chapuli
-    level:  [127, 127]
+    template: Sweetwater_Chapuli
+    at:       [1026.878, 0.141, 671.589, 164]
+    level:    [127, 127]
   17973381:
-    script: Sweetwater_Chapuli
-    level:  [127, 127]
+    template: Sweetwater_Chapuli
+    at:       [1030.853, -0.198, 681.399, 254]
+    level:    [127, 127]
   17973382:
-    script: Sweetwater_Chapuli
-    level:  [127, 127]
+    template: Sweetwater_Chapuli
+    at:       [1032.866, -0.074, 671.212, 194]
+    level:    [127, 127]
   17973383:
-    script: Sweetwater_Chapuli
-    level:  [127, 127]
+    template: Sweetwater_Chapuli
+    at:       [1024.173, 0.171, 679.458, 200]
+    level:    [127, 127]
   17973384:
-    script: Sweetwater_Chapuli
-    level:  [127, 127]
+    template: Sweetwater_Chapuli
+    at:       [1016.028, 0.136, 659.875, 58]
+    level:    [127, 127]
   17973385:
-    script: Sweetwater_Chapuli
-    level:  [127, 127]
+    template: Sweetwater_Chapuli
+    at:       [1013.918, 0.037, 666.309, 10]
+    level:    [127, 127]
   17973386:
-    script: Sweetwater_Chapuli
-    level:  [127, 127]
+    template: Sweetwater_Chapuli
+    at:       [1031.005, -0.145, 675.583, 52]
+    level:    [127, 127]
   17973387:
-    script: Sweetwater_Treant
-    level:  [127, 127]
+    template: Sweetwater_Treant
+    at:       [1029.330, 0.021, 696.101, 230]
+    level:    [127, 127]
   17973388:
-    script: Sweetwater_Treant
-    level:  [127, 127]
+    template: Sweetwater_Treant
+    at:       [1025.267, -0.013, 704.790, 136]
+    level:    [127, 127]
   17973389:
-    script: Sweetwater_Treant
-    level:  [127, 127]
+    template: Sweetwater_Treant
+    at:       [1028.507, 0.029, 705.735, 11]
+    level:    [127, 127]
   17973390:
-    script: Sweetwater_Treant
-    level:  [127, 127]
+    template: Sweetwater_Treant
+    at:       [1030.053, -0.053, 710.459, 201]
+    level:    [127, 127]
   17973391:
-    script: Sweetwater_Treant
-    level:  [127, 127]
+    template: Sweetwater_Treant
+    at:       [1028.055, 0.030, 704.076, 250]
+    level:    [127, 127]
   17973392:
-    script: Sweetwater_Treant
-    level:  [127, 127]
+    template: Sweetwater_Treant
+    at:       [1014.781, 0.149, 698.171, 69]
+    level:    [127, 127]
   17973393:
-    script: Sweetwater_Treant
-    level:  [127, 127]
+    template: Sweetwater_Treant
+    at:       [1006.816, -0.041, 689.864, 72]
+    level:    [127, 127]
   17973394:
-    script: Sweetwater_Mantis
-    level:  [127, 127]
+    template: Sweetwater_Mantis
+    at:       [1105.832, -0.047, 665.098, 218]
+    level:    [127, 127]
   17973395:
-    script: Sweetwater_Mantis
-    level:  [127, 127]
+    template: Sweetwater_Mantis
+    at:       [1118.747, 0.225, 656.433, 120]
+    level:    [127, 127]
   17973396:
-    script: Sweetwater_Mantis
-    level:  [127, 127]
+    template: Sweetwater_Mantis
+    at:       [1107.216, -0.018, 670.166, 251]
+    level:    [127, 127]
   17973397:
-    script: Sweetwater_Mantis
-    level:  [127, 127]
+    template: Sweetwater_Mantis
+    at:       [1118.950, -0.296, 672.120, 118]
+    level:    [127, 127]
   17973398:
-    script: Sweetwater_Mantis
-    level:  [127, 127]
+    template: Sweetwater_Mantis
+    at:       [1111.982, 0.048, 663.602, 226]
+    level:    [127, 127]
   17973399:
-    script: Sweetwater_Mantis
-    level:  [127, 127]
+    template: Sweetwater_Mantis
+    at:       [1106.224, 0.055, 668.828, 247]
+    level:    [127, 127]
   17973400:
-    script: Sweetwater_Mantis
-    level:  [127, 127]
+    template: Sweetwater_Mantis
+    at:       [1106.224, 0.173, 657.748, 230]
+    level:    [127, 127]
   17973401:
-    script: Sweetwater_Doomed
-    level:  [127, 127]
+    template: Sweetwater_Doomed
+    at:       [1057.957, 0.126, 656.000, 87]
+    level:    [127, 127]
   17973402:
-    script: Sweetwater_Doomed
-    level:  [127, 127]
+    template: Sweetwater_Doomed
+    at:       [1058.916, 0.052, 660.647, 155]
+    level:    [127, 127]
   17973403:
-    script: Sweetwater_Doomed
-    level:  [127, 127]
+    template: Sweetwater_Doomed
+    # Capture needed
+    at:       [1059.341, 0.139, 657.199, 87]
+    level:    [127, 127]
   17973404:
-    script: Sweetwater_Doomed
-    level:  [127, 127]
+    template: Sweetwater_Doomed
+    at:       [1051.944, -0.179, 670.382, 130]
+    level:    [127, 127]
   17973405:
-    script: Sweetwater_Doomed
-    level:  [127, 127]
+    template: Sweetwater_Doomed
+    at:       [1059.790, 0.137, 656.361, 100]
+    level:    [127, 127]
   17973406:
-    script: Sweetwater_Doomed
-    level:  [127, 127]
+    template: Sweetwater_Doomed
+    at:       [1059.341, 0.139, 657.199, 87]
+    level:    [127, 127]
   17973407:
-    script: Sweetwater_Doomed
-    level:  [127, 127]
+    template: Sweetwater_Doomed
+    at:       [1065.284, 0.016, 665.783, 51]
+    level:    [127, 127]
   17973408:
-    script: Transcended_Chapuli
-    level:  [129, 129]
+    template: Transcended_Chapuli
+    at:       [1025.631, 0.178, 674.031, 54]
+    level:    [129, 129]
   17973409:
-    script: Transcended_Treant
-    level:  [129, 129]
+    template: Transcended_Treant
+    at:       [1016.759, 0.156, 698.249, 38]
+    level:    [129, 129]
   17973410:
-    script: Transcended_Mantis
-    level:  [129, 129]
+    template: Transcended_Mantis
+    at:       [1104.226, -0.061, 664.553, 255]
+    level:    [129, 129]
   17973411:
-    script: Transcended_Doomed
-    level:  [129, 129]
+    template: Transcended_Doomed
+    # Capture needed
+    at:       [1059.341, 0.139, 657.199, 87]
+    level:    [129, 129]
   17973412:
     script: Sweetwater_Skeleton
     level:  [127, 127]
@@ -707,200 +1771,266 @@ spawns:
   17973446:
     script: Kei
   17973447:
-    script: Kyou
+    template: Kyou
+    at:       [-800.000, -31.000, 780.000, 128]
+    level:    [139, 139]
   17973448:
     script: Fu
   17973497:
-    script: Sweetwater_Rabbit
-    level:  [127, 127]
+    template: Sweetwater_Rabbit
+    at:       [1009.431, -0.104, 768.917, 67]
+    level:    [127, 127]
   17973498:
-    script: Sweetwater_Rabbit
-    level:  [127, 127]
+    template: Sweetwater_Rabbit
+    at:       [1020.869, 0.039, 772.073, 38]
+    level:    [127, 127]
   17973499:
-    script: Sweetwater_Rabbit
-    level:  [127, 127]
+    template: Sweetwater_Rabbit
+    at:       [1025.786, -0.042, 767.459, 94]
+    level:    [127, 127]
   17973500:
-    script: Sweetwater_Rabbit
-    level:  [127, 127]
+    template: Sweetwater_Rabbit
+    at:       [1012.555, -0.020, 768.929, 101]
+    level:    [127, 127]
   17973501:
-    script: Sweetwater_Rabbit
-    level:  [127, 127]
+    template: Sweetwater_Rabbit
+    at:       [1018.004, -0.027, 769.194, 65]
+    level:    [127, 127]
   17973502:
-    script: Sweetwater_Rabbit
-    level:  [127, 127]
+    template: Sweetwater_Rabbit
+    at:       [1016.047, 0.185, 759.434, 0]
+    level:    [127, 127]
   17973503:
-    script: Sweetwater_Rabbit
-    level:  [127, 127]
+    template: Sweetwater_Rabbit
+    at:       [1025.977, -0.092, 765.954, 100]
+    level:    [127, 127]
   17973504:
-    script: Sweetwater_Mandragora
-    level:  [127, 127]
+    template: Sweetwater_Mandragora
+    at:       [1051.377, -0.028, 769.841, 86]
+    level:    [127, 127]
   17973505:
-    script: Sweetwater_Mandragora
-    level:  [127, 127]
+    template: Sweetwater_Mandragora
+    at:       [1047.904, -0.153, 768.090, 252]
+    level:    [127, 127]
   17973506:
-    script: Sweetwater_Mandragora
-    level:  [127, 127]
+    template: Sweetwater_Mandragora
+    at:       [1047.799, 0.185, 777.695, 18]
+    level:    [127, 127]
   17973507:
-    script: Sweetwater_Mandragora
-    level:  [127, 127]
+    template: Sweetwater_Mandragora
+    at:       [1049.284, 0.077, 774.621, 201]
+    level:    [127, 127]
   17973508:
-    script: Sweetwater_Mandragora
-    level:  [127, 127]
+    template: Sweetwater_Mandragora
+    at:       [1047.893, 0.069, 775.534, 224]
+    level:    [127, 127]
   17973509:
-    script: Sweetwater_Mandragora
-    level:  [127, 127]
+    template: Sweetwater_Mandragora
+    at:       [1051.167, -0.038, 770.942, 100]
+    level:    [127, 127]
   17973510:
-    script: Sweetwater_Mandragora
-    level:  [127, 127]
+    template: Sweetwater_Mandragora
+    at:       [1047.350, 0.183, 783.809, 221]
+    level:    [127, 127]
   17973511:
-    script: Sweetwater_Lizard
-    level:  [127, 127]
+    template: Sweetwater_Lizard
+    at:       [1114.812, 0.040, 777.044, 139]
+    level:    [127, 127]
   17973512:
-    script: Sweetwater_Lizard
-    level:  [127, 127]
+    template: Sweetwater_Lizard
+    at:       [1096.864, 0.107, 775.404, 179]
+    level:    [127, 127]
   17973513:
-    script: Sweetwater_Lizard
-    level:  [127, 127]
+    template: Sweetwater_Lizard
+    at:       [1104.471, 0.126, 779.965, 76]
+    level:    [127, 127]
   17973514:
-    script: Sweetwater_Lizard
-    level:  [127, 127]
+    template: Sweetwater_Lizard
+    at:       [1096.973, 0.076, 782.664, 76]
+    level:    [127, 127]
   17973515:
-    script: Sweetwater_Lizard
-    level:  [127, 127]
+    template: Sweetwater_Lizard
+    at:       [1111.271, -0.255, 763.771, 66]
+    level:    [127, 127]
   17973516:
-    script: Sweetwater_Lizard
-    level:  [127, 127]
+    template: Sweetwater_Lizard
+    at:       [1104.179, 0.147, 778.912, 91]
+    level:    [127, 127]
   17973517:
-    script: Sweetwater_Lizard
-    level:  [127, 127]
+    template: Sweetwater_Lizard
+    at:       [1097.015, 0.017, 784.856, 128]
+    level:    [127, 127]
   17973518:
-    script: Sweetwater_Vulture
-    level:  [127, 127]
+    template: Sweetwater_Vulture
+    at:       [1126.548, 0.144, 742.265, 189]
+    level:    [127, 127]
   17973519:
-    script: Sweetwater_Vulture
-    level:  [127, 127]
+    template: Sweetwater_Vulture
+    at:       [1134.470, 0.164, 749.535, 190]
+    level:    [127, 127]
   17973520:
-    script: Sweetwater_Vulture
-    level:  [127, 127]
+    template: Sweetwater_Vulture
+    at:       [1132.923, 0.123, 734.118, 217]
+    level:    [127, 127]
   17973521:
-    script: Sweetwater_Vulture
-    level:  [127, 127]
+    template: Sweetwater_Vulture
+    at:       [1136.074, 0.048, 742.147, 155]
+    level:    [127, 127]
   17973522:
-    script: Sweetwater_Vulture
-    level:  [127, 127]
+    template: Sweetwater_Vulture
+    at:       [1136.283, 0.146, 736.693, 101]
+    level:    [127, 127]
   17973523:
-    script: Sweetwater_Vulture
-    level:  [127, 127]
+    template: Sweetwater_Vulture
+    at:       [1128.926, -0.184, 750.790, 130]
+    level:    [127, 127]
   17973524:
-    script: Sweetwater_Vulture
-    level:  [127, 127]
+    template: Sweetwater_Vulture
+    at:       [1143.518, -0.001, 744.861, 76]
+    level:    [127, 127]
   17973525:
-    script: Sweetwater_Ladybug
-    level:  [127, 127]
+    template: Sweetwater_Ladybug
+    at:       [1140.832, -0.052, 702.693, 5]
+    level:    [127, 127]
   17973526:
-    script: Sweetwater_Ladybug
-    level:  [127, 127]
+    template: Sweetwater_Ladybug
+    at:       [1141.998, 0.001, 699.989, 215]
+    level:    [127, 127]
   17973527:
-    script: Sweetwater_Ladybug
-    level:  [127, 127]
+    template: Sweetwater_Ladybug
+    at:       [1137.071, 0.158, 708.268, 168]
+    level:    [127, 127]
   17973528:
-    script: Sweetwater_Ladybug
-    level:  [127, 127]
+    template: Sweetwater_Ladybug
+    at:       [1142.529, 0.129, 692.335, 24]
+    level:    [127, 127]
   17973529:
-    script: Sweetwater_Ladybug
-    level:  [127, 127]
+    template: Sweetwater_Ladybug
+    at:       [1142.590, 0.145, 708.790, 231]
+    level:    [127, 127]
   17973530:
-    script: Sweetwater_Ladybug
-    level:  [127, 127]
+    template: Sweetwater_Ladybug
+    at:       [1135.454, 0.116, 704.925, 202]
+    level:    [127, 127]
   17973531:
-    script: Sweetwater_Ladybug
-    level:  [127, 127]
+    template: Sweetwater_Ladybug
+    at:       [1138.817, 0.035, 700.532, 163]
+    level:    [127, 127]
   17973532:
-    script: Sweetwater_Porxie
-    level:  [127, 127]
+    template: Sweetwater_Porxie
+    at:       [1107.480, 0.130, 668.751, 244]
+    level:    [127, 127]
   17973533:
-    script: Sweetwater_Porxie
-    level:  [127, 127]
+    template: Sweetwater_Porxie
+    at:       [1110.924, 0.021, 656.769, 24]
+    level:    [127, 127]
   17973534:
-    script: Sweetwater_Porxie
-    level:  [127, 127]
+    template: Sweetwater_Porxie
+    at:       [1104.544, 0.055, 666.713, 203]
+    level:    [127, 127]
   17973535:
-    script: Sweetwater_Porxie
-    level:  [127, 127]
+    template: Sweetwater_Porxie
+    at:       [1113.174, -0.174, 673.684, 197]
+    level:    [127, 127]
   17973536:
-    script: Sweetwater_Porxie
-    level:  [127, 127]
+    template: Sweetwater_Porxie
+    at:       [1109.423, -0.056, 667.454, 224]
+    level:    [127, 127]
   17973537:
-    script: Sweetwater_Porxie
-    level:  [127, 127]
+    template: Sweetwater_Porxie
+    at:       [1102.031, 0.019, 663.282, 246]
+    level:    [127, 127]
   17973538:
-    script: Sweetwater_Porxie
-    level:  [127, 127]
+    template: Sweetwater_Porxie
+    at:       [1120.506, -0.333, 675.515, 154]
+    level:    [127, 127]
   17973539:
-    script: Sweetwater_Panopt
-    level:  [127, 127]
+    template: Sweetwater_Panopt
+    at:       [1047.991, -0.200, 671.505, 229]
+    level:    [127, 127]
   17973540:
-    script: Sweetwater_Panopt
-    level:  [127, 127]
+    template: Sweetwater_Panopt
+    at:       [1046.230, 0.170, 658.107, 10]
+    level:    [127, 127]
   17973541:
-    script: Sweetwater_Panopt
-    level:  [127, 127]
+    template: Sweetwater_Panopt
+    at:       [1057.207, 0.163, 671.128, 193]
+    level:    [127, 127]
   17973542:
-    script: Sweetwater_Panopt
-    level:  [127, 127]
+    template: Sweetwater_Panopt
+    at:       [1054.754, 0.163, 658.089, 8]
+    level:    [127, 127]
   17973543:
-    script: Sweetwater_Panopt
-    level:  [127, 127]
+    template: Sweetwater_Panopt
+    at:       [1041.343, 0.196, 659.951, 76]
+    level:    [127, 127]
   17973544:
-    script: Sweetwater_Panopt
-    level:  [127, 127]
+    template: Sweetwater_Panopt
+    at:       [1046.396, -0.300, 680.318, 229]
+    level:    [127, 127]
   17973545:
-    script: Sweetwater_Panopt
-    level:  [127, 127]
+    template: Sweetwater_Panopt
+    at:       [1057.978, -0.045, 666.733, 6]
+    level:    [127, 127]
   17973546:
-    script: Sweetwater_Unseelie
-    level:  [127, 127]
+    template: Sweetwater_Unseelie
+    at:       [1017.502, 0.295, 678.699, 28]
+    level:    [127, 127]
   17973547:
-    script: Sweetwater_Unseelie
-    level:  [127, 127]
+    template: Sweetwater_Unseelie
+    at:       [1014.404, 0.046, 674.089, 31]
+    level:    [127, 127]
   17973548:
-    script: Sweetwater_Unseelie
-    level:  [127, 127]
+    template: Sweetwater_Unseelie
+    at:       [1022.386, 0.137, 659.575, 53]
+    level:    [127, 127]
   17973549:
-    script: Sweetwater_Unseelie
-    level:  [127, 127]
+    template: Sweetwater_Unseelie
+    at:       [1014.937, 0.158, 671.219, 247]
+    level:    [127, 127]
   17973550:
-    script: Sweetwater_Unseelie
-    level:  [127, 127]
+    template: Sweetwater_Unseelie
+    at:       [1026.706, -0.009, 672.413, 253]
+    level:    [127, 127]
   17973551:
-    script: Sweetwater_Unseelie
-    level:  [127, 127]
+    template: Sweetwater_Unseelie
+    at:       [1013.547, 0.062, 671.806, 163]
+    level:    [127, 127]
   17973552:
-    script: Sweetwater_Unseelie
-    level:  [127, 127]
+    template: Sweetwater_Unseelie
+    at:       [1020.126, 0.183, 672.614, 12]
+    level:    [127, 127]
   17973553:
-    script: Transcended_Rabbit
-    level:  [129, 129]
+    template: Transcended_Rabbit
+    at:       [1016.819, 0.025, 767.676, 39]
+    level:    [129, 129]
   17973554:
-    script: Transcended_Mandragora
-    level:  [129, 129]
+    template: Transcended_Mandragora
+    at:       [1045.697, -0.405, 762.176, 112]
+    level:    [129, 129]
   17973555:
-    script: Transcended_Lizard
-    level:  [129, 129]
+    template: Transcended_Lizard
+    at:       [1098.549, 0.071, 771.728, 154]
+    level:    [129, 129]
   17973556:
-    script: Transcended_Vulture
-    level:  [129, 129]
+    template: Transcended_Vulture
+    at:       [1140.499, -0.018, 741.966, 246]
+    level:    [129, 129]
   17973557:
-    script: Transcended_Ladybug
-    level:  [129, 129]
+    template: Transcended_Ladybug
+    at:       [1140.460, 0.092, 706.562, 153]
+    level:    [129, 129]
   17973558:
-    script: Transcended_Porxie
-    level:  [129, 129]
+    template: Transcended_Porxie
+    at:       [1102.775, 0.120, 667.829, 203]
+    level:    [129, 129]
   17973559:
-    script: Transcended_Panopt
-    level:  [129, 129]
+    template: Transcended_Panopt
+    at:       [1050.347, -0.178, 669.839, 131]
+    level:    [129, 129]
   17973560:
-    script: Transcended_Unseelie
-    level:  [129, 129]
+    template: Transcended_Unseelie
+    at:       [1014.423, 0.162, 668.717, 231]
+    level:    [129, 129]
   17973561:
     script: Ou

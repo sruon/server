@@ -483,7 +483,8 @@ npcs:
   17973582:
     script:       Ethereal_Ingress
     display_name: Ethereal Ingress
+    at:           [-720.000, -440.000, -760.000]
     render:
       look:
         type:  standard
-        model: 50
+        model: 2492

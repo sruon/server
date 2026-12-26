@@ -47,6 +47,11 @@ auto CLuaWeaponSkill::isAoE() -> bool
     return m_PLuaWeaponSkill->isAoE();
 }
 
+auto CLuaWeaponSkill::isElemental() -> bool
+{
+    return m_PLuaWeaponSkill->isElemental();
+}
+
 auto CLuaWeaponSkill::getID() -> uint16
 {
     return m_PLuaWeaponSkill->getID();
@@ -57,6 +62,7 @@ void CLuaWeaponSkill::Register()
     SOL_USERTYPE("CWeaponSkill", CLuaWeaponSkill);
     SOL_REGISTER("isAoE", CLuaWeaponSkill::isAoE);
     SOL_REGISTER("isSingle", CLuaWeaponSkill::isSingle);
+    SOL_REGISTER("isElemental", CLuaWeaponSkill::isElemental);
     SOL_REGISTER("getID", CLuaWeaponSkill::getID);
 }
 

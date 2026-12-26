@@ -1965,7 +1965,7 @@ npcs:
         type:  standard
         model: 2492
       moving: 32783
-    status: cutscene_only
+    status: normal
 
   17970042:
     script:       Aspirants_Grounds

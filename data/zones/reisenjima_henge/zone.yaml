@@ -1,4 +1,10 @@
 # yaml-language-server: $schema=../../schemas/zone.schema.json
 
-misc:    [trust]
+type: [instanced]
+misc: [trust]
+music:
+  day:          87
+  night:        87
+  battle_solo:  87
+  battle_party: 87
 weather: rov_02

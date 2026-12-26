@@ -42,6 +42,7 @@ public:
     auto getID() -> uint16;
     auto isAoE() -> bool;
     auto isSingle() -> bool;
+    auto isElemental() -> bool;
 
     auto operator==(const CLuaWeaponSkill& other) const -> bool
     {

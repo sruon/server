@@ -1,0 +1,72 @@
+# yaml-language-server: $schema=../../schemas/instances.schema.json
+
+exit: {event: 10000, manual_release: true, at: [-378.000, -440.500, -820.000, 0]}
+
+entrances:
+
+  earthly_concrescence:
+    zone:    reisenjima
+    npc:     EarthlyConcres
+    type:    queue
+    event:   16
+    options: 4
+    levels:  [139]
+
+instances:
+
+  omen:
+    entrance:   earthly_concrescence
+    slot:       1
+    alliance:   true
+    needs:      {key_item: mystical_canteen}
+    time_limit: 10
+    start:      [-761.000, -440.000, -764.000, 0]
+    npcs:
+      - Ethereal_Ingress
+    # TODO: Capture the Glassy Thinker, the other four paths, Ou, and the treasure
+    groups:
+      first:         [Sweetwater_Tiger, Sweetwater_Fly, Transcended_Tiger, Transcended_Fly]
+      second:        [Sweetwater_Beetle, Sweetwater_Leech, Transcended_Beetle, Transcended_Leech]
+      glassy_craver: [Glassy_Craver]
+      glassy_gorger: [Glassy_Gorger]
+      kyou_path:
+        - Sweetwater_Chapuli
+        - Sweetwater_Treant
+        - Sweetwater_Mantis
+        - Sweetwater_Doomed
+        - Transcended_Chapuli
+        - Transcended_Treant
+        - Transcended_Mantis
+        - Transcended_Doomed
+      kyou:          [Kyou]
+      smaller_light:
+        - Sweetwater_Rabbit
+        - Sweetwater_Mandragora
+        - Sweetwater_Lizard
+        - Sweetwater_Vulture
+        - Sweetwater_Ladybug
+        - Sweetwater_Porxie
+        - Sweetwater_Panopt
+        - Sweetwater_Unseelie
+        - Transcended_Rabbit
+        - Transcended_Mandragora
+        - Transcended_Lizard
+        - Transcended_Vulture
+        - Transcended_Ladybug
+        - Transcended_Porxie
+        - Transcended_Panopt
+        - Transcended_Unseelie
+    warps:
+      # Where the client's event 1001 takes everyone.
+      second:        [-1116.000, -432.000, -838.000, 224]
+      glassy:        [-235.000, -372.000, -960.000, 224]
+      kyou_path:     [1152.000, 0.015, 648.000, 160]
+      kyou:          [-820.000, -30.500, 780.000, 0]
+      smaller_light: [1000.000, 0.000, 720.000, 0]
+      # Where the light is once a floor is done.
+      first_light:   [-720.000, -440.000, -760.000]
+      second_light:  [-1080.000, -432.000, -800.000]
+      glassy_light:  [-194.000, -373.500, -916.000]
+      # On the path of Kyou it is not captured. It is the same room.
+      room_light:    [1036.000, 0.000, 720.000]
+      kyou_light:    [-800.000, -30.500, 780.000]
