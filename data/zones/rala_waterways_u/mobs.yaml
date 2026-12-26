@@ -405,6 +405,191 @@ templates:
       spawn:
         type: [scripted]
 
+  Arciela_Reign:
+    id:           8482
+    display_name: Arciela
+    species:      unclassified
+    type:         [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2670
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Ygnas:
+    id:      8483
+    species: unclassified
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2868
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Darrcuiln_Reign:
+    id:           8484
+    display_name: Darrcuiln
+    species:      unclassified
+    type:         [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          # Capture needed
+          model: 0
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Ingrid_Reign:
+    id:           8485
+    display_name: Ingrid
+    species:      unclassified
+    type:         [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2676
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Morimar_Reign:
+    id:           8486
+    display_name: Morimar
+    species:      unclassified
+    type:         [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2671
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Rosulatia:
+    id:      8487
+    species: unclassified
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          # Capture needed
+          model: 0
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Cirrus:
+    id:      8488
+    species: unclassified
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          # Capture needed
+          model: 0
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Teodor:
+    id:      8489
+    species: unclassified
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2672
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Arciela_Reign_II:
+    id:           8490
+    display_name: Arciela
+    species:      unclassified
+    type:         [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2678
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Sajjaka:
+    id:      8491
+    species: unclassified
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2635
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  August:
+    id:      8492
+    species: unclassified
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          # Capture needed
+          model: 0
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
 spawns:
   17838081:
     script: Aquifer_Leech
@@ -857,29 +1042,54 @@ spawns:
   17838295:
     script: Musto-Rusto
   17838296:
-    template: Arciela
-    level:    [108, 108]
+    template: Arciela_Reign
+    at:       [360.000, -13.010, -400.000, 64]
+    level:    [130, 130]
   17838297:
-    script: Ygnas
+    template: Ygnas
+    at:       [362.000, -13.010, -398.000, 64]
+    level:    [130, 130]
   17838298:
-    template: Darrcuiln
+    template: Darrcuiln_Reign
+    # Capture needed
+    at:       [360.000, -13.000, -400.000, 64]
+    level:    [130, 130]
   17838299:
-    template: Ingrid
+    template: Ingrid_Reign
+    at:       [360.000, -13.010, -400.000, 64]
+    level:    [130, 130]
   17838300:
-    template: Morimar
+    template: Morimar_Reign
+    at:       [360.000, -13.010, -400.000, 64]
+    level:    [130, 130]
   17838301:
-    script: Rosulatia
+    template: Rosulatia
+    # Capture needed
+    at:       [360.000, -13.000, -400.000, 64]
+    level:    [130, 130]
   17838302:
-    script: Cirrus
+    template: Cirrus
+    # Capture needed
+    at:       [363.000, -13.000, -397.000, 64]
+    level:    [130, 130]
   17838303:
-    script: Cirrus
+    template: Cirrus
+    # Capture needed
+    at:       [357.000, -13.000, -397.000, 64]
+    level:    [130, 130]
   17838304:
-    script: Cirrus
+    template: Cirrus
+    # Capture needed
+    at:       [360.000, -13.000, -395.000, 64]
+    level:    [130, 130]
   17838305:
-    script: Teodor
+    template: Teodor
+    at:       [360.000, -13.010, -400.000, 64]
+    level:    [130, 130]
   17838306:
-    template: Arciela
-    level:    [108, 108]
+    template: Arciela_Reign_II
+    at:       [360.000, -13.010, -400.000, 64]
+    level:    [130, 130]
   17838307:
     template: Colkhab
   17838308:
@@ -893,6 +1103,11 @@ spawns:
   17838312:
     template: Kumhau
   17838313:
-    script: Sajjaka
+    template: Sajjaka
+    at:       [360.000, -13.010, -400.000, 64]
+    level:    [130, 130]
   17838314:
-    script: August
+    template: August
+    # Capture needed
+    at:       [360.000, -13.000, -400.000, 64]
+    level:    [130, 130]

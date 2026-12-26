@@ -1065,13 +1065,32 @@ templates:
         hp: 90000
         mp:  9999
 
+  Auspicious_Entity:
+    id:      8481
+    species: dark_elemental
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 443
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+
 spawns:
   17526785:
     template: Lofty_Behemoth
-    level:    [99, 99]
+    at:       [-181.895, 12.025, 260.520, 0]
+    level:    [101, 101]
   17526786:
     template: Lofty_Wyrm
-    level:    [99, 99]
+    at:       [-196.284, 11.925, 251.220, 56]
+    level:    [101, 101]
   17526787:
     template: Lofty_Adamantoise
     at:       [-211.423, 11.927, 217.809, 142]
@@ -1117,7 +1136,8 @@ spawns:
     level:    [99, 99]
   17526805:
     template: Mired_Cerberus
-    level:    [99, 99]
+    at:       [148.722, 11.926, 228.646, 0]
+    level:    [101, 107]
   17526806:
     template: Mired_Khimaira
     at:       [163.177, 12.070, 258.116, 221]
@@ -1196,31 +1216,40 @@ spawns:
     level:    [99, 99]
   17526826:
     template: Soaring_Corse
-    level:    [99, 99]
+    at:       [-220.305, 11.987, -141.409, 0]
+    level:    [101, 101]
   17526827:
     template: Soaring_Dvergr
-    level:    [99, 99]
+    at:       [-190.213, 12.000, -161.546, 0]
+    level:    [108, 108]
   17526828:
     template: Soaring_Vampyr
-    level:    [99, 99]
+    at:       [-210.081, 12.081, -141.126, 0]
+    level:    [108, 108]
   17526829:
     template: Soaring_Kumakatok
-    level:    [99, 99]
+    at:       [-196.430, 12.090, -163.650, 193]
+    level:    [102, 107]
   17526830:
     template: Soaring_Dweorg
-    level:    [99, 99]
+    at:       [-212.115, 11.930, -156.405, 132]
+    level:    [102, 107]
   17526831:
     template: Soaring_Strigoi
-    level:    [99, 99]
+    at:       [-221.489, 11.923, -147.719, 194]
+    level:    [102, 107]
   17526832:
     template: Soaring_Naraka
-    level:    [99, 99]
+    at:       [-197.477, 12.033, -142.829, 0]
+    level:    [103, 109]
   17526833:
     template: Veiled_Amphiptere
-    level:    [99, 99]
+    at:       [160.000, 12.000, -160.000, 0]
+    level:    [101, 107]
   17526834:
     template: Veiled_Ixion
-    level:    [99, 99]
+    at:       [157.307, 11.959, -153.380, 0]
+    level:    [109, 109]
   17526835:
     template: Veiled_Sandworm
     at:       [138.100, 11.946, -139.696, 91]
@@ -1355,7 +1384,9 @@ spawns:
   17526874:
     script: Auspicious_Entity
   17526875:
-    script: Auspicious_Entity
+    template: Auspicious_Entity
+    at:       [137.908, 12.023, 237.807, 200]
+    level:    [101, 101]
   17526876:
     script: Auspicious_Entity
   17526877:

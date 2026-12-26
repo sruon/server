@@ -290,22 +290,50 @@ describe('Instance entrances', function()
     end)
 
     describe('Sinister Reign', function()
-        it('fights one foe when the leader picks it', function()
-            spawnParty(2, xi.zone.RAKAZNAR_INNER_COURT, 'Infernal_Transposer', xi.keyItem.MACABRE_SIMULACRUM)
+        local function reignIn(option)
+            return pollIn('Infernal_Transposer', 5517, option, xi.zone.RALA_WATERWAYS_U)
+        end
 
-            local instance = pollIn('Infernal_Transposer', 5517, 866, xi.zone.RALA_WATERWAYS_U)
-            assert(up(instance)['Balamor'], 'Wrong foe')
+        local function form()
+            spawnParty(2, xi.zone.RAKAZNAR_INNER_COURT, 'Infernal_Transposer', xi.keyItem.MACABRE_SIMULACRUM)
+        end
+
+        it('fights the foe the leader picks, and remembers it', function()
+            form()
+            local instance = reignIn(865)
+            assert(up(instance)['Ingrid_Reign'], 'Wrong foe')
             clear(instance)
             assert(instance:completed(), 'Not won')
+            assert(party[2]:getCharVar('SinisterReign') == 4, 'Forgotten')
         end)
 
-        it('has three waves when it is left to chance', function()
-            spawnParty(2, xi.zone.RAKAZNAR_INNER_COURT, 'Infernal_Transposer', xi.keyItem.MACABRE_SIMULACRUM)
+        it('does not open the second tier before the first is beaten', function()
+            form()
+            party[1]:setCharVar('SinisterReign', 3)
+            party[1].entities:gotoAndTrigger('Infernal_Transposer')
+            party[1].events:update(5517, 868)
+            xi.test.world:tick(xi.tick.TIME)
+            party[1].events:finish(5517, 8)
+            wait(4)
+            party[1].assert:inZone(xi.zone.RAKAZNAR_INNER_COURT)
 
-            local instance = pollIn('Infernal_Transposer', 5517, 854, xi.zone.RALA_WATERWAYS_U)
-            for _ = 1, 3 do
-                assert(not instance:completed(), 'Won too early')
+            form()
+            party[1]:setCharVar('SinisterReign', 7)
+            assert(up(reignIn(868))['Teodor'], 'Not open')
+        end)
+
+        it('has a foe of each tier when it is left to chance', function()
+            form()
+            local instance = reignIn(854)
+            for _, names in ipairs({ { 'Arciela_Reign', 'Darrcuiln_Reign', 'Ingrid_Reign' }, { 'Morimar_Reign', 'Rosulatia', 'Teodor' }, { 'Arciela_Reign_II', 'Sajjaka', 'August' } }) do
+                local found = false
+                for _, name in ipairs(names) do
+                    found = found or up(instance)[name] == true
+                end
+
+                assert(found, string.format('Up: %s', next(up(instance))))
                 clear(instance)
+                wait(30)
             end
 
             assert(instance:completed(), 'Not won')
@@ -601,36 +629,91 @@ describe('Instance entrances', function()
         end)
     end)
 
-    it('Legion: a second pass for the same hall joins the first', function()
-        local instances = {}
-        for i = 1, 2 do
+    describe('Legion', function()
+        local function legionIn(hall)
             spawnParty(2, xi.zone.ROLANBERRY_FIELDS, 'Legion_Tome')
             party[1]:addItem(xi.item.LEGION_PASS)
+            party[1]:setCharVar('LegionHall', hall)
             party[1].actions:tradeNpc('Legion_Tome', { xi.item.LEGION_PASS })
             xi.test.world:tick(xi.tick.TIME)
             party[1].events:finish(8009, 0)
             party[2].events:finish(8003, 0)
-            instances[i] = arrive(xi.zone.MAQUETTE_ABDHALJS_LEGION_A)
+
+            return arrive(xi.zone.MAQUETTE_ABDHALJS_LEGION_A)
         end
 
-        assert(#instances[1]:getChars() == 4, 'They are not together')
-
-        -- Four of the 36 places are taken.
-        local settings = { hall = 1 }
-        for _, case in ipairs({ { players = 32, joins = true }, { players = 33, joins = false } }) do
-            local stranger = xi.test.world:spawnPlayer({ zone = xi.zone.ROLANBERRY_FIELDS, level = 99 })
-            local joined
-            stranger:getData().instanceEntry =
-            {
-                onReady = function(instance)
-                    joined = #instance:getChars() == 4
-                end,
-            }
-
-            stranger:createInstance(xi.zone.MAQUETTE_ABDHALJS_LEGION_A, 'legion', settings, case.players)
-            xi.test.world:tick(xi.tick.TIME)
-            assert(joined == case.joins, string.format('Wrong for %d', case.players))
+        local function enterHall(instance, number)
+            for _, player in ipairs(party) do
+                player:setUnkillable(true)
+                player.entities:gotoAndTrigger(GetNPCByID(zones[xi.zone.MAQUETTE_ABDHALJS_LEGION_A].npc.ANTECHAMBER_PORTAL, instance))
+                player.events:finish(10002, 1)
+                player.events:updateWithPosition(10010 + number, 0, { x = 1, y = 2, z = 3, rot = 0 })
+                player.events:finish(10010 + number, 1000 + number)
+                wait(1)
+            end
         end
+
+        it('begins when someone goes through the portal, with a minute between waves', function()
+            local instance = legionIn(3)
+            assert(party[1]:getZPos() < -200, string.format('At %d', party[1]:getZPos()))
+            assert(next(up(instance)) == nil, next(up(instance)))
+
+            enterHall(instance, 2)
+            assert(party[2]:getZPos() > -200, 'Not in the hall')
+            assert(up(instance)['Soaring_Corse'] and not up(instance)['Soaring_Strigoi'], 'Wrong wave')
+            assert(math.abs(instance:getTimeLeft() - 35 * 60) < 30, 'Wrong time')
+
+            clear(instance)
+            assert(party[2]:getCurrency('legion_point') == 60, 'No points')
+            wait(40)
+            assert(next(up(instance)) == nil, next(up(instance)))
+            wait(22)
+            assert(up(instance)['Soaring_Strigoi'], 'No second wave')
+        end)
+
+        it('ends in the antechamber', function()
+            local instance = legionIn(4)
+            enterHall(instance, 3)
+            xi.test.world:skipTime(30 * 60)
+            wait(3)
+            assert(next(up(instance)) == nil and not instance:failed(), 'It goes on')
+            party[1].events:updateWithPosition(10018, 0, { x = 1, y = 2, z = 3, rot = 0 })
+            party[1].events:finish(10018, 1008)
+            assert(party[1]:getZPos() < -260, 'Not back')
+            assert(instance:getTimeLeft() > 280, 'No time left')
+        end)
+
+        it('a second pass for the same hall joins the first', function()
+            local instances = {}
+            for i = 1, 2 do
+                spawnParty(2, xi.zone.ROLANBERRY_FIELDS, 'Legion_Tome')
+                party[1]:addItem(xi.item.LEGION_PASS)
+                party[1].actions:tradeNpc('Legion_Tome', { xi.item.LEGION_PASS })
+                xi.test.world:tick(xi.tick.TIME)
+                party[1].events:finish(8009, 0)
+                party[2].events:finish(8003, 0)
+                instances[i] = arrive(xi.zone.MAQUETTE_ABDHALJS_LEGION_A)
+            end
+
+            assert(#instances[1]:getChars() == 4, 'They are not together')
+
+            -- Four of the 36 places are taken.
+            local settings = { hall = 1 }
+            for _, case in ipairs({ { players = 32, joins = true }, { players = 33, joins = false } }) do
+                local stranger = xi.test.world:spawnPlayer({ zone = xi.zone.ROLANBERRY_FIELDS, level = 99 })
+                local joined
+                stranger:getData().instanceEntry =
+                {
+                    onReady = function(instance)
+                        joined = #instance:getChars() == 4
+                    end,
+                }
+
+                stranger:createInstance(xi.zone.MAQUETTE_ABDHALJS_LEGION_A, 'legion', settings, case.players)
+                xi.test.world:tick(xi.tick.TIME)
+                assert(joined == case.joins, string.format('Wrong for %d', case.players))
+            end
+        end)
     end)
 
     describe('Moblin Maze Mongers', function()

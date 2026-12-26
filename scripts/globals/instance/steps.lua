@@ -19,6 +19,7 @@
 -- opens        A door that opens, or a list of them. The YAML has it in doors.
 -- keep         What the steps before brought up stays, and has to fall too.
 -- timeLimit    Seconds until the next step begins, whatever is still up.
+-- delay        Seconds between the end of the step before and this one.
 -- addedTime    Seconds.
 -- exits        The steps players can go to from here, by what they pick. A list means one of them at random.
 --              With exits, even none, nothing begins until a script calls takeExit().
@@ -124,6 +125,7 @@ local function begin(content, instance, index)
 
     data.isStepDone = false
     data.stepBegan  = nil
+    data.nextStep   = nil
     content:setGoal(instance, content:areDown(data.stepMobs, step.count))
 
     if step.warp then
@@ -178,6 +180,14 @@ end
 
 function Instance:checkStep(instance, elapsed)
     local data = instance:getData()
+    if data.nextStep then
+        if elapsed >= data.nextStepAt then
+            begin(self, instance, data.nextStep)
+        end
+
+        return
+    end
+
     local step = self:getStep(instance)
     if
         not step or
@@ -206,11 +216,15 @@ function Instance:checkStep(instance, elapsed)
         return
     end
 
-    local index = instance:getLocalVar('step')
-    if getSteps(self, instance)[index + 1] then
-        begin(self, instance, index + 1)
-    else
+    local index     = instance:getLocalVar('step') + 1
+    local following = getSteps(self, instance)[index]
+    if not following then
         instance:complete()
+    elseif following.delay then
+        data.nextStep   = index
+        data.nextStepAt = elapsed + following.delay
+    else
+        begin(self, instance, index)
     end
 end
 

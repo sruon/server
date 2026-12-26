@@ -32,15 +32,19 @@ instances:
     groups:
       enemies: [The_Keeper, Mistdagger, The_Briars]
 
-  # Bare: three foes that stand in for the nine.
   sinister_reign:
     entrance:   infernal_transposer
-    args:       [130, 2016]
     needs:      {key_item: macabre_simulacrum}
     time_limit: 30
-    start:      [-116.000, -6.267, 20.000]
-    exit: {event: 10000, manual_release: true, at: [773.977, 119.749, 27.000]}
+    start:      [360.000, -12.500, -413.000, 192]
+    exit: {event: 1000, manual_release: true, at: [773.977, 119.749, 27.000]}
     groups:
-      arciela:   [Regicidal_Dullahan]
-      darrcuiln: [Balamors_Sycophant]
-      morimar:   [Balamor]
+      arciela:    [Arciela_Reign, Ygnas]
+      darrcuiln:  [Darrcuiln_Reign]
+      ingrid:     [Ingrid_Reign]
+      morimar:    [Morimar_Reign]
+      rosulatia:  [Rosulatia, Cirrus]
+      teodor:     [{Teodor: [17838305]}]
+      arciela_ii: [Arciela_Reign_II]
+      sajjaka:    [Sajjaka]
+      august:     [August]

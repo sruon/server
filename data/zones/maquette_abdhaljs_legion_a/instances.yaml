@@ -11,18 +11,76 @@ entrances:
 
 instances:
 
-  # Bare: one kind of foe per wave.
+  # TODO: The Hall of Mul, the elementals, and the harder monsters for 36 players
   legion:
     entrance:   legion_tome
     slot:       1
     traded:     true
-    min_level:  10
+    min_level:  75
     alliance:   true
     shared:     36
-    time_limit: 30
-    start:      [180.000, 12.000, 250.000]
-    exit: {event: 10001, manual_release: true, at: [239.000, 24.400, 464.000, 192]}
+    time_limit: 5
+    start:      [-220.000, 12.000, 350.000, 64]
+    exit: {event: 10001, at: [239.000, 24.400, 464.000, 192]}
+    npcs: [Legion_Portal, Legion_Tome]
     groups:
-      wave_1: [Lofty_Harpeia]
-      wave_2: [Soaring_Naraka]
-      wave_3: [Mired_Hydra]
+      an_1:
+        - Lofty_Behemoth: [17526785]
+        - Lofty_Wyrm: [17526786]
+        - Lofty_Adamantoise: [17526787]
+      an_2:
+        - Lofty_Elasmoth: [17526788]
+        - Lofty_Zilant: [17526789]
+        - Lofty_Ferromantoise: [17526790]
+      an_3:
+        - Lofty_Harpeia: [17526791]
+      ki_1:
+        - Mired_Cerberus: [17526805]
+        - Mired_Khimaira: [17526806]
+        - Mired_Hydra: [17526807]
+      ki_2:
+        - Mired_Orthrus: [17526808]
+        - Mired_Khrysokhimaira: [17526809]
+        - Mired_Alfard: [17526810]
+      ki_3:
+        - Mired_Mantis: [17526811]
+      im_1:
+        - Soaring_Corse: [17526826]
+        - Soaring_Dvergr: [17526827]
+        - Soaring_Vampyr: [17526828]
+      im_2:
+        - Soaring_Kumakatok: [17526829]
+        - Soaring_Dweorg: [17526830]
+        - Soaring_Strigoi: [17526831]
+      im_3:
+        - Soaring_Naraka: [17526832]
+      muru_1:
+        - Veiled_Amphiptere: [17526833]
+        - Veiled_Ixion: [17526834]
+        - Veiled_Sandworm: [17526835]
+      muru_2:
+        - Veiled_Sanguiptere: [17526836]
+        - Veiled_Alicorn: [17526837]
+        - Veiled_Gigaworm: [17526838]
+      muru_3:
+        - Veiled_Ironclad: [17526839]
+    warps:
+      # The antechamber of each hall. Players arrive in it, and are back in it at the end.
+      an_antechamber:   [-220.000, 12.000, 350.000, 64]
+      ki_antechamber:   [180.000, 12.000, 350.000, 64]
+      im_antechamber:   [-220.000, 12.000, -270.000, 192]
+      muru_antechamber: [180.000, 12.000, -270.000, 192]
+      # Where the client's events 10010 to 10013 take players.
+      an:               [-220.000, 12.367, 265.000, 64]
+      ki:               [180.000, 12.367, 265.000, 64]
+      im:               [-220.000, 12.466, -185.000, 192]
+      muru:             [180.000, 12.367, -180.000, 192]
+      # The portal to each hall, and the tome that leads out.
+      an_portal:        [-220.000, 12.000, 333.000]
+      an_tome:          [-220.000, 12.000, 355.000]
+      ki_portal:        [180.000, 12.000, 333.000]
+      ki_tome:          [180.000, 12.000, 355.000]
+      im_portal:        [-220.000, 12.000, -255.000]
+      im_tome:          [-220.000, 12.000, -275.000]
+      muru_portal:      [180.000, 12.000, -255.000]
+      muru_tome:        [180.000, 12.000, -275.000]
