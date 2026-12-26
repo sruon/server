@@ -2082,7 +2082,7 @@ auto TryInterruptSpell(CBattleEntity* PAttacker, CBattleEntity* PDefender, CSpel
  *                                                                       *
  ************************************************************************/
 
-auto TakePhysicalDamage(CBattleEntity* PAttacker, CBattleEntity* PDefender, PHYSICAL_ATTACK_TYPE physicalAttackType, int32 damage, bool isBlocked, uint8 slot, uint16 tpMultiplier, CBattleEntity* taChar, bool giveTPtoVictim, bool giveTPtoAttacker, bool isCounter, bool isCovered, CBattleEntity* POriginalTarget) -> int32
+auto TakePhysicalDamage(CBattleEntity* PAttacker, CBattleEntity* PDefender, PHYSICAL_ATTACK_TYPE physicalAttackType, int32 damage, bool isBlocked, uint8 slot, uint16 tpMultiplier, CBattleEntity* taChar, bool giveTPtoVictim, bool giveTPtoAttacker, bool isCounter, bool isCovered, CBattleEntity* POriginalTarget, bool isCritical) -> int32
 {
     auto* weapon              = GetEntityWeapon(PAttacker, (SLOTTYPE)slot);
     giveTPtoAttacker          = giveTPtoAttacker && !PAttacker->StatusEffectContainer->HasStatusEffect(xi::StatusEffect::MeikyoShisui);
@@ -2133,7 +2133,7 @@ auto TakePhysicalDamage(CBattleEntity* PAttacker, CBattleEntity* PDefender, PHYS
             damage = HandleSevereDamage(PDefender, damage, false);
         }
 
-        damage = CheckAndApplyDamageCap(damage, PDefender);
+        damage = CheckAndApplyDamageCap(damage, PDefender, isCritical);
     }
     else
     {
@@ -2142,11 +2142,11 @@ auto TakePhysicalDamage(CBattleEntity* PAttacker, CBattleEntity* PDefender, PHYS
         if (isRanged)
         {
             attackType = xi::AttackType::Ranged;
-            damage     = RangedDmgTaken(PDefender, damage, damageType, isCovered);
+            damage     = RangedDmgTaken(PDefender, damage, damageType, isCovered, isCritical);
         }
         else
         {
-            damage = PhysicalDmgTaken(PDefender, damage, damageType, isCovered);
+            damage = PhysicalDmgTaken(PDefender, damage, damageType, isCovered, isCritical);
         }
 
         // absorb mods are handled in the above functions, but they do not affect counters
@@ -2256,7 +2256,7 @@ auto TakePhysicalDamage(CBattleEntity* PAttacker, CBattleEntity* PDefender, PHYS
     }
     damage = std::clamp(damage, -99999, 99999);
 
-    damage = CheckAndApplyDamageCap(damage, PDefender);
+    damage = CheckAndApplyDamageCap(damage, PDefender, isCritical);
 
     // Scarlet Delirium: Updates status effect power with damage bonus
     battleutils::HandleScarletDelirium(PDefender, damage);
@@ -2384,7 +2384,7 @@ auto TakePhysicalDamage(CBattleEntity* PAttacker, CBattleEntity* PDefender, PHYS
  *                                                                       *
  ************************************************************************/
 
-auto TakeWeaponskillDamage(CBattleEntity* PAttacker, CBattleEntity* PDefender, int32 damage, xi::AttackType attackType, xi::DamageType damageType, uint8 slot, bool primary, float tpMultiplier, uint16 bonusTP, float targetTPMultiplier) -> int32
+auto TakeWeaponskillDamage(CBattleEntity* PAttacker, CBattleEntity* PDefender, int32 damage, xi::AttackType attackType, xi::DamageType damageType, uint8 slot, bool primary, float tpMultiplier, uint16 bonusTP, float targetTPMultiplier, bool isCritical) -> int32
 {
     bool isRanged = (slot == SLOT_AMMO || slot == SLOT_RANGED);
 
@@ -2418,7 +2418,7 @@ auto TakeWeaponskillDamage(CBattleEntity* PAttacker, CBattleEntity* PDefender, i
     HandleAfflatusMiseryDamage(PDefender, damage);
     damage = std::clamp(damage, -99999, 99999);
 
-    damage = CheckAndApplyDamageCap(damage, PDefender);
+    damage = CheckAndApplyDamageCap(damage, PDefender, isCritical);
 
     int32 corrected = PDefender->takeDamage(damage, PAttacker, attackType, damageType);
     if (damage < 0)
@@ -4469,8 +4469,13 @@ void ForceDeaggro(CMobEntity* PAttacker, CBattleEntity* PDefender)
 
 // Checks to see if the mob has a damage cap value
 // This is used for instances like Suttung, Antaeus, Crustacean Conundrum bcnm, Colonization reives
-auto CheckAndApplyDamageCap(int32 damage, CBattleEntity* PDefender) -> int32
+auto CheckAndApplyDamageCap(int32 damage, CBattleEntity* PDefender, bool isExceptional) -> int32
 {
+    if (isExceptional && PDefender->getMod(xi::Mod::RECEIVED_DAMAGE_CAP_CRIT) > 0)
+    {
+        return damage;
+    }
+
     int32 damageCap     = PDefender->getMod(xi::Mod::RECEIVED_DAMAGE_CAP);     // The max damage cap
     int32 damageVariant = PDefender->getMod(xi::Mod::RECEIVED_DAMAGE_VARIANT); // The value you want the damage to have a variance by
 
@@ -4547,7 +4552,7 @@ auto MagicDmgTaken(CBattleEntity* PDefender, int32 damage, xi::Element element) 
     return damage;
 }
 
-auto PhysicalDmgTaken(CBattleEntity* PDefender, int32 damage, xi::DamageType damageType, bool IsCovered) -> int32
+auto PhysicalDmgTaken(CBattleEntity* PDefender, int32 damage, xi::DamageType damageType, bool IsCovered, bool isCritical) -> int32
 {
     float resist = 1.0f + PDefender->getMod(xi::Mod::UDMGPHYS) / 10000.0f;
     resist       = std::max(resist, 0.0f);
@@ -4587,12 +4592,12 @@ auto PhysicalDmgTaken(CBattleEntity* PDefender, int32 damage, xi::DamageType dam
         damage = HandleFanDance(PDefender, damage);
     }
 
-    damage = CheckAndApplyDamageCap(damage, PDefender);
+    damage = CheckAndApplyDamageCap(damage, PDefender, isCritical);
 
     return damage;
 }
 
-auto RangedDmgTaken(CBattleEntity* PDefender, int32 damage, xi::DamageType damageType, bool IsCovered) -> int32
+auto RangedDmgTaken(CBattleEntity* PDefender, int32 damage, xi::DamageType damageType, bool IsCovered, bool isCritical) -> int32
 {
     float resist = 1.0f + PDefender->getMod(xi::Mod::UDMGRANGE) / 10000.0f;
     resist       = std::max(resist, 0.0f);
@@ -4630,7 +4635,7 @@ auto RangedDmgTaken(CBattleEntity* PDefender, int32 damage, xi::DamageType damag
         damage = HandleFanDance(PDefender, damage);
     }
 
-    damage = CheckAndApplyDamageCap(damage, PDefender);
+    damage = CheckAndApplyDamageCap(damage, PDefender, isCritical);
 
     return damage;
 }

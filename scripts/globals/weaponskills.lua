@@ -163,6 +163,8 @@ local function getSingleHitDamage(attacker, target, dmg, ftp, wsParams, calcPara
         calcParams.forcedFirstCrit or
         calcParams.mightyStrikesApplicable
 
+    calcParams.isHitCritical = criticalHit
+
     if criticalHit then
         calcParams.criticalHit = true
     end
@@ -194,11 +196,11 @@ local function getSingleHitDamage(attacker, target, dmg, ftp, wsParams, calcPara
     return hitDamage, calcParams
 end
 
-local function modifyMeleeHitDamage(attacker, target, attackTbl, wsParams, rawDamage)
+local function modifyMeleeHitDamage(attacker, target, attackTbl, wsParams, rawDamage, isCritical)
     local adjustedDamage = rawDamage
 
     if not wsParams.formless then
-        adjustedDamage = target:physicalDmgTaken(adjustedDamage, attackTbl.damageType)
+        adjustedDamage = target:physicalDmgTaken(adjustedDamage, attackTbl.damageType, isCritical)
 
         if attackTbl.weaponType == xi.skill.HAND_TO_HAND then
             adjustedDamage = adjustedDamage * (1 + target:getMod(xi.mod.HTH_SDT) / 10000)
@@ -380,7 +382,7 @@ xi.weaponskills.calculateRawWSDmg = function(attacker, target, wsID, tp, action,
     end
 
     if calcParams.melee then
-        hitdmg = modifyMeleeHitDamage(attacker, target, calcParams.attackInfo, wsParams, hitdmg)
+        hitdmg = modifyMeleeHitDamage(attacker, target, calcParams.attackInfo, wsParams, hitdmg, calcParams.isHitCritical)
     end
 
     if calcParams.skillType and hitdmg > 0 then
@@ -458,7 +460,7 @@ xi.weaponskills.calculateRawWSDmg = function(attacker, target, wsID, tp, action,
         hitdmg, calcParams    = getSingleHitDamage(attacker, target, dmg, ftp, wsParams, calcParams)
 
         if calcParams.melee then
-            hitdmg = modifyMeleeHitDamage(attacker, target, calcParams.attackInfo, wsParams, hitdmg)
+            hitdmg = modifyMeleeHitDamage(attacker, target, calcParams.attackInfo, wsParams, hitdmg, calcParams.isHitCritical)
         end
 
         if hitdmg > 0 then
@@ -507,7 +509,7 @@ xi.weaponskills.calculateRawWSDmg = function(attacker, target, wsID, tp, action,
         hitdmg, calcParams    = getSingleHitDamage(attacker, target, dmg, ftp, wsParams, calcParams)
 
         if calcParams.melee then
-            hitdmg = modifyMeleeHitDamage(attacker, target, calcParams.attackInfo, wsParams, hitdmg)
+            hitdmg = modifyMeleeHitDamage(attacker, target, calcParams.attackInfo, wsParams, hitdmg, calcParams.isHitCritical)
         end
 
         if hitdmg > 0 then
@@ -562,7 +564,7 @@ xi.weaponskills.calculateRawWSDmg = function(attacker, target, wsID, tp, action,
         hitdmg, calcParams    = getSingleHitDamage(attacker, target, offhandDmg, ftp, wsParams, calcParams)
 
         if calcParams.melee then
-            hitdmg = modifyMeleeHitDamage(attacker, target, calcParams.attackInfo, wsParams, hitdmg)
+            hitdmg = modifyMeleeHitDamage(attacker, target, calcParams.attackInfo, wsParams, hitdmg, calcParams.isHitCritical)
         end
 
         if hitdmg > 0 then
@@ -596,7 +598,7 @@ xi.weaponskills.calculateRawWSDmg = function(attacker, target, wsID, tp, action,
         hitdmg, calcParams    = getSingleHitDamage(attacker, target, offhandDmg, ftp, wsParams, calcParams)
 
         if calcParams.melee then
-            hitdmg = modifyMeleeHitDamage(attacker, target, calcParams.attackInfo, wsParams, hitdmg)
+            hitdmg = modifyMeleeHitDamage(attacker, target, calcParams.attackInfo, wsParams, hitdmg, calcParams.isHitCritical)
         end
 
         if hitdmg > 0 then
@@ -786,7 +788,7 @@ xi.weaponskills.doRangedWeaponskill = function(attacker, target, wsID, wsParams,
     attacker:delStatusEffectsByFlag(xi.effectFlag.DETECTABLE)
 
     -- Calculate reductions
-    finaldmg = target:rangedDmgTaken(finaldmg)
+    finaldmg = target:rangedDmgTaken(finaldmg, nil, calcParams.criticalHit)
     finaldmg = finaldmg * (1 + target:getMod(xi.mod.PIERCE_SDT) / 10000)
     finaldmg = math.floor(finaldmg)
 
@@ -1002,7 +1004,7 @@ xi.weaponskills.takeWeaponskillDamage = function(defender, attacker, wsParams, p
         extraHitsTP = 0
     end
 
-    finaldmg = defender:takeWeaponskillDamage(attacker, finaldmg, attack.type, attack.damageType, attack.slot, primaryMsg, wsResults.tpHitsLanded * attackerTPMult, extraHitsTP, targetTPMult)
+    finaldmg = defender:takeWeaponskillDamage(attacker, finaldmg, attack.type, attack.damageType, attack.slot, primaryMsg, wsResults.tpHitsLanded * attackerTPMult, extraHitsTP, targetTPMult, wsResults.criticalHit)
     if wsResults.tpHitsLanded + wsResults.extraHitsLanded > 0 then
         action:recordDamage(defender, attack.type, math.abs(finaldmg), wsResults.criticalHit)
     end

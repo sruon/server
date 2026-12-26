@@ -806,11 +806,11 @@ public:
     auto getWeaponSubSkillType(uint8 slotID) -> uint8;             // gets the subskill of weapon equipped
     auto getWSSkillchainProp() -> std::tuple<uint8, uint8, uint8>; // returns weapon skill's skillchain properties (up to 3)
 
-    auto takeWeaponskillDamage(CLuaBaseEntity* attacker, int32 damage, uint8 atkType, xi::DamageType dmgType, uint8 slot, bool primary, float tpMultiplier, uint16 bonusTP, float targetTPMultiplier) -> int32;
+    auto takeWeaponskillDamage(CLuaBaseEntity* attacker, int32 damage, uint8 atkType, xi::DamageType dmgType, uint8 slot, bool primary, float tpMultiplier, uint16 bonusTP, float targetTPMultiplier, const sol::object& isCritical) -> int32;
 
     void takeSpellDamage(CLuaBaseEntity* caster, CLuaSpell* spell, int32 damage, uint8 atkType, uint8 dmgType);
     auto takeSwipeLungeDamage(CLuaBaseEntity* caster, int32 damage, uint8 atkType, xi::DamageType dmgType) -> int32;
-    auto checkDamageCap(int32 damage) -> int32;
+    auto checkDamageCap(int32 damage, const sol::object& isExceptional) -> int32;
     auto handleSevereDamage(int32 damage, bool isPhysical) -> int32;
 
     // Pets and Automations

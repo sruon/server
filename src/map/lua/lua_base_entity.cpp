@@ -15625,7 +15625,9 @@ auto CLuaBaseEntity::physicalDmgTaken(double damage, sol::variadic_args va) -> i
 
     xi::DamageType damageType = va[0].is<uint32>() ? va[0].as<xi::DamageType>() : xi::DamageType::None;
 
-    return battleutils::PhysicalDmgTaken(static_cast<CBattleEntity*>(m_PBaseEntity), static_cast<int32>(damage), damageType);
+    const bool isCritical = va[1].is<bool>() && va[1].as<bool>();
+
+    return battleutils::PhysicalDmgTaken(static_cast<CBattleEntity*>(m_PBaseEntity), static_cast<int32>(damage), damageType, false, isCritical);
 }
 
 /************************************************************************
@@ -15645,7 +15647,9 @@ auto CLuaBaseEntity::rangedDmgTaken(double damage, sol::variadic_args va) -> int
 
     xi::DamageType damageType = va[0].is<uint32>() ? va[0].as<xi::DamageType>() : xi::DamageType::None;
 
-    return battleutils::RangedDmgTaken(static_cast<CBattleEntity*>(m_PBaseEntity), static_cast<int32>(damage), damageType);
+    const bool isCritical = va[1].is<bool>() && va[1].as<bool>();
+
+    return battleutils::RangedDmgTaken(static_cast<CBattleEntity*>(m_PBaseEntity), static_cast<int32>(damage), damageType, false, isCritical);
 }
 
 /************************************************************************
@@ -16073,7 +16077,7 @@ auto CLuaBaseEntity::getWSSkillchainProp() -> std::tuple<uint8, uint8, uint8>
  *targetTPMult) Notes   : Global function of same name in weaponskills.lua, calls this member function from within
  ************************************************************************/
 
-auto CLuaBaseEntity::takeWeaponskillDamage(CLuaBaseEntity* attacker, int32 damage, uint8 atkType, xi::DamageType dmgType, uint8 slot, bool primary, float tpMultiplier, uint16 bonusTP, float targetTPMultiplier) -> int32
+auto CLuaBaseEntity::takeWeaponskillDamage(CLuaBaseEntity* attacker, int32 damage, uint8 atkType, xi::DamageType dmgType, uint8 slot, bool primary, float tpMultiplier, uint16 bonusTP, float targetTPMultiplier, const sol::object& isCritical) -> int32
 {
     auto* PBattleDefender = dynamic_cast<CBattleEntity*>(m_PBaseEntity);
     if (!PBattleDefender)
@@ -16091,7 +16095,7 @@ auto CLuaBaseEntity::takeWeaponskillDamage(CLuaBaseEntity* attacker, int32 damag
 
     xi::AttackType attackType = static_cast<xi::AttackType>(atkType);
 
-    return battleutils::TakeWeaponskillDamage(PBattleAttacker, PBattleDefender, damage, attackType, dmgType, slot, primary, tpMultiplier, bonusTP, targetTPMultiplier);
+    return battleutils::TakeWeaponskillDamage(PBattleAttacker, PBattleDefender, damage, attackType, dmgType, slot, primary, tpMultiplier, bonusTP, targetTPMultiplier, isCritical.is<bool>() && isCritical.as<bool>());
 }
 
 /************************************************************************
@@ -16159,11 +16163,11 @@ auto CLuaBaseEntity::takeSwipeLungeDamage(CLuaBaseEntity* caster, int32 damage, 
  *  Notes   : This is used for mobs like Suttung that have a damage cap
  ************************************************************************/
 
-auto CLuaBaseEntity::checkDamageCap(int32 damage) -> int32
+auto CLuaBaseEntity::checkDamageCap(int32 damage, const sol::object& isExceptional) -> int32
 {
     if (auto* PBattle = dynamic_cast<CBattleEntity*>(m_PBaseEntity))
     {
-        return battleutils::CheckAndApplyDamageCap(damage, PBattle);
+        return battleutils::CheckAndApplyDamageCap(damage, PBattle, isExceptional.is<bool>() && isExceptional.as<bool>());
     }
 
     ShowWarning("Invalid entity type calling function (%s).", m_PBaseEntity->getName());

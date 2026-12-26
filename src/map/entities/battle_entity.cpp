@@ -3412,7 +3412,7 @@ void CBattleEntity::OnRangedAttack(CRangeState& state, action_t& action)
         }
         actionResult.recordDamage(attack_outcome_t{
             .atkType    = xi::AttackType::Physical,
-            .damage     = battleutils::TakePhysicalDamage(this, PTarget, PHYSICAL_ATTACK_TYPE::RANGED, totalDamage, false, slot, realHits, nullptr, true, true),
+            .damage     = battleutils::TakePhysicalDamage(this, PTarget, PHYSICAL_ATTACK_TYPE::RANGED, totalDamage, false, slot, realHits, nullptr, true, true, false, false, nullptr, wasCritical),
             .target     = PTarget,
             .isCritical = wasCritical,
         });
@@ -3882,7 +3882,7 @@ auto CBattleEntity::OnAttack(CBattleEntity* PTarget, action_t& action) -> bool
                     actionResult.resolution = ActionResolution::Block;
                 }
 
-                const auto damage = battleutils::TakePhysicalDamage(this, PTarget, attack.GetAttackType(), attack.GetDamage(), attack.IsBlocked(), attack.GetWeaponSlot(), 1, attackRound.GetTAEntity(), true, true, attack.IsCountered(), attack.IsCovered(), POriginalTarget);
+                const auto damage = battleutils::TakePhysicalDamage(this, PTarget, attack.GetAttackType(), attack.GetDamage(), attack.IsBlocked(), attack.GetWeaponSlot(), 1, attackRound.GetTAEntity(), true, true, attack.IsCountered(), attack.IsCovered(), POriginalTarget, attack.IsCritical());
                 if (damage < 0)
                 {
                     actionResult.param     = -damage;

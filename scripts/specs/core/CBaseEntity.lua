@@ -3330,15 +3330,17 @@ end
 ---@nodiscard
 ---@param damage number
 ---@param damageType integer?
+---@param isCritical boolean?
 ---@return integer
-function CBaseEntity:physicalDmgTaken(damage, damageType)
+function CBaseEntity:physicalDmgTaken(damage, damageType, isCritical)
 end
 
 ---@nodiscard
 ---@param damage number
 ---@param damageType integer?
+---@param isCritical boolean?
 ---@return integer
-function CBaseEntity:rangedDmgTaken(damage, damageType)
+function CBaseEntity:rangedDmgTaken(damage, damageType, isCritical)
 end
 
 ---@param damage number
@@ -3440,8 +3442,9 @@ end
 ---@param tpMultiplier number
 ---@param bonusTP integer
 ---@param targetTPMultiplier number
+---@param isCritical boolean?
 ---@return integer
-function CBaseEntity:takeWeaponskillDamage(attacker, damage, atkType, dmgType, slot, primary, tpMultiplier, bonusTP, targetTPMultiplier)
+function CBaseEntity:takeWeaponskillDamage(attacker, damage, atkType, dmgType, slot, primary, tpMultiplier, bonusTP, targetTPMultiplier, isCritical)
 end
 
 ---@param caster CBaseEntity
@@ -3464,8 +3467,9 @@ end
 
 ---@nodiscard
 ---@param damage integer
+---@param isExceptional boolean?
 ---@return integer
-function CBaseEntity:checkDamageCap(damage)
+function CBaseEntity:checkDamageCap(damage, isExceptional)
 end
 
 ---@nodiscard

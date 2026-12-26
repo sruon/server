@@ -206,6 +206,7 @@ values:
   dmg_aoe:                 158 # Damage Taken % when not main target of an AoE action. (Ex: Locus Mobs)
   received_damage_cap:     221 # Caps the damage taken recieved by the attacker
   received_damage_variant: 222 # The variance that you want the damage cap to changed by. Ex: If you want the damage to be from 90-100 instead of a flat 100 you can set this to 10. It will random the value between 90-100 if the damage is above 100.
+  received_damage_cap_crit: 1223 # 1 = critical hits, magic bursts and skillchains are not capped
   # Specific Damage Taken vs physical damage type
   slash_sdt:  49 # Slash Damage Taken. Base 10000. 100% = 0
   pierce_sdt: 50 # Piercing Damage Taken. Base 10000. 100% = 0
@@ -1285,4 +1286,4 @@ values:
 
   # The spares take care of finding the next ID to use so long as we don't forget to list IDs that have been freed up by refactoring.
   # 570 through 825 used by WS DMG mods these are not spares.
-  # SPARE IDs: 1223 and onward
+  # SPARE IDs: 1224 and onward

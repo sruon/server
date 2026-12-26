@@ -1180,7 +1180,7 @@ xi.spells.damage.useDamageSpell = function(caster, target, spell)
 
     -- Handle final adjustments. Most are located in core. TODO: Decide if we want core handling this.
     -- Check if the mob has a damage cap
-    finalDamage = target:checkDamageCap(finalDamage)
+    finalDamage = target:checkDamageCap(finalDamage, magicBurst > 1)
 
     -- Handle Bind break and TP?
     target:takeSpellDamage(caster, spell, finalDamage, xi.attackType.MAGICAL, xi.damageType.ELEMENTAL + spellElement)
