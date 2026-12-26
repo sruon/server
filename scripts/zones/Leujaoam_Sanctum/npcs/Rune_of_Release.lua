@@ -14,7 +14,7 @@ entity.onTrigger = function(player, npc)
 end
 
 entity.onEventFinish = function(player, csid, option, npc)
-    xi.assault.runeReleaseFinish(player, csid, option, npc, xi.zone.CAEDARVA_MIRE)
+    xi.assault.onRuneOfReleaseFinish(player, csid, option)
 end
 
 return entity

@@ -1,5 +1,7 @@
 # yaml-language-server: $schema=../../schemas/instances.schema.json
 
+exit: {event: 102, manual_release: true, at: [495.450, -28.250, -478.430, 32]}
+
 entrances:
 
   runic_seal:
@@ -8,19 +10,15 @@ entrances:
     event:  140
     member: 147
     area:   0
+    closed: nothing_happens
 
 instances:
 
   leujaoam_cleansing:
-    kind:       assault
     entrance:   runic_seal
     slot:       1
     time_limit: 30
     start:      [280.000, -7.500, 35.000, 195]
-    outcome:
-      win:  {event: 102, manual_release: true, progress: 15}
-      fail: {event: 102}
-    exit: {at: [495.450, -28.250, -478.430, 32]}
     assault:
       mission:         leujaoam_cleansing
       suggested_level: 50
@@ -28,8 +26,21 @@ instances:
       release_grid:    I-8
       rune_of_release: [476.000, 8.479, 40.000, 49]
       ancient_lockbox: [476.000, 8.479, 39.000, 49]
-    mobs:
-      - Leujaoam_Worm
+      loot:
+        appraisal:
+          - chance: 100
+            one_of:
+              '???_ring': 70
+              '???_box':  30
+        bonus:
+          - {item: remedy, chance: 100}
+          - chance: 100
+            one_of:
+              hi-potion_+3: 50
+              remedy:       50
+          - {item: hi-potion_+3, chance: 10}
+    groups:
+      worms: [Leujaoam_Worm]
     npcs:
       - Ancient_Lockbox
       - Rune_of_Release
@@ -39,15 +50,10 @@ instances:
       - _1xs
 
   orichalcum_survey:
-    kind:       assault
     entrance:   runic_seal
     slot:       1
     time_limit: 30
     start:      [-432.000, -27.627, 169.000, 131]
-    outcome:
-      win:  {event: 102, manual_release: true}
-      fail: {event: 102}
-    exit: {at: [495.450, -28.250, -478.430, 32]}
     assault:
       mission:         orichalcum_survey
       suggested_level: 50

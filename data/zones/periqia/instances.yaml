@@ -1,5 +1,7 @@
 # yaml-language-server: $schema=../../schemas/instances.schema.json
 
+exit: {event: 102, manual_release: true, at: [-252.715, -7.666, -30.640, 128]}
+
 entrances:
 
   runic_seal:
@@ -8,32 +10,24 @@ entrances:
     event:  143
     member: 147
     area:   3
+    closed: nothing_happens
 
 instances:
 
   shades_of_vengeance:
-    kind:       mission
     entrance:   runic_seal
     slot:       2
     time_limit: 30
     start:      [127.000, -15.000, -303.000]
-    outcome:
-      win:  {event: 102, progress: 10}
-      fail: {event: 102}
-    exit: {at: [-252.715, -7.666, -30.640, 128]}
+    exit: {manual_release: false}
     mobs:
       - K23H1-LAMIA
 
   seagull_grounded:
-    kind:       assault
     entrance:   runic_seal
     slot:       1
     time_limit: 30
     start:      [-350.000, -15.245, 380.000]
-    outcome:
-      win:  {event: 102, manual_release: true, progress: 1}
-      fail: {event: 102}
-    exit: {at: [-252.715, -7.666, -30.640, 128]}
     assault:
       mission:         seagull_grounded
       suggested_level: 70
@@ -41,6 +35,19 @@ instances:
       release_grid:    F-11
       rune_of_release: [-495.000, -9.695, -75.000, 0]
       ancient_lockbox: [-495.000, -9.900, -72.000, 0]
+      loot:
+        appraisal:
+          - chance: 100
+            one_of:
+              '???_gloves':  45
+              '???_box':     30
+              '???_sword':   13
+              '???_polearm': 12
+        bonus:
+          - {item: hi-potion_+3, chance: 100}
+          - {item: hi-potion_tank, chance: 33}
+          - {item: hi-reraiser, chance: 17}
+          - {item: hi-ether_tank, chance: 12}
     mobs:
       - Excaliace
       - Arrapago_Crab
@@ -65,15 +72,10 @@ instances:
       - _jk3
 
   requiem:
-    kind:       assault
     entrance:   runic_seal
     slot:       1
     time_limit: 30
     start:      [-470.000, -9.964, -325.000, 190]
-    outcome:
-      win:  {event: 102, manual_release: true, progress: 18}
-      fail: {event: 102}
-    exit: {at: [-252.715, -7.666, -30.640, 128]}
     assault:
       mission:         requiem
       suggested_level: 70
@@ -93,12 +95,11 @@ instances:
           - {item: hi-potion_+3, chance: 50}
           - {item: hi-ether_tank, chance: 10}
           - {item: hi-reraiser, chance: 50}
+    # The wyverns do not count.
     mobs:
-      - Putrid_Immortal_Guard
-      - Batteilant_Bhoot
-      - Darkling_Draugar
-      - Draconic_Draugar
       - Draugars_Wyvern
+    groups:
+      undead: [Putrid_Immortal_Guard, Batteilant_Bhoot, Darkling_Draugar, Draconic_Draugar]
     npcs:
       - Ancient_Lockbox
       - Rune_of_Release

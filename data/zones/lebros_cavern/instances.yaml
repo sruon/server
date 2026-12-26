@@ -1,5 +1,7 @@
 # yaml-language-server: $schema=../../schemas/instances.schema.json
 
+exit: {event: 102, manual_release: true, at: [681.950, -24.000, 369.936, 40]}
+
 entrances:
 
   runic_seal:
@@ -8,19 +10,15 @@ entrances:
     event:  203
     member: 208
     area:   2
+    closed: nothing_happens
 
 instances:
 
   excavation_duty:
-    kind:       assault
     entrance:   runic_seal
     slot:       1
     time_limit: 30
     start:      [124.999, -39.309, 19.999]
-    outcome:
-      win:  {event: 102, manual_release: true, progress: 5}
-      fail: {event: 102}
-    exit: {at: [681.950, -24.000, 369.936, 40]}
     assault:
       mission:         excavation_duty
       suggested_level: 50
@@ -28,11 +26,23 @@ instances:
       release_grid:    F-10
       rune_of_release: [49.999, -40.837, 96.999, 0]
       ancient_lockbox: [50.000, -40.070, 99.999, 0]
+      loot:
+        appraisal:
+          - chance: 100
+            one_of:
+              '???_earring': 70
+              '???_box':     30
+        bonus:
+          - {item: remedy, chance: 90}
+          - {item: remedy, chance: 20}
+          - {item: hi-potion_+3, chance: 40}
+          - {item: hi-potion_+3, chance: 20}
     mobs:
       - Volcanic_Bomb
       - Qiqirn_Ceramist
       - Qiqirn_Volcanist
-      - Brittle_Rock
+      # The twin that sits inside each rock.
+      - Brittle_Rock: [17035282, 17035284, 17035286, 17035288, 17035290]
     npcs:
       - Ancient_Lockbox
       - Rune_of_Release
@@ -41,17 +51,16 @@ instances:
       - _1rz
       - _jr0
       - _jr1
+    groups:
+      # They block the way.
+      rocks:
+        - Brittle_Rock: [17035283, 17035285, 17035287, 17035289, 17035291]
 
   lebros_supplies:
-    kind:       assault
     entrance:   runic_seal
     slot:       1
     time_limit: 30
     start:      [-333.000, -9.921, -259.999, 255]
-    outcome:
-      win:  {event: 102, manual_release: true}
-      fail: {event: 102}
-    exit: {at: [681.950, -24.000, 369.936, 40]}
     assault:
       mission:         lebros_supplies
       suggested_level: 60
@@ -66,23 +75,32 @@ instances:
       - _1rp
 
   troll_fugitives:
-    kind:       assault
     entrance:   runic_seal
     slot:       1
     time_limit: 30
     start:      [-459.912, -9.860, 342.319]
-    outcome:
-      win:  {event: 102, manual_release: true, progress: 15}
-      fail: {event: 102}
-    exit: {at: [681.950, -24.000, 369.936, 40]}
     assault:
       mission:         troll_fugitives
       suggested_level: 70
+      points:          1000
       release_grid:    I-8
       rune_of_release: [-376.272, -9.893, 89.189, 0]
       ancient_lockbox: [-384.097, -10.000, 84.954, 49]
-    mobs:
-      - Broken_Troll_Soldier
+      loot:
+        appraisal:
+          - chance: 100
+            one_of:
+              '???_box':       40
+              '???_axe':       30
+              '???_polearm':   20
+              '???_headpiece': 10
+        bonus:
+          - {item: hi-potion_+3, chance: 100}
+          - {item: hi-potion_tank, chance: 30}
+          - {item: hi-ether_tank, chance: 30}
+          - {item: hi-reraiser, chance: 15}
+    groups:
+      trolls: [Broken_Troll_Soldier]
     npcs:
       - Ancient_Lockbox
       - Rune_of_Release
@@ -90,3 +108,33 @@ instances:
       - _1r9
       - _1re
       - _1rh
+
+  wamoura_farm_raid:
+    entrance:   runic_seal
+    slot:       1
+    time_limit: 30
+    start:      [540.977, -39.976, 220.919, 128]
+    assault:
+      mission:         wamoura_farm_raid
+      suggested_level: 70
+      points:          1000
+      release_grid:    H-8
+      rune_of_release: [414.290, -40.640, 301.523, 247]
+      ancient_lockbox: [410.410, -41.120, 300.743, 243]
+      loot:
+        appraisal:
+          - chance: 100
+            one_of:
+              '???_polearm': 45
+              '???_box':     30
+              '???_axe':     15
+              '???_sword':   10
+        bonus:
+          - {item: hi-potion_+3, chance: 100}
+          - {item: hi-potion_tank, chance: 30}
+          - {item: hi-ether_tank, chance: 15}
+    groups:
+      wamouracampas: [Ranch_Wamouracampa]
+    npcs:
+      - Ancient_Lockbox
+      - Rune_of_Release

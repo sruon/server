@@ -15,8 +15,6 @@ local entity = {}
 local hpByCap = { [50] =  1505, [60] =  1845, [70] =  2185, [0] =  2355 }
 
 entity.onMobSpawn = function(mob)
-    xi.assault.adjustMobLevel(mob)
-
     -- TODO: Mob should not have a death message.
 
     local levelCap  = mob:getInstance():getLevelCap()
@@ -67,7 +65,6 @@ entity.onMobDeath = function(mob, player, optParams)
         end
 
         DespawnMob(mob:getID() - 1, instance) -- the silent twin vanishes with its rock
-        instance:setProgress(instance:getProgress() + 1)
     end
 end
 

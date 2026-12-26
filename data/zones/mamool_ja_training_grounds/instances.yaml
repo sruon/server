@@ -1,5 +1,7 @@
 # yaml-language-server: $schema=../../schemas/instances.schema.json
 
+exit: {event: 102, manual_release: true, at: [-186.000, -10.000, -802.000, 80]}
+
 entrances:
 
   runic_seal:
@@ -8,19 +10,15 @@ entrances:
     event:  505
     member: 511
     area:   1
+    closed: nothing_happens
 
 instances:
 
   imperial_agent_rescue:
-    kind:       assault
     entrance:   runic_seal
     slot:       1
     time_limit: 30
     start:      [-20.000, 2.276, -405.000, 63]
-    outcome:
-      win:  {event: 102, manual_release: true, progress: 1}
-      fail: {event: 102}
-    exit: {at: [-186.000, -10.000, -802.000, 80]}
     assault:
       mission:         imperial_agent_rescue
       suggested_level: 60
@@ -28,8 +26,17 @@ instances:
       release_grid:    J-8
       rune_of_release: [220.000, 1.465, -504.999, 0]
       ancient_lockbox: [220.000, 1.619, -502.999, 0]
+      loot:
+        appraisal:
+          - chance: 100
+            one_of:
+              '???_ring': 70
+              '???_box':  30
+        bonus:
+          - {item: hi-potion_+2, chance: 100}
+          - {item: hi-potion_tank, chance: 50}
     mobs:
-      - Mamool_Ja_Warder_whm
+      - Mamool_Ja_Warder_whm: [17047553, 17047556, 17047559, 17047560]
       - Mamool_Ja_Warder_bst
       - Mamool_Jas_Lizard: [17047555, 17047558, 17047562]
       - Mamool_Ja_Warder_nin
@@ -57,24 +64,33 @@ instances:
       - _jun
 
   preemptive_strike:
-    kind:       assault
     entrance:   runic_seal
     slot:       1
     time_limit: 30
     start:      [-60.350, -5.000, 27.670, 46]
-    outcome:
-      win:  {event: 102, manual_release: true, progress: 13}
-      fail: {event: 102}
-    exit: {at: [-186.000, -10.000, -802.000, 80]}
     assault:
       mission:         preemptive_strike
       suggested_level: 60
+      points:          1000
       release_grid:    I-8
       rune_of_release: [-57.000, 1.000, -101.000, 49]
       ancient_lockbox: [-57.000, 1.000, -104.000, 49]
+      loot:
+        appraisal:
+          - chance: 100
+            one_of:
+              '???_necklace': 70
+              '???_box':      30
+        bonus:
+          - {item: hi-potion_+2, chance: 100}
+          - {item: hi-potion_tank, chance: 40}
+          - {item: hi-potion_tank, chance: 40}
+          - {item: reraiser, chance: 35}
     mobs:
       - Puk_Executioner
-      - Mamool_Ja_Executioner
+    # The puks do not count.
+    groups:
+      assassins: [Mamool_Ja_Executioner]
     npcs:
       - Ancient_Lockbox
       - Rune_of_Release

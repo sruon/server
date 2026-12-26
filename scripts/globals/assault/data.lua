@@ -7,7 +7,7 @@ xi = xi or {}
 xi.assault = xi.assault or {}
 -----------------------------------
 
--- Ordered list of all assault orders key items, used for hasOrders checks
+-- Ordered list of all assault orders key items
 xi.assault.assaultOrders =
 {
     xi.keyItem.LEUJAOAM_ASSAULT_ORDERS,
@@ -17,6 +17,16 @@ xi.assault.assaultOrders =
     xi.keyItem.ILRUSI_ASSAULT_ORDERS,
     xi.keyItem.NYZUL_ISLE_ASSAULT_ORDERS,
 }
+
+xi.assault.hasOrders = function(player)
+    for _, assaultOrders in pairs(xi.assault.assaultOrders) do
+        if player:hasKeyItem(assaultOrders) then
+            return true
+        end
+    end
+
+    return false
+end
 
 xi.assault.areaData =
 {

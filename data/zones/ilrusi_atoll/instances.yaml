@@ -1,5 +1,7 @@
 # yaml-language-server: $schema=../../schemas/instances.schema.json
 
+exit: {event: 102, manual_release: true, at: [9.304, -7.377, 620.133, 0]}
+
 entrances:
 
   runic_seal:
@@ -8,19 +10,15 @@ entrances:
     event:  219
     member: 222
     area:   4
+    closed: nothing_happens
 
 instances:
 
   golden_salvage:
-    kind:       assault
     entrance:   runic_seal
     slot:       1
     time_limit: 30
     start:      [386.000, -12.000, 17.000, 46]
-    outcome:
-      win:  {event: 102, manual_release: true, progress: 1}
-      fail: {event: 102}
-    exit: {at: [9.304, -7.377, 620.133, 0]}
     assault:
       mission:         golden_salvage
       suggested_level: 60
@@ -28,6 +26,19 @@ instances:
       release_grid:    H-7
       rune_of_release: [380.000, -7.885, 64.999, 0]
       ancient_lockbox: [380.000, -7.752, 61.999, 0]
+      loot:
+        appraisal:
+          - chance: 100
+            one_of:
+              '???_earring': 70
+              '???_box':     30
+        bonus:
+          - {item: remedy, chance: 100}
+          - chance: 100
+            one_of:
+              hi-potion_+3: 50
+              remedy:       50
+          - {item: hi-potion_+3, chance: 10}
     mobs:
       - Percipient_Fish
       - Cursed_Chest
@@ -46,15 +57,10 @@ instances:
       - _jjb
 
   lamia_no_13:
-    kind:       assault
     entrance:   runic_seal
     slot:       1
     time_limit: 30
     start:      [155.000, -7.000, -175.000, 47]
-    outcome:
-      win:  {event: 102, manual_release: true}
-      fail: {event: 102}
-    exit: {at: [9.304, -7.377, 620.133, 0]}
     assault:
       mission:         lamia_no_13
       suggested_level: 70
@@ -72,23 +78,31 @@ instances:
       - _jj2
 
   extermination:
-    kind:       assault
     entrance:   runic_seal
     slot:       1
     time_limit: 30
     start:      [298.099, -3.943, 135.234, 149]
-    outcome:
-      win:  {event: 102, manual_release: true, progress: 20}
-      fail: {event: 102}
-    exit: {at: [9.304, -7.377, 620.133, 0]}
     assault:
       mission:         extermination
       suggested_level: 70
+      points:          1100
       release_grid:    I-8
       rune_of_release: [290.857, -3.424, 132.339, 148]
       ancient_lockbox: [293.637, -3.376, 130.364, 148]
+      loot:
+        appraisal:
+          - chance: 100
+            one_of:
+              '???_box':      50
+              '???_footwear': 25
+              '???_polearm':  25
+        bonus:
+          - {item: hi-potion_+3, chance: 100}
+          - {item: hi-potion_tank, chance: 40}
+          - {item: hi-ether_tank, chance: 10}
+          - {item: hi-reraiser, chance: 15}
     mobs:
-      - Carrion_Crab
+      - Carrion_Crab: [17002521, 17002523, 17002524, 17002526, 17002527, 17002528, 17002532]
       - Carrion_Leech
       - Carrion_Slime
       - Carrion_Toad

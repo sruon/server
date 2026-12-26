@@ -13,8 +13,7 @@ entity.onTrigger = function(player, npc)
 end
 
 entity.onEventFinish = function(player, csid, option, npc)
-    xi.assault.instanceOnEventFinish(player, csid, xi.zone.MOUNT_ZHAYOLM)
-    xi.assault.runeReleaseFinish(player, csid, option, npc)
+    xi.assault.onRuneOfReleaseFinish(player, csid, option)
 end
 
 return entity

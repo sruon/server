@@ -15,8 +15,7 @@ entity.onTrigger = function(player, npc)
 end
 
 entity.onEventFinish = function(player, csid, option, npc)
-    xi.assault.instanceOnEventFinish(player, csid, xi.zone.ARRAPAGO_REEF)
-    xi.assault.runeReleaseFinish(player, csid, option, npc)
+    xi.assault.onRuneOfReleaseFinish(player, csid, option)
 end
 
 return entity

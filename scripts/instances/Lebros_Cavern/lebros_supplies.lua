@@ -1,6 +1,6 @@
 -----------------------------------
 -- Assault: Lebros Supplies
+-- TODO: Objective
 -----------------------------------
-local instanceObject = {}
 
-return instanceObject
+return InstanceAssault:new()

@@ -5,14 +5,15 @@
 ---@type TMobEntity
 local entity = {}
 
-entity.onMobDespawn = function(mob)
-    local instance = mob:getInstance()
-    if not instance then
+entity.onMobDeath = function(mob, player, optParams)
+    if not optParams.isKiller and not optParams.noKiller then
         return
     end
 
-    local progress = math.randomInt(1, 4)
-    instance:setProgress(instance:getProgress() + progress)
+    local instance = mob:getInstance()
+    if instance then
+        instance:setProgress(instance:getProgress() + 1)
+    end
 end
 
 return entity

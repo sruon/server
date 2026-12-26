@@ -1,74 +1,11 @@
 -----------------------------------
 -- Assault: Seagull Grounded
--- Objective: Escort the prisoner Excaliace to the holding area in F-11.
+-- !instance 56 seagull_grounded
+-- Objective: Escort the prisoner
 -----------------------------------
 local ID = zones[xi.zone.PERIQIA]
 -----------------------------------
-
-local content = InstanceAssault:new(
-{
-    zoneID           = xi.zone.PERIQIA,
-    assaultID        = xi.assault.mission.SEAGULL_GROUNDED,
-    instanceName     = 'seagull_grounded',
-    assaultArea      = xi.assault.assaultArea.PERIQIA,
-    requiredOrders   = xi.keyItem.PERIQIA_ASSAULT_ORDERS,
-
-    runeOfReleasePos = { x = -495.000, y = -9.695, z = -75.000, rot = 0 },
-    ancientBoxPos    = { x = -495.000, y = -9.900, z = -72.000, rot = 0 },
-    releasePos       = { x = 5, z = 11 }, -- "Unlocking Rune of Release (F-11)"
-
-    suggestedLevel   = 70,
-    basePoints       = 1100,
-    requiredProgress = 1,
-
-    entranceParams   =
-    {
-        entryEvent   = { 143, 31, -4, 0, 70, xi.assault.assaultArea.PERIQIA, 1 },
-        confirmEvent = { 143, 4 },
-        memberEvent  = { 147, 0 },
-    },
-})
-
-content.mobs =
-{
-    { baseID = ID.mob.EXCALIACE, offset = 15 },
-    { baseID = ID.mob.DEBAUCHER, offset = 1 },
-}
-
-content.loot =
-{
-    appraisalReward =
-    {
-        {
-            { itemId = xi.item.UNAPPRAISED_GLOVES,  weight =  4500 },
-            { itemId = xi.item.UNAPPRAISED_BOX,     weight =  3000 },
-            { itemId = xi.item.UNAPPRAISED_SWORD,   weight =  1300 },
-            { itemId = xi.item.UNAPPRAISED_POLEARM, weight =  1200 },
-        },
-    },
-
-    bonusLoot =
-    {
-        {
-            { itemId = xi.item.HI_POTION_P3,        weight = 10000 },
-        },
-
-        {
-            { itemId = xi.item.HI_POTION_TANK,      weight =  3300 },
-            { itemId = xi.item.NONE,                weight =  6700 },
-        },
-
-        {
-            { itemId = xi.item.HI_RERAISER,         weight =  1700 },
-            { itemId = xi.item.NONE,                weight =  8300 },
-        },
-
-        {
-            { itemId = xi.item.HI_ETHER_TANK,       weight =  1200 },
-            { itemId = xi.item.NONE,                weight =  8800 },
-        },
-    },
-}
+local content = InstanceAssault:new()
 
 local section =
 {
@@ -645,9 +582,8 @@ local function updateEscort(excaliace, instance)
                 excaliaceArg:showText(excaliaceArg, ID.text.EXCALIACE_MESSAGE_OFFSET + 2) -- Hey... It was a short trip, but nothing is ever dull around you, huh?
             end)
 
-            -- Setting instance progress to 1 spawns the chest & rune of release.
             excaliace:timer(7000, function()
-                instance:setProgress(1)
+                instance:complete()
             end)
 
             return
@@ -698,20 +634,16 @@ local function scheduleEscortUpdate(excaliace, instance)
     end)
 end
 
--- Route branches are rolled on instance creation and saved as variables for building the path.
-function content:onInstanceCreated(instance)
-    InstanceAssault.onInstanceCreated(self, instance)
-
-    for branch in pairs(section.sideRooms) do
+-- Excaliace leaves once his route is rolled.
+function content:onCreated(instance, leader)
+    for _, branch in ipairs(branchOrder) do
         instance:setLocalVar(string.format('[Seagull]%s', branch), math.randomInt(0, 1))
     end
 
-    instance:setLocalVar('[Seagull]lowerFork', math.randomInt(0, 1))
-
-    local excaliace = GetMobByID(ID.mob.EXCALIACE, instance)
-    if excaliace and excaliace:isSpawned() then
+    local excaliace = SpawnMob(ID.mob.EXCALIACE, instance)
+    if excaliace then
         scheduleEscortUpdate(excaliace, instance)
     end
 end
 
-return content:register()
+return content

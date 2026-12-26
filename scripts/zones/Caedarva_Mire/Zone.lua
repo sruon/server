@@ -113,11 +113,6 @@ zoneObject.onEventUpdate = function(player, csid, option, npc)
 end
 
 zoneObject.onEventFinish = function(player, csid, option, npc)
-    if csid == 133 then -- enter instance, warp to periqia
-        player:setPos(0, 0, 0, 0, 56)
-    elseif csid == 130 then
-        player:setPos(0, 0, 0, 0, 69)
-    end
 end
 
 zoneObject.onZoneOut = function(player)

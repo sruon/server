@@ -1,6 +1,6 @@
 -----------------------------------
 -- Assault: Lamia No. 13
+-- TODO: Objective
 -----------------------------------
-local instanceObject = {}
 
-return instanceObject
+return InstanceAssault:new()

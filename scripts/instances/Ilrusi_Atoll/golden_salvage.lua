@@ -1,75 +1,12 @@
 -----------------------------------
 -- Assault: Golden Salvage
--- Objective: Recover the golden figurehead.
+-- !instance 55 golden_salvage
+-- Objective: Recover the Golden Figurehead
 -----------------------------------
 local ID = zones[xi.zone.ILRUSI_ATOLL]
 -----------------------------------
+local content = InstanceAssault:new()
 
-local content = InstanceAssault:new(
-{
-    zoneID           = xi.zone.ILRUSI_ATOLL,
-    assaultID        = xi.assault.mission.GOLDEN_SALVAGE,
-    instanceName     = 'golden_salvage',
-    assaultArea      = xi.assault.assaultArea.ILRUSI_ATOLL,
-    requiredOrders   = xi.keyItem.ILRUSI_ASSAULT_ORDERS,
-
-    -- Retail capture coordinates are listed in x, z, y order; setPos takes x, y (height), z.
-    runeOfReleasePos = { x = 380.000, y = -7.885, z = 64.999, rot = 0 },
-    ancientBoxPos    = { x = 380.000, y = -7.752, z = 61.999, rot = 0 },
-    releasePos       = { x = 7, z = 7 },
-
-    -- Collision props gating the Golden Salvage area; opened at instance creation.
-    wallNPCs         = { ID.npc._1jp, ID.npc._jja, ID.npc._jjb, ID.npc._1jo },
-
-    -- Progress is set to 1 after opening the chest with the Golden Figurehead.
-    suggestedLevel   = 60,
-    basePoints       = 1100,
-    requiredProgress = 1,
-
-    entranceParams   =
-    {
-        entryEvent   = { 219, 41, -4, 0, 60, xi.assault.assaultArea.ILRUSI_ATOLL, 1 },
-        confirmEvent = { 219, 4 },
-        memberEvent  = { 222, 4 },
-    },
-})
-
-content.mobs =
-{
-    { baseID = ID.mob.PERCIPIENT_FISH, offset =  7 },
-    { baseID = ID.mob.CURSED_CHEST,    offset = 11 },
-}
-
-content.loot =
-{
-    appraisalReward =
-    {
-        {
-            { itemId = xi.item.UNAPPRAISED_EARRING, weight =  7000 },
-            { itemId = xi.item.UNAPPRAISED_BOX,     weight =  3000 },
-        },
-    },
-
-    bonusLoot =
-    {
-        {
-            { itemId = xi.item.REMEDY,              weight = 10000 },
-        },
-
-        {
-            { itemId = xi.item.HI_POTION_P3,        weight =  5000 },
-            { itemId = xi.item.REMEDY,              weight =  5000 },
-        },
-
-        {
-            { itemId = xi.item.HI_POTION_P3,        weight =  1000 },
-            { itemId = xi.item.NONE,                weight =  9000 },
-        },
-    },
-}
-
--- Retail captured positions, 18 regions, with some regions having multiple spawn points. TODO: Spawn regions?
--- Fish also seem to have spawn regions as well that need to be captured.
 local chestSpawnPoints =
 {
     [ 1] =
@@ -183,29 +120,19 @@ local chestSpawnPoints =
     },
 }
 
-function content:onInstanceCreated(instance)
-    -- Assign a random Cursed Chest to be the one that holds the Golden Figurehead.
-    local goldenChestId = ID.mob.CURSED_CHEST + math.randomInt(0, 11)
-    instance:setLocalVar('[Chest]NonMimicId', goldenChestId)
+-- Opening the chest with the figurehead wins, see Cursed_Chest.lua.
+function content:onCreated(instance, leader)
+    instance:setLocalVar('[Chest]NonMimicId', ID.mob.CURSED_CHEST + math.randomInt(0, 11))
 
-    -- Assign 12 Cursed Chests randomly within 18 defined regions, one chest per region.
+    -- 12 of the 18 regions get a chest.
     local shuffledRegions = utils.shuffle(chestSpawnPoints)
     for i = 1, 12 do
-        local chestId     = ID.mob.CURSED_CHEST + i - 1
-        local region      = shuffledRegions[i]
-        local position    = region[math.randomInt(1, #region)]
-        local cursedChest = GetMobByID(chestId, instance)
+        local cursedChest = GetMobByID(ID.mob.CURSED_CHEST + i - 1, instance)
         if cursedChest then
+            local position = utils.randomEntry(shuffledRegions[i])
             cursedChest:setSpawn(position.x, position.y, position.z, 0)
         end
     end
-
-    InstanceAssault.onInstanceCreated(self, instance)
-
-    -- Keep bridges at _1ji, _1jj and _1jq removed/blocked for Golden Salvage.
-    GetNPCByID(ID.npc._1ji, instance):setAnimation(xi.animation.CLOSE_DOOR)
-    GetNPCByID(ID.npc._1jj, instance):setAnimation(xi.animation.CLOSE_DOOR)
-    GetNPCByID(ID.npc._1jq, instance):setAnimation(xi.animation.CLOSE_DOOR)
 end
 
-return content:register()
+return content
