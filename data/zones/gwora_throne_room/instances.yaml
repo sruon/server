@@ -12,6 +12,47 @@ entrances:
 
 instances:
 
+  # The start and the exit are from captures. So is everyone in here.
+  voracious_beast_garazu:
+    entrance:   valhallan_rift
+    slot:       2
+    min_level:  99 # TODO: The mission, once it exists
+    time_limit: 30
+    start:      [18.500, -7.000, 0.000, 128]
+    exit: {event: 10001, at: [-540.000, -68.000, 54.000, 0], win: {event: 10000}}
+    music: {day: 33, night: 33, battle_solo: 33, battle_party: 33}
+    mobs:
+      - Gloom_Phantom: [18001938]
+      - Magh_Bihu: [18001939]
+      - Dazbog: [18001940]
+    groups:
+      garazu: [Garazu-Horeizu]
+      copies:
+        - Gloom_Phantom: [18001934]
+        - Magh_Bihu: [18001935]
+        - Dazbog: [18001936]
+        - Paragons_Gloam
+
+  voracious_beast_chaos:
+    entrance:   valhallan_rift
+    slot:       3
+    min_level:  99 # TODO: The mission, once it exists
+    time_limit: 30
+    start:      [18.500, -7.000, 0.000, 128]
+    exit: {event: 10001, at: [-540.000, -68.000, 54.000, 0], win: {event: 10000}}
+    music: {day: 37, night: 37, battle_solo: 37, battle_party: 37}
+    mobs:
+      - Gurebu-Ogurebu
+      - Medada
+    groups:
+      chaos:    [{Chaos: [18001921]}]
+      circles:  [Profane_Circle]
+      cornelia: [Cornelia]
+      ragelise: [Ragelise]
+      lehko:    [Lehko_Habhoka]
+      fickblix: [Fickblix]
+      luzaf:    [Luzaf]
+
   # Bare: both foes at once.
   wings_of_war:
     entrance:    valhallan_rift
@@ -19,9 +60,8 @@ instances:
     min_players: 3
     needs:       {key_item: wing_of_war}
     time_limit:  60
-    # Capture needed
-    start:       [10.000, -7.700, 0.000, 128]
+    start:       [18.500, -7.000, 0.000, 128] # Capture needed. The other two of this zone begin here
     exit: {event: 10000, manual_release: true, at: [-554.000, -70.000, 50.000, 192]}
     # Capture needed
     groups:
-      fight: [Chaos, Bahamut]
+      fight: [{Chaos: [18001942]}, Bahamut]

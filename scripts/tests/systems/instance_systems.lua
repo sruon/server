@@ -88,6 +88,18 @@ describe('Instance entrances', function()
         wait(2)
     end
 
+    local function find(entities, name)
+        for _, entity in pairs(entities) do
+            -- Some gates were never captured, so they are nowhere.
+            local isPlaced = entity:getXPos() ~= 0 or not string.find(name, 'Gate')
+            if entity:getName() == name and isPlaced then
+                return entity
+            end
+        end
+
+        error(string.format('No %s', name))
+    end
+
     local function up(instance)
         local names = {}
         for _, mob in pairs(instance:getMobs()) do
@@ -527,18 +539,6 @@ describe('Instance entrances', function()
             return instance
         end
 
-        local function find(entities, name)
-            for _, entity in pairs(entities) do
-                -- Some gates were never captured, so they are nowhere.
-                local isPlaced = entity:getXPos() ~= 0 or not string.find(name, 'Gate')
-                if entity:getName() == name and isPlaced then
-                    return entity
-                end
-            end
-
-            error(string.format('No %s', name))
-        end
-
         local function use(instance, name)
             local npc = find(instance:getNpcs(), name)
             party[1].entities:gotoAndTrigger(npc)
@@ -766,6 +766,88 @@ describe('Instance entrances', function()
         it('opens nothing for a voucher without a maze', function()
             trade(5, {})
             party[1].events:expectNotInEvent()
+        end)
+    end)
+
+    describe('The Voracious Beast', function()
+        local function engage(instance, name)
+            local mob = find(instance:getMobs(), name)
+            for _, player in ipairs(party) do
+                player:setUnkillable(true)
+            end
+
+            party[1].entities:moveTo(mob)
+            party[1].actions:engage(mob)
+            wait(2)
+
+            return mob
+        end
+
+        it('Garazu-Horeizu calls the copies a while after someone drew, and only he has to fall', function()
+            spawnParty(2, xi.zone.CASTLE_ZVAHL_KEEP, 'Valhallan_Rift')
+            local instance = queueIn('Valhallan_Rift', 117, 2, xi.zone.GWORA_THRONE_ROOM)
+            wait(100)
+            assert(up(instance)['Dazbog'] and not up(instance)['Paragons_Gloam'], 'Nobody drew yet')
+
+            local garazu = engage(instance, 'Garazu-Horeizu')
+            garazu:setUnkillable(true)
+            wait(80)
+            assert(not up(instance)['Paragons_Gloam'], 'Too soon')
+            wait(12)
+            assert(up(instance)['Paragons_Gloam'], 'No copies')
+
+            garazu:setUnkillable(false)
+            garazu:setHP(0)
+            wait(2)
+            assert(instance:completed(), 'Not won')
+        end)
+
+        it('helpers step in front of Black Sanctus, and the circles they leave protect Chaos', function()
+            spawnParty(2, xi.zone.CASTLE_ZVAHL_KEEP, 'Valhallan_Rift')
+            local instance = queueIn('Valhallan_Rift', 117, 3, xi.zone.GWORA_THRONE_ROOM)
+            for _, mob in pairs(instance:getMobs()) do
+                if mob:isAlly() then
+                    mob:setUnkillable(true)
+                end
+            end
+
+            local chaos = engage(instance, 'Chaos')
+            assert(up(instance)['Medada'] and chaos:getMod(xi.mod.DMG) == 0, 'Wrong beginning')
+
+            chaos:setHP(chaos:getMaxHP() / 5)
+            wait(2)
+            assert(chaos:getHPP() > 90, 'He did not heal')
+            for _, mob in pairs(instance:getMobs()) do
+                if mob:isAlive() then
+                    mob:setUnkillable(false)
+                    mob:setHP(mob:getMaxHP())
+                end
+            end
+
+            chaos:setUnkillable(true)
+            wait(5)
+            local circles = {}
+            for _, mob in pairs(instance:getMobs()) do
+                if mob:getName() == 'Profane_Circle' and mob:isAlive() then
+                    table.insert(circles, mob)
+                end
+            end
+
+            assert(#circles == 2 and not up(instance)['Medada'], string.format('%d circles', #circles))
+            assert(chaos:getMod(xi.mod.DMG) < 0, 'He is not protected')
+            wait(4)
+            assert(up(instance)['Cornelia'], 'Nobody joined')
+
+            for _, circle in ipairs(circles) do
+                circle:setHP(0)
+            end
+
+            wait(2)
+            assert(chaos:getMod(xi.mod.DMG) == 0, 'Still protected')
+            chaos:setUnkillable(false)
+            chaos:setHP(0)
+            wait(2)
+            assert(instance:completed(), 'Not won')
         end)
     end)
 

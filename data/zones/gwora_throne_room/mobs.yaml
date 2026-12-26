@@ -38,7 +38,7 @@ templates:
       render:
         look:
           type:  standard
-          model: 0
+          model: 3659
         entity_flags: 3
       behaviors:
         aggressive:     true
@@ -56,7 +56,7 @@ templates:
       render:
         look:
           type:  standard
-          model: 0
+          model: 3648
         entity_flags: 3
       spawn:
         type: [scripted]
@@ -74,13 +74,12 @@ templates:
       render:
         look:
           type:  standard
-          model: 0
+          model: 3586
         entity_flags: 3
       behaviors:
         aggressive: true
       spawn:
         type: [scripted]
-    allegiance: player
 
   Dazbog_Gwora_Throne_2:
     id:           6694
@@ -94,12 +93,11 @@ templates:
       render:
         look:
           type:  standard
-          model: 0
+          model: 3586
         entity_flags: 3
       behaviors:
         aggressive: true
-      spawn:
-        type: [scripted]
+    allegiance: player
 
   Fickblix:
     id:      6158
@@ -110,7 +108,7 @@ templates:
       render:
         look:
           type:  standard
-          model: 0
+          model: 3651
         entity_flags: 3
       spawn:
         type: [scripted]
@@ -126,7 +124,7 @@ templates:
       render:
         look:
           type:  standard
-          model: 0
+          model: 1304
         entity_flags: 3
       behaviors:
         aggressive:     true
@@ -147,14 +145,13 @@ templates:
       render:
         look:
           type:  standard
-          model: 0
+          model: 3653
         entity_flags: 3
       behaviors:
         aggressive:     true
         true_detection: true
       spawn:
         type: [scripted]
-    allegiance: player
 
   Gloom_Phantom_Gwora_Throne_2:
     id:           3869
@@ -168,13 +165,12 @@ templates:
       render:
         look:
           type:  standard
-          model: 0
+          model: 3653
         entity_flags: 3
       behaviors:
         aggressive:     true
         true_detection: true
-      spawn:
-        type: [scripted]
+    allegiance: player
 
   Gurebu-Ogurebu:
     id:      6154
@@ -185,10 +181,8 @@ templates:
       render:
         look:
           type:  standard
-          model: 0
+          model: 3646
         entity_flags: 3
-      spawn:
-        type: [scripted]
     allegiance: player
 
   Lehko_Habhoka:
@@ -200,7 +194,7 @@ templates:
       render:
         look:
           type:  standard
-          model: 0
+          model: 3650
         entity_flags: 3
       spawn:
         type: [scripted]
@@ -218,13 +212,12 @@ templates:
       render:
         look:
           type:  standard
-          model: 0
+          model: 3585
         entity_flags: 3
       behaviors:
         aggressive: true
       spawn:
         type: [scripted]
-    allegiance: player
 
   Magh_Bihu_Gwora_Throne_2:
     id:           6080
@@ -238,12 +231,11 @@ templates:
       render:
         look:
           type:  standard
-          model: 0
+          model: 3585
         entity_flags: 3
       behaviors:
         aggressive: true
-      spawn:
-        type: [scripted]
+    allegiance: player
 
   Medada:
     id:      6155
@@ -254,10 +246,8 @@ templates:
       render:
         look:
           type:  standard
-          model: 0
+          model: 3647
         entity_flags: 3
-      spawn:
-        type: [scripted]
     allegiance: player
 
   Paragons_Gloam:
@@ -270,7 +260,7 @@ templates:
       render:
         look:
           type:  standard
-          model: 0
+          model: 1544
         entity_flags: 3
       behaviors:
         aggressive:     true
@@ -289,7 +279,7 @@ templates:
       render:
         look:
           type:  standard
-          model: 0
+          model: 2146
         entity_flags: 3
       behaviors:
         aggressive:     true
@@ -309,16 +299,8 @@ templates:
       jobs: [pld, pld]
       render:
         look:
-          type:  equipped
-          race:  3
-          face:  31
-          head:  4096
-          body:  8434
-          hands: 12530
-          legs:  16626
-          feet:  20722
-          main:  24980
-          sub:   28702
+          type:  standard
+          model: 3649
         entity_flags: 153
         hitbox:        12
       spawn:
@@ -336,7 +318,7 @@ templates:
       render:
         look:
           type:  standard
-          model: 3032
+          model: 3645
         entity_flags:  3
         name_prefix:  32
         model_size:    2
@@ -349,71 +331,91 @@ spawns:
   18001921:
     template: Chaos_Gwora_Throne
     script:   Chaos
-    level:    [139, 139]
+    at:       [-6.500, -7.700, 0.000]
+    level:    [119, 119]
   18001922:
     template: Profane_Circle
-    level:    [139, 139]
+    at:       [-4.000, -7.700, 8.000]
+    level:    [119, 119]
   18001923:
     template: Profane_Circle
-    level:    [139, 139]
+    at:       [10.000, -7.500, 8.000]
+    level:    [119, 119]
   18001924:
     template: Profane_Circle
-    level:    [139, 139]
+    at:       [-4.000, -7.700, -8.000]
+    level:    [119, 119]
   18001925:
     template: Profane_Circle
-    level:    [139, 139]
+    at:       [10.000, -7.500, -8.000]
+    level:    [119, 119]
   18001926:
     template: Gurebu-Ogurebu
-    level:    [139, 139]
+    at:       [19.000, -7.500, 6.000, 128]
+    level:    [119, 119]
   18001927:
     template: Medada
-    level:    [139, 139]
+    at:       [19.000, -7.500, -6.000, 128]
+    level:    [119, 119]
   18001928:
     template: Cornelia
-    level:    [139, 139]
+    at:       [19.000, -7.500, -6.000, 128]
+    level:    [119, 119]
   18001929:
     template: Ragelise
-    level:    [139, 139]
+    at:       [19.000, -7.500, -6.000, 128]
+    level:    [119, 119]
   18001930:
     template: Lehko_Habhoka
-    level:    [139, 139]
+    at:       [19.000, -7.500, -6.000, 128]
+    level:    [119, 119]
   18001931:
     template: Fickblix
-    level:    [139, 139]
+    at:       [19.000, -7.500, -6.000, 128]
+    level:    [119, 119]
   18001932:
     template: luzaf
     script:   Luzaf
-    level:    [139, 139]
+    at:       [19.000, -7.500, -6.000, 128]
+    level:    [119, 119]
   18001933:
     template: Garazu-Horeizu
-    level:    [139, 139]
+    at:       [-6.500, -7.700, 0.000]
+    level:    [117, 117]
   18001934:
     template: Gloom_Phantom_Gwora_Throne
     script:   Gloom_Phantom
-    level:    [139, 139]
+    at:       [-6.500, -7.500, 2.500, 58]
+    level:    [117, 117]
   18001935:
     template: Magh_Bihu_Gwora_Throne
     script:   Magh_Bihu
-    level:    [139, 139]
+    at:       [-6.500, -7.700, 5.000, 61]
+    level:    [117, 117]
   18001936:
     template: Dazbog_Gwora_Throne
     script:   Dazbog
-    level:    [139, 139]
+    at:       [-6.169, -7.665, 6.883, 43]
+    level:    [117, 117]
   18001937:
     template: Paragons_Gloam
-    level:    [139, 139]
+    at:       [-6.500, -7.500, -2.500]
+    level:    [117, 117]
   18001938:
     template: Gloom_Phantom_Gwora_Throne_2
     script:   Gloom_Phantom
-    level:    [139, 139]
+    at:       [17.451, -7.500, -6.709, 138]
+    level:    [117, 117]
   18001939:
     template: Magh_Bihu_Gwora_Throne_2
     script:   Magh_Bihu
-    level:    [139, 139]
+    at:       [15.628, -7.500, -9.116, 141]
+    level:    [117, 117]
   18001940:
     template: Dazbog_Gwora_Throne_2
     script:   Dazbog
-    level:    [139, 139]
+    at:       [18.806, -7.500, -3.921, 132]
+    level:    [117, 117]
   18001941:
     template: Bahamut
     at:       [-6.500, -7.700, 4.000]
