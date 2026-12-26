@@ -861,13 +861,13 @@ npcs:
     content: toau
 
   17089398:
-    script:       _24a
+    script:       _24c
     display_name: Gilded Doors
     at:           [180.000, -2.012, 360.000]
     render:
       look:
         type: door
-      door_id:      1630810719
+      door_id:      1664365151
       entity_flags: 6147
       animation:    close_door
       moving:       1
