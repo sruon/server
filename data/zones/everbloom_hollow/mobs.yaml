@@ -1915,6 +1915,8 @@ spawns:
     template: Orcish_Guard
   17129519:
     template: King_Arthro
+    at:       [334.944, 0.328, -197.745, 162]
+    level:    [82, 82]
   17129520:
     template: Knight_Crab
   17129521:
@@ -1941,6 +1943,7 @@ spawns:
     template: Knight_Crab
   17129532:
     template: Lambton_Worm
+    at:       [334.944, 0.328, -197.745, 162]
   17129533:
     template: Orcish_Serjeant
   17129534:

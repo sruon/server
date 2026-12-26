@@ -1,12 +1,21 @@
 # yaml-language-server: $schema=../../schemas/instances.schema.json
 
+entrances:
+
+  ambuscade_tome:
+    zone:    mhaura
+    npc:     Ambuscade_Tome
+    type:    queue
+    event:   374
+    options: 3
+    levels:  [119, 109]
+    closed:  member_no_reqs
+
 instances:
 
   ambuscade:
-    kind:       ambuscade
+    entrance:   ambuscade_tome
+    slot:       1
     time_limit: 30
     start:      [137.000, 12.500, -137.000, 32]
-    outcome:
-      win:  {event: 10001}
-      fail: {event: 10001}
-    exit: {zone: mhaura, at: [-34.200, -16.000, 58.000, 32]}
+    exit: {event: 10001, at: [-34.200, -16.000, 58.000, 32]}

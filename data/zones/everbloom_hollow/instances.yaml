@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../schemas/instances.schema.json
+
+instances:
+
+  doomvoid:
+    time_limit: 60
+    start:      [382.653, 0.011, -191.599, 74]
+    exit: {zone: east_ronfaure_s, event: 10000, at: [180.664, -19.796, -240.211, 4]}
+    mobs:
+      - King_Arthro
+      - Lambton_Worm

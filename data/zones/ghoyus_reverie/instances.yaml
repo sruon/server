@@ -3,7 +3,9 @@
 instances:
 
   doomvoid:
-    kind:       doomvoid
     time_limit: 60
-    start:      [382.000, 0.000, -191.000, 74]
-    exit:       {zone: batallia_downs_s}
+    start:      [-457.998, 0.000, -57.379, 40]
+    exit: {zone: west_sarutabaruta_s, event: 10000, at: [143.031, -1.062, -319.190, 135]}
+    mobs:
+      - Serket
+      - Lambton_Worm

@@ -15,9 +15,15 @@ zones[xi.zone.EVERBLOOM_HOLLOW] =
         LOGIN_CAMPAIGN_UNDERWAY       = 7007, -- The [/January/February/March/April/May/June/July/August/September/October/November/December] <number> Login Campaign is currently underway!
         LOGIN_NUMBER                  = 7008, -- In celebration of your most recent login (login no. <number>), we have provided you with <number> points! You currently have a total of <number> points.
         MEMBERS_LEVELS_ARE_RESTRICTED = 7028, -- Your party is unable to participate because certain members' levels are restricted.
+        TIME_TO_COMPLETE              = 7170, -- You have <number> [minute/minutes] (Earth time) to complete your objectives.
+        TIME_REMAINING_MINUTES        = 7171, -- Time remaining: <number> [minute/minutes] (Earth time).
+        TIME_REMAINING_SECONDS        = 7172, -- Time remaining: <number> [second/seconds] (Earth time).
+        PARTY_FALLEN                  = 7173, -- All party members have fallen in battle. Exiting in <number> [minute/minutes].
     },
     mob =
     {
+        DOOMVOID_NM  = GetFirstID('King_Arthro'),
+        LAMBTON_WORM = GetFirstID('Lambton_Worm'),
     },
     npc =
     {

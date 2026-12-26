@@ -4053,8 +4053,11 @@ spawns:
     template: Onyx_Mine
   17305666:
     template: Serket
+    at:       [-431.779, 0.243, -112.373, 35]
+    level:    [83, 83]
   17305667:
     template: Lambton_Worm
+    at:       [-431.779, 0.243, -112.373, 35]
   17305668:
     template: Yagudo_Conversus
   17305669:

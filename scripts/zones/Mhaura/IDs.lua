@@ -37,6 +37,13 @@ zones[xi.zone.MHAURA] =
         PANORU_DELIVERY_DIALOG        = 7788, -- Looking for a delivery company that isn't lamey-wame? The quality of my service puts Mauriri to shame!
         DO_NOT_POSSESS                = 7790, -- You do not possess <item>. You were not permitted to board the ship...
         RETRIEVE_DIALOG_ID            = 7825, -- You retrieve <item> from the porter moogle's care.
+        MEMBER_NO_REQS                = 8109, -- Not all of your party members meet the prerequisites for this objective.
+        AREA_FULL                     = 8111, -- The area is currently full. Please try again later.
+        APPLIED_TO_ENTER              = 8113, -- You have applied to enter <destination>.
+        WAIT_FOR_BATTLEFIELD          = 8114, -- Please wait in <area> while the battle is being prepared. Your registration number is <number>.
+        BATTLE_COMMENCES              = 8115, -- The battle commences! Enter via the Ambuscade tome by <time>.
+        INSTANCE_BEING_SET_UP         = 8119, -- The battlefield is currently being set up.
+        AUTO_TRANSPORT                = 8132, -- Auto-transport has been [disabled/enabled].
     },
     mob =
     {
