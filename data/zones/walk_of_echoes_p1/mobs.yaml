@@ -2098,6 +2098,23 @@ templates:
       spawn:
         type: [scripted]
 
+  Dark_Gyves:
+    id:      8190
+    species: gyre
+    type:    [battlefield]
+    attributes:
+      speed: 0
+      render:
+        look:
+          type:  standard
+          model: 2146
+        entity_flags: 1153
+        hitbox:         12
+      behaviors:
+        aggressive: false
+      spawn:
+        type: [scripted]
+
   Dealan-dhe:
     id:      7944
     species: twitherym
@@ -2648,6 +2665,82 @@ templates:
         true_detection: true
       spawn:
         type: [scripted]
+
+  Lady_Lilith:
+    id:      8191
+    species: humes
+    type:    [notorious, battlefield]
+    skills:
+      - petaline_tempest_4189
+      - durance_whip_4190
+      - subjugating_slash_4191
+      - moonlight_veil_4193
+    attributes:
+      speed: 0
+      combat:
+        skill: dagger
+        delay: 288
+      jobs: [dnc, dnc]
+      stats:
+        hp: 194800
+      resists:
+        rank_element:
+          fire:    4
+          ice:     5
+          wind:    4
+          earth:   5
+          thunder: 4
+          water:   5
+          light:   8
+      mods:
+        dark_absorb: 100
+      render:
+        look:
+          type:  standard
+          model: 2189
+        entity_flags: 537
+        hitbox:        17
+      behaviors:
+        aggressive:     true
+        true_detection: true
+    loot:
+      drops:
+        - chance: always
+          one_of:
+            pluton:            40.2
+            riftborn_boulder:  32.0
+            chunk_of_beitetsu: 27.8
+        - chance: always
+          one_of:
+            durium_sheet:                  16.7
+            damascus_ingot:                13.6
+            spool_of_platinum_silk_thread: 13.3
+            square_of_behemoth_leather:    12.3
+            orichalcum_sheet:              11.4
+            square_of_twill_damask:        11.2
+            lock_of_sirens_hair:           10.8
+            square_of_raxa:                10.7
+        - chance: always
+          one_of:
+            copy_of_rems_tale,_chapter_6:  19.7
+            copy_of_rems_tale,_chapter_7:  17.1
+            copy_of_rems_tale,_chapter_8:  18.0
+            copy_of_rems_tale,_chapter_9:  25.1
+            copy_of_rems_tale,_chapter_10: 20.1
+        - chance: 82
+          one_of:
+            copy_of_rems_tale,_chapter_6:  19.7
+            copy_of_rems_tale,_chapter_7:  17.1
+            copy_of_rems_tale,_chapter_8:  18.0
+            copy_of_rems_tale,_chapter_9:  25.1
+            copy_of_rems_tale,_chapter_10: 20.1
+        - chance: 2.5
+          one_of:
+            malignance_box:     63.6
+            malignance_earring: 12.1
+            malignance_sword:   12.1
+            malignance_pole:     9.1
+            daybreak:            3.1
 
   Langmeidong:
     id:      7972
@@ -5263,7 +5356,9 @@ spawns:
     at:       [-700.000, -13.270, -140.000, 64]
     level:    [119, 119]
   17997828:
-    script: Lady_Lilith
+    template: Lady_Lilith
+    at:       [-700.000, -13.270, -140.000, 64]
+    level:    [119, 119]
   17997829:
     script: Aquila
   17997830:
@@ -5271,9 +5366,13 @@ spawns:
   17997831:
     script: Larzos
   17997832:
-    script: Dark_Gyves
+    template: Dark_Gyves
+    at:       [-700.000, -13.270, -143.000, 64]
+    level:    [119, 119]
   17997833:
-    script: Dark_Gyves
+    template: Dark_Gyves
+    at:       [-700.000, -13.270, -143.000, 64]
+    level:    [119, 119]
   17997834:
     script: Dark_Gyves
   17997835:
@@ -5289,7 +5388,9 @@ spawns:
   17997840:
     script: Light_Gyves
   17997841:
-    script: Dark_Gyves
+    template: Dark_Gyves
+    at:       [-700.000, -13.992, -120.000, 64]
+    level:    [119, 119]
   17997842:
     script: Dark_Gyves
   17997843:
@@ -5297,7 +5398,9 @@ spawns:
   17997844:
     script: Dark_Gyves
   17997845:
-    script: Dark_Gyves
+    template: Dark_Gyves
+    at:       [-720.000, -13.992, -140.000, 64]
+    level:    [119, 119]
   17997846:
     script: Dark_Gyves
   17997847:
@@ -5305,7 +5408,9 @@ spawns:
   17997848:
     script: Dark_Gyves
   17997849:
-    script: Dark_Gyves
+    template: Dark_Gyves
+    at:       [-700.000, -13.992, -160.000, 64]
+    level:    [119, 119]
   17997850:
     script: Dark_Gyves
   17997851:
@@ -5313,7 +5418,9 @@ spawns:
   17997852:
     script: Dark_Gyves
   17997853:
-    script: Dark_Gyves
+    template: Dark_Gyves
+    at:       [-680.000, -13.992, -140.000, 64]
+    level:    [119, 119]
   17997854:
     script: Dark_Gyves
   17997855:

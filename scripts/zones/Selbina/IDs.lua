@@ -39,6 +39,13 @@ zones[xi.zone.SELBINA] =
         BORIS_DELIVERY_DIALOG         = 7611, -- My independent survey confirms the inn as the preferred location from which adventurers send parcels.
         INSUFFICIENT_GIL              = 7644, -- You don't seem to have enough gil...
         RETRIEVE_DIALOG_ID            = 7771, -- You retrieve <item> from the porter moogle's care.
+        MEMBER_NO_REQS                = 8052, -- Not all of your party members meet the prerequisites for this objective.
+        AREA_FULL                     = 8055, -- The area is currently full. Please try again later.
+        WAIT_FOR_BATTLEFIELD          = 8059, -- Please wait in <area> while the battle is being prepared. Your registration number is <number>.
+        BATTLE_COMMENCES              = 8060, -- The battle commences! Enter via the veridical conflux by <time>.
+        INSTANCE_BEING_SET_UP         = 8063, -- The battlefield is currently being set up.
+        AUTO_TRANSPORT                = 8075, -- Auto-transport has been [disabled/enabled].
+        APPLIED_TO_ENTER              = 8084, -- You have applied to enter <destination>.
     },
     mob =
     {

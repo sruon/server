@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schemas/instances.schema.json
+
+entrances:
+
+  selbina_conflux:
+    zone:    selbina
+    npc:     Veridical_Conflux
+    type:    queue
+    event:   10037
+    options: 15
+    levels:  [119]
+    closed:  member_no_reqs
+
+instances:
+
+  # Retail also runs this in Walk of Echoes [P2], with the same layout.
+  maiden_of_the_dusk:
+    entrance:   selbina_conflux
+    slot:       4
+    needs:      {key_item: maiden_phantom_gem}
+    time_limit: 30
+    start:      [-700.000, -17.216, -175.000, 192]
+    exit: {event: 10000, manual_release: true, at: [33.980, -14.559, 67.050, 134]}
+    mobs:
+      - Dark_Gyves
+      - Lady_Lilith

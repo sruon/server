@@ -19712,6 +19712,11 @@ mob_skills:
     id:        3975
     animation:   36
 
+  gyves_attack:
+    id:        4166
+    animation: 2213
+    range:        6
+
   # Intense Ambuscade END
   # Regular Ambuscade START
   # Skills below change every month
@@ -19726,6 +19731,75 @@ mob_skills:
     aoe:
       affects: [hostile]
       sphere:  {origin: caster, radius: 30}
+
+  petaline_tempest_4189:
+    id:         4189
+    name:       petaline_tempest
+    animation:  1844
+    ready_time:    0
+    range:        10
+    aoe:
+      affects: [hostile]
+      sphere:  {origin: caster, radius: 10}
+
+  durance_whip_4190:
+    id:         4190
+    name:       durance_whip
+    animation:  1845
+    ready_time:    0
+    aoe:
+      affects: [hostile]
+      cone:    {origin: front, distance: 10}
+
+  subjugating_slash_4191:
+    id:         4191
+    name:       subjugating_slash
+    animation:  1846
+    ready_time:    0
+    range:        13
+    knockback:     5
+    aoe:
+      affects: [hostile]
+      sphere:  {origin: caster, radius: 13}
+
+  moonlight_veil_4193:
+    id:         4193
+    name:       moonlight_veil
+    animation:  1848
+    ready_time:    0
+    range:        13
+    aoe:
+      affects: [hostile]
+      sphere:  {origin: caster, radius: 13}
+
+  lady_lilith_attack_1:
+    id:         4205
+    name:       lady_lilith_attack
+    animation:  1840
+    ready_time:    0
+    knockback:     1
+    aoe:
+      affects: [hostile]
+      cone:    {origin: front, distance: 10}
+
+  lady_lilith_attack_2:
+    id:         4206
+    name:       lady_lilith_attack
+    animation:  1841
+    ready_time:    0
+    range:         5
+    knockback:     5
+
+  lady_lilith_attack_3:
+    id:         4207
+    name:       lady_lilith_attack
+    animation:  1842
+    ready_time:    0
+    range:        10
+    knockback:     3
+    aoe:
+      affects: [hostile]
+      sphere:  {origin: caster, radius: 10}
 
   # Trust: Monberaux
   mix_final_elixir:

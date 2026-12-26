@@ -1473,6 +1473,7 @@ mob_skill_lists:
       - dustvoid
       - slaverous_gale
       - aeolian_void
+      - doomvoid
 
   sapling:
     id: 216
@@ -4320,4 +4321,11 @@ mob_skill_lists:
       - double_whammy
       - gilded_torpor
 
-  # Next ID : 2115
+  lady_lilith_attack:
+    id: 2115
+    skills:
+      - lady_lilith_attack_1
+      - lady_lilith_attack_2
+      - lady_lilith_attack_3
+
+  # Next ID : 2116

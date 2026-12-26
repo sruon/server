@@ -1,5 +1,6 @@
 # yaml-language-server: $schema=../../schemas/zone.schema.json
 
+type: [instanced]
 misc: [pet, trust]
 music:
   day:          186
