@@ -367,7 +367,12 @@ auto TestEngine::runTestCaseOnce(const TestCase& testCase, const HookContext& co
     }
 
     // Run all after hooks (even if test failed)
-    runAfterHooks(context, testCase.name());
+    if (auto hookError = runAfterHooks(context, testCase.name()); hookError && status == TestStatus::Passed)
+    {
+        errorMessage = *hookError;
+        status       = TestStatus::Failed;
+    }
+
     mockManager_->restoreAll();
     simulation_->restoreSettings();
 
@@ -436,14 +441,17 @@ auto TestEngine::runBeforeHooks(const HookContext& context, const std::string& t
     return std::nullopt;
 }
 
-void TestEngine::runAfterHooks(const HookContext& context, const std::string& testName) const
+auto TestEngine::runAfterHooks(const HookContext& context, const std::string& testName) const -> Maybe<std::string>
 {
     TracyZoneScoped;
 
     if (context.afterEachHooks.empty())
     {
-        return;
+        return std::nullopt;
     }
+
+    // The others still run, they may clean up.
+    Maybe<std::string> firstError;
 
     DebugTestFmt("======= TEARDOWN ========");
     DebugTestFmt("  Executing {} after_each hooks for test: {}", context.afterEachHooks.size(), testName);
@@ -457,6 +465,10 @@ void TestEngine::runAfterHooks(const HookContext& context, const std::string& te
         {
             sol::error err = result;
             ShowErrorFmt("    after_each[{}] from '{}' failed: {}", i, suiteName, err.what());
+            if (!firstError)
+            {
+                firstError = std::format("after_each from '{}' failed: {}", suiteName, err.what());
+            }
         }
         else
         {
@@ -465,4 +477,5 @@ void TestEngine::runAfterHooks(const HookContext& context, const std::string& te
     }
 
     DebugTest("===== END TEARDOWN ======");
+    return firstError;
 }
