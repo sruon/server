@@ -629,8 +629,12 @@ templates:
         hitbox:        16
       behaviors:
         aggressive: true
+      stats:
+        hp: 32000
       mods:
-        ufastcast: 100
+        ufastcast:                100
+        received_damage_cap:        1
+        received_damage_cap_crit:   1
       spawn:
         type: [scripted]
     loot:
@@ -649,6 +653,7 @@ templates:
   Knight_Crab:
     id:         2271
     species:    crab
+    spell_list: knight_crab
     skill_list: crab_3
     attributes:
       combat:
@@ -665,6 +670,9 @@ templates:
       behaviors:
         aggressive: true
         links:      true
+      stats:
+        hp: 2100
+        mp: 9999
       mods:
         combat_skillup_rate: 15
         magic_skillup_rate:  15
@@ -1947,27 +1955,27 @@ spawns:
   17129520:
     template: Knight_Crab
     at:       [341.759, 0.485, -204.729, 0]
-    level:    [95, 95]
+    level:    [70, 72]
   17129521:
     template: Knight_Crab
     at:       [339.260, 0.750, -200.947, 0]
-    level:    [95, 95]
+    level:    [70, 72]
   17129522:
     template: Knight_Crab
     at:       [339.260, 0.750, -200.947, 0]
-    level:    [95, 95]
+    level:    [70, 72]
   17129523:
     template: Knight_Crab
     at:       [337.665, 0.671, -202.718, 0]
-    level:    [70, 71]
+    level:    [70, 72]
   17129524:
     template: Knight_Crab
     at:       [339.260, 1.029, -200.948, 119]
-    level:    [70, 71]
+    level:    [70, 72]
   17129525:
     template: Knight_Crab
     at:       [337.665, 1.111, -202.718, 93]
-    level:    [72, 72]
+    level:    [70, 72]
   17129526:
     template: Knight_Crab
     at:       [337.760, 0.728, -201.598, 0]
@@ -1975,23 +1983,23 @@ spawns:
   17129527:
     template: Knight_Crab
     at:       [341.103, 1.305, -201.137, 85]
-    level:    [70, 70]
+    level:    [70, 72]
   17129528:
     template: Knight_Crab
     at:       [341.076, 1.070, -200.964, 206]
-    level:    [95, 95]
+    level:    [70, 72]
   17129529:
     template: Knight_Crab
     at:       [341.514, 1.310, -199.610, 168]
-    level:    [95, 95]
+    level:    [70, 72]
   17129530:
     template: Knight_Crab
     at:       [341.515, 1.310, -199.609, 69]
-    level:    [95, 95]
+    level:    [70, 72]
   17129531:
     template: Knight_Crab
     at:       [341.514, 0.990, -199.610, 163]
-    level:    [95, 95]
+    level:    [70, 72]
   17129532:
     template: Lambton_Worm
     at:       [334.944, 0.328, -197.745, 162]

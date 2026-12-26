@@ -29,7 +29,7 @@ xi.sandworm.onMobInitialize = function(mob)
 end
 
 xi.sandworm.canSwallow = function(mob)
-    -- Used at 13 to 24% in the captures. JP Wiki: 25%, BG Wiki and FFXIclopedia: 40%
+    -- Used at 5 to 24% in the captures, one to four moves after it could. JP Wiki: 25%, BG Wiki and FFXIclopedia: 40%
     return doomvoid[mob:getZoneID()] ~= nil and
         mob:getHPP() <= 25 and
         not mob:getData().swallowed

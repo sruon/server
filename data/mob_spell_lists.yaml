@@ -921,6 +921,10 @@ mob_spell_lists:
     id:     79
     spells: [enwater, waterga_iv, poisonga_ii, drown]
 
+  knight_crab:
+    id:     568
+    spells: [water_iv]
+
   taisaijin:
     id: 81
     spells:

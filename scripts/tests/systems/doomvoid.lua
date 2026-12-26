@@ -148,4 +148,139 @@ describe('Doomvoid', function()
         useDoomvoid(sandworm, player)
         assert(not xi.sandworm.canSwallow(sandworm), 'Allowed twice')
     end)
+
+    it('is something the Sandworm does by itself', function()
+        local player   = xi.test.world:spawnPlayer({ zone = fronts[1].zone, level = 75 })
+        local sandworm = engageSandworm(player)
+        player:setUnkillable(true)
+
+        for _ = 1, 120 do
+            if sandworm:getData().swallowed then
+                break
+            end
+
+            sandworm:setTP(3000)
+            xi.test.world:skipTime(1)
+        end
+
+        assert(sandworm:getData().swallowed, 'It never did')
+
+        -- The arena takes a tick, and so does the Sandworm to leave. Neither may happen in the next test.
+        xi.test.world:skipTime(2)
+        xi.test.world:tick(xi.tick.TIME)
+    end)
+
+    describe('King Arthro', function()
+        local player
+        local king
+
+        before_each(function()
+            rollChance(100)
+
+            local instance
+            player, instance = enterArena(fronts[1])
+            king = assert(GetMobByID(zones[xi.zone.EVERBLOOM_HOLLOW].mob.DOOMVOID_NM, instance))
+            player:setUnkillable(true)
+            player.entities:moveTo(king)
+            king:updateEnmity(player)
+            xi.test.world:skipTime(2)
+        end)
+
+        local function getCrabs()
+            local crabs = {}
+            for _, mob in pairs(player:getInstance():getMobs()) do
+                if mob:getName() == 'Knight_Crab' and mob:isAlive() then
+                    table.insert(crabs, mob)
+                end
+            end
+
+            return crabs
+        end
+
+        local function useBubbleShower()
+            king:useMobAbility(xi.mobSkill.BUBBLE_SHOWER_1)
+            for _ = 1, 10 do
+                xi.test.world:skipTime(1)
+            end
+        end
+
+        it('takes 1 damage from anything but critical hits and bursts', function()
+            assert(math.abs(king:getMaxHP() - 32000) < 500, string.format('%d HP', king:getMaxHP()))
+            assert(king:physicalDmgTaken(1000, xi.damageType.SLASHING) == 1 and king:checkDamageCap(1000) == 1, 'A plain hit did more')
+            assert(king:physicalDmgTaken(1000, xi.damageType.SLASHING, true) > 1 and king:checkDamageCap(1000, true) == 1000, 'A critical hit did not')
+            assert(xi.additionalEffect.calcDamage(player, xi.element.FIRE, king, 1000) == 1, 'An additional effect did more')
+
+            king:setMobAbilityEnabled(false)
+            king:setMagicCastingEnabled(false)
+            player:setMod(xi.mod.ACC, 5000)
+            player:setMod(xi.mod.ATT, 5000)
+
+            player:changeJob(xi.job.PLD)
+            player:setLevel(99)
+            player:setSkillLevel(xi.skill.SWORD, 4000)
+            player:addItem(xi.item.BURTGANG_99)
+            player:equipItem(xi.item.BURTGANG_99, nil, xi.slot.MAIN)
+
+            local plain      = {}
+            local critical   = {}
+            local isCritical = false
+            king:addListener('CRITICAL_TAKE', 'TEST_CRITICAL', function()
+                isCritical = true
+            end)
+
+            king:addListener('TAKE_DAMAGE', 'TEST_TAKEN', function(mob, amount)
+                table.insert(isCritical and critical or plain, amount)
+                isCritical = false
+            end)
+
+            player.actions:engage(king)
+            for _, critRate in ipairs({ 0, 100 }) do
+                player:setMod(xi.mod.CRITHITRATE, critRate)
+                for _ = 1, 15 do
+                    xi.test.world:skipTime(1)
+                end
+            end
+
+            assert(#plain > 0 and math.max(unpack(plain)) == 1, string.format('Plain hits for %s', table.concat(plain, ' ')))
+            assert(#critical > 0 and math.min(unpack(critical)) > 1, string.format('Critical hits for %s', table.concat(critical, ' ')))
+
+            -- Only automatic attacks have the event.
+            plain = {}
+            player:setTP(3000)
+            player.actions:useWeaponskill(king, xi.weaponskill.VORPAL_BLADE)
+            xi.test.world:skipTime(3)
+            assert(math.max(0, unpack(plain)) > 50, string.format('A critical weapon skill for %s', table.concat(plain, ' ')))
+        end)
+
+        it('calls a crab with each Bubble Shower, up to twelve, and they fall with him', function()
+            king:setMobAbilityEnabled(false)
+            king:setMagicCastingEnabled(false)
+
+            for used = 1, 13 do
+                useBubbleShower()
+                assert(#getCrabs() == math.min(used, 12), string.format('%d crabs after %d', #getCrabs(), used))
+            end
+
+            local level = getCrabs()[1]:getMainLvl()
+            assert(level >= 70 and level <= 72, string.format('Level %d', level))
+
+            player:claimAndKillMob(king)
+            xi.test.world:skipTime(2)
+            assert(#getCrabs() == 0, string.format('%d crabs are left', #getCrabs()))
+        end)
+
+        it('is healed by the crabs', function()
+            king:setMobAbilityEnabled(false)
+            king:setMagicCastingEnabled(false)
+            king:setHP(king:getMaxHP() / 2)
+            useBubbleShower()
+
+            local hp = king:getHP()
+            for _ = 1, 90 do
+                xi.test.world:skipTime(1)
+            end
+
+            assert(king:getHP() > hp + 300, string.format('From %d to %d', hp, king:getHP()))
+        end)
+    end)
 end)

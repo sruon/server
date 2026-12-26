@@ -1,13 +1,11 @@
 -----------------------------------
 -- Area: Everbloom Hollow
 --  Mob: Knight Crab (King Arthro add)
--- Notes:
---  - Spawned by King Arthro when using Bubble Shower. Level 70-72, up to 12 may be spawned.
---  - Exclusively casts Water IV on King Arthro to heal it for 517-521 HP
---  - Dies with King Arthro
--- Unverified:
---  - May absorb Water like King Arthro
---  - May run back to King Arthro if kited away to cast Water IV
+--
+-- It fights the players, and only casts Water IV, on King Arthro. That was about every 40 seconds in the captures.
+-- TODO: It may run back to him when it is pulled away
+-----------------------------------
+local ID = zones[xi.zone.EVERBLOOM_HOLLOW]
 -----------------------------------
 ---@type TMobEntity
 local entity = {}
@@ -19,11 +17,14 @@ entity.onMobInitialize = function(mob)
     mob:addImmunity(xi.immunity.TERROR)
     mob:addImmunity(xi.immunity.PETRIFY)
     mob:addImmunity(xi.immunity.PLAGUE)
+    mob:setMobMod(xi.mobMod.SKIP_ALLEGIANCE_CHECK, 1)
 end
 
 entity.onMobSpellChoose = function(mob, target, spellId)
-    -- TODO: Knight Crab casts Water IV exclusively on King Arthro
-    return xi.magic.spell.WATER_IV
+    local king = GetMobByID(ID.mob.DOOMVOID_NM, mob:getInstance())
+    if king and king:isAlive() then
+        return xi.magic.spell.WATER_IV, king
+    end
 end
 
 return entity

@@ -58,6 +58,8 @@ instances:
     mobs:
       - King_Arthro
       - Lambton_Worm
+    groups:
+      knight_crabs: [Knight_Crab]
 
   a_nation_on_the_brink:
     entrance:   underpass_hatch
