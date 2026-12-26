@@ -23,6 +23,13 @@ zones[xi.zone.CASTLE_ZVAHL_KEEP] =
         ITEMS_ITEMS_LA_LA             = 7256, -- You can hear a strange voice... Items, items, la la la la la
         GOBLIN_SLIPPED_AWAY           = 7262, -- The Goblin slipped away when you were not looking...
         HOMEPOINT_SET                 = 7305, -- Home point set!
+        MEMBER_NO_REQS                = 7336, -- Not all of your party members meet the prerequisites for this objective.
+        AREA_FULL                     = 7339, -- The area is currently full. Please try again later.
+        BATTLE_COMMENCES              = 7343, -- The battle commences! Enter via the Valhallan Rift by <time>.
+        INSTANCE_BEING_SET_UP         = 7346, -- The battlefield is currently being set up.
+        AUTO_TRANSPORT                = 7356, -- Auto-transport has been [disabled/enabled].
+        APPLIED_TO_ENTER              = 7397, -- You have applied to enter <destination>.
+        WAIT_FOR_BATTLEFIELD          = 7400, -- Please wait in <area> while the battle is being prepared. Your registration number is <number>.
     },
     mob =
     {

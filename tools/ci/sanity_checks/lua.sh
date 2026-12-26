@@ -84,11 +84,19 @@ global_objects=(
     Instance
     InstanceAmbuscade
     InstanceAssault
+    InstanceDelve
     InstanceDoomvoid
     InstanceHighTier
+    InstanceIncursion
+    InstanceMasterTrial
+    InstanceMaze
+    InstanceMeeble
     InstanceNyzul
+    InstanceOdyssey
     InstanceOmen
     InstanceSalvage
+    InstanceSinisterReign
+    InstanceSkirmish
     SeasonalEvent
 
     onBattlefieldHandlerInitialize

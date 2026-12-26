@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../../../schemas/mobs.schema.json
+
+spawns:
+
+  20922369:
+    template: Ignoble_Ghoisdos
+    at:       [-14.300, -24.100, 148.900]
+    level:    [99, 99]
+
+  20922370:
+    template: Ignoble_Ghoisdos
+    at:       [-34.400, -23.000, 130.200]
+    level:    [99, 99]
+
+  20922371:
+    template: Ignoble_Ghoisdos
+    at:       [-17.200, -23.400, 154.400]
+    level:    [99, 99]
+
+  20922372:
+    template: Shambling_Marolith
+    at:       [-20.000, -22.300, 136.100]
+    level:    [99, 99]
+
+  20922387:
+    template: Skeleton_Aggressor
+    at:       [-214.400, -24.200, 101.700]
+    level:    [99, 99]
+
+  20922388:
+    template: Skeleton_Aggressor
+    at:       [-200.500, -24.200, 101.400]
+    level:    [99, 99]
+
+  20922391:
+    template: Skeleton_Aggressor
+    at:       [-213.200, -24.500, 95.600]
+    level:    [99, 99]

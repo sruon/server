@@ -1,0 +1,53 @@
+# yaml-language-server: $schema=../../schemas/instances.schema.json
+
+entrances:
+
+  ceizak_veil:
+    zone:         ceizak_battlegrounds
+    npc:          Veil
+    event:        5501
+    confirm:      8
+    member:       5504
+    ready_status: 8
+
+  weathered_canvas:
+    zone:         marjami_ravine
+    npc:          Weathered_Canvas
+    event:        5514
+    confirm:      8
+    member:       5504
+    ready_status: 8
+
+instances:
+
+  # Bare: two of the notorious monsters and the boss. A bead takes one of them out.
+  delve_ceizak:
+    entrance:   ceizak_veil
+    client_id:  821
+    min_level:  95
+    args:       [0, 2296]
+    alliance:   true
+    needs:      {key_item: celadon_yantric_planchette, leader_only: true}
+    time_limit: 45
+    start:      [-180.000, 30.500, 450.000]
+    exit: {event: 10000, manual_release: true, at: [-80.000, 0.000, -34.000]}
+    groups:
+      leafkin: [Resolute_Leafkin]
+      umbril:  [Pustulous_Umbril]
+      boss:    [Primogenial_Marolith]
+
+  # Bare: one of the six Velkk, and the transmitter to it.
+  incursion:
+    entrance:   weathered_canvas
+    client_id:  856
+    min_level:  99
+    args:       [0, 0]
+    alliance:   true
+    time_limit: 45
+    start:      [-180.000, 30.500, 450.000]
+    exit: {event: 10000, manual_release: true, at: [113.000, 39.580, -154.000]}
+    groups:
+      velkk: [Resolute_Leafkin]
+    # Capture needed
+    warps:
+      velkk: [-182.000, 30.800, 440.000]

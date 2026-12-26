@@ -416,6 +416,10 @@ spawns:
     level:    [139, 139]
   18001941:
     template: Bahamut
+    at:       [-6.500, -7.700, 4.000]
+    level:    [139, 139]
   18001942:
     template: Chaos_Gwora_Throne
     script:   Chaos
+    at:       [-6.500, -7.700, 0.000]
+    level:    [139, 139]

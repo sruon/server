@@ -328,3 +328,15 @@ instances:
       - _k5y
       - Rune_of_Transfer_Start
       - Vending_Box
+
+  # Bare: Alexander alone. Odin and the nine Valkyries are in the client's list as well.
+  black_and_white:
+    entrance:   runic_seal
+    slot:       7
+    traded:     true
+    time_limit: 60
+    # Capture needed
+    start:      [-444.000, -4.000, 420.000, 127]
+    exit: {event: 1, at: [180.000, -0.050, 20.000, 0]}
+    groups:
+      fight: [Alexander]

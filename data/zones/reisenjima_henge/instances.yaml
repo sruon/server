@@ -70,3 +70,15 @@ instances:
       # On the path of Kyou it is not captured. It is the same room.
       room_light:    [1036.000, 0.000, 720.000]
       kyou_light:    [-800.000, -30.500, 780.000]
+
+  # Bare: Nii Aquu alone.
+  # TODO: Mission check
+  niis_last_stand:
+    entrance:   earthly_concrescence
+    slot:       2
+    min_level:  99
+    overlay:    niis_last_stand
+    time_limit: 30
+    start:      [-1116.000, -432.000, -838.000, 224]
+    groups:
+      nii: [Nii_Aquu]

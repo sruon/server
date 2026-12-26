@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../../schemas/mobs.schema.json
+
+spawns:
+
+  20881409:
+    template: Maze_Lurker
+    at:       [-355.000, 0.000, -400.000]
+    level:    [99, 99]
+
+  20881410:
+    template: Maze_Lurker
+    at:       [-352.000, 0.000, -400.000]
+    level:    [99, 99]
+
+  20881411:
+    template: Lair_Lizard
+    at:       [-315.000, 0.000, -400.000]
+    level:    [99, 99]
+
+  20881412:
+    template: Lair_Lizard
+    at:       [-312.000, 0.000, -400.000]
+    level:    [99, 99]

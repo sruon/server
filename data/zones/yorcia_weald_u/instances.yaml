@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../schemas/instances.schema.json
+
+entrances:
+
+  augural_conveyor:
+    zone:         yorcia_weald
+    npc:          Augural_Conveyor
+    event:        5500
+    confirm:      8
+    member:       5504
+    ready_status: 8
+
+instances:
+
+  # Bare: two floors.
+  skirmish_yorcia:
+    entrance:   augural_conveyor
+    client_id:  808
+    args:       [1, 0, 0, 0, 0, 0, 1, 65536]
+    alliance:   true
+    needs:      {key_item: yorcia_simulacrum}
+    time_limit: 15
+    start:      [385.000, 0.200, 385.000]
+    exit: {event: 10000, manual_release: true, at: [170.000, 4.500, -255.000]}
+    groups:
+      floor_1: [Unblinking_Panopt]
+      floor_2: [Thorny_Rafflesia]
+    warps:
+      # Capture needed
+      floor_2: [-160.000, 1.000, 25.000]

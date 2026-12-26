@@ -1,5 +1,21 @@
 # yaml-language-server: $schema=../../schemas/instances.schema.json
 
+entrances:
+
+  maze_shopfront:
+    zone:   lower_jeuno
+    npc:    Maze_Mongers_Shopfront
+    event:  20001
+    member: 20002
+
+  # Leads to three zones, so it is listed in each of them.
+  utrig:
+    zone:         sauromugue_champaign
+    npc:          Utrig
+    event:        5502
+    member:       5505
+    ready_status: 8
+
 instances:
 
   doomvoid:
@@ -9,3 +25,45 @@ instances:
     mobs:
       - Serket
       - Lambton_Worm
+
+  # Bare: the first few mobs of each. The expeditions are in different places, and each has its own mobs.
+  assistant_sauromugue:
+    entrance:   utrig
+    client_id:  1010
+    args:       [120, 2]
+    overlay:    meeble_s_assistant
+    needs:      {key_item: moblin_pheromone_sack}
+    time_limit: 15
+    start:      [-20.000, 0.000, 360.000]
+    exit: {event: 10000, manual_release: true, at: [260.000, 23.000, 136.000, 64]}
+    groups:
+      expedition_1: [Fiendish_Weapon, Extirpating_Weapon]
+      expedition_2: [Tenebrous_Bat, Befuddled_Meeble]
+      expedition_3: [Osteoguard, Snarling_Meeble]
+      expedition_4: [Ore_Cruncher, Ore_Devourer]
+      expedition_5: [Silagilith]
+    # Capture needed
+    warps:
+      expedition_1: [-20.000, 0.000, 360.000]
+      expedition_2: [165.700, 0.000, -150.000]
+      expedition_3: [72.000, 0.000, -270.000]
+      expedition_4: [210.000, 0.000, -226.000]
+      expedition_5: [445.000, 0.000, 412.000]
+
+  # Bare: two floors, or three with the rune for more.
+  sanitization_gamma:
+    entrance:   maze_shopfront
+    slot:       3
+    traded:     true
+    min_level:  10
+    overlay:    sanitization_gamma
+    time_limit: 30
+    start:      [-361.000, 0.000, -405.000]
+    exit: {event: 10000, manual_release: true, at: [-90.092, -0.100, -204.000, 64]}
+    groups:
+      floor_1: [Maze_Lurker]
+      floor_2: [Lair_Lizard]
+    warps:
+      # Capture needed
+      floor_2: [-320.000, 0.000, -405.000]
+      floor_3: [-361.000, 0.000, -405.000]

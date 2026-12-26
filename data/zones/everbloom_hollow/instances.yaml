@@ -1,5 +1,13 @@
 # yaml-language-server: $schema=../../schemas/instances.schema.json
 
+entrances:
+
+  beastman_ensign:
+    zone:   vunkerl_inlet_s
+    npc:    Beastman_Ensign
+    event:  200
+    member: 201
+
 instances:
 
   doomvoid:
@@ -9,3 +17,15 @@ instances:
     mobs:
       - King_Arthro
       - Lambton_Worm
+
+  # Bare: the campground of one op.
+  # TODO: Campaign Ops. Until then, anyone may go.
+  beastmen_campground:
+    entrance:   beastman_ensign
+    args:       [0, 0, 43]
+    min_level:  10
+    time_limit: 30
+    start:      [-195.000, 19.500, -72.000]
+    exit: {event: 10000, manual_release: true, at: [241.000, -31.995, 246.999, 86]}
+    groups:
+      camp: [Nickel_Quadav, Ruby_Quadav]

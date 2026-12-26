@@ -1,0 +1,53 @@
+# yaml-language-server: $schema=../../schemas/instances.schema.json
+
+entrances:
+
+  vagary_gate:
+    zone:         outer_rakaznar
+    npc:          Duskbrood_Gate
+    event:        5516
+    confirm:      8
+    member:       5504
+    ready_status: 8
+
+  diaphanous_transposer:
+    zone:    kamihr_drifts
+    npc:     Diaphanous_Transposer
+    type:    queue
+    event:   68
+    options: 15
+    levels:  [119]
+
+instances:
+
+  vagary_perfidien:
+    entrance:   vagary_gate
+    client_id:  803
+    args:       [0, 803, 0]
+    alliance:   true
+    needs:      {key_item: prototype_sigil_pearl}
+    time_limit: 30
+    # Capture needed
+    start:      [-770.000, -160.500, 160.000]
+    exit: {event: 10000, manual_release: true, at: [-47.000, -181.000, 29.000]}
+    groups:
+      perfidien: [Perfidien]
+
+  # Bare: two sectors and the basement under the first. The whole map stays up.
+  sortie:
+    entrance:   diaphanous_transposer
+    slot:       1
+    overlay:    sortie_u1
+    needs:      {key_item: shiny_rakaznarian_plate}
+    time_limit: 60
+    # Capture needed
+    start:      [-770.000, -160.500, 160.000]
+    exit: {event: 10000, at: [-250.000, 3.000, 356.000]}
+    groups:
+      sector_a: [Abject_Acuex]
+      sector_b: [Cachaemic_Ghost]
+      sector_e: [Abject_Leech]
+    # Capture needed
+    warps:
+      sector_b: [-330.000, -160.500, -290.000]
+      sector_e: [-840.000, -190.500, 338.000]

@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../../../schemas/mobs.schema.json
+
+spawns:
+
+  20951141:
+    template: Nostos_Giant
+    at:       [242.420, 13.500, 286.890]
+    level:    [119, 119]
+
+  20951142:
+    template: Nostos_Giant
+    at:       [238.200, 13.500, 275.380]
+    level:    [119, 119]
+
+  20951071:
+    template: Nostos_Roc
+    at:       [231.840, 23.500, 201.460]
+    level:    [119, 119]
+
+  20951072:
+    template: Nostos_Roc
+    at:       [242.430, 23.500, 188.600]
+    level:    [119, 119]
+
+  20951095:
+    template: Nostos_Buffalo
+    at:       [279.310, 17.500, -627.230]
+    level:    [119, 119]
+
+  20951096:
+    template: Nostos_Buffalo
+    at:       [274.480, 17.500, -632.690]
+    level:    [119, 119]

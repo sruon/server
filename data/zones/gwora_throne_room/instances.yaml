@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schemas/instances.schema.json
+
+entrances:
+
+  valhallan_rift:
+    zone:    castle_zvahl_keep
+    npc:     Valhallan_Rift
+    type:    queue
+    event:   117
+    options: 15
+    levels:  [119]
+
+instances:
+
+  # Bare: both foes at once.
+  wings_of_war:
+    entrance:    valhallan_rift
+    slot:        4
+    min_players: 3
+    needs:       {key_item: wing_of_war}
+    time_limit:  60
+    # Capture needed
+    start:       [10.000, -7.700, 0.000, 128]
+    exit: {event: 10000, manual_release: true, at: [-554.000, -70.000, 50.000, 192]}
+    # Capture needed
+    groups:
+      fight: [Chaos, Bahamut]

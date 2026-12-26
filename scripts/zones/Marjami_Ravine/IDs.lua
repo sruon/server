@@ -31,6 +31,8 @@ zones[xi.zone.MARJAMI_RAVINE] =
         LEATHER_SCRAPS_STREWN         = 7750, -- Leather scraps are strewn about the ground.
         SHARP_THORNS_PROTRUDE         = 7869, -- Sharp thorns protrude from the surface.
         HOMEPOINT_SET                 = 7893, -- Home point set!
+        CANNOT_ENTER                  = 8111, -- This area is fully occupied. You are unable to enter.
+        MEMBER_NO_REQS                = 8116, -- Not all of your party members meet the requirements for this objective. Unable to enter area.
         LEARNS_SPELL                  = 8194, -- <name> learns <spell>!
         UNCANNY_SENSATION             = 8196, -- You are assaulted by an uncanny sensation.
     },

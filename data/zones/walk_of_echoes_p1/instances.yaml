@@ -11,6 +11,15 @@ entrances:
     levels:  [119]
     closed:  member_no_reqs
 
+  rabao_conflux:
+    zone:    rabao
+    npc:     Veridical_Conflux
+    type:    queue
+    event:   172
+    options: 15
+    levels:  [119]
+    closed:  member_no_reqs
+
 instances:
 
   # Retail also runs this in Walk of Echoes [P2], with the same layout.
@@ -24,3 +33,49 @@ instances:
     mobs:
       - Dark_Gyves
       - Lady_Lilith
+
+  # Every floor stays up, and everyone goes where they like.
+  sheol_a:
+    entrance:   rabao_conflux
+    slot:       1
+    overlay:    odyssey_sheol_a_p1
+    needs:      {key_item: moglophone}
+    time_limit: 30
+    start:      [166.000, 30.000, 220.000, 0]
+    exit: {event: 10000, at: [0.600, 8.000, 117.000, 64]}
+    npcs:
+      - Veridical_Conflux_#1
+      - Veridical_Conflux_#2
+      - Veridical_Conflux_#3
+      - Veridical_Conflux_#4
+      - Veridical_Conflux_#5
+      - Veridical_Conflux_#6
+      - Veridical_Conflux_#7
+      - Veridical_Conflux_#8
+      - Veridical_Conflux_#9
+      - Veridical_Conflux_#10
+      - Veridical_Conflux_#11
+      - Veridical_Conflux_#12
+      - Translocator_#1
+      - Translocator_#2
+      - Translocator_#3
+    # Bare: a few of the first and third floor.
+    groups:
+      nostos: [Nostos_Giant, Nostos_Roc, Nostos_Buffalo]
+    # From the client's events 1000 to 1011 and 1020 to 1022. Where each conflux and translocator leads.
+    warps:
+      conflux_1:      [-86.000, 0.000, -660.000, 128]
+      conflux_2:      [166.000, 30.000, 220.000, 0]
+      conflux_3:      [260.000, 0.000, -674.000, 192]
+      conflux_4:      [-220.000, 0.000, -446.000, 64]
+      conflux_5:      [-140.000, 6.000, -274.000, 192]
+      conflux_6:      [380.000, 18.000, -606.000, 64]
+      conflux_7:      [-474.000, 14.000, -20.000, 0]
+      conflux_8:      [-46.000, 24.000, -300.000, 128]
+      conflux_9:      [-634.000, 0.000, 620.000, 0]
+      conflux_10:     [-366.000, 14.000, -20.000, 128]
+      conflux_11:     [-314.000, 0.000, 580.000, 0]
+      conflux_12:     [-526.000, 18.000, 700.000, 128]
+      translocator_1: [160.000, 59.500, 156.000, 64]
+      translocator_2: [332.000, -0.500, -600.000, 128]
+      translocator_3: [-420.000, 19.500, -218.000, 192]

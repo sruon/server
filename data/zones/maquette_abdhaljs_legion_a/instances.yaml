@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schemas/instances.schema.json
+
+entrances:
+
+  legion_tome:
+    zone:   rolanberry_fields
+    npc:    Legion_Tome
+    type:   instant
+    event:  8009
+    member: 8003
+
+instances:
+
+  # Bare: one kind of foe per wave.
+  legion:
+    entrance:   legion_tome
+    slot:       1
+    traded:     true
+    min_level:  10
+    alliance:   true
+    shared:     36
+    time_limit: 30
+    start:      [180.000, 12.000, 250.000]
+    exit: {event: 10001, manual_release: true, at: [239.000, 24.400, 464.000, 192]}
+    groups:
+      wave_1: [Lofty_Harpeia]
+      wave_2: [Soaring_Naraka]
+      wave_3: [Mired_Hydra]

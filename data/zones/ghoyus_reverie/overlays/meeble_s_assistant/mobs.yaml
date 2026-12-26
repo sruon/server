@@ -1,0 +1,88 @@
+# yaml-language-server: $schema=../../../../schemas/mobs.schema.json
+
+spawns:
+
+  20914177:
+    template: Fiendish_Weapon
+    at:       [-20.300, -0.100, 370.300]
+    level:    [99, 99]
+
+  20914178:
+    template: Fiendish_Weapon
+    at:       [-15.000, 0.500, 381.900]
+    level:    [99, 99]
+
+  20914180:
+    template: Extirpating_Weapon
+    at:       [22.500, 0.400, 396.000]
+    level:    [99, 99]
+
+  20914182:
+    template: Extirpating_Weapon
+    at:       [22.400, 0.700, 407.900]
+    level:    [99, 99]
+
+  20914184:
+    template: Tenebrous_Bat
+    at:       [167.200, -0.500, -205.400]
+    level:    [99, 99]
+
+  20914185:
+    template: Tenebrous_Bat
+    at:       [161.900, -0.500, -207.800]
+    level:    [99, 99]
+
+  20914186:
+    template: Tenebrous_Bat
+    at:       [136.600, -0.500, -138.400]
+    level:    [99, 99]
+
+  20914194:
+    template: Befuddled_Meeble
+    at:       [83.500, -0.200, 6.800]
+    level:    [99, 99]
+
+  20914196:
+    template: Osteoguard
+    at:       [87.100, -0.400, -363.000]
+    level:    [99, 99]
+
+  20914204:
+    template: Osteoguard
+    at:       [80.900, 0.500, -370.900]
+    level:    [99, 99]
+
+  20914205:
+    template: Osteoguard
+    at:       [81.200, 0.300, -371.300]
+    level:    [99, 99]
+
+  20914221:
+    template: Snarling_Meeble
+    at:       [82.600, 0.000, -370.700]
+    level:    [99, 99]
+
+  20914227:
+    template: Ore_Cruncher
+    at:       [229.000, -0.700, -226.600]
+    level:    [99, 99]
+
+  20914228:
+    template: Ore_Cruncher
+    at:       [249.300, -0.500, -214.700]
+    level:    [99, 99]
+
+  20914232:
+    template: Ore_Cruncher
+    at:       [232.200, -0.200, -220.500]
+    level:    [99, 99]
+
+  20914237:
+    template: Ore_Devourer
+    at:       [308.900, -4.500, -322.300]
+    level:    [99, 99]
+
+  20914247:
+    template: Silagilith
+    at:       [458.800, -0.100, 412.700]
+    level:    [99, 99]

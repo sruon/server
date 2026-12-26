@@ -10,6 +10,8 @@ An instance is a private copy of a zone for one party, one alliance, or a group 
 - [Testing](#testing)
 - [Startup errors](#startup-errors)
 
+Many instances in the examples are marked `Bare`. Their entrance, floors and exits work, and their fights are placeholders.
+
 ## How it fits together
 
 The YAML is the setup: who may enter, how long it lasts, where things are, and which mobs belong together. The script is what happens: which mobs come up when, what ends a floor, and where it leads.
@@ -361,6 +363,12 @@ content.steps =
 }
 ```
 
+### The Voracious Resurgence
+
+**Copy** `niis_last_stand`. It has its own overlay, on the same entrance as Omen. Only the slot tells the two apart.
+
+**You write** the steps, and the mission check in `canJoin`.
+
 ### Doomvoid
 
 **Copy** `doomvoid` in `data/zones/everbloom_hollow/instances.yaml`. It has no entrance, so `exit` needs a zone.
@@ -384,6 +392,31 @@ This is only for those entered from a Veridical Conflux. Those in a normal battl
 **You write** the YAML with the phantom gem in `needs`, and the fight. The difficulty is in `instance:getSettings().difficulty`, from 1 for very difficult to 5 for very easy.
 
 **The class does** the shard to leave with and the time for treasure after a win. It only lets very easy through until the others exist.
+
+### Master Trials
+
+**Copy** `wings_of_war` for one in a queue menu, `black_and_white` for one that a trade opens. Most Master Trials are in normal battlefield zones and are not instances.
+
+```yaml
+  black_and_white:
+    entrance:   runic_seal
+    slot:       7
+    traded:     true
+```
+
+**You write** the YAML and the fight. For a trade, also the item:
+
+```lua
+function content:readTrade(player, trade)
+    if npcUtil.tradeHasExactly(trade, xi.item.TREATISE_ON_MONOCHROMACY) then
+        return {}
+    end
+end
+```
+
+The items are only taken when the whole party can go.
+
+**The class does** the job master check.
 
 ### Ambuscade
 
@@ -417,6 +450,149 @@ There is one instance, `ambuscade`, and its fight changes every month.
 `stage` is the number of the floor in the event of the light, and `floor` its number in the event that takes everyone there. The keys of `exits` are the lights in the menu. A floor with one foe has `foe` instead of `charges`: its message, and the number in it.
 
 **The class does** the light, the objective of each floor, the charges and the cards. A new charge is a line in `charges.lua`, and a call to `count` where it happens.
+
+### Odyssey
+
+**Copy** `sheol_a`, with a slot and an overlay of its own.
+
+**You write** the groups, and a warp for each conflux and translocator. Every floor is up at once, so there are no steps. The script spawns the groups in `onCreated`:
+
+```lua
+    instance:spawnGroup('nostos')
+```
+
+**The class does** the moglophone to leave with and the timer. The confluxes and translocators are in the script of Sheol A. Move them to the class when Sheol B is added.
+
+### Dynamis - Divergence
+
+**Copy** `divergence` for a party's own run, `divergence_shared` for the one strangers share.
+
+**You write** a group and a step for each of the three waves, with 30 minutes more for the second and the third.
+
+```yaml
+    alliance:    true
+    min_players: 3
+    needs:       {key_item: empty_hourglass}
+```
+
+The shared run has `shared: 64` instead, and no key item.
+
+### Sortie
+
+**Copy** `sortie`.
+
+**You write** a group for each sector and a warp for each basement. The whole map is up at once, so there are no steps:
+
+```lua
+function content:onCreated(instance, leader)
+    for _, group in ipairs(groups) do
+        instance:spawnGroup(group)
+    end
+end
+```
+
+What opens the way down goes in `onGroupDefeated`, or in a listener on an NPC.
+
+### Delve
+
+**Copy** `delve_ceizak`.
+
+**You write** two steps. The first has a group for each notorious monster, in the order of their beads:
+
+```lua
+content.steps =
+{
+    { name = 'notorious', groups = { 'leafkin', 'umbril' } },
+    { name = 'boss' },
+}
+```
+
+**The class does** the beads. Each takes one of the notorious monsters out.
+
+### Skirmish
+
+**Copy** `skirmish_yorcia`.
+
+**You write** a group, a warp and a step for each floor.
+
+**The class does** the time limit, which depends on the simulacrum's tier.
+
+### Vagary
+
+**Copy** `vagary_perfidien`. It has no class of its own.
+
+### Incursion
+
+**Copy** `incursion`.
+
+**You write** the YAML and the steps. More Velkk are more steps.
+
+**The class does** the level of the mobs, which goes up with the leader's setting.
+
+### Sinister Reign
+
+There is one instance, `sinister_reign`.
+
+**To add a foe**, add a group and a step with its name, and its number to the class:
+
+```lua
+local foes   =
+{
+    [864] = 'arciela',
+    [865] = 'darrcuiln',
+    [866] = 'morimar',
+}
+```
+
+The class picks the step of that foe, or all of them in a random order when it is left to chance.
+
+### Meeble Burrows
+
+**Copy** `associate_researcher_sauromugue`. There is one instance for each course.
+
+**You write** a group, a warp and a step for each expedition, in order:
+
+```lua
+content.steps =
+{
+    { name = 'expedition_1', warp = 'expedition_1' },
+    { name = 'expedition_2', warp = 'expedition_2' },
+}
+```
+
+The second number of `args` is the course. Courses are in different zones, so list the entrance the same way in each zone's file.
+
+**The class does** the registration, the pick of the expedition, the whistles and what counts as done.
+
+### Moblin Maze Mongers
+
+**Copy** `sanitization_gamma`.
+
+**You write** the YAML with the voucher's number as the `slot`, `traded: true`, and the overlay of that maze. Each floor is a step. The last one is only there with the rune Trial by Numbers.
+
+**The class does** the tabula: its voucher and its runes. A new rune is a new setting in `readTrade`.
+
+### Legion
+
+**Copy** `legion`.
+
+**You write** a group and a step for each wave. `shared: 36` lets a second pass for the same hall join the run:
+
+```yaml
+    slot:       1
+    traded:     true
+    min_level:  10
+    alliance:   true
+    shared:     36
+```
+
+Runs are only shared when their settings are the same, so the hall is a setting. The script returns `{ hall = 1 }` from `readTrade`.
+
+### Campaign Ops
+
+**Copy** `beastmen_campground`.
+
+**You write** the YAML and the steps. The third number of `args` is the op. Whether the player has the op goes in `canJoin`. Today it only checks the level.
 
 ## Testing
 

@@ -1,5 +1,61 @@
 # yaml-language-server: $schema=../../schemas/mobs.schema.json
 
+templates:
+
+  Primogenial_Marolith:
+    id:      8203
+    species: unclassified
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1939
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
+  Pustulous_Umbril:
+    id:      8204
+    species: unclassified
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2565
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
+  Resolute_Leafkin:
+    id:      8205
+    species: unclassified
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2530
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
 spawns:
   17887233:
     script: Rufescent_Bat
@@ -470,8 +526,9 @@ spawns:
   17887466:
     script: Fugacious_Wivre
   17887467:
-    script: Primogenial_Marolith
-    at:     [-116.000, 29.325, 220.000, 128]
+    template: Primogenial_Marolith
+    at:       [-116.000, 29.325, 220.000, 128]
+    level:    [119, 119]
   17887468:
     script: Ingrid
     at:     [-120.000, 29.500, 220.000]
@@ -538,29 +595,35 @@ spawns:
     script: Arciela
     at:     [-179.000, 30.619, 435.000, 192]
   17887493:
-    script: Resolute_Leafkin
-    at:     [-185.000, 30.277, 437.000, 192]
+    template: Resolute_Leafkin
+    at:       [-185.000, 30.277, 437.000, 192]
+    level:    [119, 119]
   17887494:
-    script: Resolute_Leafkin
-    at:     [-182.000, 30.799, 436.000, 192]
+    template: Resolute_Leafkin
+    at:       [-182.000, 30.799, 436.000, 192]
+    level:    [119, 119]
   17887495:
-    script: Resolute_Leafkin
-    at:     [-175.000, 30.256, 438.500, 192]
+    template: Resolute_Leafkin
+    at:       [-175.000, 30.256, 438.500, 192]
+    level:    [119, 119]
   17887496:
-    script: Pustulous_Umbril
-    at:     [-179.688, 19.934, 467.493, 41]
+    template: Pustulous_Umbril
+    at:       [-179.688, 19.934, 467.493, 41]
+    level:    [119, 119]
   17887497:
-    script: Pustulous_Umbril
-    at:     [-178.115, 19.615, 465.433, 65]
+    template: Pustulous_Umbril
+    at:       [-178.115, 19.615, 465.433, 65]
+    level:    [119, 119]
   17887498:
-    script: Pustulous_Umbril
-    at:     [-182.266, 19.482, 461.409, 65]
+    template: Pustulous_Umbril
+    at:       [-182.266, 19.482, 461.409, 65]
+    level:    [119, 119]
   17887499:
-    script: Pustulous_Umbril
+    template: Pustulous_Umbril
   17887500:
-    script: Pustulous_Umbril
+    template: Pustulous_Umbril
   17887501:
-    script: Pustulous_Umbril
+    template: Pustulous_Umbril
   17887502:
     script: Stormy_Autochthon
   17887503:

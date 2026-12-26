@@ -139,6 +139,13 @@ zones[xi.zone.SOUTHERN_SAN_DORIA] =
         YOU_HAVE_JOINED_UNITY          = 16096, -- You have joined [Pieuje's/Ayame's/Invincible Shield's/Apururu's/Maat's/Aldo's/Jakoh Wahcondalo's/Naja Salaheem's/Flaviria's/Yoran-Oran's/Sylvie's] Unity!
         HAVE_ALREADY_CHANGED_UNITY     = 16172, -- You have already changed Unities. Please wait until the next tabulation period.
         TEAR_IN_FABRIC_OF_SPACE        = 16636, -- There appears to be a tear in the fabric of space...
+        MEMBER_NO_REQS                = 16653, -- Not all of your party members meet the prerequisites for this objective.
+        AREA_FULL                     = 16656, -- The area is currently full. Please try again later.
+        APPLIED_TO_ENTER              = 16660, -- You have applied to enter <destination>.
+        WAIT_FOR_BATTLEFIELD          = 16661, -- Please wait in <area> while the battle is being prepared. Your registration number is <number>.
+        BATTLE_COMMENCES              = 16662, -- The battle commences! Enter by <time>.
+        INSTANCE_BEING_SET_UP         = 16666, -- The battlefield is currently being set up.
+        AUTO_TRANSPORT                = 16679, -- Auto-transport has been [disabled/enabled].
     },
     mob =
     {

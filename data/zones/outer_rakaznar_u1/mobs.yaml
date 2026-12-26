@@ -1275,6 +1275,24 @@ templates:
       spawn:
         type: [scripted]
 
+  Perfidien:
+    id:      8206
+    species: unclassified
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2665
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
 spawns:
   17903617:
     script: Acrimonious_Dullahan
@@ -1861,6 +1879,9 @@ spawns:
   17903913:
     script: Disdained_One
   17903914:
-    script: Perfidien
+    template: Perfidien
+    # Capture needed
+    at:       [-778.800, -160.500, 168.900]
+    level:    [130, 130]
   17903915:
     script: Plouton

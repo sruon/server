@@ -16,6 +16,14 @@ entrances:
     member: 201
     area:   1
 
+  # Leads to three zones, so it is listed in each of them.
+  utrig:
+    zone:         sauromugue_champaign
+    npc:          Utrig
+    event:        5502
+    member:       5505
+    ready_status: 8
+
 instances:
 
   doomvoid:
@@ -45,3 +53,21 @@ instances:
     args:       [0, 0, 36]
     time_limit: 30
     start:      [156.000, 0.000, -60.000]
+
+  # Bare: only the two captured expeditions. The expeditions are in different places, and each has its own mobs.
+  associate_researcher_sauromugue:
+    entrance:   utrig
+    client_id:  1012
+    args:       [120, 4]
+    overlay:    meeble_s_associate_researcher
+    needs:      {key_item: moblin_pheromone_sack}
+    time_limit: 15
+    start:      [-20.000, -23.000, 170.000]
+    exit: {event: 10000, manual_release: true, at: [260.000, 23.000, 136.000, 64]}
+    groups:
+      expedition_1: [Ignoble_Ghoisdos, Shambling_Marolith]
+      expedition_2: [Skeleton_Aggressor]
+    # Capture needed
+    warps:
+      expedition_1: [-20.000, -23.000, 170.000]
+      expedition_2: [-214.000, -24.000, 115.000]

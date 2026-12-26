@@ -1,10 +1,68 @@
 # yaml-language-server: $schema=../../schemas/mobs.schema.json
 
+templates:
+
+  Corporal_Tombstone:
+    id:      8198
+    species: unclassified
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1056
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
+  Squadron_Evoker:
+    id:      8199
+    species: unclassified
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1049
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
+  Squadron_Knight:
+    id:      8200
+    species: unclassified
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1048
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
 spawns:
   17981441:
     script: Aurix
   17981442:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
+    at:       [67.000, 1.500, -27.000]
+    level:    [119, 119]
   17981443:
     script: Squadron_Skullcrusher
   17981444:
@@ -14,17 +72,23 @@ spawns:
   17981446:
     script: Squadrons_Avatar
   17981447:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
+    at:       [75.000, 1.500, -19.000]
+    level:    [119, 119]
   17981448:
-    script: Squadron_Knight
+    template: Squadron_Knight
+    at:       [65.795, 1.578, -20.551]
+    level:    [119, 119]
   17981449:
     script: Squadrons_Wyvern
   17981450:
     script: Squadron_Fleetfoot
   17981451:
-    script: Squadron_Evoker
+    template: Squadron_Evoker
+    at:       [71.379, 1.500, -16.324]
+    level:    [119, 119]
   17981452:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981453:
     script: Squadron_Shinobi
   17981454:
@@ -34,7 +98,7 @@ spawns:
   17981456:
     script: Squadrons_Rabbit
   17981457:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981458:
     script: Squadron_Pirate
   17981459:
@@ -46,7 +110,7 @@ spawns:
   17981462:
     script: Squadrons_Avatar
   17981463:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981464:
     script: Squadron_Pirate
   17981465:
@@ -58,21 +122,21 @@ spawns:
   17981468:
     script: Squadrons_Avatar
   17981469:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981470:
-    script: Squadron_Knight
+    template: Squadron_Knight
   17981471:
     script: Squadrons_Wyvern
   17981472:
-    script: Squadron_Evoker
+    template: Squadron_Evoker
   17981473:
-    script: Squadron_Knight
+    template: Squadron_Knight
   17981474:
     script: Squadrons_Wyvern
   17981475:
-    script: Squadron_Evoker
+    template: Squadron_Evoker
   17981476:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981477:
     script: Squadron_Pugilist
   17981478:
@@ -80,7 +144,7 @@ spawns:
   17981479:
     script: Squadrons_Avatar
   17981480:
-    script: Squadron_Knight
+    template: Squadron_Knight
   17981481:
     script: Squadrons_Wyvern
   17981482:
@@ -92,7 +156,7 @@ spawns:
   17981485:
     script: Squadrons_Rabbit
   17981486:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981487:
     script: Squadron_Pugilist
   17981488:
@@ -100,7 +164,7 @@ spawns:
   17981489:
     script: Squadrons_Avatar
   17981490:
-    script: Squadron_Knight
+    template: Squadron_Knight
   17981491:
     script: Squadrons_Wyvern
   17981492:
@@ -112,29 +176,29 @@ spawns:
   17981495:
     script: Squadrons_Rabbit
   17981496:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981497:
     script: Squadron_Skullcrusher
   17981498:
     script: Squadron_Fleetfoot
   17981499:
-    script: Squadron_Evoker
+    template: Squadron_Evoker
   17981500:
     script: Squadron_Skullcrusher
   17981501:
     script: Squadron_Fleetfoot
   17981502:
-    script: Squadron_Evoker
+    template: Squadron_Evoker
   17981503:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981504:
     script: Squadron_Troubador
   17981505:
-    script: Squadron_Knight
+    template: Squadron_Knight
   17981506:
     script: Squadrons_Wyvern
   17981507:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981508:
     script: Squadron_Enchanter
   17981509:
@@ -142,13 +206,13 @@ spawns:
   17981510:
     script: Squadrons_Rabbit
   17981511:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981512:
-    script: Squadron_Evoker
+    template: Squadron_Evoker
   17981513:
     script: Squadron_Pirate
   17981514:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981515:
     script: Squadron_Medic
   17981516:
@@ -156,21 +220,21 @@ spawns:
   17981517:
     script: Squadron_Pirate
   17981518:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981519:
-    script: Squadron_Knight
+    template: Squadron_Knight
   17981520:
     script: Squadrons_Wyvern
   17981521:
-    script: Squadron_Knight
+    template: Squadron_Knight
   17981522:
     script: Squadrons_Wyvern
   17981523:
-    script: Squadron_Knight
+    template: Squadron_Knight
   17981524:
     script: Squadrons_Wyvern
   17981525:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981526:
     script: Squadron_Medic
   17981527:
@@ -184,7 +248,7 @@ spawns:
   17981531:
     script: Squadrons_Avatar
   17981532:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981533:
     script: Squadron_Fleetfoot
   17981534:
@@ -192,7 +256,7 @@ spawns:
   17981535:
     script: Squadron_Fleetfoot
   17981536:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981537:
     script: Squadron_Shinobi
   17981538:
@@ -206,13 +270,13 @@ spawns:
   17981542:
     script: Squadron_Pirate
   17981543:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981544:
-    script: Squadron_Evoker
+    template: Squadron_Evoker
   17981545:
-    script: Squadron_Evoker
+    template: Squadron_Evoker
   17981546:
-    script: Squadron_Evoker
+    template: Squadron_Evoker
   17981547:
     script: Squadron_Tamer
   17981548:
@@ -226,7 +290,7 @@ spawns:
   17981552:
     script: Squadrons_Rabbit
   17981553:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981554:
     script: Squadron_Pugilist
   17981555:
@@ -234,13 +298,13 @@ spawns:
   17981556:
     script: Squadron_Pugilist
   17981557:
-    script: Squadron_Evoker
+    template: Squadron_Evoker
   17981558:
-    script: Squadron_Evoker
+    template: Squadron_Evoker
   17981559:
-    script: Squadron_Evoker
+    template: Squadron_Evoker
   17981560:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981561:
     script: Squadron_Enchanter
   17981562:
@@ -254,7 +318,7 @@ spawns:
   17981566:
     script: Squadron_Fleetfoot
   17981567:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981568:
     script: Squadron_Pugilist
   17981569:
@@ -264,7 +328,7 @@ spawns:
   17981571:
     script: Squadron_Troubador
   17981572:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981573:
     script: Squadron_Tamer
   17981574:
@@ -274,7 +338,7 @@ spawns:
   17981576:
     script: Squadrons_Rabbit
   17981577:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981578:
     script: Squadron_Medic
   17981579:
@@ -284,17 +348,17 @@ spawns:
   17981581:
     script: Squadron_Pugilist
   17981582:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981583:
-    script: Squadron_Knight
+    template: Squadron_Knight
   17981584:
     script: Squadrons_Wyvern
   17981585:
-    script: Squadron_Evoker
+    template: Squadron_Evoker
   17981586:
     script: Squadron_Enchanter
   17981587:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981588:
     script: Squadron_Troubador
   17981589:
@@ -302,9 +366,9 @@ spawns:
   17981590:
     script: Squadron_Pirate
   17981591:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981592:
-    script: Squadron_Knight
+    template: Squadron_Knight
   17981593:
     script: Squadrons_Wyvern
   17981594:
@@ -312,11 +376,11 @@ spawns:
   17981595:
     script: Squadron_Pugilist
   17981596:
-    script: Squadron_Evoker
+    template: Squadron_Evoker
   17981597:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981598:
-    script: Squadron_Knight
+    template: Squadron_Knight
   17981599:
     script: Squadrons_Wyvern
   17981600:
@@ -324,9 +388,9 @@ spawns:
   17981601:
     script: Squadron_Pugilist
   17981602:
-    script: Squadron_Evoker
+    template: Squadron_Evoker
   17981603:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981604:
     script: Squadron_Tamer
   17981605:
@@ -338,7 +402,7 @@ spawns:
   17981608:
     script: Squadron_Pirate
   17981609:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981610:
     script: Squadron_Fleetfoot
   17981611:
@@ -356,7 +420,7 @@ spawns:
   17981617:
     script: Squadron_Pirate
   17981618:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981619:
     script: Squadron_Skullcrusher
   17981620:
@@ -366,9 +430,9 @@ spawns:
   17981622:
     script: Squadron_Fleetfoot
   17981623:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981624:
-    script: Squadron_Knight
+    template: Squadron_Knight
   17981625:
     script: Squadrons_Wyvern
   17981626:
@@ -380,17 +444,17 @@ spawns:
   17981629:
     script: Squadron_Pugilist
   17981630:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981631:
     script: Squadron_Skullcrusher
   17981632:
     script: Squadron_Pugilist
   17981633:
-    script: Squadron_Evoker
+    template: Squadron_Evoker
   17981634:
     script: Squadron_Enchanter
   17981635:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981636:
     script: Squadron_Fleetfoot
   17981637:
@@ -400,7 +464,7 @@ spawns:
   17981639:
     script: Squadron_Pirate
   17981640:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981641:
     script: Squadron_Skullcrusher
   17981642:
@@ -408,15 +472,15 @@ spawns:
   17981643:
     script: Squadrons_Avatar
   17981644:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981645:
     script: Squadron_Pugilist
   17981646:
-    script: Squadron_Knight
+    template: Squadron_Knight
   17981647:
     script: Squadrons_Wyvern
   17981648:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981649:
     script: Squadron_Fleetfoot
   17981650:
@@ -424,7 +488,7 @@ spawns:
   17981651:
     script: Squadrons_Rabbit
   17981652:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981653:
     script: Squadron_Shinobi
   17981654:
@@ -432,9 +496,9 @@ spawns:
   17981655:
     script: Squadron_Pirate
   17981656:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981657:
-    script: Squadron_Knight
+    template: Squadron_Knight
   17981658:
     script: Squadrons_Wyvern
   17981659:
@@ -444,11 +508,11 @@ spawns:
   17981661:
     script: Squadron_Troubador
   17981662:
-    script: Squadron_Evoker
+    template: Squadron_Evoker
   17981663:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981664:
-    script: Squadron_Knight
+    template: Squadron_Knight
   17981665:
     script: Squadrons_Wyvern
   17981666:
@@ -458,9 +522,9 @@ spawns:
   17981668:
     script: Squadron_Troubador
   17981669:
-    script: Squadron_Evoker
+    template: Squadron_Evoker
   17981670:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981671:
     script: Squadron_Fleetfoot
   17981672:
@@ -468,7 +532,7 @@ spawns:
   17981673:
     script: Squadron_Fleetfoot
   17981674:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981675:
     script: Squadron_Skullcrusher
   17981676:
@@ -480,11 +544,11 @@ spawns:
   17981679:
     script: Squadrons_Avatar
   17981680:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981681:
     script: Squadron_Fleetfoot
   17981682:
-    script: Squadron_Knight
+    template: Squadron_Knight
   17981683:
     script: Squadrons_Wyvern
   17981684:
@@ -496,7 +560,7 @@ spawns:
   17981687:
     script: Squadron_Shinobi
   17981688:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981689:
     script: Squadron_Pirate
   17981690:
@@ -508,7 +572,7 @@ spawns:
   17981693:
     script: Squadron_Shinobi
   17981694:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981695:
     script: Squadron_Pirate
   17981696:
@@ -516,15 +580,15 @@ spawns:
   17981697:
     script: Squadrons_Avatar
   17981698:
-    script: Squadron_Evoker
+    template: Squadron_Evoker
   17981699:
     script: Squadron_Enchanter
   17981700:
     script: Squadron_Troubador
   17981701:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981702:
-    script: Squadron_Knight
+    template: Squadron_Knight
   17981703:
     script: Squadrons_Wyvern
   17981704:
@@ -536,23 +600,23 @@ spawns:
   17981707:
     script: Squadron_Troubador
   17981708:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981709:
     script: Squadron_Shinobi
   17981710:
     script: Squadron_Shinobi
   17981711:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981712:
     script: Squadron_Skullcrusher
   17981713:
     script: Squadron_Skullcrusher
   17981714:
-    script: Squadron_Evoker
+    template: Squadron_Evoker
   17981715:
-    script: Squadron_Evoker
+    template: Squadron_Evoker
   17981716:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981717:
     script: Squadron_Fleetfoot
   17981718:
@@ -560,7 +624,7 @@ spawns:
   17981719:
     script: Squadron_Enchanter
   17981720:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981721:
     script: Squadron_Shinobi
   17981722:
@@ -568,13 +632,13 @@ spawns:
   17981723:
     script: Squadron_Pirate
   17981724:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981725:
-    script: Squadron_Knight
+    template: Squadron_Knight
   17981726:
     script: Squadrons_Wyvern
   17981727:
-    script: Squadron_Knight
+    template: Squadron_Knight
   17981728:
     script: Squadrons_Wyvern
   17981729:
@@ -586,7 +650,7 @@ spawns:
   17981732:
     script: Squadrons_Rabbit
   17981733:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981734:
     script: Squadron_Medic
   17981735:
@@ -594,7 +658,7 @@ spawns:
   17981736:
     script: Squadron_Troubador
   17981737:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981738:
     script: Squadron_Skullcrusher
   17981739:
@@ -608,15 +672,15 @@ spawns:
   17981743:
     script: Squadron_Pugilist
   17981744:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981745:
-    script: Squadron_Evoker
+    template: Squadron_Evoker
   17981746:
     script: Squadron_Enchanter
   17981747:
     script: Squadron_Troubador
   17981748:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981749:
     script: Squadron_Pugilist
   17981750:
@@ -628,15 +692,15 @@ spawns:
   17981753:
     script: Squadron_Fleetfoot
   17981754:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981755:
-    script: Squadron_Evoker
+    template: Squadron_Evoker
   17981756:
-    script: Squadron_Evoker
+    template: Squadron_Evoker
   17981757:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981758:
-    script: Squadron_Knight
+    template: Squadron_Knight
   17981759:
     script: Squadrons_Wyvern
   17981760:
@@ -644,7 +708,7 @@ spawns:
   17981761:
     script: Squadron_Shinobi
   17981762:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981763:
     script: Squadron_Pugilist
   17981764:
@@ -652,7 +716,7 @@ spawns:
   17981765:
     script: Squadron_Shinobi
   17981766:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981767:
     script: Squadron_Enchanter
   17981768:
@@ -662,7 +726,7 @@ spawns:
   17981770:
     script: Overseers_Tombstone
   17981771:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981772:
     script: Stalwart_Leader
   17981773:
@@ -670,23 +734,23 @@ spawns:
   17981774:
     script: Warlock_Leader
   17981775:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981776:
     script: Canoneer_Leader
   17981777:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981778:
     script: Cutpurse_Leader
   17981779:
     script: Kagemusha_Leader
   17981780:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981781:
     script: Ravager_Leader
   17981782:
     script: Minstrel_Leader
   17981783:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981784:
     script: Mendicant_Leader
   17981785:
@@ -694,7 +758,7 @@ spawns:
   17981786:
     script: Leaders_Avatar
   17981787:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981788:
     script: Invoker_Leader
   17981789:
@@ -702,7 +766,7 @@ spawns:
   17981790:
     script: Leaders_Manticore
   17981791:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981792:
     script: Regiment_Skullcrusher
   17981793:
@@ -710,7 +774,7 @@ spawns:
   17981794:
     script: Regiment_Evoker
   17981795:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981796:
     script: Regiment_Pugilist
   17981797:
@@ -724,7 +788,7 @@ spawns:
   17981801:
     script: Regiments_Wyvern
   17981802:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981803:
     script: Regiment_Pugilist
   17981804:
@@ -738,7 +802,7 @@ spawns:
   17981808:
     script: Regiments_Wyvern
   17981809:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981810:
     script: Regiment_Skullcrusher
   17981811:
@@ -750,7 +814,7 @@ spawns:
   17981814:
     script: Regiments_Coeurl
   17981815:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981816:
     script: Regiment_Skullcrusher
   17981817:
@@ -760,7 +824,7 @@ spawns:
   17981819:
     script: Regiment_Pirate
   17981820:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981821:
     script: Regiment_Skullcrusher
   17981822:
@@ -770,7 +834,7 @@ spawns:
   17981824:
     script: Regiment_Pirate
   17981825:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981826:
     script: Regiment_Pugilist
   17981827:
@@ -784,7 +848,7 @@ spawns:
   17981831:
     script: Regiments_Coeurl
   17981832:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981833:
     script: Regiment_Pugilist
   17981834:
@@ -798,7 +862,7 @@ spawns:
   17981838:
     script: Regiments_Coeurl
   17981839:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981840:
     script: Regiment_Enchanter
   17981841:
@@ -808,7 +872,7 @@ spawns:
   17981843:
     script: Regiments_Coeurl
   17981844:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981845:
     script: Regiment_Enchanter
   17981846:
@@ -818,7 +882,7 @@ spawns:
   17981848:
     script: Regiments_Coeurl
   17981849:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981850:
     script: Regiment_Skullcrusher
   17981851:
@@ -836,19 +900,19 @@ spawns:
   17981857:
     script: Regiments_Wyvern
   17981858:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981859:
     script: Regiment_Skullcrusher
   17981860:
     script: Regiment_Enchanter
   17981861:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981862:
     script: Regiment_Pugilist
   17981863:
     script: Regiment_Evoker
   17981864:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981865:
     script: Regiment_Tamer
   17981866:
@@ -856,7 +920,7 @@ spawns:
   17981867:
     script: Regiment_Troubador
   17981868:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981869:
     script: Regiment_Medic
   17981870:
@@ -872,7 +936,7 @@ spawns:
   17981875:
     script: Regiment_Pirate
   17981876:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981877:
     script: Regiment_Skullcrusher
   17981878:
@@ -880,7 +944,7 @@ spawns:
   17981879:
     script: Regiment_Skullcrusher
   17981880:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981881:
     script: Regiment_Fleetfoot
   17981882:
@@ -888,7 +952,7 @@ spawns:
   17981883:
     script: Regiment_Fleetfoot
   17981884:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981885:
     script: Regiment_Shinobi
   17981886:
@@ -896,7 +960,7 @@ spawns:
   17981887:
     script: Regiment_Shinobi
   17981888:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981889:
     script: Regiment_Skullcrusher
   17981890:
@@ -912,7 +976,7 @@ spawns:
   17981895:
     script: Regiment_Fleetfoot
   17981896:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981897:
     script: Regiment_Knight
   17981898:
@@ -924,7 +988,7 @@ spawns:
   17981901:
     script: Regiment_Pirate
   17981902:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981903:
     script: Regiment_Tamer
   17981904:
@@ -936,7 +1000,7 @@ spawns:
   17981907:
     script: Regiment_Fleetfoot
   17981908:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981909:
     script: Regiment_Medic
   17981910:
@@ -946,7 +1010,7 @@ spawns:
   17981912:
     script: Regiment_Evoker
   17981913:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981914:
     script: Regiment_Skullcrusher
   17981915:
@@ -956,13 +1020,13 @@ spawns:
   17981917:
     script: Regiment_Shinobi
   17981918:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981919:
     script: Regiment_Evoker
   17981920:
     script: Regiment_Enchanter
   17981921:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981922:
     script: Regiment_Knight
   17981923:
@@ -976,19 +1040,19 @@ spawns:
   17981927:
     script: Regiment_Fleetfoot
   17981928:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981929:
     script: Regiment_Skullcrusher
   17981930:
     script: Regiment_Evoker
   17981931:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981932:
     script: Regiment_Pugilist
   17981933:
     script: Regiment_Enchanter
   17981934:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981935:
     script: Regiment_Medic
   17981936:
@@ -996,7 +1060,7 @@ spawns:
   17981937:
     script: Regiment_Fleetfoot
   17981938:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981939:
     script: Regiment_Shinobi
   17981940:
@@ -1004,7 +1068,7 @@ spawns:
   17981941:
     script: Regiment_Troubador
   17981942:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981943:
     script: Regiment_Knight
   17981944:
@@ -1016,7 +1080,7 @@ spawns:
   17981947:
     script: Regiment_Evoker
   17981948:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981949:
     script: Regiment_Medic
   17981950:
@@ -1026,7 +1090,7 @@ spawns:
   17981952:
     script: Regiment_Pugilist
   17981953:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981954:
     script: Regiment_Knight
   17981955:
@@ -1038,7 +1102,7 @@ spawns:
   17981958:
     script: Regiment_Enchanter
   17981959:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981960:
     script: Regiment_Skullcrusher
   17981961:
@@ -1048,7 +1112,7 @@ spawns:
   17981963:
     script: Regiment_Shinobi
   17981964:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981965:
     script: Regiment_Evoker
   17981966:
@@ -1056,7 +1120,7 @@ spawns:
   17981967:
     script: Regiment_Troubador
   17981968:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981969:
     script: Regiment_Medic
   17981970:
@@ -1070,7 +1134,7 @@ spawns:
   17981974:
     script: Regiments_Coeurl
   17981975:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981976:
     script: Regiment_Skullcrusher
   17981977:
@@ -1086,7 +1150,7 @@ spawns:
   17981982:
     script: Regiment_Fleetfoot
   17981983:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981984:
     script: Regiment_Knight
   17981985:
@@ -1098,7 +1162,7 @@ spawns:
   17981988:
     script: Regiment_Pirate
   17981989:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981990:
     script: Regiment_Tamer
   17981991:
@@ -1110,7 +1174,7 @@ spawns:
   17981994:
     script: Regiment_Evoker
   17981995:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17981996:
     script: Regiment_Knight
   17981997:
@@ -1120,7 +1184,7 @@ spawns:
   17981999:
     script: Regiment_Pirate
   17982000:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17982001:
     script: Regiment_Skullcrusher
   17982002:
@@ -1134,7 +1198,7 @@ spawns:
   17982006:
     script: Regiment_Troubador
   17982007:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17982008:
     script: Regiment_Pugilist
   17982009:
@@ -1148,13 +1212,13 @@ spawns:
   17982013:
     script: Regiment_Pirate
   17982014:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17982015:
     script: Regiment_Skullcrusher
   17982016:
     script: Regiment_Pugilist
   17982017:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17982018:
     script: Regiment_Medic
   17982019:
@@ -1164,13 +1228,13 @@ spawns:
   17982021:
     script: Regiment_Enchanter
   17982022:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17982023:
     script: Regiment_Fleetfoot
   17982024:
     script: Regiment_Shinobi
   17982025:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17982026:
     script: Regiment_Skullcrusher
   17982027:
@@ -1178,7 +1242,7 @@ spawns:
   17982028:
     script: Regiment_Troubador
   17982029:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17982030:
     script: Regiment_Medic
   17982031:
@@ -1190,7 +1254,7 @@ spawns:
   17982034:
     script: Regiments_Wyvern
   17982035:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17982036:
     script: Regiment_Tamer
   17982037:
@@ -1198,13 +1262,13 @@ spawns:
   17982038:
     script: Regiment_Shinobi
   17982039:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17982040:
     script: Regiment_Skullcrusher
   17982041:
     script: Regiment_Enchanter
   17982042:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17982043:
     script: Regiment_Pugilist
   17982044:
@@ -1222,7 +1286,7 @@ spawns:
   17982050:
     script: Regiment_Troubador
   17982051:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17982052:
     script: Regiment_Skullcrusher
   17982053:
@@ -1232,7 +1296,7 @@ spawns:
   17982055:
     script: Regiment_Fleetfoot
   17982056:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17982057:
     script: Regiment_Pugilist
   17982058:
@@ -1250,7 +1314,7 @@ spawns:
   17982064:
     script: Regiment_Troubador
   17982065:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17982066:
     script: Regiment_Skullcrusher
   17982067:
@@ -1264,7 +1328,7 @@ spawns:
   17982071:
     script: Regiment_Troubador
   17982072:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17982073:
     script: Regiment_Medic
   17982074:
@@ -1272,7 +1336,7 @@ spawns:
   17982075:
     script: Regiment_Troubador
   17982076:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17982077:
     script: Regiment_Knight
   17982078:
@@ -1280,7 +1344,7 @@ spawns:
   17982079:
     script: Regiment_Shinobi
   17982080:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17982081:
     script: Regiment_Tamer
   17982082:
@@ -1288,7 +1352,7 @@ spawns:
   17982083:
     script: Regiment_Pirate
   17982084:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17982085:
     script: Regiment_Tamer
   17982086:
@@ -1296,7 +1360,7 @@ spawns:
   17982087:
     script: Regiment_Shinobi
   17982088:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17982089:
     script: Regiment_Skullcrusher
   17982090:
@@ -1306,7 +1370,7 @@ spawns:
   17982092:
     script: Regiment_Evoker
   17982093:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17982094:
     script: Regiment_Pugilist
   17982095:
@@ -1318,7 +1382,7 @@ spawns:
   17982098:
     script: Regiment_Enchanter
   17982099:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17982100:
     script: Regiment_Fleetfoot
   17982101:
@@ -1330,7 +1394,7 @@ spawns:
   17982104:
     script: Regiment_Pirate
   17982105:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17982106:
     script: Regiment_Shinobi
   17982107:
@@ -1346,53 +1410,53 @@ spawns:
   17982112:
     script: Halphas
   17982113:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17982114:
     script: Ravager_Commander
   17982115:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17982116:
     script: Mendicant_Commander
   17982117:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17982118:
     script: Priest_Commander
   17982119:
     script: Commanders_Avatar
   17982120:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17982121:
     script: Invoker_Commander
   17982122:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17982123:
     script: Warlock_Commander
   17982124:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17982125:
     script: Cutpurse_Commander
   17982126:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17982127:
     script: Stalwart_Commander
   17982128:
     script: Commanders_Wyvern
   17982129:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17982130:
     script: Hunter_Commander
   17982131:
     script: Commanders_Manticore
   17982132:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17982133:
     script: Minstrel_Commander
   17982134:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17982135:
     script: Kagemusha_Commander
   17982136:
-    script: Corporal_Tombstone
+    template: Corporal_Tombstone
   17982137:
     script: Canoneer_Commander
   17982138:

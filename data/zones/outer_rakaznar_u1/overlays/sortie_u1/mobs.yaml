@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../../../schemas/mobs.schema.json
+
+spawns:
+
+  20996244:
+    template: Abject_Acuex
+    at:       [-778.800, -160.500, 168.900]
+    level:    [139, 139]
+
+  20996292:
+    template: Abject_Leech
+    at:       [-843.100, -190.500, 342.900]
+    level:    [139, 139]
+
+  20996416:
+    template: Cachaemic_Ghost
+    at:       [-334.500, -160.500, -294.200]
+    level:    [139, 139]

@@ -9089,4 +9089,5 @@ spawns:
   17093328:
     template: Alexander_WTC
     script:   Alexander
+    at:       [-483.716, -3.950, 419.987]
     level:    [80, 80]

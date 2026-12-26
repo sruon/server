@@ -42,6 +42,13 @@ zones[xi.zone.RABAO] =
         LUCKY_ROLL_GAMEOVER           = 10344, -- I'm sorry, but that's it for today's game of Lucky Roll. Come by tomorrow, and maybe Lady Luck will be waiting for you!
         RETRIEVE_DIALOG_ID            = 10786, -- You retrieve <item> from the porter moogle's care.
         COMMON_SENSE_SURVIVAL         = 11864, -- It appears that you have arrived at a new survival guide provided by the Adventurers' Mutual Aid Network. Common sense dictates that you should now be able to teleport here from similar tomes throughout the world.
+        MEMBER_NO_REQS                = 12080, -- Not all of your party members meet the prerequisites for this objective.
+        AREA_FULL                     = 12083, -- The area is currently full. Please try again later.
+        WAIT_FOR_BATTLEFIELD          = 12087, -- Please wait in <area> while the battle is being prepared. Your registration number is <number>.
+        BATTLE_COMMENCES              = 12088, -- The battle commences! Enter via the veridical conflux by <time>.
+        INSTANCE_BEING_SET_UP         = 12091, -- The battlefield is currently being set up.
+        AUTO_TRANSPORT                = 12103, -- Auto-transport has been [disabled/enabled].
+        APPLIED_TO_ENTER              = 12112, -- You have applied to enter <destination>.
     },
     mob =
     {

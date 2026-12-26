@@ -1,10 +1,52 @@
 # yaml-language-server: $schema=../../schemas/mobs.schema.json
 
+templates:
+
+  Thorny_Rafflesia:
+    id:      8201
+    species: unclassified
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2024
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
+  Unblinking_Panopt:
+    id:      8202
+    species: unclassified
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 517
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
 spawns:
   17858561:
-    script: Unblinking_Panopt
+    template: Unblinking_Panopt
+    at:       [390.784, 0.174, 389.100]
+    level:    [119, 119]
   17858562:
-    script: Unblinking_Panopt
+    template: Unblinking_Panopt
+    at:       [390.448, 0.189, 389.240]
+    level:    [119, 119]
   17858563:
     script: Windblown_Treant
   17858564:
@@ -14,9 +56,13 @@ spawns:
   17858566:
     script: Frothing_Snapweed
   17858567:
-    script: Thorny_Rafflesia
+    template: Thorny_Rafflesia
+    at:       [-176.952, 1.543, 35.067]
+    level:    [119, 119]
   17858568:
-    script: Thorny_Rafflesia
+    template: Thorny_Rafflesia
+    at:       [-145.680, 0.133, 20.178]
+    level:    [119, 119]
   17858569:
     script: Feverish_Ameretat
   17858570:
@@ -62,11 +108,11 @@ spawns:
   17858590:
     script: Weald_Wasp
   17858591:
-    script: Unblinking_Panopt
+    template: Unblinking_Panopt
   17858592:
-    script: Unblinking_Panopt
+    template: Unblinking_Panopt
   17858593:
-    script: Unblinking_Panopt
+    template: Unblinking_Panopt
   17858594:
     script: Windblown_Treant
   17858595:
@@ -80,11 +126,11 @@ spawns:
   17858599:
     script: Frothing_Snapweed
   17858600:
-    script: Thorny_Rafflesia
+    template: Thorny_Rafflesia
   17858601:
-    script: Thorny_Rafflesia
+    template: Thorny_Rafflesia
   17858602:
-    script: Thorny_Rafflesia
+    template: Thorny_Rafflesia
   17858603:
     script: Feverish_Ameretat
   17858604:
@@ -152,11 +198,11 @@ spawns:
   17858635:
     script: Weald_Wasp
   17858636:
-    script: Unblinking_Panopt
+    template: Unblinking_Panopt
   17858637:
-    script: Unblinking_Panopt
+    template: Unblinking_Panopt
   17858638:
-    script: Unblinking_Panopt
+    template: Unblinking_Panopt
   17858639:
     script: Windblown_Treant
   17858640:
@@ -170,11 +216,11 @@ spawns:
   17858644:
     script: Frothing_Snapweed
   17858645:
-    script: Thorny_Rafflesia
+    template: Thorny_Rafflesia
   17858646:
-    script: Thorny_Rafflesia
+    template: Thorny_Rafflesia
   17858647:
-    script: Thorny_Rafflesia
+    template: Thorny_Rafflesia
   17858648:
     script: Feverish_Ameretat
   17858649:
@@ -242,13 +288,13 @@ spawns:
   17858680:
     script: Weald_Wasp
   17858681:
-    script: Unblinking_Panopt
+    template: Unblinking_Panopt
   17858682:
-    script: Unblinking_Panopt
+    template: Unblinking_Panopt
   17858683:
-    script: Unblinking_Panopt
+    template: Unblinking_Panopt
   17858684:
-    script: Unblinking_Panopt
+    template: Unblinking_Panopt
   17858685:
     script: Windblown_Treant
   17858686:
@@ -266,13 +312,13 @@ spawns:
   17858692:
     script: Frothing_Snapweed
   17858693:
-    script: Thorny_Rafflesia
+    template: Thorny_Rafflesia
   17858694:
-    script: Thorny_Rafflesia
+    template: Thorny_Rafflesia
   17858695:
-    script: Thorny_Rafflesia
+    template: Thorny_Rafflesia
   17858696:
-    script: Thorny_Rafflesia
+    template: Thorny_Rafflesia
   17858697:
     script: Feverish_Ameretat
   17858698:
@@ -362,21 +408,21 @@ spawns:
   17858740:
     script: Weald_Wasp
   17858741:
-    script: Unblinking_Panopt
+    template: Unblinking_Panopt
   17858742:
-    script: Unblinking_Panopt
+    template: Unblinking_Panopt
   17858743:
-    script: Unblinking_Panopt
+    template: Unblinking_Panopt
   17858744:
-    script: Unblinking_Panopt
+    template: Unblinking_Panopt
   17858745:
-    script: Unblinking_Panopt
+    template: Unblinking_Panopt
   17858746:
-    script: Unblinking_Panopt
+    template: Unblinking_Panopt
   17858747:
-    script: Unblinking_Panopt
+    template: Unblinking_Panopt
   17858748:
-    script: Unblinking_Panopt
+    template: Unblinking_Panopt
   17858749:
     script: Windblown_Treant
   17858750:
@@ -410,21 +456,21 @@ spawns:
   17858764:
     script: Frothing_Snapweed
   17858765:
-    script: Thorny_Rafflesia
+    template: Thorny_Rafflesia
   17858766:
-    script: Thorny_Rafflesia
+    template: Thorny_Rafflesia
   17858767:
-    script: Thorny_Rafflesia
+    template: Thorny_Rafflesia
   17858768:
-    script: Thorny_Rafflesia
+    template: Thorny_Rafflesia
   17858769:
-    script: Thorny_Rafflesia
+    template: Thorny_Rafflesia
   17858770:
-    script: Thorny_Rafflesia
+    template: Thorny_Rafflesia
   17858771:
-    script: Thorny_Rafflesia
+    template: Thorny_Rafflesia
   17858772:
-    script: Thorny_Rafflesia
+    template: Thorny_Rafflesia
   17858773:
     script: Feverish_Ameretat
   17858774:

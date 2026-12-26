@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../../schemas/instances.schema.json
+
+entrances:
+
+  footprints_1:
+    zone:    southern_san_doria
+    npc:     Enigmatic_Footprints
+    type:    queue
+    event:   3593
+    options: 1
+    levels:  [149]
+    closed:  tear_in_fabric_of_space
+
+  footprints_2:
+    zone:   southern_san_doria
+    npc:    Enigmatic_Footprints_#2
+    type:   instant
+    event:  3636
+    member: 3594
+
+instances:
+
+  # Bare: one kind of foe per wave.
+  divergence:
+    entrance:    footprints_1
+    slot:        1
+    alliance:    true
+    min_players: 3
+    needs:       {key_item: empty_hourglass}
+    time_limit:  60
+    start:       [60.000, 1.500, -35.000]
+    exit: {event: 10000, manual_release: true, at: [70.810, 2.000, -52.000, 192]}
+    groups:
+      wave_1: [Corporal_Tombstone]
+      wave_2: [Squadron_Knight]
+      wave_3: [Squadron_Evoker]
+
+  # Everyone who enters joins the same run. It ends after the second wave.
+  # TODO: Capture how many it holds. Once a day, and only while one is open: two hours at a time
+  divergence_shared:
+    entrance:   footprints_2
+    slot:       1
+    min_level:  99
+    shared:     64
+    time_limit: 60
+    start:      [60.000, 1.500, -35.000]
+    exit: {event: 10000, manual_release: true, at: [85.450, 1.000, -70.000, 192]}
+    groups:
+      wave_1: [Corporal_Tombstone]
+      wave_2: [Squadron_Knight]

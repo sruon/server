@@ -11,6 +11,7 @@ zones[xi.zone.YORCIA_WEALD] =
         ITEM_OBTAINED                 = 6395, -- Obtained: <item>.
         GIL_OBTAINED                  = 6396, -- Obtained <number> gil.
         KEYITEM_OBTAINED              = 6398, -- Obtained key item: <keyitem>.
+        NOTHING_OUT_OF_ORDINARY       = 6409, -- There is nothing out of the ordinary here.
         CARRIED_OVER_POINTS           = 7006, -- You have carried over <number> login point[/s].
         LOGIN_CAMPAIGN_UNDERWAY       = 7007, -- The [/January/February/March/April/May/June/July/August/September/October/November/December] <number> Login Campaign is currently underway!
         LOGIN_NUMBER                  = 7008, -- In celebration of your most recent login (login no. <number>), we have provided you with <number> points! You currently have a total of <number> points.
@@ -24,6 +25,8 @@ zones[xi.zone.YORCIA_WEALD] =
         ARTIFACT_HAS_BEEN_CHARGED     = 7568, -- Your artifact has been charged with <number> kinetic unit[/s]. Your current stock of kinetic units totals <number>.
         ARTIFACT_TERMINAL_VOLUME      = 7569, -- Your artifact has been charged to its terminal volume of kinetic units.
         SURPLUS_LOST_TO_AETHER        = 7570, -- A surplus of <number> kinetic unit[/s] has been lost to the aether.
+        CANNOT_ENTER                  = 7855, -- This area is fully occupied. You are unable to enter.
+        MEMBER_NO_REQS                = 7860, -- Not all of your party members meet the requirements for this objective. Unable to enter area.
         HOMEPOINT_SET                 = 8740, -- Home point set!
     },
     mob =

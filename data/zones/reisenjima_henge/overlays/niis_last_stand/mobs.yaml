@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../../../schemas/mobs.schema.json
+
+spawns:
+
+  20983809:
+    template: Nii_Aquu
+    at:       [-1116.800, -432.298, -831.979]
+    level:    [140, 140]

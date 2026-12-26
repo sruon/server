@@ -31,6 +31,13 @@ zones[xi.zone.KAMIHR_DRIFTS] =
         HOMEPOINT_SET                 = 7980, -- Home point set!
         PATH_SEEMS_TO_LEAD            = 8059, -- This path seems to lead toward the summit of Mount Kamihr.
         SNOW_DUSTED_CRAG_BLOCKS       = 8512, -- A snow-dusted crag blocks your path.
+        MEMBER_NO_REQS                = 8785, -- Not all of your party members meet the prerequisites for this objective.
+        AREA_FULL                     = 8788, -- The area is currently full. Please try again later.
+        APPLIED_TO_ENTER              = 8792, -- You have applied to enter <destination>.
+        WAIT_FOR_BATTLEFIELD          = 8793, -- Please wait in <area> while the battle is being prepared. Your registration number is <number>.
+        BATTLE_COMMENCES              = 8794, -- The battle commences! Enter by <time>.
+        INSTANCE_BEING_SET_UP         = 8798, -- The battlefield is currently being set up.
+        AUTO_TRANSPORT                = 8811, -- Auto-transport has been [disabled/enabled].
     },
     mob =
     {

@@ -2046,14 +2046,22 @@ spawns:
     script:   Orcish_Hexspinner
   17129576:
     template: Nickel_Quadav
+    at:       [-199.834, 19.500, -79.904]
+    level:    [75, 75]
   17129577:
     template: Nickel_Quadav
+    at:       [-201.415, 19.500, -80.917]
+    level:    [75, 75]
   17129578:
     template: Nickel_Quadav
+    at:       [-197.626, 19.500, -81.500]
+    level:    [75, 75]
   17129579:
     template: Nickel_Quadav
   17129580:
     template: Ruby_Quadav
+    at:       [-202.087, 19.500, -79.464]
+    level:    [75, 75]
   17129581:
     template: Yagudo_Missionary
   17129582:

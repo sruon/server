@@ -11,12 +11,14 @@ zones[xi.zone.GWORA_THRONE_ROOM] =
         ITEM_OBTAINED                 = 6395, -- Obtained: <item>.
         GIL_OBTAINED                  = 6396, -- Obtained <number> gil.
         KEYITEM_OBTAINED              = 6398, -- Obtained key item: <keyitem>.
+        KEYITEM_LOST                  = 6399, -- Lost key item: <keyitem>.
         NOTHING_OUT_OF_ORDINARY       = 6409, -- There is nothing out of the ordinary here.
         CARRIED_OVER_POINTS           = 7006, -- You have carried over <number> login point[/s].
         LOGIN_CAMPAIGN_UNDERWAY       = 7007, -- The [/January/February/March/April/May/June/July/August/September/October/November/December] <number> Login Campaign is currently underway!
         LOGIN_NUMBER                  = 7008, -- In celebration of your most recent login (login no. <number>), we have provided you with <number> points! You currently have a total of <number> points.
         MEMBERS_LEVELS_ARE_RESTRICTED = 7028, -- Your party is unable to participate because certain members' levels are restricted.
         CONQUEST_BASE                 = 7069, -- Tallying conquest results...
+        PARTY_FALLEN                  = 7230, -- All party members have been knocked out. Leaving the instance in <number> [minute/minutes].
     },
     mob =
     {

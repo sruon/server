@@ -1,5 +1,5 @@
 -----------------------------------
--- Entrances, warps, groups and settings, through Omen and Ambuscade.
+-- Entrances, warps, groups and settings, through Omen, Odyssey, Meeble Burrows and Ambuscade.
 -- Their fights are placeholders, so these only cover getting in, moving around and getting out.
 -----------------------------------
 local scriptErrors = require('scripts.tests.helpers.script_errors')
@@ -85,6 +85,14 @@ describe('Instances with floors or settings', function()
         end
 
         return count
+    end
+
+    local function leaveWith(player, item, zoneId)
+        player.actions:useItem(player, assert(player:findItem(item, xi.inv.TEMP_ITEMS)):getSlotID(), xi.inv.TEMP_ITEMS)
+        wait(14)
+        player.events:finish(10000, 0)
+        xi.test.world:tick()
+        player.assert:inZone(zoneId)
     end
 
     it('finds mistakes in the steps of a script', function()
@@ -472,6 +480,109 @@ describe('Instances with floors or settings', function()
                 kill(findUp(instance, '^Sweetwater'), 2)
                 assert(leader:getCharVar('OmenMerit') == 0, 'It still counted')
             end)
+        end)
+    end)
+
+    describe('Odyssey: Sheol A', function()
+        local echoes = xi.zone.WALK_OF_ECHOES_P1
+
+        local function enter()
+            spawnParty(xi.zone.RABAO, xi.keyItem.MOGLOPHONE, 'Veridical_Conflux')
+
+            return queueIn('Veridical_Conflux', { apply = 172, enter = 176, member = 173 }, 1, echoes)
+        end
+
+        local function find(instance, name)
+            for _, npc in pairs(instance:getNpcs()) do
+                if npc:getName() == name then
+                    return npc
+                end
+            end
+
+            error(string.format('No %s', name))
+        end
+
+        local function use(instance, name)
+            local npc = find(instance, name)
+            leader:setPos(npc:getXPos(), npc:getYPos(), npc:getZPos())
+            leader.actions:trigger(npc)
+        end
+
+        it('moves only the player who uses a conflux, both ways', function()
+            local instance = enter()
+
+            use(instance, 'Veridical_Conflux_#1')
+            leader.events:updateWithPosition(1000, 1, { x = 1, y = 2, z = 3, rot = 0 })
+            leader.events:finish(1000, 1)
+            assert(isAt(leader, -86, -660), 'Not on the second floor')
+            assert(isAt(member, 166, 220), 'The other one moved too')
+
+            use(instance, 'Veridical_Conflux_#2')
+            leader.events:updateWithPosition(1001, 2, { x = 1, y = 2, z = 3, rot = 0 })
+            leader.events:finish(1001, 2)
+            assert(isAt(leader, 166, 220), 'Not back on the first floor')
+        end)
+
+        it('opens a translocator only to those they found', function()
+            local instance = enter()
+
+            use(instance, 'Translocator_#1')
+            leader.events:updateWithPosition(1020, 2, { x = 1, y = 2, z = 3, rot = 0 })
+            leader.events:finish(1020, 2)
+            assert(isAt(leader, 160, 160), 'Went to a translocator they never used')
+
+            use(instance, 'Translocator_#2')
+            leader.events:finish(1021, 0)
+            use(instance, 'Translocator_#1')
+            leader.events:updateWithPosition(1020, 2, { x = 1, y = 2, z = 3, rot = 0 })
+            leader.events:finish(1020, 2)
+            assert(isAt(leader, 332, -600), 'Not at the translocator')
+        end)
+
+        it('lets one player leave with the moglophone', function()
+            enter()
+            leaveWith(member, xi.item.MOGLOPHONE, xi.zone.RABAO)
+            leader.assert:inZone(echoes)
+        end)
+    end)
+
+    describe('Meeble Burrows', function()
+        local function enter(course, expedition, zoneId)
+            spawnParty(xi.zone.SAUROMUGUE_CHAMPAIGN, xi.keyItem.MOBLIN_PHEROMONE_SACK, 'Utrig')
+            leader:setCharVar('MeebleExpedition', course * 10 + expedition)
+            leader.entities:gotoAndTrigger('Utrig')
+            leader.events:update(5502, bit.bor(1008 + course, bit.lshift(expedition, 16)))
+            xi.test.world:tick(xi.tick.TIME)
+            leader.events:finish(5502, 4)
+            xi.test.world:tick()
+            wait(4)
+            leader.assert:inZone(zoneId)
+            member.assert:inZone(zoneId)
+
+            return assert(leader:getInstance())
+        end
+
+        it('starts the expedition that was registered, in its own place', function()
+            local instance = enter(2, 5, xi.zone.GHOYUS_REVERIE)
+            assert(countUp(instance, 'Silagilith') == 1, 'Wrong mobs')
+            assert(isAt(leader, 445, 412), 'Wrong place')
+
+            killAll(instance)
+            leaveWith(member, xi.item.TERMINUS_WHISTLE, xi.zone.SAUROMUGUE_CHAMPAIGN)
+            leader.events:finish(10000, 0)
+            xi.test.world:tick()
+            leader.assert:inZone(xi.zone.SAUROMUGUE_CHAMPAIGN)
+        end)
+
+        it('leads to another zone for another course', function()
+            local instance = enter(4, 2, xi.zone.RUHOTZ_SILVERMINES)
+            assert(countUp(instance, 'Skeleton_Aggressor') == 3, 'Wrong mobs')
+        end)
+
+        it('opens nothing without a registration', function()
+            spawnParty(xi.zone.SAUROMUGUE_CHAMPAIGN, xi.keyItem.MOBLIN_PHEROMONE_SACK, 'Utrig')
+            leader.entities:gotoAndTrigger('Utrig')
+            leader.events:expectNotInEvent()
         end)
     end)
 

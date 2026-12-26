@@ -59,6 +59,7 @@ TEST_CASE("instances: settings", "[data][instance]")
     CHECK_FALSE(darkness.Alliance);
     CHECK_FALSE(darkness.Traded);
     CHECK(darkness.MinPlayers == 1);
+    CHECK(findInstance(*instances, "black_and_white").Traded);
     CHECK(darkness.Exit.Zone == xi::ZoneId::AlzadaalUnderseaRuins);
     CHECK(darkness.Fail.Event == 1);
     CHECK_FALSE(darkness.Win.Event.has_value());
@@ -78,6 +79,7 @@ TEST_CASE("instances: settings", "[data][instance]")
     REQUIRE(echoes.has_value());
     CHECK(echoes->Entrances.front().Area == 0);
     CHECK(echoes->Entrances.front().Type == xi::InstanceEntranceType::Queue);
+    CHECK(findInstance(*echoes, "sheol_a").Warps.at("conflux_1").x == -86.0f);
     CHECK(findInstance(*echoes, "maiden_of_the_dusk").Win.ManualRelease);
 }
 

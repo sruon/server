@@ -92,122 +92,152 @@ npcs:
   20951602:
     script:       Translocator_#1
     display_name: 'Translocator #1'
+    at:           [160.000, 59.500, 160.000]
     render:
       look:
         type:  standard
         model: 50
+    status: normal
 
   20951603:
     script:       Translocator_#2
     display_name: 'Translocator #2'
+    at:           [336.000, -0.500, -600.000]
     render:
       look:
         type:  standard
         model: 50
+    status: normal
 
   20951604:
     script:       Translocator_#3
     display_name: 'Translocator #3'
+    at:           [-420.000, 19.500, -222.000]
     render:
       look:
         type:  standard
         model: 50
+    status: normal
 
   20951605:
     script:       Veridical_Conflux_#1
     display_name: 'Veridical Conflux #1'
+    at:           [160.000, 29.500, 220.000]
     render:
       look:
         type:  standard
-        model: 50
+        model: 2321
+    status: normal
 
   20951606:
     script:       Veridical_Conflux_#2
     display_name: 'Veridical Conflux #2'
+    at:           [-80.000, -0.500, -660.000]
     render:
       look:
         type:  standard
-        model: 50
+        model: 2321
+    status: normal
 
   20951607:
     script:       Veridical_Conflux_#3
     display_name: 'Veridical Conflux #3'
+    at:           [-220.000, -0.500, -440.000]
     render:
       look:
         type:  standard
-        model: 50
+        model: 2321
+    status: normal
 
   20951608:
     script:       Veridical_Conflux_#4
     display_name: 'Veridical Conflux #4'
+    at:           [260.000, -0.500, -680.000]
     render:
       look:
         type:  standard
-        model: 50
+        model: 2321
+    status: normal
 
   20951609:
     script:       Veridical_Conflux_#5
     display_name: 'Veridical Conflux #5'
+    at:           [380.000, 17.500, -600.000]
     render:
       look:
         type:  standard
-        model: 50
+        model: 2321
+    status: normal
 
   20951610:
     script:       Veridical_Conflux_#6
     display_name: 'Veridical Conflux #6'
+    at:           [-140.000, 5.500, -280.000]
     render:
       look:
         type:  standard
-        model: 50
+        model: 2321
+    status: normal
 
   20951611:
     script:       Veridical_Conflux_#7
     display_name: 'Veridical Conflux #7'
+    at:           [-40.000, 23.500, -300.000]
     render:
       look:
         type:  standard
-        model: 50
+        model: 2321
+    status: normal
 
   20951612:
     script:       Veridical_Conflux_#8
     display_name: 'Veridical Conflux #8'
+    at:           [-480.000, 13.500, -20.000]
     render:
       look:
         type:  standard
-        model: 50
+        model: 2321
+    status: normal
 
   20951613:
     script:       Veridical_Conflux_#9
     display_name: 'Veridical Conflux #9'
+    at:           [-360.000, 13.500, -20.000]
     render:
       look:
         type:  standard
-        model: 50
+        model: 2321
+    status: normal
 
   20951614:
     script:       Veridical_Conflux_#10
     display_name: 'Veridical Conflux #10'
+    at:           [-640.000, -0.500, 620.000]
     render:
       look:
         type:  standard
-        model: 50
+        model: 2321
+    status: normal
 
   20951615:
     script:       Veridical_Conflux_#11
     display_name: 'Veridical Conflux #11'
+    at:           [-520.000, 17.500, 700.000]
     render:
       look:
         type:  standard
-        model: 50
+        model: 2321
+    status: normal
 
   20951616:
     script:       Veridical_Conflux_#12
     display_name: 'Veridical Conflux #12'
+    at:           [-320.000, -0.500, 580.000]
     render:
       look:
         type:  standard
-        model: 50
+        model: 2321
+    status: normal
 
   20951617:
     script:       Ethereal_Junction_#1
