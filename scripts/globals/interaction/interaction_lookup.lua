@@ -413,10 +413,9 @@ local function onHandler(data, secondLevelKey, thirdLevelKey, args, fallbackHand
         not fallbackHandler or
         (
             #actions > 0 and                      -- only prioritize if there's actually actions to do
-            (secondLevelKey == 'onZoneIn' or         -- play onZoneIn cs if given
-            priority > Action.Priority.Event or      -- prioritize this if event is important enough
-            priority > Action.Priority.Default and   -- a default only plays when the fallback handler has nothing
-            player:getLocalVar(fallbackVar) == 0)    -- alternate between trying handler system and fallback handler
+            (secondLevelKey == 'onZoneIn' or      -- play onZoneIn cs if given
+            priority > Action.Priority.Event or   -- prioritize this if event is important enough
+            player:getLocalVar(fallbackVar) == 0) -- alternate between trying handler system and fallback handler
         )
     then
         player:setLocalVar(fallbackVar, priority <= Action.Priority.Event and 1 or 0)

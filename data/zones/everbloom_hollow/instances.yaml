@@ -7,12 +7,14 @@ entrances:
     npc:    Underpass_Hatch
     event:  204
     member: 201
+    closed: no_response
 
   mossy_stump:
     zone:   jugner_forest_s
     npc:    Mossy_Stump
     event:  4
     member: 5
+    closed: no_response
 
   scrape_mark:
     zone:   yughott_grotto
@@ -25,6 +27,7 @@ entrances:
     npc:    Regal_Pawprints_8
     event:  23
     member: 22
+    closed: no_response
 
   moogle_meeting:
     zone:    la_theine_plateau

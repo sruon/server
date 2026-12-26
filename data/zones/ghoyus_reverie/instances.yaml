@@ -7,24 +7,28 @@ entrances:
     npc:    Peculiar_Glint
     event:  6
     member: 5
+    closed: no_response
 
   forbidding_portal:
     zone:   xarcabard_s
     npc:    Forbidding_Portal
     event:  12
     member: 11
+    closed: no_response
 
   spell_worked_snow:
     zone:   xarcabard_s
     npc:    Spell-worked_Snow
     event:  27
     member: 11
+    closed: no_response
 
   excavated_snow:
     zone:   xarcabard_s
     npc:    Excavated_Snow
     event:  28
     member: 11
+    closed: no_response
 
   wooden_crates:
     zone:   garlaige_citadel_s

@@ -8,6 +8,5 @@ return {
     ['Felled_Trees']       = { messageSpecial = ID.text.NOTHING_OUT_OF_ORDINARY },
     ['Gate_Sentry']        = { event = 253 }, -- TODO: Event does nothing without parameters.
     ['Glowing_Pebbles']    = { messageSpecial = ID.text.YOU_FIND_SPARKLING_STONE },
-    ['Mossy_Stump']        = { messageSpecial = ID.text.NO_RESPONSE },
     ['Stone_Monument']     = { event = 900 },
 }
