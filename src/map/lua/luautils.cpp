@@ -5173,12 +5173,11 @@ auto OnFishingCheck(CCharEntity* PChar, const uint8 areaId) -> std::vector<uint3
         return catchIds;
     }
 
-    // Each handler returns a list of catch ids, which may be empty
-    for (const auto& [key, answer] : result.get<sol::table>(0))
+    const auto addCatches = [&](const sol::object& answer)
     {
         if (answer.get_type() != sol::type::table)
         {
-            continue;
+            return;
         }
 
         for (const auto& [index, catchId] : answer.as<sol::table>())
@@ -5188,6 +5187,17 @@ auto OnFishingCheck(CCharEntity* PChar, const uint8 areaId) -> std::vector<uint3
                 catchIds.emplace_back(catchId.as<uint32>());
             }
         }
+    };
+
+    // Each handler returns a list of catch ids, which may be empty
+    for (const auto& [key, answer] : result.get<sol::table>(0))
+    {
+        addCatches(answer);
+    }
+
+    if (PChar->PInstance)
+    {
+        addCatches(OnInstanceFishingCheck(PChar, areaId));
     }
 
     return catchIds;
@@ -5548,6 +5558,13 @@ auto OnInstanceTrigger(CCharEntity* PChar, CBaseEntity* PNpc) -> Maybe<int32>
     }
 
     return answer.as<int32>();
+}
+
+auto OnInstanceFishingCheck(CCharEntity* PChar, const uint8 areaId) -> sol::object
+{
+    TracyZoneScoped;
+
+    return runInstanceHook(PChar->PInstance, "onFishingCheck", PChar, areaId);
 }
 
 void OnInstanceMobSpawn(CMobEntity* PMob)
@@ -6120,11 +6137,16 @@ void OnPlayerMount(CCharEntity* PChar)
     callGlobal<void>("xi.player.onPlayerMount", PChar);
 }
 
-void OnPlayerEmote(CCharEntity* PChar, const xi::Emote emote)
+void OnPlayerEmote(CCharEntity* PChar, CBaseEntity* PTarget, const xi::Emote emote)
 {
     TracyZoneScoped;
 
     callGlobal<void>("xi.player.onPlayerEmote", PChar, emote);
+
+    if (PChar->PInstance)
+    {
+        runInstanceHook(PChar->PInstance, "onEmote", PChar, emote, PTarget);
+    }
 }
 
 void OnPlayerVolunteer(CCharEntity* PChar, const std::string& text)

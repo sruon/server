@@ -448,6 +448,16 @@ auto convertInstance(const std::string& name, const wire::Instance& source, cons
         warps.emplace(warp, shared::toPosition(at, fmt::format("{} warp '{}'", context, warp)));
     }
 
+    std::map<std::string, std::vector<position_t>> places;
+    for (const auto& [name, list] : source.places.value_or(std::map<std::string, std::vector<std::vector<float>>>{}))
+    {
+        auto& positions = places[name];
+        for (const auto& at : list)
+        {
+            positions.emplace_back(shared::toPosition(at, fmt::format("{} places '{}'", context, name)));
+        }
+    }
+
     return {
         .Name       = name,
         .Entrance   = source.entrance.value_or(std::string{}),
@@ -478,6 +488,7 @@ auto convertInstance(const std::string& name, const wire::Instance& source, cons
         .Doors  = std::move(doors),
         .Groups = std::move(groups),
         .Warps  = std::move(warps),
+        .Places = std::move(places),
     };
 }
 

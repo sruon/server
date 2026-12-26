@@ -111,5 +111,5 @@ void GP_CLI_COMMAND_MOTION::process(MapSession* PSession, CCharEntity* PChar) co
         PChar->loc.zone->PushPacket(PChar, CHAR_INRANGE_SELF, std::move(motionPacket));
     }
 
-    luautils::OnPlayerEmote(PChar, static_cast<xi::Emote>(this->Number));
+    luautils::OnPlayerEmote(PChar, PChar->GetEntity(this->ActIndex), static_cast<xi::Emote>(this->Number));
 }

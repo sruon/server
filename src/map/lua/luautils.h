@@ -537,6 +537,7 @@ void OnInstanceWipe(CInstance* PInstance);
 void OnInstanceProgress(CInstance* PInstance);
 void OnInstanceGroupDefeated(CInstance* PInstance, const std::string& group);
 auto OnInstanceTrigger(CCharEntity* PChar, CBaseEntity* PNpc) -> Maybe<int32>; // nothing when the instance leaves it to the NPC
+auto OnInstanceFishingCheck(CCharEntity* PChar, uint8 areaId) -> sol::object;
 void OnInstanceMobSpawn(CMobEntity* PMob);
 void OnInstanceMobDefeated(CMobEntity* PMob);
 void OnInstanceLeave(CCharEntity* PChar, CInstance* PInstance);
@@ -564,7 +565,7 @@ void OnPlayerDeath(CCharEntity* PChar);
 void OnPlayerLevelUp(CCharEntity* PChar);
 void OnPlayerLevelDown(CCharEntity* PChar);
 void OnPlayerMount(CCharEntity* PChar);
-void OnPlayerEmote(CCharEntity* PChar, xi::Emote emote);
+void OnPlayerEmote(CCharEntity* PChar, CBaseEntity* PTarget, xi::Emote emote);
 void OnPlayerVolunteer(CCharEntity* PChar, const std::string& text);
 
 // Lua returns whether the dig went ahead, then whether the greens were kept.

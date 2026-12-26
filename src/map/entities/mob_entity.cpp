@@ -1488,7 +1488,7 @@ void CMobEntity::Die()
     PAI->Internal_Die(15s);
     CBattleEntity::Die();
 
-    if (PInstance && !PInstance->Completed() && !PInstance->Failed())
+    if (PInstance && !PInstance->Failed())
     {
         luautils::OnInstanceMobDefeated(this);
     }

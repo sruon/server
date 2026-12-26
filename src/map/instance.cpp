@@ -104,6 +104,16 @@ auto CInstance::warp(const std::string& name) const -> Maybe<position_t>
     return std::nullopt;
 }
 
+auto CInstance::places(const std::string& name) const -> Maybe<std::vector<position_t>>
+{
+    if (const auto found = record_.Data.Places.find(name); found != record_.Data.Places.end())
+    {
+        return found->second;
+    }
+
+    return std::nullopt;
+}
+
 auto CInstance::GetProgress() const -> uint32
 {
     return m_progress;

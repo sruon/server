@@ -26,7 +26,7 @@
 -- onStep(instance, step)             A step began. setGoal() can change here what it takes.
 -- onStepDone(instance, step)         A step is done.
 -- onMobSpawn(instance, mob)          A mob came up, also when it comes back. For what the settings change about it.
--- onMobDefeated(instance, mob)       A mob fell, whoever brought it up.
+-- onMobDefeated(instance, mob)       A mob fell, whoever brought it up. Also after the run is won.
 -- onGroupDefeated(instance, group)   Every mob of a group that instance:spawnGroup() brought up is down.
 -- onTick(instance, elapsed)          Every second until the run is won or lost.
 -- onTimeWarning(instance, seconds)   At 600, 300, 60, 30 and 10 seconds left.
@@ -35,6 +35,8 @@
 -- onComplete(instance)               The run is won.
 -- onFail(instance)                   The run is lost.
 -- onTrigger(player, npc)             Someone used an NPC. Returning 0 keeps a door shut.
+-- onEmote(player, emote, target)     Someone used an emote. The target can be nil.
+-- onFishingCheck(player, areaId)     Someone cast a line. Returns what can bite, as ids of mobs or fish from the fishing tables.
 -- onEventUpdate, onEventFinish, onTriggerAreaEnter and onTriggerAreaLeave are as in Zone.lua.
 --
 -- Questions. The class and the script both have to say yes.
@@ -297,6 +299,82 @@ function Instance:isAnyAlive(instance, mobNames)
     end
 
     return false
+end
+
+-- The mobs and NPCs with this name, in the order of their ids.
+function Instance:findAll(instance, name)
+    local found = {}
+    for _, entities in ipairs({ instance:getMobs(), instance:getNpcs() }) do
+        for _, entity in pairs(entities) do
+            if entity:getName() == name then
+                table.insert(found, entity)
+            end
+        end
+    end
+
+    table.sort(found, function(first, second)
+        return first:getID() < second:getID()
+    end)
+
+    return found
+end
+
+-- Puts everyone with this name at a different one of the places in the YAML. Those left over are taken away.
+function Instance:scatter(instance, name, placesName)
+    local places = utils.shuffle(instance:getPlaces(placesName))
+    for index, entity in ipairs(self:findAll(instance, name)) do
+        if places[index] then
+            entity:setPos(places[index])
+        else
+            entity:setStatus(xi.status.DISAPPEAR)
+        end
+    end
+end
+
+-- Someone who goes after a player until they are this close. For onTick(). An NPC needs initNpcAi() first.
+function Instance:walkAfter(walker, player, distance)
+    if walker:checkDistance(player) > distance then
+        walker:pathTo(player:getXPos(), player:getYPos(), player:getZPos(), xi.path.flag.SCRIPT)
+    end
+end
+
+-- Who of the players and those who help them is nearest to a mob, and how far away. Nil when nobody is.
+function Instance:findNearestFoe(instance, mob)
+    local nearest
+    local distance = math.huge
+    for _, entities in ipairs({ instance:getChars(), instance:getMobs() }) do
+        for _, entity in pairs(entities) do
+            if
+                entity:isAlive() and
+                entity:getAllegiance() == xi.allegiance.PLAYER and
+                mob:checkDistance(entity) < distance
+            then
+                nearest  = entity
+                distance = mob:checkDistance(entity)
+            end
+        end
+    end
+
+    return nearest, distance
+end
+
+-- Enemies that march to a place, and fight whoever they meet. For onTick().
+function Instance:march(instance, mobIds, at, seesFrom)
+    for _, mobId in ipairs(mobIds) do
+        local mob = GetMobByID(mobId, instance)
+        if
+            mob and
+            mob:isAlive() and
+            not mob:isEngaged()
+        then
+            local foe, distance = self:findNearestFoe(instance, mob)
+            if foe and distance < seesFrom then
+                mob:updateEnmity(foe)
+            elseif not mob:isFollowingPath() then
+                mob:pathTo(at.x, at.y, at.z, bit.bor(xi.path.flag.RUN, xi.path.flag.SCRIPT))
+            end
+        end
+    end
 end
 
 -- Those who help the players fight from when a player draws, or after this many seconds. For onTick().

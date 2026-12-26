@@ -145,6 +145,8 @@ struct Instance
 
     std::optional<std::map<std::string, std::vector<Entity>>> groups;
     std::optional<std::map<std::string, std::vector<float>>>  warps;
+
+    std::optional<std::map<std::string, std::vector<std::vector<float>>>> places;
 };
 
 struct Document
@@ -259,6 +261,7 @@ struct glz::json_schema<xi::data::datasets::zones::instances::wire::Instance>
     glz::schema doors{ .description = "Doors in this instance, by script name, as in npcs.yaml. A step can open more." };
     glz::schema groups{ .description = "More mobs, by the name of a group. They stay down until the script brings the group up, with a step or by itself." };
     glz::schema warps{ .description = "Places a script can move players to, by name, as x, y, z and optionally a facing of 0-255." };
+    glz::schema places{ .description = "Lists of places by name, for a script that puts something at a random one, or walks someone along them." };
 };
 
 template <>

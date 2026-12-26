@@ -168,6 +168,7 @@ TEST_CASE("instances: rejects bad entrances and outcomes", "[data][instance]")
         { "slot too high", "entrance: door, slot: 16" },
         { "slot taken", "entrance: door, slot: 2" },
         { "bad warp", "entrance: door, slot: 1, warps: { up: [1, 2] }" },
+        { "bad place", "entrance: door, slot: 1, places: { mines: [[1, 2, 3], [1, 2]] }" },
         { "bad grid", "entrance: door, slot: 1, assault: { mission: requiem, release_grid: F9 }" },
     }));
 
@@ -324,6 +325,17 @@ TEST_CASE("instances: doors", "[data][instance]")
 
     CHECK_THROWS(decode("open: [_7i1], shut: [_7i1]"));
     CHECK_THROWS(xi::data::pickNpcs(decode("open: [Moogle]").Records.front(), { { .Id = 4, .Script = "Moogle" } }));
+}
+
+TEST_CASE("instances: places", "[data][instance]")
+{
+    const auto instances = InstancesDataset::decode("instances:\n  tested: { time_limit: 30, start: [1, 2, 3], exit: { zone: caedarva_mire }, places: { mines: [[1, 2, 3], [4, 5, 6, 128]] } }\n");
+
+    const auto& mines = instances.Records.front().Places.at("mines");
+    REQUIRE(mines.size() == 2);
+    CHECK(mines[0].x == 1.0f);
+    CHECK(mines[1].z == 6.0f);
+    CHECK(mines[1].rotation == 128);
 }
 
 TEST_CASE("instances: exits", "[data][instance]")

@@ -106,6 +106,13 @@ end
 function CInstance:getWarp(name)
 end
 
+-- A list of places from instances.yaml. Each goes into setPos as it is.
+---@nodiscard
+---@param name string
+---@return table[]
+function CInstance:getPlaces(name)
+end
+
 ---@param at table
 ---@return nil
 function CInstance:setEntryPos(at)

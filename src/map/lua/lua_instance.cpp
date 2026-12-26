@@ -225,6 +225,30 @@ auto CLuaInstance::getWarp(const std::string& name) -> sol::table
 }
 
 /************************************************************************
+ *  Function: getPlaces()
+ *  Purpose : Returns a list of places from instances.yaml, or nil
+ *  Example : npc:setPos(utils.randomEntry(instance:getPlaces('mines')))
+ ************************************************************************/
+
+auto CLuaInstance::getPlaces(const std::string& name) -> sol::table
+{
+    const auto places = m_PLuaInstance->places(name);
+    if (!places)
+    {
+        ShowErrorFmt("CLuaInstance::getPlaces: instance '{}' has no places '{}'", m_PLuaInstance->GetName(), name);
+        return sol::lua_nil;
+    }
+
+    auto table = lua.create_table();
+    for (const auto& at : *places)
+    {
+        table.add(positionToTable(at));
+    }
+
+    return table;
+}
+
+/************************************************************************
  *  Function: setEntryPos()
  *  Purpose : Changes where players arrive, when that depends on what was picked
  *  Example : instance:setEntryPos(instance:getWarp('expedition_2'))
@@ -350,6 +374,7 @@ void CLuaInstance::Register()
     SOL_REGISTER("getTimeLeft", CLuaInstance::getTimeLeft);
     SOL_REGISTER("getSettings", CLuaInstance::getSettings);
     SOL_REGISTER("getWarp", CLuaInstance::getWarp);
+    SOL_REGISTER("getPlaces", CLuaInstance::getPlaces);
     SOL_REGISTER("setEntryPos", CLuaInstance::setEntryPos);
     SOL_REGISTER("spawnGroup", CLuaInstance::spawnGroup);
     SOL_REGISTER("despawnGroups", CLuaInstance::despawnGroups);

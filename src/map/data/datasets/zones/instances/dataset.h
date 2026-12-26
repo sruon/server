@@ -135,6 +135,7 @@ struct InstanceData
 
     std::map<std::string, std::vector<InstanceEntityData>> Groups; // mobs that stay down until the script brings up their group
     std::map<std::string, position_t>                      Warps;
+    std::map<std::string, std::vector<position_t>>         Places;
 };
 
 struct Instances

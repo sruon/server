@@ -59,6 +59,7 @@ public:
     // Whether this many players can join this run instead of starting one.
     auto isOpenTo(const InstanceRecord& record, const std::map<std::string, uint32>& settings, uint8 players) const -> bool;
 
+    auto places(const std::string& name) const -> Maybe<std::vector<position_t>>;
     auto warp(const std::string& name) const -> Maybe<position_t>;
 
     auto GetLevelCap() const -> uint8;
