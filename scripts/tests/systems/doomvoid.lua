@@ -21,6 +21,18 @@ local scriptErrors = require('scripts.tests.helpers.script_errors')
 describe('Doomvoid', function()
     after_each(scriptErrors.assertNoneInInstances)
 
+    -- Only what is rolled out of a hundred. Everything else in the world still needs a valid pick.
+    local function rollChance(result)
+        local randomInt = math.randomInt
+        stub('math.randomInt', function(low, high)
+            if low == 1 and high == 100 then
+                return result
+            end
+
+            return randomInt(low, high)
+        end)
+    end
+
     local function engageSandworm(player)
         local sandworm = player.entities:moveTo('Sandworm')
         sandworm:spawn()
@@ -56,7 +68,7 @@ describe('Doomvoid', function()
 
     for _, front in ipairs(fronts) do
         it(string.format('swallows a player in %s', front.name), function()
-            stub('math.randomInt', 100)
+            rollChance(100)
             local player, instance, sandworm = enterArena(front)
 
             assert(math.abs(player:getXPos() - front.arena.x) < 0.01, string.format('Landed at %f', player:getXPos()))
@@ -74,7 +86,7 @@ describe('Doomvoid', function()
     end
 
     it('sometimes has the Lambton Worm', function()
-        stub('math.randomInt', 1)
+        rollChance(1)
         local _, instance = enterArena(fronts[1])
 
         assert(Instance:isAnyAlive(instance, { 'Lambton_Worm' }), 'The Lambton Worm is missing')
@@ -82,7 +94,7 @@ describe('Doomvoid', function()
     end)
 
     it('goes on after the NM falls, until the hour is over', function()
-        stub('math.randomInt', 100)
+        rollChance(100)
         local player, instance = enterArena(fronts[1])
 
         player:claimAndKillMob(assert(GetMobByID(zones[xi.zone.EVERBLOOM_HOLLOW].mob.DOOMVOID_NM, instance)))
