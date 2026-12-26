@@ -10,21 +10,78 @@ entrances:
     member:       5504
     ready_status: 8
 
+  yorcia_veil:
+    zone:         yorcia_weald
+    npc:          Veil
+    event:        5501
+    confirm:      8
+    member:       5504
+    ready_status: 8
+
 instances:
 
-  # Bare: two floors.
   skirmish_yorcia:
-    entrance:   augural_conveyor
-    client_id:  808
-    args:       [1, 0, 0, 0, 0, 0, 1, 65536]
-    alliance:   true
-    needs:      {key_item: yorcia_simulacrum}
-    time_limit: 15
-    start:      [385.000, 0.200, 385.000]
-    exit: {event: 10000, manual_release: true, at: [170.000, 4.500, -255.000]}
+    entrance:    augural_conveyor
+    client_id:   808
+    min_level:   95
+    needs:       {key_item: yorcia_simulacrum, leader_only: true}
+    time_limit:  30
+    start:       [400.000, 0.000, 480.000, 64]
+    exit: {event: 1000, manual_release: true, at: [180.000, 4.000, -260.000, 0]}
+    doors:
+      open: [_7b0, _7bt, _7bv, _pe0, _pe1]
+      shut: [_7bf, _7bg, _7bh, _7bi]
+    npcs: [Treasure_Coffer]
+    mobs:
+      - Bestial_Den: [17858862, 17858863, 17858864]
+      - Cantonment
     groups:
-      floor_1: [Unblinking_Panopt]
-      floor_2: [Thorny_Rafflesia]
-    warps:
-      # Capture needed
-      floor_2: [-160.000, 1.000, 25.000]
+      wave_1:
+        - Flustered_Funguar: [17858576, 17858578]
+        - Frothing_Snapweed: [17858565]
+        - Inflamed_Flytrap: [17858575, 17858577]
+        - Mulcher_Beetle: [17858580, 17858582]
+        - Unblinking_Panopt: [17858561]
+        - Windblown_Treant: [17858563, 17858564]
+        - Woodlot_Luckybug: [17858579]
+      wave_2:
+        - Flustered_Funguar: [17858613, 17858615]
+        - Inflamed_Flytrap: [17858612, 17858614]
+        - Mulcher_Beetle: [17858619, 17858621]
+        - Windblown_Treant: [17858594, 17858595]
+        - Woodlot_Luckybug: [17858618, 17858620]
+      wave_3:
+        - Flustered_Funguar: [17858658, 17858660, 17858662]
+        - Inflamed_Flytrap: [17858657, 17858659, 17858661]
+        - Mulcher_Beetle: [17858664, 17858666, 17858668]
+        - Windblown_Treant: [17858639, 17858640, 17858641]
+        - Woodlot_Luckybug: [17858663, 17858665, 17858667]
+      wave_4:
+        - Flustered_Funguar: [17858710, 17858712, 17858714, 17858716]
+        - Inflamed_Flytrap: [17858709, 17858711, 17858713, 17858715]
+        - Mulcher_Beetle: [17858718, 17858720, 17858722, 17858724]
+        - Windblown_Treant: [17858685, 17858686, 17858687, 17858688]
+        - Woodlot_Luckybug: [17858717, 17858719, 17858721, 17858723]
+
+  delve_yorcia:
+    entrance:    yorcia_veil
+    client_id:   814
+    min_level:   95
+    min_players: 3
+    args:        [0, 2530]
+    alliance:    true
+    needs:       {key_item: russet_yantric_planchette, leader_only: true}
+    time_limit:  45
+    start:       [-139.170, 4.080, 299.890, 0]
+    exit: {event: 1000, manual_release: true, at: [379.710, -2.770, 298.510, 64]}
+    doors:
+      open: [_7b0, _7by, _pea]
+      shut: [_7bi, _7bj, _7bk, _7bl, _pe9]
+    mobs:        [Turgid_Flytrap, Pitchslathered_Sapling, Mossmouthed_Funguar, Sabotender_Viajero, Perennial_Pachypodium, Budding_Rafflesia, Masticating_Ameretat]
+    groups:
+      xagnar:   [XagNar]
+      laevvid:  [Laevvid]
+      morseiu:  [Morseiu]
+      ircinraq: [Ircinraq]
+      hyoscya:  [Hyoscya]
+      wopket:   [Wopket]

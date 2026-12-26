@@ -109,19 +109,66 @@ describe('Instance entrances', function()
     describe('Dynamis - Divergence', function()
         local divergence = xi.zone.DYNAMIS_SAN_DORIA_D
 
-        it('takes three or more, and adds time for the first two waves', function()
+        local function getMobs(instance, name)
+            local mobs = {}
+            for _, mob in pairs(instance:getMobs()) do
+                if mob:getName() == name and mob:isAlive() then
+                    table.insert(mobs, mob)
+                end
+            end
+
+            return mobs
+        end
+
+        it('takes three or more, and each boss ends its wave', function()
             spawnParty(3, xi.zone.SOUTHERN_SAN_DORIA, 'Enigmatic_Footprints', xi.keyItem.EMPTY_HOURGLASS)
 
             local instance = queueIn('Enigmatic_Footprints', 3593, 1, divergence)
             assert(instance:getName() == 'divergence', 'Wrong run')
-            clear(instance)
-            assert(up(instance)['Squadron_Knight'], 'No second wave')
-            clear(instance)
-            assert(up(instance)['Squadron_Evoker'], 'No third wave')
-            assert(instance:getTimeLeft() > 119 * 60 - 60, 'No time added')
-            clear(instance)
+            assert(not up(instance)['Squadron_Knight'], 'A squad without its statue')
+
+            -- Ten minutes for the statues, and the boss has the other twenty.
+            for number, statue in ipairs(getMobs(instance, 'Corporal_Tombstone')) do
+                if number <= 10 then
+                    statue:setHP(0)
+                end
+            end
+
+            wait(2)
+            local minutes = instance:getTimeLeft() / 60
+            assert(minutes > 68 and minutes <= 70, string.format('%d minutes', minutes))
+
+            getMobs(instance, 'Overseers_Tombstone')[1]:setHP(0)
+            wait(5)
+            minutes = instance:getTimeLeft() / 60
+            assert(minutes > 88 and minutes <= 90, string.format('%d minutes', minutes))
+
+            getMobs(instance, 'Halphas')[1]:setHP(0)
+            wait(5)
+            assert(#getMobs(instance, 'Corporal_Tombstone') == 0, 'The wave is still there')
+            getMobs(instance, 'Disjoined_Elvaan')[1]:setHP(0)
+            wait(2)
             assert(instance:completed(), 'Not won')
-            party[1].assert.no:hasKI(xi.keyItem.EMPTY_HOURGLASS)
+            party[1].assert:hasKI(xi.keyItem.EMPTY_HOURGLASS)
+        end)
+
+        it('brings up a squad when its statue sees someone', function()
+            spawnParty(3, xi.zone.SOUTHERN_SAN_DORIA, 'Enigmatic_Footprints', xi.keyItem.EMPTY_HOURGLASS)
+
+            local instance = queueIn('Enigmatic_Footprints', 3593, 1, divergence)
+            for statueId, squad in pairs(instance:getData().squads) do
+                local statue = GetMobByID(statueId, instance)
+                if #squad > 0 and statue:isAlive() then
+                    statue:updateEnmity(party[1])
+                    wait(2)
+
+                    for _, mobId in ipairs(squad) do
+                        assert(GetMobByID(mobId, instance):isAlive(), 'Someone is missing')
+                    end
+
+                    return
+                end
+            end
         end)
 
         it('refuses two', function()
@@ -137,7 +184,7 @@ describe('Instance entrances', function()
         it('puts strangers in one shared run', function()
             local strangers = {}
             for i = 1, 2 do
-                spawnParty(1, xi.zone.SOUTHERN_SAN_DORIA, 'Enigmatic_Footprints_#2')
+                spawnParty(1, xi.zone.SOUTHERN_SAN_DORIA, 'Enigmatic_Footprints_#2', xi.keyItem.EMPTY_HOURGLASS)
                 party[1].entities:gotoAndTrigger('Enigmatic_Footprints_#2')
                 party[1].events:update(3636, bit.lshift(1, 16))
                 xi.test.world:tick(xi.tick.TIME)
@@ -152,7 +199,7 @@ describe('Instance entrances', function()
         end)
 
         it('takes nobody in who only asks how the area is doing', function()
-            spawnParty(1, xi.zone.SOUTHERN_SAN_DORIA, 'Enigmatic_Footprints_#2')
+            spawnParty(1, xi.zone.SOUTHERN_SAN_DORIA, 'Enigmatic_Footprints_#2', xi.keyItem.EMPTY_HOURGLASS)
             party[1].entities:gotoAndTrigger('Enigmatic_Footprints_#2')
             party[1].events:update(3636, bit.lshift(1, 14))
             xi.test.world:tick(xi.tick.TIME)
@@ -162,14 +209,84 @@ describe('Instance entrances', function()
         end)
     end)
 
-    it('Delve: a bead takes a notorious monster out', function()
-        spawnParty(2, xi.zone.CEIZAK_BATTLEGROUNDS, 'Veil', xi.keyItem.CELADON_YANTRIC_PLANCHETTE)
-        party[1]:setCharVar('DelveBeads', 1)
+    describe('Delve', function()
+        local function delveIn()
+            spawnParty(3, xi.zone.CEIZAK_BATTLEGROUNDS, 'Veil', xi.keyItem.CELADON_YANTRIC_PLANCHETTE)
 
-        local instance = pollIn('Veil', 5501, 821, xi.zone.CIRDAS_CAVERNS_U)
-        assert(not up(instance)['Resolute_Leafkin'] and up(instance)['Pustulous_Umbril'], 'Wrong monsters')
-        clear(instance)
-        assert(up(instance)['Primogenial_Marolith'], 'No boss')
+            return pollIn('Veil', 5501, 821, xi.zone.CIRDAS_CAVERNS_U)
+        end
+
+        local function kill(instance, names)
+            for _, mob in pairs(instance:getMobs()) do
+                if mob:isAlive() and utils.contains(mob:getName(), names) then
+                    mob:setHP(0)
+                    wait(2)
+                end
+            end
+        end
+
+        local function isOpen(instance, name)
+            for _, npc in pairs(instance:getNpcs()) do
+                if npc:getName() == name then
+                    return npc:getAnimation() == xi.animation.OPEN_DOOR
+                end
+            end
+        end
+
+        it('opens the way as its monsters fall, and pays more for each', function()
+            local instance = delveIn()
+            assert(up(instance)['Fugacious_Beetle'] and not up(instance)['Mastop'], 'Wrong monsters')
+            assert(isOpen(instance, '_7i1') and not isOpen(instance, '_pi6'), 'Wrong doors')
+
+            kill(instance, { 'Transcendent_Scorpion', 'Unfettered_Twitherym' })
+            assert(not isOpen(instance, '_pi6'), 'Open too early')
+            kill(instance, { 'Supernal_Chapuli' })
+            assert(isOpen(instance, '_pi6') and up(instance)['Mastop'], 'The second area is not open')
+            assert(party[2]:getCurrency('mweya_plasm') == 500 + 1000 + 1500, 'Wrong plasm')
+            party[2].assert:hasKI(xi.keyItem.IMPURE_CELADON_YGGZI)
+
+            kill(instance, { 'Mastop', 'Taxet' })
+            assert(isOpen(instance, '_pi5'), 'The last area is not open')
+            kill(instance, { 'Muyingwa' })
+            assert(instance:completed(), 'Not won')
+            assert(party[2]:getCurrency('mweya_plasm') == 3000 + 3000 + 3750 + 60000, 'Wrong plasm')
+            party[2].assert:hasKI(xi.keyItem.DETACHED_STINGER)
+        end)
+
+        it('opens the second area by itself after a while, and still wants the first monsters', function()
+            local instance = delveIn()
+            wait(1)
+            xi.test.world:skipTime(15 * 60)
+            wait(2)
+            assert(isOpen(instance, '_pi6'), 'Not open')
+
+            kill(instance, { 'Mastop', 'Taxet' })
+            assert(not isOpen(instance, '_pi5'), 'Open with three of them up')
+            kill(instance, { 'Transcendent_Scorpion', 'Unfettered_Twitherym', 'Supernal_Chapuli' })
+            assert(isOpen(instance, '_pi5'), 'Not open')
+        end)
+
+        it('brings its other monsters back after two minutes', function()
+            local instance = delveIn()
+            kill(instance, { 'Fugacious_Beetle' })
+            assert(not up(instance)['Fugacious_Beetle'], 'Still up')
+            assert(party[1]:getCurrency('mweya_plasm') > 0, 'No plasm')
+
+            xi.test.world:skipTime(150)
+            xi.test.world:tick(xi.tick.SPAWN)
+
+            assert(up(instance)['Fugacious_Beetle'], 'Not back')
+        end)
+
+        it('leaves out the monster a bead stands for', function()
+            spawnParty(3, xi.zone.CEIZAK_BATTLEGROUNDS, 'Veil', xi.keyItem.CELADON_YANTRIC_PLANCHETTE)
+            party[1]:setCharVar('DelveBeads', bit.lshift(1, 1) + bit.lshift(1, 4))
+
+            local instance = pollIn('Veil', 5501, 821, xi.zone.CIRDAS_CAVERNS_U)
+            assert(not up(instance)['Supernal_Chapuli'] and up(instance)['Unfettered_Twitherym'], 'Wrong monsters')
+            kill(instance, { 'Transcendent_Scorpion', 'Unfettered_Twitherym' })
+            assert(up(instance)['Mastop'] and not up(instance)['Taxet'], 'Wrong monsters')
+        end)
     end)
 
     describe('Sinister Reign', function()
@@ -195,15 +312,113 @@ describe('Instance entrances', function()
         end)
     end)
 
-    it('Skirmish: the tier sets the time, and the party moves up a floor', function()
-        spawnParty(2, xi.zone.YORCIA_WEALD, 'Augural_Conveyor', xi.keyItem.YORCIA_SIMULACRUM)
-        party[1]:setCharVar('SkirmishTier', 3)
+    describe('Skirmish', function()
+        local function skirmishIn(zoneId, keyItem, rank, clientId, inside)
+            spawnParty(2, zoneId, 'Augural_Conveyor', keyItem)
+            party[1]:setCharVar('SkirmishRank', rank)
 
-        local instance = pollIn('Augural_Conveyor', 5500, 4797224, xi.zone.YORCIA_WEALD_U)
-        assert(instance:getTimeLeft() > 34 * 60 and instance:getTimeLeft() <= 35 * 60, 'Wrong time')
-        clear(instance)
-        assert(up(instance)['Thorny_Rafflesia'], 'No second floor')
-        assert(party[2]:getXPos() < 0, 'Not on the second floor')
+            return pollIn('Augural_Conveyor', 5500, clientId, inside)
+        end
+
+        local function defeat(instance, count)
+            for _, mob in pairs(instance:getMobs()) do
+                if
+                    count > 0 and
+                    mob:isAlive() and
+                    mob:getName() ~= 'Cantonment'
+                then
+                    mob:setHP(0)
+                    count = count - 1
+                end
+            end
+
+            wait(2)
+        end
+
+        it('gives a key at the first goal, and each player a coffer for it', function()
+            local instance = skirmishIn(xi.zone.CIRDAS_CAVERNS, xi.keyItem.CIRDAS_SIMULACRUM, 3, 818, xi.zone.CIRDAS_CAVERNS_U)
+
+            defeat(instance, 69)
+            assert(not party[1]:hasItem(xi.item.FENESTRAL_KEY, xi.inv.TEMP_ITEMS), 'A key too early')
+            defeat(instance, 1)
+            assert(party[2]:hasItem(xi.item.FENESTRAL_KEY, xi.inv.TEMP_ITEMS), 'No key')
+            assert(not instance:completed(), 'Over without the key')
+
+            local key = assert(party[2]:findItem(xi.item.FENESTRAL_KEY, xi.inv.TEMP_ITEMS))
+            party[2].actions:useItem(party[2], key:getSlotID(), xi.inv.TEMP_ITEMS)
+            wait(14)
+            assert(instance:completed(), 'The key did nothing')
+            assert(instance:getTimeLeft() > 330 and instance:getTimeLeft() <= 360, 'Wrong time')
+
+            -- The second coffer is the second player's.
+            local coffer = GetNPCByID(zones[xi.zone.CIRDAS_CAVERNS_U].npc.TREASURE_COFFER_OFFSET + 1, instance)
+            party[1].entities:gotoAndTrigger(coffer)
+            party[1].events:expectNotInEvent()
+            party[2].entities:gotoAndTrigger(coffer)
+            party[2].events:update(2011, 2)
+            assert(party[2]:hasItem(xi.item.GHASTLY_STONE_P1) and not party[2]:hasItem(xi.item.NINZAS), 'Wrong item')
+            party[2].events:update(2011, 11)
+            assert(party[2]:hasItem(xi.item.NINZAS), 'Not everything')
+            party[2].events:finish(2011, 11)
+            wait(1)
+
+            party[2].entities:gotoAndTrigger(coffer)
+            party[2].events:update(2011, 11)
+            assert(party[2]:getItemCount(xi.item.GHASTLY_STONE_P1) == 1, 'Twice')
+        end)
+
+        it('counts fragments', function()
+            local instance = skirmishIn(xi.zone.OUTER_RAKAZNAR, xi.keyItem.RAKAZNAR_SIMULACRUM, 3, 826, xi.zone.OUTER_RAKAZNAR_U1)
+            for _, mob in pairs(instance:getMobs()) do
+                if mob:getName() == 'Unwavering_Ironclad' then
+                    mob:setHP(0)
+                end
+            end
+
+            wait(2)
+            assert(instance:getData().progress == 12, 'Wrong number')
+        end)
+
+        describe('Yorcia', function()
+            local function cantonmentIn()
+                local instance = skirmishIn(xi.zone.YORCIA_WEALD, xi.keyItem.YORCIA_SIMULACRUM, 1, 808, xi.zone.YORCIA_WEALD_U)
+
+                return instance, GetMobByID(zones[xi.zone.YORCIA_WEALD_U].mob.CANTONMENT, instance)
+            end
+
+            it('sends its foes at the Cantonment, and is won by keeping it', function()
+                local instance, cantonment = cantonmentIn()
+                cantonment:addMod(xi.mod.DMG, -10000)
+                wait(40)
+
+                local attackers = {}
+                for _, mob in pairs(instance:getMobs()) do
+                    if
+                        mob:isAlive() and
+                        mob:getTarget() and
+                        mob:getTarget():getID() == cantonment:getID()
+                    then
+                        table.insert(attackers, mob:getName())
+                    end
+                end
+
+                assert(#attackers == 2, table.concat(attackers, ', '))
+            end)
+
+            it('is lost with the Cantonment', function()
+                local instance, cantonment = cantonmentIn()
+                cantonment:setHP(0)
+                wait(2)
+                assert(instance:failed(), 'Not lost')
+            end)
+        end)
+
+        it('is not open to another rank', function()
+            spawnParty(2, xi.zone.YORCIA_WEALD, 'Augural_Conveyor', xi.keyItem.YORCIA_SIMULACRUM)
+            party[1]:setCharVar('SkirmishRank', 2)
+            party[1].entities:gotoAndTrigger('Augural_Conveyor')
+            party[1].events:expectNotInEvent()
+        end)
     end)
 
     it('Vagary', function()
@@ -214,14 +429,58 @@ describe('Instance entrances', function()
         party[1].assert.no:hasKI(xi.keyItem.PROTOTYPE_SIGIL_PEARL)
     end)
 
-    it('Incursion: the level goes up with the leader', function()
-        spawnParty(2, xi.zone.MARJAMI_RAVINE, 'Weathered_Canvas')
-        party[1]:setCharVar('IncursionLevel', 5)
+    describe('Incursion', function()
+        local function incursionIn(level)
+            spawnParty(3, xi.zone.MARJAMI_RAVINE, 'Weathered_Canvas', xi.keyItem.VELKK_FETISH)
+            party[1]:setCharVar('IncursionLevel', level)
 
-        local instance = pollIn('Weathered_Canvas', 5514, 856, xi.zone.CIRDAS_CAVERNS_U)
-        for _, mob in pairs(instance:getMobs()) do
-            assert(mob:getMainLvl() >= 124, string.format('Level %d', mob:getMainLvl()))
+            return pollIn('Weathered_Canvas', 5514, 856, xi.zone.CIRDAS_CAVERNS_U)
         end
+
+        it('has two adherents for each boss, and the last boss of its level', function()
+            local instance  = incursionIn(6)
+            local adherents = 0
+            for _, mob in pairs(instance:getMobs()) do
+                if
+                    mob:isAlive() and
+                    string.find(mob:getName(), 'Adherent')
+                then
+                    adherents = adherents + 1
+                end
+            end
+
+            assert(adherents == 12, string.format('%d adherents', adherents))
+            assert(up(instance)['Gramk-Droog'] and not up(instance)['Brash_Gramk-Droog'], 'Wrong last boss')
+        end)
+
+        it('opens the way to a room once the leader has beaten its boss', function()
+            local instance    = incursionIn(0)
+            local transmitter = GetNPCByID(zones[xi.zone.CIRDAS_CAVERNS_U].npc.RUSTED_TRANSMITTER_OFFSET, instance)
+
+            party[2].entities:gotoAndTrigger(transmitter)
+            party[2].events:expectNotInEvent()
+
+            party[3]:setCharVar('IncursionLevel', 1)
+            for _, mob in pairs(instance:getMobs()) do
+                if mob:getName() == 'Durs-Vike_Deathspell' then
+                    mob:setHP(0)
+                end
+            end
+
+            wait(2)
+            party[1].assert:hasKI(xi.keyItem.DURS_VIKES_EARRING)
+            assert(party[2]:hasItem(xi.item.DURS_VIKES_GRAND_COFFER), 'No coffer')
+            party[3].assert.no:hasKI(xi.keyItem.DURS_VIKES_EARRING)
+
+            -- Ignor-Mnt's room is still shut, whatever the client asks for.
+            for option, x in pairs({ [3] = -237, [4] = -139 }) do
+                party[2].entities:gotoAndTrigger(transmitter)
+                party[2].events:updateWithPosition(10, option, { x = 1, y = 2, z = 3, rot = 0 })
+                assert(math.abs(party[2]:getXPos() - x) < 2, string.format('At %d', party[2]:getXPos()))
+                party[2].events:finish(10, option)
+                wait(1)
+            end
+        end)
     end)
 
     it('Sortie: everything is up at once', function()

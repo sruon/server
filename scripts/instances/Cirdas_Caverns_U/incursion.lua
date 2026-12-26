@@ -1,11 +1,6 @@
 -----------------------------------
 -- Incursion
+-- !addkeyitem velkk_fetish
 -----------------------------------
-local content = InstanceIncursion:new()
 
-content.steps =
-{
-    { name = 'velkk' },
-}
-
-return content
+return InstanceIncursion:new()

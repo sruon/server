@@ -20,31 +20,130 @@ entrances:
 
 instances:
 
-  # Bare: one kind of foe per wave.
   divergence:
     entrance:    footprints_1
     slot:        1
     alliance:    true
+    min_level:   99
     min_players: 3
-    needs:       {key_item: empty_hourglass}
+    needs:       {key_item: empty_hourglass, consume: false}
     time_limit:  60
-    start:       [60.000, 1.500, -35.000]
-    exit: {event: 10000, manual_release: true, at: [70.810, 2.000, -52.000, 192]}
+    start:       [102.500, 1.000, -46.500, 160]
+    exit: {event: 10001, manual_release: true, at: [102.500, 1.000, -46.500, 160], win: {event: 10000}}
+    music: {day: 88, night: 88, battle_solo: 88, battle_party: 88}
+    # They come up when a statue sees someone
+    mobs:
+      - Canoneer_Leader
+      - Commanders_Avatar
+      - Commanders_Manticore
+      - Commanders_Wyvern
+      - Cutpurse_Commander
+      - Hunter_Commander
+      - Invoker_Commander
+      - Leaders_Avatar
+      - Mendicant_Leader
+      - Priest_Commander
+      - Priest_Leader
+      - Regiment_Enchanter
+      - Regiment_Evoker
+      - Regiment_Fleetfoot
+      - Regiment_Knight
+      - Regiment_Medic
+      - Regiment_Pirate
+      - Regiment_Pugilist
+      - Regiment_Shinobi
+      - Regiment_Skullcrusher
+      - Regiment_Tamer
+      - Regiment_Troubador
+      - Regiments_Avatar
+      - Regiments_Coeurl
+      - Regiments_Wyvern
+      - Squadron_Enchanter
+      - Squadron_Evoker
+      - Squadron_Fleetfoot
+      - Squadron_Knight
+      - Squadron_Medic
+      - Squadron_Pirate
+      - Squadron_Pugilist
+      - Squadron_Shinobi
+      - Squadron_Skullcrusher
+      - Squadron_Tamer
+      - Squadron_Troubador
+      - Squadrons_Avatar
+      - Squadrons_Rabbit
+      - Squadrons_Wyvern
+      - Stalwart_Commander
+      - Warlock_Commander
     groups:
-      wave_1: [Corporal_Tombstone]
-      wave_2: [Squadron_Knight]
-      wave_3: [Squadron_Evoker]
+      wave_1:
+        - Corporal_Tombstone: [17981442, 17981447, 17981452, 17981457, 17981463, 17981469, 17981476, 17981486, 17981496, 17981503, 17981507, 17981511, 17981514, 17981518, 17981525, 17981532, 17981543, 17981553, 17981560, 17981567, 17981572, 17981577, 17981582, 17981587, 17981591, 17981597, 17981603, 17981609, 17981618, 17981623, 17981630, 17981635, 17981640, 17981644, 17981648, 17981652, 17981656, 17981663, 17981670, 17981674, 17981708, 17981716, 17981720, 17981724, 17981733, 17981737, 17981744, 17981771, 17981775, 17981777, 17981783]
+        - Overseers_Tombstone
+      wave_2:
+        - Corporal_Tombstone: [17981791, 17981795, 17981802, 17981809, 17981815, 17981820, 17981825, 17981832, 17981839, 17981844, 17981849, 17981858, 17981861, 17981864, 17981868, 17981876, 17981880, 17981884, 17981888, 17981918, 17981934, 17981938, 17981942, 17981948, 17981995, 17982000, 17982007, 17982014, 17982017, 17982022, 17982025, 17982029, 17982035, 17982039, 17982042, 17982051, 17982056, 17982065, 17982072, 17982076, 17982080, 17982084, 17982099, 17982105, 17982115, 17982117, 17982120, 17982122, 17982124, 17982126, 17982129]
+        - Halphas
+      # Capture needed: who else is in it, and where
+      wave_3:
+        - Disjoined_Elvaan
 
   # Everyone who enters joins the same run. It ends after the second wave.
   # TODO: Capture how many it holds. Once a day, and only while one is open: two hours at a time
   divergence_shared:
-    entrance:   footprints_2
-    slot:       1
-    min_level:  99
-    shared:     64
-    time_limit: 60
-    start:      [60.000, 1.500, -35.000]
-    exit: {event: 10000, manual_release: true, at: [85.450, 1.000, -70.000, 192]}
+    entrance:    footprints_2
+    slot:        1
+    min_level:   99
+    needs:       {key_item: empty_hourglass, consume: false}
+    shared:      64
+    time_limit:  60
+    start:       [102.500, 1.000, -46.500, 160]
+    exit: {event: 10001, manual_release: true, at: [85.450, 1.000, -70.000, 192], win: {event: 10000}}
+    music: {day: 88, night: 88, battle_solo: 88, battle_party: 88}
+    # They come up when a statue sees someone
+    mobs:
+      - Canoneer_Leader
+      - Commanders_Avatar
+      - Commanders_Manticore
+      - Commanders_Wyvern
+      - Cutpurse_Commander
+      - Hunter_Commander
+      - Invoker_Commander
+      - Leaders_Avatar
+      - Mendicant_Leader
+      - Priest_Commander
+      - Priest_Leader
+      - Regiment_Enchanter
+      - Regiment_Evoker
+      - Regiment_Fleetfoot
+      - Regiment_Knight
+      - Regiment_Medic
+      - Regiment_Pirate
+      - Regiment_Pugilist
+      - Regiment_Shinobi
+      - Regiment_Skullcrusher
+      - Regiment_Tamer
+      - Regiment_Troubador
+      - Regiments_Avatar
+      - Regiments_Coeurl
+      - Regiments_Wyvern
+      - Squadron_Enchanter
+      - Squadron_Evoker
+      - Squadron_Fleetfoot
+      - Squadron_Knight
+      - Squadron_Medic
+      - Squadron_Pirate
+      - Squadron_Pugilist
+      - Squadron_Shinobi
+      - Squadron_Skullcrusher
+      - Squadron_Tamer
+      - Squadron_Troubador
+      - Squadrons_Avatar
+      - Squadrons_Rabbit
+      - Squadrons_Wyvern
+      - Stalwart_Commander
+      - Warlock_Commander
     groups:
-      wave_1: [Corporal_Tombstone]
-      wave_2: [Squadron_Knight]
+      wave_1:
+        - Corporal_Tombstone: [17981442, 17981447, 17981452, 17981457, 17981463, 17981469, 17981476, 17981486, 17981496, 17981503, 17981507, 17981511, 17981514, 17981518, 17981525, 17981532, 17981543, 17981553, 17981560, 17981567, 17981572, 17981577, 17981582, 17981587, 17981591, 17981597, 17981603, 17981609, 17981618, 17981623, 17981630, 17981635, 17981640, 17981644, 17981648, 17981652, 17981656, 17981663, 17981670, 17981674, 17981708, 17981716, 17981720, 17981724, 17981733, 17981737, 17981744, 17981771, 17981775, 17981777, 17981783]
+        - Overseers_Tombstone
+      wave_2:
+        - Corporal_Tombstone: [17981791, 17981795, 17981802, 17981809, 17981815, 17981820, 17981825, 17981832, 17981839, 17981844, 17981849, 17981858, 17981861, 17981864, 17981868, 17981876, 17981880, 17981884, 17981888, 17981918, 17981934, 17981938, 17981942, 17981948, 17981995, 17982000, 17982007, 17982014, 17982017, 17982022, 17982025, 17982029, 17982035, 17982039, 17982042, 17982051, 17982056, 17982065, 17982072, 17982076, 17982080, 17982084, 17982099, 17982105, 17982115, 17982117, 17982120, 17982122, 17982124, 17982126, 17982129]
+        - Halphas

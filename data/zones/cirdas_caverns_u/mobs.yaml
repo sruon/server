@@ -56,107 +56,1779 @@ templates:
       spawn:
         type: [scripted]
 
+  Rufescent_Bat:
+    id:      8236
+    species: bat
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 257
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 4726
+
+  Doline_Bats:
+    id:      8237
+    species: flock_bat
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 263
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 5420
+
+  Estavelle_Acuex:
+    id:      8238
+    species: acuex
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2570
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 4936
+
+  Funguar_Abrupta:
+    id:      8239
+    species: funguar
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 376
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 3925
+
+  Abrupta_Spawn:
+    id:      8240
+    species: funguar
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2249
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 9416
+
+  Brumeblister_Obdella:
+    id:      8241
+    species: leech
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1934
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 3386
+
+  Pustulous_Obdella:
+    id:      8242
+    species: leech
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1934
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 5236
+
+  Recalcitrant_Umbril:
+    id:      8243
+    species: umbril
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2565
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 3641
+
+  Crustguzzler_Worm:
+    id:      8244
+    species: worm
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 426
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 3794
+
+  Pungent_Fungus:
+    id:      8245
+    species: funguar
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2775
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 2140
+
+  Bloodcurdling_Acuex:
+    id:      8246
+    species: acuex
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2570
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 4729
+
+  Alruna:
+    id:      8247
+    species: korrigan
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 301
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 4314
+
+  Shadeshawl_Obdella:
+    id:      8248
+    species: leech
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1934
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 3976
+
+  Nightmist_Umbril:
+    id:      8249
+    species: umbril
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2565
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 3875
+
+  Hornblende_Lizard:
+    id:      8250
+    species: ash_lizard
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 329
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 4581
+
+  Wrinkled_Toad:
+    id:      8251
+    species: toad
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2666
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 6111
+
+  Mistgorger_Lizard:
+    id:      8252
+    species: hill_lizard
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 328
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 5473
+
+  Flinthaze_Umbril:
+    id:      8253
+    species: umbril
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2565
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 4974
+
+  Unfettered_Twitherym:
+    id:      8254
+    species: twitherym
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2535
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Supernal_Chapuli:
+    id:      8255
+    species: chapuli
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2545
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Transcendent_Scorpion:
+    id:      8256
+    species: scolopendrid
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2107
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Mastop:
+    id:      8257
+    species: gnat
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2013
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Taxet:
+    id:      8258
+    species: coral_wamoura
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1809
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Muyingwa:
+    id:      8259
+    species: bztavian
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2500
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Fugacious_Eruca:
+    id:      8260
+    species: eruca
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 406
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        respawn: 120
+      stats:
+        hp: 19136
+
+  Fugacious_Beetle:
+    id:      8261
+    species: beetle
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 410
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        respawn: 120
+      stats:
+        hp: 19240
+
+  Fugacious_Diremite:
+    id:      8262
+    species: diremite
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1354
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        respawn: 120
+      stats:
+        hp: 19004
+
+  Fugacious_Luckybug:
+    id:      8263
+    species: ladybug
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2019
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        respawn: 120
+      stats:
+        hp: 18492
+
+  Faded_Craklaw:
+    id:      8264
+    species: craklaw
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2555
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Aberrant_Uragnite:
+    id:      8265
+    species: uragnite
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1362
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Divagating_Jagil:
+    id:      8266
+    species: pugil
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 349
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Nerrivik:
+    id:      8267
+    species: orobon
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1730
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Krabakarpo:
+    id:      8268
+    species: crab
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 358
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 55056
+
+  Dakuwaqa:
+    id:      8269
+    species: rockfin
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2505
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Fugacious_Crab:
+    id:      8270
+    species: crab
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 356
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        respawn: 120
+      stats:
+        hp: 19291
+
+  Fugacious_Kraken:
+    id:      8271
+    species: sea_monk
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 352
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        respawn: 120
+      stats:
+        hp: 19744
+
+  Fugacious_Toad:
+    id:      8272
+    species: toad
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2239
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        respawn: 120
+      stats:
+        hp: 18047
+
+  Volatile_Matamata:
+    id:      8273
+    species: matamata
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2560
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Perdurable_Raptor:
+    id:      8274
+    species: ruby_raptors
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1938
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Shimmering_Tarichuk:
+    id:      8275
+    species: eft
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1350
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 96892
+
+  Tutewehiwehi:
+    id:      8276
+    species: peiste
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2016
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 95163
+
+  Kurma:
+    id:      8277
+    species: adamantoise
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2376
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 100104
+
+  Tojil:
+    id:      8278
+    species: gabbrath
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2515
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Fugacious_Lizard:
+    id:      8279
+    species: ash_lizard
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 329
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        respawn: 120
+      stats:
+        hp: 19863
+
+  Fugacious_Eft:
+    id:      8280
+    species: eft
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1349
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        respawn: 120
+      stats:
+        hp: 19829
+
+  Fugacious_Bugard:
+    id:      8281
+    species: bugard
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1351
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        respawn: 120
+      stats:
+        hp: 20024
+
+  Fugacious_Wivre:
+    id:      8282
+    species: wivre
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1788
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        respawn: 120
+      stats:
+        hp: 20058
+
+  Ingrid:
+    id:      8283
+    species: humes
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2739
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Gargouille_Drudge:
+    id:      8284
+    species: gargouille
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2225
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 3288
+
+  Noble_Warrior:
+    id:      8285
+    species: humes
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2671
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Darrcuiln:
+    id:      8286
+    species: collared_lynx
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2662
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Arciela:
+    id:      8287
+    species: humes
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2670
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Velkk_Shadesifter:
+    id:      8288
+    species: blue_velkk
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2520
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 19192
+
+  Velkk_Factotum:
+    id:      8289
+    species: blue_velkk
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2525
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 19436
+
+  Velkk_Skullgrinder:
+    id:      8290
+    species: blue_velkk
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2520
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 20845
+
+  Mudmange_Lapinion:
+    id:      8291
+    species: rabbit
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1937
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 20927
+
+  Velkk_Prophet:
+    id:      8292
+    species: unclassified
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2526
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 17996
+
+  Trunktusk_Razz:
+    id:      8293
+    species: raaz
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2600
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 21390
+
+  Velkk_Spellslinger:
+    id:      8294
+    species: blue_velkk
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2525
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 18562
+
+  Velkk_Campaigner:
+    id:      8295
+    species: unclassified
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2526
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 20208
+
+  Velkk_Serpentslasher:
+    id:      8296
+    species: unclassified
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2521
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 20608
+
+  Velkks_Puk:
+    id:      8297
+    species: puk
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1744
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 19682
+
+  Adit_Crab:
+    id:      8298
+    species: crab
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 356
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 17321
+
+  Bunkerback_Craklaw:
+    id:      8299
+    species: craklaw
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2555
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 17892
+
+  Bellicosiraptor:
+    id:      8300
+    species: ruby_raptors
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1938
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 20606
+
+  Hulking_Matamata:
+    id:      8301
+    species: matamata
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2560
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 20241
+
+  Wasptrap:
+    id:      8302
+    species: flytrap
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1345
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 25021
+
+  Burbling_Snapweed:
+    id:      8303
+    species: snapweed
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2550
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 21284
+
+  Stoneripper_Chapuli:
+    id:      8304
+    species: chapuli
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2545
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 21529
+
+  Prickly_Wasp:
+    id:      8305
+    species: yellow_bee
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1936
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 20028
+
+  Ymmr-Ulvid_Gloomlight:
+    id:      8306
+    species: blue_velkk
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2520
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Occult_Adherent:
+    id:      8307
+    species: blue_velkk
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2520
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 57614
+
+  Fleet_Adherent:
+    id:      8308
+    species: blue_velkk
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2520
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Durs-Vike_Deathspell:
+    id:      8309
+    species: blue_velkk
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2525
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Steadfast_Adherent:
+    id:      8310
+    species: unclassified
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2526
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 58084
+
+  Hexbreaking_Adherent:
+    id:      8311
+    species: blue_velkk
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2525
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Furtive_Adherent:
+    id:      8312
+    species: unclassified
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2526
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Honed_Adherent:
+    id:      8313
+    species: blue_velkk
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2525
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Martial_Adherent:
+    id:      8314
+    species: blue_velkk
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2520
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Ignor-Mnt_Stealthslayer:
+    id:      8315
+    species: blue_velkk
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2520
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Tryl-Wuj_Wingrip:
+    id:      8316
+    species: unclassified
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2521
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Tryl-Wujs_Peapuk:
+    id:      8317
+    species: puk
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1745
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Insidious_Adherent:
+    id:      8318
+    species: blue_velkk
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2525
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Liij-Vok_Waxwane:
+    id:      8319
+    species: unclassified
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2526
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Brash_Gramk-Droog:
+    id:      8320
+    species: blue_velkk
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2590
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Vanquisher_Gramk-Droog:
+    id:      8382
+    species: blue_velkk
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2590
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Gramk-Droog:
+    id:      8381
+    species: blue_velkk
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2590
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Brawny_Adherent:
+    id:      8321
+    species: blue_velkk
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2520
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Dhokmak:
+    id:      8322
+    species: unclassified
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2625
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Malignant_Acuex:
+    id:      8323
+    species: acuex
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2570
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 19175
+
 spawns:
   17887233:
-    script: Rufescent_Bat
+    template: Rufescent_Bat
+    at:       [19.509, 20.270, 244.905, 89]
+    level:    [105, 105]
   17887234:
-    script: Rufescent_Bat
+    template: Rufescent_Bat
+    at:       [4.900, 19.266, 241.098, 199]
+    level:    [105, 105]
   17887235:
-    script: Doline_Bats
+    template: Doline_Bats
+    at:       [44.013, 18.875, 230.272, 0]
+    level:    [105, 105]
   17887236:
-    script: Doline_Bats
+    template: Doline_Bats
+    at:       [43.519, 19.498, 236.470, 0]
+    level:    [105, 105]
   17887237:
-    script: Doline_Bats
+    template: Doline_Bats
+    at:       [-0.997, 19.446, 252.215, 0]
+    level:    [105, 105]
   17887238:
-    script: Doline_Bats
+    template: Doline_Bats
+    at:       [36.124, 19.533, 231.416, 0]
+    level:    [105, 105]
   17887239:
-    script: Estavelle_Acuex
+    template: Estavelle_Acuex
+    at:       [10.975, 19.214, 235.255, 0]
+    level:    [105, 105]
   17887240:
-    script: Estavelle_Acuex
+    template: Estavelle_Acuex
+    at:       [27.720, 19.391, 227.015, 0]
+    level:    [105, 105]
   17887241:
-    script: Estavelle_Acuex
+    template: Estavelle_Acuex
+    at:       [-4.143, 19.071, 249.245, 0]
+    level:    [105, 105]
   17887242:
-    script: Estavelle_Acuex
+    template: Estavelle_Acuex
+    at:       [44.073, 19.515, 237.024, 0]
+    level:    [105, 105]
   17887243:
-    script: Funguar_Abrupta
+    template: Funguar_Abrupta
+    at:       [-61.373, 20.525, 126.300, 116]
+    level:    [105, 105]
   17887244:
-    script: Funguar_Abrupta
+    template: Funguar_Abrupta
+    at:       [-55.426, 19.005, 139.978, 196]
+    level:    [105, 105]
   17887245:
-    script: Abrupta_Spawn
+    template: Abrupta_Spawn
+    at:       [-57.544, 19.262, 105.019, 154]
+    level:    [105, 105]
   17887246:
-    script: Abrupta_Spawn
+    template: Abrupta_Spawn
+    at:       [-63.243, 20.206, 123.549, 54]
+    level:    [105, 105]
   17887247:
-    script: Abrupta_Spawn
+    template: Abrupta_Spawn
+    at:       [-57.127, 20.072, 112.039, 55]
+    level:    [105, 105]
   17887248:
-    script: Estavelle_Acuex
+    template: Estavelle_Acuex
+    at:       [-53.422, 20.580, 134.351, 0]
+    level:    [105, 105]
   17887249:
-    script: Estavelle_Acuex
+    template: Estavelle_Acuex
+    at:       [-57.330, 18.825, 102.020, 0]
+    level:    [105, 105]
   17887250:
-    script: Estavelle_Acuex
+    template: Estavelle_Acuex
+    at:       [-56.746, 20.361, 135.933, 0]
+    level:    [105, 105]
   17887251:
-    script: Estavelle_Acuex
+    template: Estavelle_Acuex
+    at:       [-64.296, 18.500, 141.216, 0]
+    level:    [105, 105]
   17887252:
-    script: Estavelle_Acuex
+    template: Estavelle_Acuex
+    at:       [-54.531, 18.844, 108.337, 0]
+    level:    [105, 105]
   17887253:
-    script: Brumeblister_Obdella
+    template: Brumeblister_Obdella
+    at:       [193.607, 19.442, 272.846, 231]
+    level:    [105, 105]
   17887254:
-    script: Brumeblister_Obdella
+    template: Brumeblister_Obdella
+    at:       [221.533, 20.167, 272.140, 220]
+    level:    [105, 105]
   17887255:
-    script: Pustulous_Obdella
+    template: Pustulous_Obdella
+    at:       [234.024, 19.614, 291.836, 48]
+    level:    [105, 105]
   17887256:
-    script: Pustulous_Obdella
+    template: Pustulous_Obdella
+    at:       [214.074, 19.340, 266.732, 138]
+    level:    [105, 105]
   17887257:
-    script: Recalcitrant_Umbril
+    template: Recalcitrant_Umbril
+    at:       [201.860, 19.500, 274.224, 165]
+    level:    [105, 105]
   17887258:
-    script: Recalcitrant_Umbril
+    template: Recalcitrant_Umbril
+    at:       [242.283, 19.580, 287.055, 124]
+    level:    [105, 105]
   17887259:
-    script: Recalcitrant_Umbril
+    template: Recalcitrant_Umbril
+    at:       [192.499, 19.851, 280.895, 184]
+    level:    [105, 105]
   17887260:
-    script: Recalcitrant_Umbril
+    template: Recalcitrant_Umbril
+    at:       [205.513, 19.501, 280.406, 100]
+    level:    [105, 105]
   17887261:
-    script: Recalcitrant_Umbril
+    template: Recalcitrant_Umbril
+    at:       [228.760, 20.086, 289.869, 12]
+    level:    [105, 105]
   17887262:
-    script: Recalcitrant_Umbril
+    template: Recalcitrant_Umbril
+    at:       [191.187, 19.039, 270.281, 7]
+    level:    [105, 105]
   17887263:
-    script: Crustguzzler_Worm
+    template: Crustguzzler_Worm
+    at:       [316.719, 29.557, 351.739, 44]
+    level:    [105, 105]
   17887264:
-    script: Crustguzzler_Worm
+    template: Crustguzzler_Worm
+    at:       [320.442, 29.547, 354.392, 151]
+    level:    [105, 105]
   17887265:
-    script: Recalcitrant_Umbril
+    template: Recalcitrant_Umbril
+    at:       [314.510, 29.476, 366.721, 0]
+    level:    [105, 105]
   17887266:
-    script: Recalcitrant_Umbril
+    template: Recalcitrant_Umbril
+    at:       [322.696, 29.500, 348.793, 0]
+    level:    [105, 105]
   17887267:
-    script: Recalcitrant_Umbril
+    template: Recalcitrant_Umbril
+    at:       [331.467, 29.467, 353.633, 0]
+    level:    [105, 105]
   17887268:
-    script: Recalcitrant_Umbril
+    template: Recalcitrant_Umbril
+    at:       [325.098, 29.282, 367.112, 0]
+    level:    [105, 105]
   17887269:
-    script: Pustulous_Obdella
+    template: Pustulous_Obdella
+    at:       [316.425, 29.301, 362.446, 94]
+    level:    [105, 105]
   17887270:
-    script: Pustulous_Obdella
+    template: Pustulous_Obdella
+    at:       [315.196, 29.455, 356.744, 88]
+    level:    [105, 105]
   17887271:
-    script: Pustulous_Obdella
+    template: Pustulous_Obdella
+    at:       [322.417, 29.717, 354.895, 197]
+    level:    [105, 105]
   17887272:
-    script: Pustulous_Obdella
+    template: Pustulous_Obdella
+    at:       [310.619, 29.294, 362.924, 218]
+    level:    [105, 105]
   17887273:
-    script: Pungent_Fungus
+    template: Pungent_Fungus
+    at:       [368.157, 29.509, 194.256, 97]
+    level:    [1, 1]
   17887274:
-    script: Pungent_Fungus
+    template: Pungent_Fungus
+    at:       [350.352, 28.945, 195.453, 80]
+    level:    [1, 1]
   17887275:
-    script: Bloodcurdling_Acuex
+    template: Bloodcurdling_Acuex
+    at:       [352.899, 29.407, 204.523, 124]
+    level:    [105, 105]
   17887276:
-    script: Bloodcurdling_Acuex
+    template: Bloodcurdling_Acuex
+    at:       [364.208, 29.307, 201.827, 0]
+    level:    [105, 105]
   17887277:
-    script: Bloodcurdling_Acuex
+    template: Bloodcurdling_Acuex
+    at:       [370.127, 29.014, 203.336, 0]
+    level:    [105, 105]
   17887278:
-    script: Abrupta_Spawn
+    template: Abrupta_Spawn
+    at:       [357.550, 29.273, 203.586, 0]
+    level:    [105, 105]
   17887279:
-    script: Abrupta_Spawn
+    template: Abrupta_Spawn
+    at:       [369.631, 29.333, 202.572, 0]
+    level:    [105, 105]
   17887280:
-    script: Abrupta_Spawn
+    template: Abrupta_Spawn
+    at:       [369.048, 29.590, 196.059, 0]
+    level:    [105, 105]
   17887281:
-    script: Abrupta_Spawn
+    template: Abrupta_Spawn
+    at:       [358.292, 29.671, 206.809, 0]
+    level:    [105, 105]
   17887282:
-    script: Abrupta_Spawn
+    template: Abrupta_Spawn
+    at:       [364.384, 29.264, 188.824, 0]
+    level:    [105, 105]
   17887283:
     script: Sanguinary_Clot
   17887284:
@@ -168,25 +1840,45 @@ spawns:
   17887287:
     script: Doline_Bats
   17887288:
-    script: Alruna
+    template: Alruna
+    at:       [196.501, 19.586, 351.855, 192]
+    level:    [105, 105]
   17887289:
-    script: Alruna
+    template: Alruna
+    at:       [208.897, 19.074, 355.361, 23]
+    level:    [105, 105]
   17887290:
-    script: Shadeshawl_Obdella
+    template: Shadeshawl_Obdella
+    at:       [189.378, 19.514, 367.061, 0]
+    level:    [105, 105]
   17887291:
-    script: Shadeshawl_Obdella
+    template: Shadeshawl_Obdella
+    at:       [204.034, 19.388, 368.047, 38]
+    level:    [105, 105]
   17887292:
-    script: Shadeshawl_Obdella
+    template: Shadeshawl_Obdella
+    at:       [192.725, 19.456, 366.616, 32]
+    level:    [105, 105]
   17887293:
-    script: Nightmist_Umbril
+    template: Nightmist_Umbril
+    at:       [200.510, 19.724, 366.977, 250]
+    level:    [105, 105]
   17887294:
-    script: Nightmist_Umbril
+    template: Nightmist_Umbril
+    at:       [189.879, 19.698, 361.583, 254]
+    level:    [105, 105]
   17887295:
-    script: Nightmist_Umbril
+    template: Nightmist_Umbril
+    at:       [196.048, 19.716, 367.770, 253]
+    level:    [105, 105]
   17887296:
-    script: Nightmist_Umbril
+    template: Nightmist_Umbril
+    at:       [203.184, 19.489, 362.815, 126]
+    level:    [105, 105]
   17887297:
-    script: Nightmist_Umbril
+    template: Nightmist_Umbril
+    at:       [196.038, 19.312, 361.378, 45]
+    level:    [105, 105]
   17887298:
     script: Emberblaze_Spider
   17887299:
@@ -200,39 +1892,73 @@ spawns:
   17887303:
     script: Sootscuttle_Spider
   17887304:
-    script: Hornblende_Lizard
+    template: Hornblende_Lizard
+    at:       [-81.401, 29.290, 331.639, 108]
+    level:    [105, 105]
   17887305:
-    script: Hornblende_Lizard
+    template: Hornblende_Lizard
+    at:       [-81.797, 29.582, 316.398, 149]
+    level:    [105, 105]
   17887306:
-    script: Wrinkled_Toad
+    template: Wrinkled_Toad
+    at:       [-79.238, 29.178, 325.380, 17]
+    level:    [105, 105]
   17887307:
-    script: Wrinkled_Toad
+    template: Wrinkled_Toad
+    at:       [-60.235, 29.609, 310.297, 246]
+    level:    [105, 105]
   17887308:
-    script: Wrinkled_Toad
+    template: Wrinkled_Toad
+    at:       [-88.896, 29.448, 325.123, 107]
+    level:    [105, 105]
   17887309:
-    script: Wrinkled_Toad
+    template: Wrinkled_Toad
+    at:       [-66.552, 29.614, 311.281, 11]
+    level:    [105, 105]
   17887310:
-    script: Wrinkled_Toad
+    template: Wrinkled_Toad
+    at:       [-66.672, 29.474, 315.311, 237]
+    level:    [105, 105]
   17887311:
-    script: Mistgorger_Lizard
+    template: Mistgorger_Lizard
+    at:       [-83.547, 29.427, 324.394, 99]
+    level:    [105, 105]
   17887312:
-    script: Mistgorger_Lizard
+    template: Mistgorger_Lizard
+    at:       [-61.844, 29.496, 331.910, 233]
+    level:    [105, 105]
   17887313:
-    script: Mistgorger_Lizard
+    template: Mistgorger_Lizard
+    at:       [-34.439, 29.365, 314.099, 235]
+    level:    [105, 105]
   17887314:
-    script: Flinthaze_Umbril
+    template: Flinthaze_Umbril
+    at:       [39.941, 29.279, 326.725, 232]
+    level:    [105, 105]
   17887315:
-    script: Pungent_Fungus
+    template: Pungent_Fungus
+    at:       [41.578, 29.840, 311.610, 45]
+    level:    [1, 1]
   17887316:
-    script: Pungent_Fungus
+    template: Pungent_Fungus
+    at:       [49.802, 29.470, 328.758, 104]
+    level:    [1, 1]
   17887317:
-    script: Pungent_Fungus
+    template: Pungent_Fungus
+    at:       [37.969, 29.500, 321.205, 26]
+    level:    [1, 1]
   17887318:
-    script: Pungent_Fungus
+    template: Pungent_Fungus
+    at:       [32.185, 29.457, 307.871, 45]
+    level:    [1, 1]
   17887319:
-    script: Pungent_Fungus
+    template: Pungent_Fungus
+    at:       [28.156, 28.909, 313.264, 69]
+    level:    [1, 1]
   17887320:
-    script: Pungent_Fungus
+    template: Pungent_Fungus
+    at:       [48.788, 29.335, 312.072, 20]
+    level:    [1, 1]
   17887321:
     script: Cinnabar_Spider
   17887322:
@@ -310,221 +2036,435 @@ spawns:
   17887358:
     script: Sepulchral_Lizard
   17887359:
-    script: Unfettered_Twitherym
+    template: Unfettered_Twitherym
+    at:       [-58.204, 30.043, 323.774, 112]
+    level:    [110, 110]
   17887360:
-    script: Supernal_Chapuli
+    template: Supernal_Chapuli
+    at:       [-0.502, 29.332, 300.015, 125]
+    level:    [110, 110]
   17887361:
-    script: Transcendent_Scorpion
+    template: Transcendent_Scorpion
+    at:       [-38.772, 29.040, 306.728, 105]
+    level:    [110, 110]
   17887362:
-    script: Mastop
+    template: Mastop
+    at:       [-29.027, 29.829, 445.780, 54]
+    level:    [113, 113]
   17887363:
-    script: Taxet
+    template: Taxet
+    at:       [49.120, 29.256, 460.960, 118]
+    level:    [113, 113]
   17887364:
-    script: Muyingwa
+    template: Muyingwa
+    at:       [-95.624, 30.149, 513.098, 50]
+    level:    [119, 119]
   17887365:
-    script: Fugacious_Eruca
+    template: Fugacious_Eruca
+    at:       [33.582, 29.482, 318.572, 103]
+    level:    [106, 106]
   17887366:
-    script: Fugacious_Eruca
+    template: Fugacious_Eruca
+    at:       [45.397, 29.256, 311.911, 117]
+    level:    [106, 106]
   17887367:
-    script: Fugacious_Eruca
+    template: Fugacious_Eruca
+    at:       [-190.900, 29.468, 366.802, 50]
+    level:    [106, 106]
   17887368:
-    script: Fugacious_Eruca
+    template: Fugacious_Eruca
+    at:       [-37.355, 29.132, 313.738, 48]
+    level:    [106, 106]
   17887369:
-    script: Fugacious_Beetle
+    template: Fugacious_Beetle
+    at:       [40.364, 29.424, 318.036, 7]
+    level:    [106, 106]
   17887370:
-    script: Fugacious_Beetle
+    template: Fugacious_Beetle
+    at:       [-84.003, 29.453, 321.955, 189]
+    level:    [106, 106]
   17887371:
-    script: Fugacious_Beetle
+    template: Fugacious_Beetle
+    at:       [-82.431, 29.202, 329.185, 146]
+    level:    [106, 106]
   17887372:
-    script: Fugacious_Diremite
+    template: Fugacious_Diremite
+    at:       [45.422, 29.511, 319.594, 101]
+    level:    [106, 106]
   17887373:
-    script: Fugacious_Diremite
+    template: Fugacious_Diremite
+    at:       [34.579, 29.613, 327.278, 197]
+    level:    [106, 106]
   17887374:
-    script: Fugacious_Diremite
+    template: Fugacious_Diremite
+    at:       [-203.262, 29.387, 350.894, 117]
+    level:    [106, 106]
   17887375:
-    script: Fugacious_Eruca
+    template: Fugacious_Eruca
+    at:       [2.810, 29.590, 405.118, 87]
+    level:    [106, 106]
   17887376:
-    script: Fugacious_Eruca
+    template: Fugacious_Eruca
+    at:       [11.834, 29.225, 451.089, 228]
+    level:    [106, 106]
   17887377:
-    script: Fugacious_Eruca
+    template: Fugacious_Eruca
+    at:       [68.788, 29.625, 495.724, 77]
+    level:    [106, 106]
   17887378:
-    script: Fugacious_Eruca
+    template: Fugacious_Eruca
+    at:       [2.894, 29.874, 417.721, 85]
+    level:    [106, 106]
   17887379:
-    script: Fugacious_Beetle
+    template: Fugacious_Beetle
+    at:       [52.884, 29.724, 472.542, 179]
+    level:    [106, 106]
   17887380:
-    script: Fugacious_Beetle
+    template: Fugacious_Beetle
+    at:       [-26.341, 29.729, 429.477, 35]
+    level:    [106, 106]
   17887381:
-    script: Fugacious_Beetle
+    template: Fugacious_Beetle
+    at:       [-7.271, 29.308, 397.440, 95]
+    level:    [106, 106]
   17887382:
-    script: Fugacious_Luckybug
+    template: Fugacious_Luckybug
+    at:       [117.660, 29.271, 565.979, 104]
+    level:    [106, 106]
   17887383:
-    script: Fugacious_Luckybug
+    template: Fugacious_Luckybug
+    at:       [87.316, 28.773, 489.266, 141]
+    level:    [106, 106]
   17887384:
-    script: Fugacious_Luckybug
+    template: Fugacious_Luckybug
+    at:       [5.408, 30.220, 419.867, 149]
+    level:    [106, 106]
   17887385:
-    script: Fugacious_Beetle
+    template: Fugacious_Beetle
+    at:       [-103.788, 29.561, 515.791, 38]
+    level:    [106, 106]
   17887386:
-    script: Fugacious_Beetle
+    template: Fugacious_Beetle
+    at:       [-93.799, 29.676, 535.618, 105]
+    level:    [106, 106]
   17887387:
-    script: Fugacious_Diremite
+    template: Fugacious_Diremite
+    at:       [-100.871, 30.390, 519.022, 169]
+    level:    [106, 106]
   17887388:
-    script: Fugacious_Diremite
+    template: Fugacious_Diremite
+    at:       [-73.259, 29.437, 513.192, 150]
+    level:    [106, 106]
   17887389:
-    script: Fugacious_Diremite
+    template: Fugacious_Diremite
+    at:       [-70.502, 29.481, 555.987, 29]
+    level:    [106, 106]
   17887390:
-    script: Fugacious_Diremite
+    template: Fugacious_Diremite
+    at:       [-79.744, 29.955, 535.245, 137]
+    level:    [106, 106]
   17887391:
-    script: Fugacious_Luckybug
+    template: Fugacious_Luckybug
+    at:       [-63.119, 29.383, 499.157, 44]
+    level:    [106, 106]
   17887392:
-    script: Fugacious_Luckybug
+    template: Fugacious_Luckybug
+    at:       [-72.649, 29.525, 524.151, 104]
+    level:    [106, 109]
   17887393:
-    script: Fugacious_Luckybug
+    template: Fugacious_Luckybug
+    at:       [-68.186, 29.811, 539.126, 71]
+    level:    [106, 107]
   17887394:
-    script: Fugacious_Luckybug
+    template: Fugacious_Luckybug
+    at:       [-115.108, 29.995, 527.583, 194]
+    level:    [106, 107]
   17887395:
-    script: Faded_Craklaw
+    template: Faded_Craklaw
+    at:       [449.882, 29.163, 355.808, 234]
+    level:    [110, 110]
   17887396:
-    script: Aberrant_Uragnite
+    template: Aberrant_Uragnite
+    at:       [217.605, 30.313, 477.834, 84]
+    level:    [110, 110]
   17887397:
-    script: Divagating_Jagil
+    template: Divagating_Jagil
+    at:       [459.611, 29.486, 355.318, 167]
+    level:    [110, 110]
   17887398:
-    script: Nerrivik
+    template: Nerrivik
+    at:       [-24.219, 29.692, 428.952, 219]
+    level:    [113, 113]
   17887399:
-    script: Krabakarpo
+    template: Krabakarpo
+    at:       [-8.352, 29.739, 428.743, 166]
+    level:    [113, 113]
   17887400:
-    script: Dakuwaqa
+    template: Dakuwaqa
+    at:       [-88.114, 29.777, 539.399, 104]
+    level:    [119, 119]
   17887401:
-    script: Fugacious_Crab
+    template: Fugacious_Crab
+    at:       [445.114, 29.645, 352.733, 106]
+    level:    [106, 106]
   17887402:
-    script: Fugacious_Crab
+    template: Fugacious_Crab
+    at:       [403.581, 29.262, 366.599, 76]
+    level:    [106, 106]
   17887403:
-    script: Fugacious_Crab
+    template: Fugacious_Crab
+    at:       [384.309, 29.339, 380.364, 173]
+    level:    [106, 106]
   17887404:
-    script: Fugacious_Crab
+    template: Fugacious_Crab
+    at:       [209.575, 27.033, 495.321, 39]
+    level:    [106, 106]
   17887405:
-    script: Fugacious_Kraken
+    template: Fugacious_Kraken
+    at:       [446.364, 29.537, 350.231, 247]
+    level:    [106, 106]
   17887406:
-    script: Fugacious_Kraken
+    template: Fugacious_Kraken
+    at:       [278.704, 29.448, 488.375, 243]
+    level:    [106, 106]
   17887407:
-    script: Fugacious_Kraken
+    template: Fugacious_Kraken
+    at:       [421.182, 30.191, 358.146, 50]
+    level:    [106, 106]
   17887408:
-    script: Fugacious_Toad
+    template: Fugacious_Toad
+    at:       [211.562, 28.961, 455.806, 250]
+    level:    [106, 108]
   17887409:
-    script: Fugacious_Toad
+    template: Fugacious_Toad
+    at:       [203.075, 30.062, 463.665, 206]
+    level:    [106, 108]
   17887410:
-    script: Fugacious_Toad
+    template: Fugacious_Toad
+    at:       [429.702, 29.436, 350.707, 87]
+    level:    [106, 109]
   17887411:
-    script: Fugacious_Crab
+    template: Fugacious_Crab
+    at:       [99.199, 29.850, 490.092, 208]
+    level:    [106, 106]
   17887412:
-    script: Fugacious_Crab
+    template: Fugacious_Crab
+    at:       [7.510, 29.511, 389.927, 42]
+    level:    [106, 106]
   17887413:
-    script: Fugacious_Crab
+    template: Fugacious_Crab
+    at:       [77.937, 29.199, 492.806, 138]
+    level:    [106, 106]
   17887414:
-    script: Fugacious_Crab
+    template: Fugacious_Crab
+    at:       [10.495, 29.384, 432.125, 160]
+    level:    [106, 106]
   17887415:
-    script: Fugacious_Kraken
+    template: Fugacious_Kraken
+    at:       [55.621, 29.206, 468.443, 89]
+    level:    [106, 106]
   17887416:
-    script: Fugacious_Kraken
+    template: Fugacious_Kraken
+    at:       [1.931, 29.333, 405.575, 215]
+    level:    [106, 108]
   17887417:
-    script: Fugacious_Kraken
+    template: Fugacious_Kraken
+    at:       [-31.512, 29.449, 426.212, 32]
+    level:    [106, 108]
   17887418:
-    script: Fugacious_Crab
+    template: Fugacious_Crab
+    at:       [6.605, 29.295, 447.368, 120]
+    level:    [106, 108]
   17887419:
-    script: Fugacious_Crab
+    template: Fugacious_Crab
+    at:       [-51.024, 29.478, 426.276, 225]
+    level:    [106, 109]
   17887420:
     script: Fugacious_Crab
   17887421:
-    script: Fugacious_Kraken
+    template: Fugacious_Kraken
+    at:       [-101.761, 30.218, 519.172, 193]
+    level:    [106, 108]
   17887422:
-    script: Fugacious_Kraken
+    template: Fugacious_Kraken
+    at:       [-111.790, 29.285, 512.185, 228]
+    level:    [106, 107]
   17887423:
-    script: Fugacious_Crab
+    template: Fugacious_Crab
+    at:       [-73.028, 29.421, 563.978, 95]
+    level:    [106, 109]
   17887424:
-    script: Fugacious_Crab
+    template: Fugacious_Crab
+    at:       [-67.469, 29.637, 529.195, 205]
+    level:    [106, 106]
   17887425:
-    script: Fugacious_Crab
+    template: Fugacious_Crab
+    at:       [-113.401, 29.937, 524.934, 87]
+    level:    [106, 108]
   17887426:
-    script: Fugacious_Crab
+    template: Fugacious_Crab
+    at:       [-99.509, 29.660, 530.608, 117]
+    level:    [106, 109]
   17887427:
-    script: Fugacious_Toad
+    template: Fugacious_Toad
+    at:       [-113.434, 29.595, 509.003, 163]
+    level:    [106, 109]
   17887428:
-    script: Fugacious_Toad
+    template: Fugacious_Toad
+    at:       [-87.616, 29.474, 567.989, 170]
+    level:    [106, 109]
   17887429:
-    script: Fugacious_Toad
+    template: Fugacious_Toad
+    at:       [-69.441, 29.651, 551.696, 63]
+    level:    [106, 108]
   17887430:
-    script: Fugacious_Toad
+    template: Fugacious_Toad
+    at:       [-75.378, 29.415, 528.997, 180]
+    level:    [106, 108]
   17887431:
-    script: Volatile_Matamata
+    template: Volatile_Matamata
+    at:       [-238.179, 29.472, 129.843, 241]
+    level:    [109, 110]
   17887432:
-    script: Perdurable_Raptor
+    template: Perdurable_Raptor
+    at:       [-149.542, 29.445, -19.906, 133]
+    level:    [109, 110]
   17887433:
-    script: Shimmering_Tarichuk
+    template: Shimmering_Tarichuk
+    at:       [-203.527, 29.827, 108.323, 187]
+    level:    [108, 110]
   17887434:
-    script: Tutewehiwehi
+    template: Tutewehiwehi
+    at:       [-128.986, 29.517, -200.656, 86]
+    level:    [108, 113]
   17887435:
-    script: Kurma
+    template: Kurma
+    at:       [-62.427, 30.272, -247.338, 46]
+    level:    [113, 113]
   17887436:
-    script: Tojil
+    template: Tojil
+    at:       [7.098, 29.520, -440.843, 45]
+    level:    [119, 119]
   17887437:
-    script: Fugacious_Lizard
+    template: Fugacious_Lizard
+    at:       [-42.866, 29.485, -77.625, 149]
+    level:    [106, 106]
   17887438:
-    script: Fugacious_Lizard
+    template: Fugacious_Lizard
+    at:       [-192.615, 29.479, 74.361, 207]
+    level:    [106, 109]
   17887439:
-    script: Fugacious_Lizard
+    template: Fugacious_Lizard
+    at:       [-196.594, 29.420, 124.321, 101]
+    level:    [106, 106]
   17887440:
-    script: Fugacious_Lizard
+    template: Fugacious_Lizard
+    at:       [-50.224, 29.466, -73.131, 172]
+    level:    [106, 108]
   17887441:
-    script: Fugacious_Eft
+    template: Fugacious_Eft
+    at:       [-194.350, 29.131, -43.280, 25]
+    level:    [106, 107]
   17887442:
-    script: Fugacious_Eft
+    template: Fugacious_Eft
+    at:       [-202.644, 29.372, -36.823, 108]
+    level:    [106, 106]
   17887443:
-    script: Fugacious_Eft
+    template: Fugacious_Eft
+    at:       [-47.077, 29.432, -84.497, 15]
+    level:    [106, 106]
   17887444:
-    script: Fugacious_Bugard
+    template: Fugacious_Bugard
+    at:       [-194.198, 29.555, -38.989, 249]
+    level:    [106, 106]
   17887445:
-    script: Fugacious_Bugard
+    template: Fugacious_Bugard
+    at:       [-199.097, 30.265, 99.009, 49]
+    level:    [106, 106]
   17887446:
-    script: Fugacious_Bugard
+    template: Fugacious_Bugard
+    at:       [-196.285, 30.069, 108.705, 92]
+    level:    [106, 106]
   17887447:
-    script: Fugacious_Lizard
+    template: Fugacious_Lizard
+    at:       [-129.190, 29.527, -204.074, 76]
+    level:    [106, 106]
   17887448:
-    script: Fugacious_Lizard
+    template: Fugacious_Lizard
+    at:       [-128.547, 29.425, -193.672, 194]
+    level:    [106, 106]
   17887449:
-    script: Fugacious_Lizard
+    template: Fugacious_Lizard
+    at:       [-41.463, 29.645, -154.882, 159]
+    level:    [106, 106]
   17887450:
-    script: Fugacious_Lizard
+    template: Fugacious_Lizard
+    at:       [-61.803, 30.284, -253.744, 239]
+    level:    [106, 106]
   17887451:
-    script: Fugacious_Eft
+    template: Fugacious_Eft
+    at:       [-43.415, 29.443, -163.832, 45]
+    level:    [106, 106]
   17887452:
-    script: Fugacious_Eft
+    template: Fugacious_Eft
+    at:       [-39.518, 29.450, -162.953, 95]
+    level:    [106, 106]
   17887453:
-    script: Fugacious_Eft
+    template: Fugacious_Eft
+    at:       [-48.519, 30.132, -259.865, 41]
+    level:    [106, 106]
   17887454:
-    script: Fugacious_Wivre
+    template: Fugacious_Wivre
+    at:       [-39.562, 29.006, -170.449, 117]
+    level:    [106, 106]
   17887455:
-    script: Fugacious_Wivre
+    template: Fugacious_Wivre
+    at:       [-42.676, 29.444, -162.547, 44]
+    level:    [106, 106]
   17887456:
-    script: Fugacious_Wivre
+    template: Fugacious_Wivre
+    at:       [-21.757, 29.489, -254.460, 191]
+    level:    [106, 106]
   17887457:
-    script: Fugacious_Eft
+    template: Fugacious_Eft
+    at:       [-8.460, 29.576, -428.722, 232]
+    level:    [106, 106]
   17887458:
-    script: Fugacious_Eft
+    template: Fugacious_Eft
+    at:       [0.516, 29.393, -404.459, 139]
+    level:    [106, 106]
   17887459:
-    script: Fugacious_Bugard
+    template: Fugacious_Bugard
+    at:       [-9.223, 29.456, -398.027, 217]
+    level:    [106, 106]
   17887460:
-    script: Fugacious_Bugard
+    template: Fugacious_Bugard
+    at:       [-6.308, 29.916, -418.093, 151]
+    level:    [106, 106]
   17887461:
-    script: Fugacious_Bugard
+    template: Fugacious_Bugard
+    at:       [2.275, 29.788, -417.289, 245]
+    level:    [106, 106]
   17887462:
-    script: Fugacious_Bugard
+    template: Fugacious_Bugard
+    at:       [15.027, 30.133, -390.958, 228]
+    level:    [106, 106]
   17887463:
-    script: Fugacious_Wivre
+    template: Fugacious_Wivre
+    at:       [-4.416, 29.641, -415.237, 202]
+    level:    [106, 106]
   17887464:
-    script: Fugacious_Wivre
+    template: Fugacious_Wivre
+    at:       [-4.504, 29.728, -411.153, 216]
+    level:    [106, 106]
   17887465:
-    script: Fugacious_Wivre
+    template: Fugacious_Wivre
+    at:       [9.006, 29.544, -441.023, 197]
+    level:    [106, 106]
   17887466:
-    script: Fugacious_Wivre
+    template: Fugacious_Wivre
+    at:       [0.794, 29.191, -394.635, 17]
+    level:    [106, 106]
   17887467:
     template: Primogenial_Marolith
     at:       [-116.000, 29.325, 220.000, 128]
@@ -542,11 +2482,17 @@ spawns:
     script: Gargouille_Drudge
     at:     [-101.691, 31.148, 202.978, 158]
   17887472:
-    script: Gargouille_Drudge
+    template: Gargouille_Drudge
+    at:       [-105.094, 30.249, 200.808, 88]
+    level:    [110, 110]
   17887473:
-    script: Gargouille_Drudge
+    template: Gargouille_Drudge
+    at:       [-102.558, 30.771, 200.372, 225]
+    level:    [110, 110]
   17887474:
-    script: Gargouille_Drudge
+    template: Gargouille_Drudge
+    at:       [-98.693, 30.807, 199.259, 189]
+    level:    [110, 110]
   17887475:
     script: Gargouille_Drudge
     at:     [-96.817, 29.558, 215.146, 79]
@@ -572,19 +2518,31 @@ spawns:
     script: Gargouille_Drudge
     at:     [-90.947, 28.256, 225.110, 43]
   17887483:
-    script: Gargouille_Drudge
+    template: Gargouille_Drudge
+    at:       [-83.173, 29.326, 218.719, 187]
+    level:    [110, 110]
   17887484:
-    script: Gargouille_Drudge
+    template: Gargouille_Drudge
+    at:       [-71.459, 29.118, 221.361, 24]
+    level:    [110, 110]
   17887485:
-    script: Gargouille_Drudge
+    template: Gargouille_Drudge
+    at:       [-58.824, 29.724, 220.612, 102]
+    level:    [28, 28]
   17887486:
-    script: Gargouille_Drudge
+    template: Gargouille_Drudge
+    at:       [-57.072, 29.590, 216.960, 86]
+    level:    [110, 110]
   17887487:
-    script: Gargouille_Drudge
+    template: Gargouille_Drudge
+    at:       [-56.613, 29.636, 217.419, 129]
+    level:    [29, 29]
   17887488:
     script: Gargouille_Drudge
   17887489:
-    script: Gargouille_Drudge
+    template: Gargouille_Drudge
+    at:       [-56.674, 29.630, 217.358, 172]
+    level:    [32, 32]
   17887490:
     script: Noble_Warrior
     at:     [-179.000, 30.807, 440.000, 192]
@@ -620,8 +2578,12 @@ spawns:
     level:    [119, 119]
   17887499:
     template: Pustulous_Umbril
+    at:       [-176.349, 19.501, 467.512, 89]
+    level:    [110, 110]
   17887500:
     template: Pustulous_Umbril
+    at:       [-184.000, 19.247, 468.000, 64]
+    level:    [110, 110]
   17887501:
     template: Pustulous_Umbril
   17887502:
@@ -891,101 +2853,197 @@ spawns:
   17887634:
     script: Mistmaw_Aatxe
   17887635:
-    script: Velkk_Shadesifter
+    template: Velkk_Shadesifter
+    at:       [-140.063, 30.060, 351.418, 176]
+    level:    [117, 117]
   17887636:
-    script: Velkk_Factotum
+    template: Velkk_Factotum
+    at:       [-144.706, 30.084, 354.744, 123]
+    level:    [118, 118]
   17887637:
-    script: Velkk_Skullgrinder
+    template: Velkk_Skullgrinder
+    at:       [-138.252, 29.097, 347.897, 10]
+    level:    [117, 117]
   17887638:
-    script: Mudmange_Lapinion
+    template: Mudmange_Lapinion
+    at:       [-82.598, 29.450, 322.640, 93]
+    level:    [117, 117]
   17887639:
-    script: Mudmange_Lapinion
+    template: Mudmange_Lapinion
+    at:       [-87.881, 29.471, 322.128, 104]
+    level:    [117, 117]
   17887640:
-    script: Velkk_Prophet
+    template: Velkk_Prophet
+    at:       [-82.368, 29.461, 309.690, 90]
+    level:    [117, 117]
   17887641:
-    script: Velkk_Skullgrinder
+    template: Velkk_Skullgrinder
+    at:       [-88.662, 29.435, 318.728, 183]
+    level:    [117, 117]
   17887642:
-    script: Velkk_Shadesifter
+    template: Velkk_Shadesifter
+    at:       [-88.210, 29.371, 318.688, 182]
+    level:    [117, 117]
   17887643:
-    script: Mudmange_Lapinion
+    template: Mudmange_Lapinion
+    at:       [-50.227, 30.008, 315.917, 113]
+    level:    [117, 117]
   17887644:
-    script: Mudmange_Lapinion
+    template: Mudmange_Lapinion
+    at:       [-67.352, 29.345, 316.594, 82]
+    level:    [117, 117]
   17887645:
-    script: Velkk_Skullgrinder
+    template: Velkk_Skullgrinder
+    at:       [-53.374, 29.766, 310.433, 86]
+    level:    [117, 117]
   17887646:
-    script: Velkk_Skullgrinder
+    template: Velkk_Skullgrinder
+    at:       [-66.111, 30.074, 321.786, 130]
+    level:    [117, 117]
   17887647:
-    script: Velkk_Skullgrinder
+    template: Velkk_Skullgrinder
+    at:       [-60.525, 30.324, 320.430, 165]
+    level:    [117, 117]
   17887648:
-    script: Mudmange_Lapinion
+    template: Mudmange_Lapinion
+    at:       [-40.941, 29.180, 317.871, 77]
+    level:    [117, 117]
   17887649:
-    script: Mudmange_Lapinion
+    template: Mudmange_Lapinion
+    at:       [-39.859, 29.060, 314.827, 150]
+    level:    [117, 117]
   17887650:
-    script: Velkk_Shadesifter
+    template: Velkk_Shadesifter
+    at:       [-34.083, 29.195, 314.098, 179]
+    level:    [117, 117]
   17887651:
-    script: Velkk_Shadesifter
+    template: Velkk_Shadesifter
+    at:       [-39.812, 29.296, 311.319, 114]
+    level:    [117, 117]
   17887652:
-    script: Velkk_Shadesifter
+    template: Velkk_Shadesifter
+    at:       [-33.407, 29.340, 322.015, 78]
+    level:    [117, 117]
   17887653:
-    script: Velkk_Skullgrinder
+    template: Velkk_Skullgrinder
+    at:       [42.774, 29.426, 320.363, 106]
+    level:    [117, 117]
   17887654:
-    script: Velkk_Skullgrinder
+    template: Velkk_Skullgrinder
+    at:       [36.998, 29.307, 320.266, 194]
+    level:    [117, 117]
   17887655:
-    script: Velkk_Skullgrinder
+    template: Velkk_Skullgrinder
+    at:       [47.530, 29.454, 325.422, 14]
+    level:    [117, 117]
   17887656:
     script: Velkk_Campaigner
   17887657:
     script: Velkk_Campaigner
   17887658:
-    script: Mudmange_Lapinion
+    template: Mudmange_Lapinion
+    at:       [-5.433, 29.669, 399.356, 39]
+    level:    [117, 117]
   17887659:
-    script: Trunktusk_Razz
+    template: Trunktusk_Razz
+    at:       [2.349, 29.504, 392.962, 56]
+    level:    [117, 117]
   17887660:
-    script: Trunktusk_Razz
+    template: Trunktusk_Razz
+    at:       [-9.670, 29.992, 408.831, 157]
+    level:    [117, 117]
   17887661:
-    script: Velkk_Factotum
+    template: Velkk_Factotum
+    at:       [-10.202, 30.006, 408.585, 160]
+    level:    [118, 118]
   17887662:
-    script: Velkk_Factotum
+    template: Velkk_Factotum
+    at:       [-5.761, 29.616, 398.822, 54]
+    level:    [118, 118]
   17887663:
-    script: Mudmange_Lapinion
+    template: Mudmange_Lapinion
+    at:       [-3.139, 30.319, 417.283, 110]
+    level:    [117, 117]
   17887664:
-    script: Trunktusk_Razz
+    template: Trunktusk_Razz
+    at:       [5.375, 29.840, 416.629, 3]
+    level:    [117, 117]
   17887665:
-    script: Trunktusk_Razz
+    template: Trunktusk_Razz
+    at:       [-10.105, 29.681, 420.912, 149]
+    level:    [117, 117]
   17887666:
-    script: Velkk_Spellslinger
+    template: Velkk_Spellslinger
+    at:       [-3.949, 30.220, 423.425, 91]
+    level:    [117, 117]
   17887667:
-    script: Velkk_Spellslinger
+    template: Velkk_Spellslinger
+    at:       [-0.332, 30.348, 422.214, 6]
+    level:    [117, 117]
   17887668:
-    script: Mudmange_Lapinion
+    template: Mudmange_Lapinion
+    at:       [-3.316, 29.437, 438.819, 77]
+    level:    [117, 117]
   17887669:
-    script: Trunktusk_Razz
+    template: Trunktusk_Razz
+    at:       [-6.156, 29.634, 442.734, 35]
+    level:    [117, 117]
   17887670:
-    script: Trunktusk_Razz
+    template: Trunktusk_Razz
+    at:       [-5.652, 29.583, 435.724, 40]
+    level:    [117, 117]
   17887671:
-    script: Velkk_Campaigner
+    template: Velkk_Campaigner
+    at:       [6.972, 29.517, 442.070, 20]
+    level:    [117, 118]
   17887672:
-    script: Velkk_Campaigner
+    template: Velkk_Campaigner
+    at:       [7.236, 29.583, 441.298, 8]
+    level:    [117, 118]
   17887673:
-    script: Mudmange_Lapinion
+    template: Mudmange_Lapinion
+    at:       [-28.881, 29.967, 442.948, 80]
+    level:    [117, 117]
   17887674:
-    script: Trunktusk_Razz
+    template: Trunktusk_Razz
+    at:       [-24.205, 29.719, 434.488, 3]
+    level:    [117, 117]
   17887675:
-    script: Trunktusk_Razz
+    template: Trunktusk_Razz
+    at:       [-28.596, 29.683, 436.307, 71]
+    level:    [117, 117]
   17887676:
-    script: Velkk_Serpentslasher
+    template: Velkk_Serpentslasher
+    at:       [-23.822, 29.701, 432.188, 217]
+    # Capture needed
+    level:    [119, 119]
   17887677:
-    script: Velkks_Puk
+    template: Velkks_Puk
+    at:       [-23.628, 29.711, 429.633, 203]
+    # Capture needed
+    level:    [119, 119]
   17887678:
-    script: Velkk_Serpentslasher
+    template: Velkk_Serpentslasher
+    at:       [-19.759, 30.240, 442.789, 112]
+    # Capture needed
+    level:    [119, 119]
   17887679:
-    script: Velkks_Puk
+    template: Velkks_Puk
+    at:       [-23.533, 29.678, 432.418, 141]
+    # Capture needed
+    level:    [119, 119]
   17887680:
-    script: Mudmange_Lapinion
+    template: Mudmange_Lapinion
+    at:       [-35.260, 29.435, 431.271, 47]
+    level:    [117, 117]
   17887681:
-    script: Trunktusk_Razz
+    template: Trunktusk_Razz
+    at:       [-40.431, 29.341, 433.098, 22]
+    level:    [117, 117]
   17887682:
-    script: Trunktusk_Razz
+    template: Trunktusk_Razz
+    at:       [-40.416, 29.538, 448.032, 245]
+    level:    [117, 117]
   17887683:
     script: Velkk_Spellslinger
   17887684:
@@ -1027,179 +3085,375 @@ spawns:
   17887702:
     script: Velkk_Prophet
   17887703:
-    script: Velkk_Spellslinger
+    template: Velkk_Spellslinger
+    at:       [281.628, 30.033, 422.366, 250]
+    level:    [117, 117]
   17887704:
-    script: Velkk_Factotum
+    template: Velkk_Factotum
+    at:       [271.467, 29.304, 476.108, 77]
+    level:    [118, 118]
   17887705:
-    script: Velkk_Campaigner
+    template: Velkk_Campaigner
+    at:       [275.686, 29.370, 484.708, 212]
+    level:    [117, 117]
   17887706:
-    script: Velkk_Shadesifter
+    template: Velkk_Shadesifter
+    at:       [277.512, 29.355, 476.425, 67]
+    level:    [117, 117]
   17887707:
-    script: Velkk_Prophet
+    template: Velkk_Prophet
+    at:       [219.887, 29.401, 493.070, 163]
+    level:    [117, 117]
   17887708:
-    script: Velkk_Spellslinger
+    template: Velkk_Spellslinger
+    at:       [217.802, 30.284, 483.093, 13]
+    level:    [117, 117]
   17887709:
-    script: Velkk_Factotum
+    template: Velkk_Factotum
+    at:       [220.634, 29.301, 497.098, 98]
+    level:    [118, 118]
   17887710:
-    script: Velkk_Skullgrinder
+    template: Velkk_Skullgrinder
+    at:       [-241.371, 29.538, 276.290, 68]
+    level:    [117, 117]
   17887711:
-    script: Velkk_Prophet
+    template: Velkk_Prophet
+    at:       [-243.934, 29.419, 276.919, 110]
+    level:    [117, 117]
   17887712:
-    script: Velkk_Spellslinger
+    template: Velkk_Spellslinger
+    at:       [-234.985, 29.071, 272.101, 57]
+    level:    [117, 117]
   17887713:
-    script: Velkk_Campaigner
+    template: Velkk_Campaigner
+    at:       [-293.080, 29.130, 298.131, 98]
+    level:    [118, 118]
   17887714:
-    script: Velkk_Shadesifter
+    template: Velkk_Shadesifter
+    at:       [-292.791, 29.083, 298.597, 61]
+    level:    [117, 117]
   17887715:
-    script: Velkk_Serpentslasher
+    template: Velkk_Serpentslasher
+    at:       [-293.143, 29.359, 302.038, 203]
+    # Capture needed
+    level:    [119, 119]
   17887716:
-    script: Velkks_Puk
+    template: Velkks_Puk
+    at:       [-294.467, 29.341, 300.920, 209]
+    # Capture needed
+    level:    [119, 119]
   17887717:
-    script: Adit_Crab
+    template: Adit_Crab
+    at:       [-141.585, 30.630, 242.293, 188]
+    # Capture needed
+    level:    [119, 119]
   17887718:
-    script: Adit_Crab
+    template: Adit_Crab
+    at:       [-136.924, 30.114, 249.987, 42]
+    # Capture needed
+    level:    [119, 119]
   17887719:
-    script: Velkk_Spellslinger
+    template: Velkk_Spellslinger
+    at:       [-135.868, 29.985, 239.720, 155]
+    level:    [117, 117]
   17887720:
-    script: Adit_Crab
+    template: Adit_Crab
+    at:       [-116.734, 30.510, 263.392, 47]
+    # Capture needed
+    level:    [119, 119]
   17887721:
-    script: Adit_Crab
+    template: Adit_Crab
+    at:       [-128.079, 29.950, 258.324, 136]
+    # Capture needed
+    level:    [119, 119]
   17887722:
-    script: Velkk_Factotum
+    template: Velkk_Factotum
+    at:       [-115.686, 29.923, 257.374, 79]
+    level:    [118, 118]
   17887723:
-    script: Bunkerback_Craklaw
+    template: Bunkerback_Craklaw
+    at:       [-98.883, 29.463, 222.745, 219]
+    level:    [118, 118]
   17887724:
-    script: Bunkerback_Craklaw
+    template: Bunkerback_Craklaw
+    at:       [-102.608, 29.993, 197.200, 10]
+    level:    [118, 118]
   17887725:
-    script: Bunkerback_Craklaw
+    template: Bunkerback_Craklaw
+    at:       [-99.091, 29.925, 211.568, 13]
+    level:    [118, 118]
   17887726:
-    script: Velkk_Spellslinger
+    template: Velkk_Spellslinger
+    at:       [-119.024, 30.254, 144.426, 218]
+    level:    [117, 117]
   17887727:
-    script: Velkk_Factotum
+    template: Velkk_Factotum
+    at:       [-127.285, 30.266, 137.768, 224]
+    level:    [118, 118]
   17887728:
-    script: Velkk_Shadesifter
+    template: Velkk_Shadesifter
+    at:       [-119.908, 30.512, 138.315, 237]
+    level:    [117, 117]
   17887729:
-    script: Velkk_Spellslinger
+    template: Velkk_Spellslinger
+    at:       [-203.508, 29.543, -46.393, 159]
+    level:    [117, 117]
   17887730:
-    script: Velkk_Spellslinger
+    template: Velkk_Spellslinger
+    at:       [-210.437, 29.104, -43.162, 73]
+    level:    [117, 117]
   17887731:
-    script: Velkk_Spellslinger
+    template: Velkk_Spellslinger
+    at:       [-193.389, 29.568, -40.264, 216]
+    level:    [117, 117]
   17887732:
-    script: Velkk_Prophet
+    template: Velkk_Prophet
+    at:       [-236.622, 29.326, 39.328, 168]
+    level:    [117, 117]
   17887733:
-    script: Velkk_Prophet
+    template: Velkk_Prophet
+    at:       [-239.796, 29.355, 42.226, 20]
+    level:    [117, 117]
   17887734:
-    script: Velkk_Prophet
+    template: Velkk_Prophet
+    at:       [-248.415, 29.072, 34.137, 134]
+    level:    [117, 117]
   17887735:
-    script: Velkk_Skullgrinder
+    template: Velkk_Skullgrinder
+    at:       [-194.642, 29.699, 80.208, 141]
+    level:    [117, 117]
   17887736:
-    script: Velkk_Skullgrinder
+    template: Velkk_Skullgrinder
+    at:       [-199.110, 29.500, 87.284, 250]
+    level:    [117, 117]
   17887737:
-    script: Velkk_Skullgrinder
+    template: Velkk_Skullgrinder
+    at:       [-195.071, 29.470, 79.027, 171]
+    level:    [117, 117]
   17887738:
-    script: Adit_Crab
+    template: Adit_Crab
+    at:       [-228.417, 29.647, 109.494, 77]
+    # Capture needed
+    level:    [119, 119]
   17887739:
-    script: Adit_Crab
+    template: Adit_Crab
+    at:       [-217.541, 29.905, 119.107, 216]
+    # Capture needed
+    level:    [119, 119]
   17887740:
-    script: Bunkerback_Craklaw
+    template: Bunkerback_Craklaw
+    at:       [-216.726, 29.875, 116.451, 51]
+    level:    [118, 118]
   17887741:
-    script: Bunkerback_Craklaw
+    template: Bunkerback_Craklaw
+    at:       [-220.058, 29.804, 115.337, 111]
+    level:    [118, 118]
   17887742:
-    script: Adit_Crab
+    template: Adit_Crab
+    at:       [-192.220, 29.958, 106.177, 87]
+    # Capture needed
+    level:    [119, 119]
   17887743:
-    script: Adit_Crab
+    template: Adit_Crab
+    at:       [-192.883, 30.235, 103.892, 101]
+    # Capture needed
+    level:    [119, 119]
   17887744:
-    script: Bunkerback_Craklaw
+    template: Bunkerback_Craklaw
+    at:       [-193.462, 29.825, 98.366, 86]
+    level:    [118, 118]
   17887745:
-    script: Bunkerback_Craklaw
+    template: Bunkerback_Craklaw
+    at:       [-202.474, 29.760, 107.114, 207]
+    level:    [118, 118]
   17887746:
-    script: Adit_Crab
+    template: Adit_Crab
+    at:       [-199.488, 29.539, 124.873, 13]
+    # Capture needed
+    level:    [119, 119]
   17887747:
-    script: Adit_Crab
+    template: Adit_Crab
+    at:       [-201.407, 29.455, 121.415, 179]
+    # Capture needed
+    level:    [119, 119]
   17887748:
-    script: Bunkerback_Craklaw
+    template: Bunkerback_Craklaw
+    at:       [-204.442, 29.640, 117.519, 14]
+    level:    [118, 118]
   17887749:
-    script: Bunkerback_Craklaw
+    template: Bunkerback_Craklaw
+    at:       [-190.967, 29.505, 118.675, 31]
+    level:    [118, 118]
   17887750:
-    script: Adit_Crab
+    template: Adit_Crab
+    at:       [-242.300, 29.522, 117.988, 33]
+    # Capture needed
+    level:    [119, 119]
   17887751:
-    script: Adit_Crab
+    template: Adit_Crab
+    at:       [-237.222, 29.240, 122.600, 214]
+    # Capture needed
+    level:    [119, 119]
   17887752:
-    script: Bunkerback_Craklaw
+    template: Bunkerback_Craklaw
+    at:       [-238.007, 29.526, 119.888, 39]
+    level:    [118, 118]
   17887753:
-    script: Bunkerback_Craklaw
+    template: Bunkerback_Craklaw
+    at:       [-243.142, 29.387, 126.645, 75]
+    level:    [118, 118]
   17887754:
-    script: Velkk_Shadesifter
+    template: Velkk_Shadesifter
+    at:       [-322.872, 29.519, 112.888, 94]
+    level:    [117, 117]
   17887755:
-    script: Velkk_Shadesifter
+    template: Velkk_Shadesifter
+    at:       [-326.011, 29.834, 129.195, 21]
+    level:    [117, 117]
   17887756:
-    script: Velkk_Shadesifter
+    template: Velkk_Shadesifter
+    at:       [-330.674, 29.851, 121.743, 176]
+    level:    [117, 117]
   17887757:
-    script: Adit_Crab
+    template: Adit_Crab
+    at:       [-340.576, 30.351, 123.213, 244]
+    # Capture needed
+    level:    [119, 119]
   17887758:
-    script: Adit_Crab
+    template: Adit_Crab
+    at:       [-338.166, 30.215, 112.626, 59]
+    # Capture needed
+    level:    [119, 119]
   17887759:
-    script: Bunkerback_Craklaw
+    template: Bunkerback_Craklaw
+    at:       [-340.986, 30.350, 122.364, 242]
+    level:    [118, 118]
   17887760:
-    script: Bunkerback_Craklaw
+    template: Bunkerback_Craklaw
+    at:       [-343.073, 29.602, 113.739, 165]
+    level:    [118, 118]
   17887761:
-    script: Adit_Crab
+    template: Adit_Crab
+    at:       [-364.583, 29.498, 119.844, 180]
+    # Capture needed
+    level:    [119, 119]
   17887762:
-    script: Adit_Crab
+    template: Adit_Crab
+    at:       [-364.335, 29.445, 125.853, 174]
+    # Capture needed
+    level:    [119, 119]
   17887763:
-    script: Bunkerback_Craklaw
+    template: Bunkerback_Craklaw
+    at:       [-362.326, 29.639, 109.594, 120]
+    level:    [118, 118]
   17887764:
-    script: Bunkerback_Craklaw
+    template: Bunkerback_Craklaw
+    at:       [-360.315, 29.859, 126.971, 240]
+    level:    [118, 118]
   17887765:
-    script: Adit_Crab
+    template: Adit_Crab
+    at:       [-312.231, 29.940, 137.098, 50]
+    # Capture needed
+    level:    [119, 119]
   17887766:
-    script: Adit_Crab
+    template: Adit_Crab
+    at:       [-316.066, 30.176, 145.551, 171]
+    # Capture needed
+    level:    [119, 119]
   17887767:
-    script: Bunkerback_Craklaw
+    template: Bunkerback_Craklaw
+    at:       [-314.978, 29.887, 136.056, 101]
+    level:    [118, 118]
   17887768:
-    script: Bunkerback_Craklaw
+    template: Bunkerback_Craklaw
+    at:       [-324.562, 29.857, 138.720, 206]
+    level:    [118, 118]
   17887769:
-    script: Adit_Crab
+    template: Adit_Crab
+    at:       [-318.224, 29.384, 161.827, 19]
+    # Capture needed
+    level:    [119, 119]
   17887770:
-    script: Adit_Crab
+    template: Adit_Crab
+    at:       [-312.048, 29.358, 161.650, 11]
+    # Capture needed
+    level:    [119, 119]
   17887771:
-    script: Bunkerback_Craklaw
+    template: Bunkerback_Craklaw
+    at:       [-318.196, 29.183, 155.791, 23]
+    level:    [118, 118]
   17887772:
-    script: Bunkerback_Craklaw
+    template: Bunkerback_Craklaw
+    at:       [-321.151, 29.464, 163.561, 80]
+    level:    [118, 118]
   17887773:
-    script: Velkk_Shadesifter
+    template: Velkk_Shadesifter
+    at:       [-61.364, 18.818, 143.543, 209]
+    level:    [117, 117]
   17887774:
-    script: Velkk_Shadesifter
+    template: Velkk_Shadesifter
+    at:       [-56.318, 20.344, 121.796, 141]
+    level:    [117, 117]
   17887775:
-    script: Velkk_Shadesifter
+    template: Velkk_Shadesifter
+    at:       [-53.300, 20.365, 124.331, 195]
+    level:    [117, 117]
   17887776:
-    script: Velkk_Shadesifter
+    template: Velkk_Shadesifter
+    at:       [-53.531, 20.213, 121.340, 195]
+    level:    [117, 117]
   17887777:
-    script: Velkk_Campaigner
+    template: Velkk_Campaigner
+    at:       [-36.151, 20.245, 182.094, 150]
+    level:    [117, 118]
   17887778:
-    script: Velkk_Campaigner
+    template: Velkk_Campaigner
+    at:       [-53.581, 18.877, 177.043, 61]
+    level:    [117, 118]
   17887779:
-    script: Velkk_Campaigner
+    template: Velkk_Campaigner
+    at:       [-36.696, 20.307, 185.355, 238]
+    level:    [117, 118]
   17887780:
-    script: Bellicosiraptor
+    template: Bellicosiraptor
+    at:       [-1.772, 19.562, 232.744, 79]
+    level:    [117, 117]
   17887781:
-    script: Bellicosiraptor
+    template: Bellicosiraptor
+    at:       [3.903, 19.746, 233.286, 50]
+    level:    [117, 117]
   17887782:
-    script: Bellicosiraptor
+    template: Bellicosiraptor
+    at:       [2.128, 19.363, 244.768, 6]
+    level:    [117, 117]
   17887783:
-    script: Velkk_Spellslinger
+    template: Velkk_Spellslinger
+    at:       [12.213, 19.299, 235.924, 163]
+    level:    [117, 117]
   17887784:
-    script: Velkk_Prophet
+    template: Velkk_Prophet
+    at:       [16.859, 19.716, 239.727, 56]
+    level:    [117, 117]
   17887785:
-    script: Bellicosiraptor
+    template: Bellicosiraptor
+    at:       [36.001, 19.330, 239.868, 151]
+    level:    [117, 117]
   17887786:
-    script: Bellicosiraptor
+    template: Bellicosiraptor
+    at:       [31.924, 19.613, 242.084, 152]
+    level:    [117, 117]
   17887787:
-    script: Bellicosiraptor
+    template: Bellicosiraptor
+    at:       [25.486, 20.186, 239.468, 100]
+    level:    [117, 117]
   17887788:
-    script: Velkk_Spellslinger
+    template: Velkk_Spellslinger
+    at:       [30.799, 19.918, 238.301, 103]
+    level:    [117, 117]
   17887789:
-    script: Velkk_Prophet
+    template: Velkk_Prophet
+    at:       [35.844, 19.385, 240.771, 177]
+    level:    [117, 117]
   17887790:
     script: Velkk_Skullgrinder
   17887791:
@@ -1255,177 +3509,366 @@ spawns:
   17887816:
     script: Velkk_Prophet
   17887817:
-    script: Bellicosiraptor
+    template: Bellicosiraptor
+    at:       [383.813, 30.367, 287.102, 62]
+    level:    [117, 117]
   17887818:
     script: Hulking_Matamata
   17887819:
-    script: Velkk_Prophet
+    template: Velkk_Prophet
+    at:       [381.817, 30.252, 282.539, 218]
+    level:    [117, 117]
   17887820:
-    script: Velkk_Spellslinger
+    template: Velkk_Spellslinger
+    at:       [365.727, 29.467, 197.335, 6]
+    level:    [117, 117]
   17887821:
-    script: Velkk_Spellslinger
+    template: Velkk_Spellslinger
+    at:       [354.245, 29.449, 196.634, 165]
+    level:    [117, 117]
   17887822:
-    script: Velkk_Spellslinger
+    template: Velkk_Spellslinger
+    at:       [357.079, 29.518, 202.913, 134]
+    level:    [117, 117]
   17887823:
-    script: Velkk_Spellslinger
+    template: Velkk_Spellslinger
+    at:       [350.424, 29.432, 435.470, 182]
+    level:    [117, 117]
   17887824:
-    script: Velkk_Spellslinger
+    template: Velkk_Spellslinger
+    at:       [360.706, 29.411, 437.903, 48]
+    level:    [117, 117]
   17887825:
-    script: Velkk_Spellslinger
+    template: Velkk_Spellslinger
+    at:       [353.515, 29.366, 446.359, 213]
+    level:    [117, 117]
   17887826:
-    script: Velkk_Campaigner
+    template: Velkk_Campaigner
+    at:       [407.622, 29.760, 359.644, 200]
+    level:    [117, 118]
   17887827:
-    script: Velkk_Campaigner
+    template: Velkk_Campaigner
+    at:       [383.513, 29.375, 379.065, 174]
+    level:    [117, 118]
   17887828:
-    script: Velkk_Campaigner
+    template: Velkk_Campaigner
+    at:       [381.111, 29.476, 384.493, 184]
+    level:    [117, 118]
   17887829:
-    script: Bellicosiraptor
+    template: Bellicosiraptor
+    at:       [417.148, 29.573, 352.003, 175]
+    level:    [117, 117]
   17887830:
-    script: Bellicosiraptor
+    template: Bellicosiraptor
+    at:       [415.676, 30.242, 364.940, 188]
+    level:    [117, 117]
   17887831:
-    script: Hulking_Matamata
+    template: Hulking_Matamata
+    at:       [431.617, 30.014, 365.982, 143]
+    level:    [117, 117]
   17887832:
-    script: Hulking_Matamata
+    template: Hulking_Matamata
+    at:       [431.014, 29.960, 364.866, 169]
+    level:    [117, 117]
   17887833:
-    script: Velkk_Campaigner
+    template: Velkk_Campaigner
+    at:       [453.054, 29.768, 356.493, 168]
+    level:    [117, 118]
   17887834:
-    script: Velkk_Campaigner
+    template: Velkk_Campaigner
+    at:       [458.427, 29.758, 356.209, 71]
+    level:    [117, 118]
   17887835:
-    script: Velkk_Campaigner
+    template: Velkk_Campaigner
+    at:       [448.171, 29.118, 356.258, 166]
+    level:    [117, 118]
   17887836:
-    script: Bellicosiraptor
+    template: Bellicosiraptor
+    at:       [479.570, 29.084, 355.475, 105]
+    level:    [117, 117]
   17887837:
-    script: Bellicosiraptor
+    template: Bellicosiraptor
+    at:       [476.570, 29.250, 356.642, 39]
+    level:    [117, 117]
   17887838:
-    script: Hulking_Matamata
+    template: Hulking_Matamata
+    at:       [479.518, 29.116, 356.957, 88]
+    level:    [117, 117]
   17887839:
-    script: Hulking_Matamata
+    template: Hulking_Matamata
+    at:       [477.012, 29.916, 366.208, 215]
+    level:    [117, 117]
   17887840:
-    script: Velkk_Shadesifter
+    template: Velkk_Shadesifter
+    at:       [3.058, 19.536, 88.140, 247]
+    level:    [117, 117]
   17887841:
-    script: Velkk_Skullgrinder
+    template: Velkk_Skullgrinder
+    at:       [-0.883, 19.406, 85.238, 76]
+    level:    [117, 117]
   17887842:
-    script: Velkk_Spellslinger
+    template: Velkk_Spellslinger
+    at:       [-5.509, 19.485, 75.851, 136]
+    level:    [117, 117]
   17887843:
-    script: Wasptrap
+    template: Wasptrap
+    at:       [53.912, 19.882, -8.543, 114]
+    # Capture needed
+    level:    [119, 119]
   17887844:
-    script: Wasptrap
+    template: Wasptrap
+    at:       [50.466, 19.105, -0.807, 41]
+    # Capture needed
+    level:    [119, 119]
   17887845:
-    script: Burbling_Snapweed
+    template: Burbling_Snapweed
+    at:       [51.619, 19.308, -0.135, 68]
+    # Capture needed
+    level:    [119, 119]
   17887846:
-    script: Burbling_Snapweed
+    template: Burbling_Snapweed
+    at:       [38.883, 19.419, 2.524, 162]
+    # Capture needed
+    level:    [119, 119]
   17887847:
-    script: Velkk_Factotum
+    template: Velkk_Factotum
+    at:       [39.082, 19.154, -8.291, 124]
+    level:    [118, 118]
   17887848:
-    script: Velkk_Prophet
+    template: Velkk_Prophet
+    at:       [38.008, 19.576, 8.347, 78]
+    level:    [117, 117]
   17887849:
-    script: Wasptrap
+    template: Wasptrap
+    at:       [76.284, 19.822, 8.064, 188]
+    # Capture needed
+    level:    [119, 119]
   17887850:
-    script: Wasptrap
+    template: Wasptrap
+    at:       [64.150, 19.928, 3.574, 142]
+    # Capture needed
+    level:    [119, 119]
   17887851:
-    script: Burbling_Snapweed
+    template: Burbling_Snapweed
+    at:       [62.641, 19.816, 6.466, 80]
+    # Capture needed
+    level:    [119, 119]
   17887852:
-    script: Burbling_Snapweed
+    template: Burbling_Snapweed
+    at:       [74.441, 19.360, 1.692, 201]
+    # Capture needed
+    level:    [119, 119]
   17887853:
-    script: Velkk_Serpentslasher
+    template: Velkk_Serpentslasher
+    at:       [70.531, 19.784, 4.019, 118]
+    # Capture needed
+    level:    [119, 119]
   17887854:
-    script: Velkks_Puk
+    template: Velkks_Puk
+    at:       [72.082, 19.709, 4.582, 114]
+    # Capture needed
+    level:    [119, 119]
   17887855:
-    script: Velkk_Shadesifter
+    template: Velkk_Shadesifter
+    at:       [75.928, 19.549, 4.666, 92]
+    level:    [117, 117]
   17887856:
-    script: Velkk_Prophet
+    template: Velkk_Prophet
+    at:       [-43.480, 29.032, -169.040, 10]
+    level:    [117, 117]
   17887857:
-    script: Velkk_Spellslinger
+    template: Velkk_Spellslinger
+    at:       [-44.723, 29.465, -162.416, 74]
+    level:    [117, 117]
   17887858:
-    script: Velkk_Factotum
+    template: Velkk_Factotum
+    at:       [-36.611, 29.312, -163.843, 218]
+    level:    [118, 118]
   17887859:
-    script: Velkk_Prophet
+    template: Velkk_Prophet
+    at:       [-160.035, 29.436, -119.703, 232]
+    level:    [117, 117]
   17887860:
-    script: Velkk_Spellslinger
+    template: Velkk_Spellslinger
+    at:       [-163.485, 29.647, -114.498, 165]
+    level:    [117, 117]
   17887861:
-    script: Velkk_Factotum
+    template: Velkk_Factotum
+    at:       [-162.477, 29.315, -124.649, 210]
+    level:    [118, 118]
   17887862:
-    script: Velkk_Campaigner
+    template: Velkk_Campaigner
+    at:       [-202.413, 29.505, -197.071, 174]
+    level:    [117, 118]
   17887863:
-    script: Velkk_Shadesifter
+    template: Velkk_Shadesifter
+    at:       [-197.795, 29.594, -195.300, 209]
+    level:    [117, 117]
   17887864:
-    script: Velkk_Skullgrinder
+    template: Velkk_Skullgrinder
+    at:       [-192.417, 29.393, -207.448, 233]
+    level:    [117, 117]
   17887865:
-    script: Velkk_Spellslinger
+    template: Velkk_Spellslinger
+    at:       [-125.258, 29.428, -206.764, 244]
+    level:    [117, 117]
   17887866:
-    script: Velkk_Factotum
+    template: Velkk_Factotum
+    at:       [-117.807, 29.497, -200.434, 232]
+    level:    [118, 118]
   17887867:
-    script: Velkk_Campaigner
+    template: Velkk_Campaigner
+    at:       [-121.832, 29.438, -201.330, 182]
+    level:    [117, 118]
   17887868:
-    script: Velkk_Prophet
+    template: Velkk_Prophet
+    at:       [-61.727, 29.947, -247.929, 163]
+    level:    [117, 117]
   17887869:
-    script: Velkk_Campaigner
+    template: Velkk_Campaigner
+    at:       [-54.924, 30.299, -239.289, 239]
+    level:    [117, 118]
   17887870:
-    script: Velkk_Skullgrinder
+    template: Velkk_Skullgrinder
+    at:       [-58.950, 29.212, -229.940, 12]
+    level:    [117, 117]
   17887871:
-    script: Velkk_Campaigner
+    template: Velkk_Campaigner
+    at:       [-43.889, 29.355, -325.469, 242]
+    level:    [118, 118]
   17887872:
-    script: Velkk_Campaigner
+    template: Velkk_Campaigner
+    at:       [-32.591, 29.379, -323.469, 112]
+    level:    [117, 118]
   17887873:
-    script: Velkk_Campaigner
+    template: Velkk_Campaigner
+    at:       [-36.871, 29.383, -315.997, 18]
+    level:    [117, 118]
   17887874:
-    script: Burbling_Snapweed
+    template: Burbling_Snapweed
+    at:       [49.617, 29.115, -323.275, 1]
+    # Capture needed
+    level:    [119, 119]
   17887875:
-    script: Burbling_Snapweed
+    template: Burbling_Snapweed
+    at:       [48.118, 29.682, -315.253, 12]
+    # Capture needed
+    level:    [119, 119]
   17887876:
-    script: Burbling_Snapweed
+    template: Burbling_Snapweed
+    at:       [44.207, 29.292, -320.775, 49]
+    # Capture needed
+    level:    [119, 119]
   17887877:
-    script: Velkk_Campaigner
+    template: Velkk_Campaigner
+    at:       [49.069, 29.235, -323.505, 239]
+    level:    [117, 118]
   17887878:
-    script: Burbling_Snapweed
+    template: Burbling_Snapweed
+    at:       [64.299, 29.799, -313.306, 78]
+    # Capture needed
+    level:    [119, 119]
   17887879:
-    script: Burbling_Snapweed
+    template: Burbling_Snapweed
+    at:       [62.788, 30.320, -320.705, 38]
+    # Capture needed
+    level:    [119, 119]
   17887880:
-    script: Burbling_Snapweed
+    template: Burbling_Snapweed
+    at:       [62.435, 30.076, -321.148, 194]
+    # Capture needed
+    level:    [119, 119]
   17887881:
-    script: Velkk_Campaigner
+    template: Velkk_Campaigner
+    at:       [58.285, 30.324, -315.200, 122]
+    level:    [117, 118]
   17887882:
-    script: Burbling_Snapweed
+    template: Burbling_Snapweed
+    at:       [76.373, 29.384, -326.569, 77]
+    # Capture needed
+    level:    [119, 119]
   17887883:
-    script: Burbling_Snapweed
+    template: Burbling_Snapweed
+    at:       [77.560, 29.307, -324.540, 241]
+    # Capture needed
+    level:    [119, 119]
   17887884:
-    script: Burbling_Snapweed
+    template: Burbling_Snapweed
+    at:       [86.678, 29.327, -317.693, 221]
+    # Capture needed
+    level:    [119, 119]
   17887885:
-    script: Velkk_Campaigner
+    template: Velkk_Campaigner
+    at:       [81.064, 29.371, -318.694, 205]
+    level:    [118, 118]
   17887886:
-    script: Velkk_Shadesifter
+    template: Velkk_Shadesifter
+    at:       [116.904, 29.529, -282.847, 114]
+    level:    [117, 117]
   17887887:
-    script: Velkk_Skullgrinder
+    template: Velkk_Skullgrinder
+    at:       [125.543, 29.398, -275.730, 20]
+    level:    [117, 117]
   17887888:
-    script: Velkk_Spellslinger
+    template: Velkk_Spellslinger
+    at:       [126.225, 29.304, -279.208, 217]
+    level:    [117, 117]
   17887889:
-    script: Velkk_Factotum
+    template: Velkk_Factotum
+    at:       [141.947, 30.494, -203.360, 67]
+    level:    [118, 118]
   17887890:
-    script: Velkk_Shadesifter
+    template: Velkk_Shadesifter
+    at:       [138.597, 30.657, -200.825, 182]
+    level:    [117, 117]
   17887891:
-    script: Velkk_Skullgrinder
+    template: Velkk_Skullgrinder
+    at:       [-113.961, 29.503, -44.118, 24]
+    level:    [117, 117]
   17887892:
-    script: Velkk_Prophet
+    template: Velkk_Prophet
+    at:       [-118.700, 29.320, -36.611, 82]
+    level:    [117, 117]
   17887893:
-    script: Velkk_Spellslinger
+    template: Velkk_Spellslinger
+    at:       [-114.787, 29.473, -37.961, 172]
+    level:    [117, 117]
   17887894:
-    script: Velkk_Factotum
+    template: Velkk_Factotum
+    at:       [-38.536, 29.478, -83.948, 41]
+    level:    [118, 118]
   17887895:
-    script: Velkk_Campaigner
+    template: Velkk_Campaigner
+    at:       [-38.355, 29.458, -84.390, 35]
+    level:    [117, 118]
   17887896:
-    script: Velkk_Shadesifter
+    template: Velkk_Shadesifter
+    at:       [-32.388, 29.397, -78.072, 21]
+    level:    [117, 117]
   17887897:
-    script: Velkk_Skullgrinder
+    template: Velkk_Skullgrinder
+    at:       [398.090, 19.351, 124.933, 167]
+    level:    [117, 117]
   17887898:
-    script: Velkk_Skullgrinder
+    template: Velkk_Skullgrinder
+    at:       [398.104, 19.500, 118.502, 178]
+    level:    [117, 117]
   17887899:
-    script: Velkk_Skullgrinder
+    template: Velkk_Skullgrinder
+    at:       [393.902, 19.176, 114.465, 120]
+    level:    [117, 117]
   17887900:
-    script: Velkk_Prophet
+    template: Velkk_Prophet
+    at:       [357.776, 19.428, 76.585, 231]
+    level:    [117, 117]
   17887901:
-    script: Velkk_Prophet
+    template: Velkk_Prophet
+    at:       [367.975, 19.363, 79.228, 228]
+    level:    [117, 117]
   17887902:
-    script: Velkk_Prophet
+    template: Velkk_Prophet
+    at:       [363.111, 19.426, 81.094, 241]
+    level:    [117, 117]
   17887903:
     script: Garrulous_Colibri
   17887904:
@@ -1467,229 +3910,475 @@ spawns:
   17887922:
     script: Velkk_Shadesifter
   17887923:
-    script: Velkk_Serpentslasher
+    template: Velkk_Serpentslasher
+    at:       [457.161, 30.543, 40.217, 210]
+    # Capture needed
+    level:    [119, 119]
   17887924:
-    script: Velkks_Puk
+    template: Velkks_Puk
+    at:       [458.915, 30.483, 40.674, 111]
+    # Capture needed
+    level:    [119, 119]
   17887925:
-    script: Velkk_Serpentslasher
+    template: Velkk_Serpentslasher
+    at:       [455.135, 29.386, 46.742, 160]
+    # Capture needed
+    level:    [119, 119]
   17887926:
-    script: Velkks_Puk
+    template: Velkks_Puk
+    at:       [455.013, 29.733, 43.794, 188]
+    # Capture needed
+    level:    [119, 119]
   17887927:
-    script: Velkk_Shadesifter
+    template: Velkk_Shadesifter
+    at:       [403.785, 29.273, 3.986, 72]
+    level:    [117, 117]
   17887928:
-    script: Velkk_Shadesifter
+    template: Velkk_Shadesifter
+    at:       [398.871, 29.467, -9.278, 93]
+    level:    [117, 117]
   17887929:
-    script: Velkk_Shadesifter
+    template: Velkk_Shadesifter
+    at:       [399.878, 29.374, 2.497, 106]
+    level:    [117, 117]
   17887930:
-    script: Velkk_Spellslinger
+    template: Velkk_Spellslinger
+    at:       [369.662, 29.483, -43.832, 54]
+    level:    [117, 117]
   17887931:
-    script: Velkk_Spellslinger
+    template: Velkk_Spellslinger
+    at:       [362.532, 29.446, -46.865, 236]
+    level:    [117, 117]
   17887932:
-    script: Velkk_Spellslinger
+    template: Velkk_Spellslinger
+    at:       [352.851, 29.076, -43.585, 82]
+    level:    [117, 117]
   17887933:
-    script: Velkk_Factotum
+    template: Velkk_Factotum
+    at:       [330.270, 29.365, -120.631, 205]
+    level:    [118, 118]
   17887934:
-    script: Velkk_Factotum
+    template: Velkk_Factotum
+    at:       [325.277, 29.112, -127.868, 68]
+    level:    [118, 118]
   17887935:
-    script: Velkk_Factotum
+    template: Velkk_Factotum
+    at:       [323.706, 29.019, -129.282, 32]
+    level:    [118, 118]
   17887936:
-    script: Velkk_Skullgrinder
+    template: Velkk_Skullgrinder
+    at:       [446.172, 29.398, -128.815, 89]
+    level:    [117, 117]
   17887937:
-    script: Velkk_Prophet
+    template: Velkk_Prophet
+    at:       [443.041, 29.533, -123.184, 13]
+    level:    [117, 117]
   17887938:
-    script: Velkk_Prophet
+    template: Velkk_Prophet
+    at:       [443.632, 29.703, -125.380, 220]
+    level:    [117, 117]
   17887939:
-    script: Velkk_Spellslinger
+    template: Velkk_Spellslinger
+    at:       [380.951, 30.391, -160.322, 99]
+    level:    [117, 117]
   17887940:
-    script: Velkk_Spellslinger
+    template: Velkk_Spellslinger
+    at:       [380.748, 30.399, -167.450, 46]
+    level:    [117, 117]
   17887941:
-    script: Velkk_Factotum
+    template: Velkk_Factotum
+    at:       [376.022, 30.102, -158.266, 180]
+    level:    [118, 118]
   17887942:
-    script: Stoneripper_Chapuli
+    template: Stoneripper_Chapuli
+    at:       [362.107, 30.581, -216.551, 26]
+    # Capture needed
+    level:    [119, 119]
   17887943:
-    script: Stoneripper_Chapuli
+    template: Stoneripper_Chapuli
+    at:       [349.208, 28.948, -212.000, 180]
+    # Capture needed
+    level:    [119, 119]
   17887944:
-    script: Velkk_Campaigner
+    template: Velkk_Campaigner
+    at:       [354.389, 30.528, -220.071, 33]
+    level:    [117, 118]
   17887945:
-    script: Velkk_Shadesifter
+    template: Velkk_Shadesifter
+    at:       [353.693, 30.646, -220.641, 22]
+    level:    [117, 117]
   17887946:
-    script: Stoneripper_Chapuli
+    template: Stoneripper_Chapuli
+    at:       [336.661, 30.236, -201.642, 116]
+    # Capture needed
+    level:    [119, 119]
   17887947:
-    script: Stoneripper_Chapuli
+    template: Stoneripper_Chapuli
+    at:       [334.617, 30.414, -204.608, 187]
+    # Capture needed
+    level:    [119, 119]
   17887948:
-    script: Velkk_Serpentslasher
+    template: Velkk_Serpentslasher
+    at:       [341.059, 29.466, -190.732, 178]
+    # Capture needed
+    level:    [119, 119]
   17887949:
-    script: Velkks_Puk
+    template: Velkks_Puk
+    at:       [340.991, 29.591, -192.386, 182]
+    # Capture needed
+    level:    [119, 119]
   17887950:
-    script: Velkk_Skullgrinder
+    template: Velkk_Skullgrinder
+    at:       [341.680, 30.194, -196.543, 246]
+    level:    [117, 117]
   17887951:
-    script: Velkk_Factotum
+    template: Velkk_Factotum
+    at:       [282.375, 29.487, -208.236, 70]
+    level:    [118, 118]
   17887952:
-    script: Velkk_Campaigner
+    template: Velkk_Campaigner
+    at:       [272.808, 29.496, -208.618, 123]
+    level:    [117, 118]
   17887953:
-    script: Velkk_Campaigner
+    template: Velkk_Campaigner
+    at:       [283.953, 29.529, -198.625, 142]
+    level:    [118, 118]
   17887954:
-    script: Velkk_Shadesifter
+    template: Velkk_Shadesifter
+    at:       [203.058, 29.437, -209.418, 85]
+    level:    [117, 117]
   17887955:
-    script: Velkk_Shadesifter
+    template: Velkk_Shadesifter
+    at:       [194.703, 29.287, -210.119, 49]
+    level:    [117, 117]
   17887956:
-    script: Velkk_Serpentslasher
+    template: Velkk_Serpentslasher
+    at:       [203.449, 29.248, -194.381, 169]
+    # Capture needed
+    level:    [119, 119]
   17887957:
-    script: Velkks_Puk
+    template: Velkks_Puk
+    at:       [203.786, 29.321, -197.162, 178]
+    # Capture needed
+    level:    [119, 119]
   17887958:
-    script: Prickly_Wasp
+    template: Prickly_Wasp
+    at:       [158.445, 30.013, -142.156, 40]
+    # Capture needed
+    level:    [119, 119]
   17887959:
-    script: Prickly_Wasp
+    template: Prickly_Wasp
+    at:       [171.488, 29.596, -143.785, 181]
+    # Capture needed
+    level:    [119, 119]
   17887960:
-    script: Prickly_Wasp
+    template: Prickly_Wasp
+    at:       [183.502, 28.958, -150.667, 58]
+    # Capture needed
+    level:    [119, 119]
   17887961:
-    script: Prickly_Wasp
+    template: Prickly_Wasp
+    at:       [163.221, 30.213, -136.960, 102]
+    # Capture needed
+    level:    [119, 119]
   17887962:
-    script: Velkk_Spellslinger
+    template: Velkk_Spellslinger
+    at:       [161.967, 30.347, -141.846, 93]
+    level:    [117, 117]
   17887963:
-    script: Velkk_Factotum
+    template: Velkk_Factotum
+    at:       [172.268, 29.545, -144.836, 75]
+    level:    [118, 118]
   17887964:
-    script: Velkk_Spellslinger
+    template: Velkk_Spellslinger
+    at:       [236.351, 29.314, -120.703, 215]
+    level:    [117, 117]
   17887965:
-    script: Velkk_Spellslinger
+    template: Velkk_Spellslinger
+    at:       [243.428, 29.438, -120.379, 216]
+    level:    [117, 117]
   17887966:
-    script: Velkk_Factotum
+    template: Velkk_Factotum
+    at:       [238.433, 29.597, -122.914, 189]
+    level:    [118, 118]
   17887967:
-    script: Velkk_Factotum
+    template: Velkk_Factotum
+    at:       [583.829, 30.431, -118.219, 144]
+    level:    [118, 118]
   17887968:
-    script: Velkk_Factotum
+    template: Velkk_Factotum
+    at:       [585.825, 29.892, -115.204, 31]
+    level:    [118, 118]
   17887969:
-    script: Velkk_Prophet
+    template: Velkk_Prophet
+    at:       [582.855, 30.254, -126.101, 202]
+    level:    [117, 117]
   17887970:
-    script: Velkk_Campaigner
+    template: Velkk_Campaigner
+    at:       [495.694, 29.659, -43.224, 10]
+    level:    [117, 118]
   17887971:
-    script: Velkk_Campaigner
+    template: Velkk_Campaigner
+    at:       [488.653, 29.522, -46.083, 92]
+    level:    [117, 118]
   17887972:
     script: Velkk_Shadesifter
   17887973:
     script: Velkk_Shadesifter
   17887974:
-    script: Prickly_Wasp
+    template: Prickly_Wasp
+    at:       [514.781, 30.255, -61.872, 7]
+    # Capture needed
+    level:    [119, 119]
   17887975:
-    script: Prickly_Wasp
+    template: Prickly_Wasp
+    at:       [524.348, 29.801, -48.448, 2]
+    # Capture needed
+    level:    [119, 119]
   17887976:
-    script: Stoneripper_Chapuli
+    template: Stoneripper_Chapuli
+    at:       [527.541, 29.652, -43.948, 233]
+    # Capture needed
+    level:    [119, 119]
   17887977:
-    script: Stoneripper_Chapuli
+    template: Stoneripper_Chapuli
+    at:       [522.413, 30.333, -53.166, 50]
+    # Capture needed
+    level:    [119, 119]
   17887978:
-    script: Prickly_Wasp
+    template: Prickly_Wasp
+    at:       [513.951, 29.604, -81.088, 26]
+    # Capture needed
+    level:    [119, 119]
   17887979:
-    script: Prickly_Wasp
+    template: Prickly_Wasp
+    at:       [517.902, 29.421, -83.220, 136]
+    # Capture needed
+    level:    [119, 119]
   17887980:
-    script: Stoneripper_Chapuli
+    template: Stoneripper_Chapuli
+    at:       [524.028, 29.509, -70.083, 144]
+    # Capture needed
+    level:    [119, 119]
   17887981:
-    script: Stoneripper_Chapuli
+    template: Stoneripper_Chapuli
+    at:       [522.586, 29.485, -81.078, 76]
+    # Capture needed
+    level:    [119, 119]
   17887982:
-    script: Velkk_Skullgrinder
+    template: Velkk_Skullgrinder
+    at:       [162.366, 29.381, 521.015, 180]
+    level:    [117, 117]
   17887983:
-    script: Velkk_Prophet
+    template: Velkk_Prophet
+    at:       [150.957, 29.555, 522.670, 135]
+    level:    [117, 117]
   17887984:
-    script: Velkk_Spellslinger
+    template: Velkk_Spellslinger
+    at:       [159.208, 29.258, 516.140, 7]
+    level:    [117, 117]
   17887985:
-    script: Velkk_Factotum
+    template: Velkk_Factotum
+    at:       [165.742, 29.464, 516.696, 26]
+    level:    [118, 118]
   17887986:
-    script: Velkk_Campaigner
+    template: Velkk_Campaigner
+    at:       [153.916, 29.294, 525.859, 207]
+    level:    [117, 118]
   17887987:
-    script: Velkk_Serpentslasher
+    template: Velkk_Serpentslasher
+    at:       [150.309, 29.381, 519.429, 71]
+    # Capture needed
+    level:    [119, 119]
   17887988:
-    script: Velkks_Puk
+    template: Velkks_Puk
+    at:       [151.707, 29.363, 517.894, 166]
+    # Capture needed
+    level:    [119, 119]
   17887989:
-    script: Ymmr-Ulvid_Gloomlight
+    template: Ymmr-Ulvid_Gloomlight
+    at:       [156.615, 29.195, 517.808, 178]
+    # Capture needed
+    level:    [119, 119]
   17887990:
     script: Brawny_Adherent
   17887991:
     script: Steadfast_Adherent
   17887992:
-    script: Occult_Adherent
+    template: Occult_Adherent
+    at:       [155.471, 29.339, 517.117, 154]
+    # Capture needed
+    level:    [119, 119]
   17887993:
     script: Furtive_Adherent
   17887994:
     script: Insidious_Adherent
   17887995:
-    script: Fleet_Adherent
+    template: Fleet_Adherent
+    at:       [156.284, 29.366, 517.648, 153]
+    # Capture needed
+    level:    [119, 119]
   17887996:
     script: Martial_Adherent
   17887997:
-    script: Velkk_Prophet
+    template: Velkk_Prophet
+    at:       [-80.676, 19.440, 39.524, 170]
+    level:    [117, 117]
   17887998:
-    script: Velkk_Spellslinger
+    template: Velkk_Spellslinger
+    at:       [-70.127, 18.952, 34.947, 228]
+    level:    [117, 117]
   17887999:
-    script: Velkk_Factotum
+    template: Velkk_Factotum
+    at:       [-76.920, 19.411, 47.511, 242]
+    level:    [118, 118]
   17888000:
-    script: Velkk_Campaigner
+    template: Velkk_Campaigner
+    at:       [-74.200, 19.520, 40.399, 183]
+    level:    [117, 118]
   17888001:
-    script: Velkk_Shadesifter
+    template: Velkk_Shadesifter
+    at:       [-73.419, 19.350, 40.859, 169]
+    level:    [117, 117]
   17888002:
-    script: Velkk_Serpentslasher
+    template: Velkk_Serpentslasher
+    at:       [-79.560, 19.383, 44.585, 106]
+    # Capture needed
+    level:    [119, 119]
   17888003:
-    script: Velkks_Puk
+    template: Velkks_Puk
+    at:       [-76.490, 19.407, 45.405, 123]
+    # Capture needed
+    level:    [119, 119]
   17888004:
-    script: Durs-Vike_Deathspell
+    template: Durs-Vike_Deathspell
+    at:       [-82.616, 19.414, 41.595, 200]
+    # Capture needed
+    level:    [119, 119]
   17888005:
-    script: Steadfast_Adherent
+    template: Steadfast_Adherent
+    at:       [-81.953, 19.335, 35.324, 19]
+    # Capture needed
+    level:    [119, 119]
   17888006:
-    script: Occult_Adherent
+    template: Occult_Adherent
+    at:       [-83.333, 19.421, 42.986, 56]
+    # Capture needed
+    level:    [119, 119]
   17888007:
-    script: Hexbreaking_Adherent
+    template: Hexbreaking_Adherent
+    at:       [-75.190, 19.600, 46.379, 147]
+    # Capture needed
+    level:    [119, 119]
   17888008:
-    script: Furtive_Adherent
+    template: Furtive_Adherent
+    at:       [-83.893, 19.430, 42.705, 52]
+    # Capture needed
+    level:    [119, 119]
   17888009:
     script: Insidious_Adherent
   17888010:
-    script: Honed_Adherent
+    template: Honed_Adherent
+    at:       [-84.266, 19.373, 39.966, 193]
+    # Capture needed
+    level:    [119, 119]
   17888011:
-    script: Martial_Adherent
+    template: Martial_Adherent
+    at:       [-84.421, 19.426, 42.690, 54]
+    # Capture needed
+    level:    [119, 119]
   17888012:
-    script: Velkk_Skullgrinder
+    template: Velkk_Skullgrinder
+    at:       [433.075, 29.426, 283.200, 243]
+    level:    [117, 117]
   17888013:
-    script: Velkk_Prophet
+    template: Velkk_Prophet
+    at:       [440.613, 29.547, 287.913, 218]
+    level:    [117, 117]
   17888014:
-    script: Velkk_Factotum
+    template: Velkk_Factotum
+    at:       [436.211, 29.391, 278.488, 113]
+    level:    [118, 118]
   17888015:
-    script: Velkk_Campaigner
+    template: Velkk_Campaigner
+    at:       [430.911, 29.089, 276.428, 119]
+    level:    [117, 118]
   17888016:
-    script: Velkk_Shadesifter
+    template: Velkk_Shadesifter
+    at:       [445.219, 29.483, 275.576, 255]
+    level:    [117, 117]
   17888017:
-    script: Velkk_Serpentslasher
+    template: Velkk_Serpentslasher
+    at:       [442.338, 29.442, 284.526, 76]
+    # Capture needed
+    level:    [119, 119]
   17888018:
-    script: Velkks_Puk
+    template: Velkks_Puk
+    at:       [442.812, 29.471, 283.736, 182]
+    # Capture needed
+    level:    [119, 119]
   17888019:
-    script: Ignor-Mnt_Stealthslayer
+    template: Ignor-Mnt_Stealthslayer
+    at:       [432.776, 29.399, 280.726, 241]
+    # Capture needed
+    level:    [119, 119]
   17888020:
     script: Brawny_Adherent
   17888021:
-    script: Steadfast_Adherent
+    template: Steadfast_Adherent
+    at:       [440.755, 29.441, 282.427, 206]
+    # Capture needed
+    level:    [119, 119]
   17888022:
     script: Occult_Adherent
   17888023:
-    script: Furtive_Adherent
+    template: Furtive_Adherent
+    at:       [432.248, 29.287, 277.079, 171]
+    # Capture needed
+    level:    [119, 119]
   17888024:
     script: Insidious_Adherent
   17888025:
-    script: Fleet_Adherent
+    template: Fleet_Adherent
+    at:       [432.768, 29.285, 277.231, 172]
+    # Capture needed
+    level:    [119, 119]
   17888026:
     script: Martial_Adherent
   17888027:
-    script: Velkk_Skullgrinder
+    template: Velkk_Skullgrinder
+    at:       [514.581, 29.545, -200.786, 42]
+    level:    [117, 117]
   17888028:
-    script: Velkk_Prophet
+    template: Velkk_Prophet
+    at:       [518.942, 29.994, -209.304, 233]
+    level:    [117, 117]
   17888029:
-    script: Velkk_Spellslinger
+    template: Velkk_Spellslinger
+    at:       [525.231, 29.493, -193.711, 242]
+    level:    [117, 117]
   17888030:
-    script: Velkk_Factotum
+    template: Velkk_Factotum
+    at:       [526.794, 29.292, -207.526, 235]
+    level:    [118, 118]
   17888031:
-    script: Velkk_Campaigner
+    template: Velkk_Campaigner
+    at:       [525.217, 29.400, -198.019, 219]
+    level:    [117, 118]
   17888032:
-    script: Velkk_Shadesifter
+    template: Velkk_Shadesifter
+    at:       [515.660, 29.441, -205.315, 241]
+    level:    [117, 117]
   17888033:
-    script: Tryl-Wuj_Wingrip
+    template: Tryl-Wuj_Wingrip
+    at:       [524.948, 29.416, -196.690, 223]
+    # Capture needed
+    level:    [119, 119]
   17888034:
-    script: Tryl-Wujs_Peapuk
+    template: Tryl-Wujs_Peapuk
+    at:       [523.364, 29.419, -197.858, 232]
+    # Capture needed
+    level:    [119, 119]
   17888035:
     script: Tryl-Wujs_Peapuk
   17888036:
@@ -1709,101 +4398,213 @@ spawns:
   17888043:
     script: Furtive_Adherent
   17888044:
-    script: Insidious_Adherent
+    template: Insidious_Adherent
+    at:       [521.034, 29.422, -196.864, 224]
+    # Capture needed
+    level:    [119, 119]
   17888045:
-    script: Fleet_Adherent
+    template: Fleet_Adherent
+    at:       [520.861, 29.421, -197.093, 224]
+    # Capture needed
+    level:    [119, 119]
   17888046:
     script: Martial_Adherent
   17888047:
-    script: Velkk_Skullgrinder
+    template: Velkk_Skullgrinder
+    at:       [45.850, 19.646, -109.507, 9]
+    level:    [117, 117]
   17888048:
-    script: Velkk_Spellslinger
+    template: Velkk_Spellslinger
+    at:       [43.174, 19.422, -122.366, 89]
+    level:    [117, 117]
   17888049:
-    script: Velkk_Factotum
+    template: Velkk_Factotum
+    at:       [49.738, 19.580, -106.468, 168]
+    level:    [118, 118]
   17888050:
-    script: Velkk_Campaigner
+    template: Velkk_Campaigner
+    at:       [43.735, 19.426, -119.147, 153]
+    level:    [117, 118]
   17888051:
-    script: Velkk_Shadesifter
+    template: Velkk_Shadesifter
+    at:       [35.494, 19.355, -120.561, 182]
+    level:    [117, 117]
   17888052:
-    script: Velkk_Serpentslasher
+    template: Velkk_Serpentslasher
+    at:       [44.292, 19.457, -119.729, 151]
+    # Capture needed
+    level:    [119, 119]
   17888053:
-    script: Velkks_Puk
+    template: Velkks_Puk
+    at:       [46.086, 19.504, -120.768, 150]
+    # Capture needed
+    level:    [119, 119]
   17888054:
-    script: Liij-Vok_Waxwane
+    template: Liij-Vok_Waxwane
+    at:       [48.631, 19.902, -116.817, 47]
+    # Capture needed
+    level:    [119, 119]
   17888055:
-    script: Steadfast_Adherent
+    template: Steadfast_Adherent
+    at:       [50.598, 19.898, -116.503, 75]
+    # Capture needed
+    level:    [119, 119]
   17888056:
-    script: Occult_Adherent
+    template: Occult_Adherent
+    at:       [57.405, 19.850, -114.923, 241]
+    # Capture needed
+    level:    [119, 119]
   17888057:
-    script: Hexbreaking_Adherent
+    template: Hexbreaking_Adherent
+    at:       [56.698, 19.605, -124.238, 98]
+    # Capture needed
+    level:    [119, 119]
   17888058:
     script: Furtive_Adherent
   17888059:
-    script: Insidious_Adherent
+    template: Insidious_Adherent
+    at:       [43.403, 19.637, -118.498, 90]
+    # Capture needed
+    level:    [119, 119]
   17888060:
-    script: Honed_Adherent
+    template: Honed_Adherent
+    at:       [46.914, 19.594, -116.419, 17]
+    # Capture needed
+    level:    [119, 119]
   17888061:
-    script: Martial_Adherent
+    template: Martial_Adherent
+    at:       [50.517, 19.869, -115.832, 154]
+    # Capture needed
+    level:    [119, 119]
   17888062:
-    script: Velkk_Skullgrinder
+    template: Velkk_Skullgrinder
+    at:       [4.827, 29.906, -416.721, 54]
+    level:    [117, 117]
   17888063:
-    script: Velkk_Prophet
+    template: Velkk_Prophet
+    at:       [0.526, 29.447, -398.484, 141]
+    level:    [117, 117]
   17888064:
-    script: Velkk_Spellslinger
+    template: Velkk_Spellslinger
+    at:       [-0.074, 29.637, -409.130, 87]
+    level:    [117, 117]
   17888065:
-    script: Velkk_Factotum
+    template: Velkk_Factotum
+    at:       [6.706, 29.225, -398.914, 168]
+    level:    [118, 118]
   17888066:
-    script: Velkk_Campaigner
+    template: Velkk_Campaigner
+    at:       [-0.135, 30.500, -415.734, 192]
+    level:    [117, 118]
   17888067:
-    script: Velkk_Shadesifter
+    template: Velkk_Shadesifter
+    at:       [3.352, 29.778, -408.721, 24]
+    level:    [117, 117]
   17888068:
-    script: Velkk_Serpentslasher
+    template: Velkk_Serpentslasher
+    at:       [12.000, 29.559, -407.302, 187]
+    # Capture needed
+    level:    [119, 119]
   17888069:
-    script: Velkks_Puk
+    template: Velkks_Puk
+    at:       [12.818, 29.602, -406.929, 177]
+    # Capture needed
+    level:    [119, 119]
   17888070:
-    script: Velkk_Skullgrinder
+    template: Velkk_Skullgrinder
+    at:       [2.114, 29.636, -428.692, 9]
+    level:    [117, 117]
   17888071:
-    script: Velkk_Prophet
+    template: Velkk_Prophet
+    at:       [-3.756, 30.265, -424.972, 203]
+    level:    [117, 117]
   17888072:
-    script: Velkk_Spellslinger
+    template: Velkk_Spellslinger
+    at:       [-0.726, 30.012, -426.265, 165]
+    level:    [117, 117]
   17888073:
-    script: Velkk_Factotum
+    template: Velkk_Factotum
+    at:       [7.996, 29.538, -430.382, 228]
+    level:    [118, 118]
   17888074:
-    script: Velkk_Campaigner
+    template: Velkk_Campaigner
+    at:       [-7.503, 29.649, -429.674, 133]
+    level:    [117, 118]
   17888075:
-    script: Velkk_Shadesifter
+    template: Velkk_Shadesifter
+    at:       [8.261, 29.665, -424.879, 208]
+    level:    [117, 117]
   17888076:
-    script: Velkk_Serpentslasher
+    template: Velkk_Serpentslasher
+    at:       [-2.139, 30.045, -426.570, 164]
+    # Capture needed
+    level:    [119, 119]
   17888077:
-    script: Velkks_Puk
+    template: Velkks_Puk
+    at:       [-3.984, 30.090, -427.205, 180]
+    # Capture needed
+    level:    [119, 119]
   17888078:
-    script: Velkk_Skullgrinder
+    template: Velkk_Skullgrinder
+    at:       [-14.408, 29.100, -393.616, 172]
+    level:    [117, 117]
   17888079:
-    script: Velkk_Prophet
+    template: Velkk_Prophet
+    at:       [-13.483, 28.923, -395.986, 179]
+    level:    [117, 117]
   17888080:
-    script: Velkk_Spellslinger
+    template: Velkk_Spellslinger
+    at:       [-13.532, 28.674, -395.481, 178]
+    level:    [117, 117]
   17888081:
-    script: Velkk_Factotum
+    template: Velkk_Factotum
+    at:       [-13.768, 26.184, -394.424, 177]
+    level:    [118, 118]
   17888082:
-    script: Velkk_Campaigner
+    template: Velkk_Campaigner
+    at:       [-13.548, 28.393, -393.526, 173]
+    level:    [117, 118]
   17888083:
-    script: Velkk_Shadesifter
+    template: Velkk_Shadesifter
+    at:       [-14.322, 26.404, -394.376, 180]
+    level:    [117, 117]
   17888084:
-    script: Velkk_Serpentslasher
+    template: Velkk_Serpentslasher
+    at:       [-13.849, 29.142, -393.725, 175]
+    # Capture needed
+    level:    [119, 119]
   17888085:
-    script: Velkks_Puk
+    template: Velkks_Puk
+    at:       [-13.455, 29.117, -395.817, 153]
+    # Capture needed
+    level:    [119, 119]
   17888086:
-    script: Brash_Gramk-Droog
+    template: Brash_Gramk-Droog
+    at:       [1.136, 29.326, -401.183, 48]
+    # Capture needed
+    level:    [119, 119]
   17888087:
-    script: Gramk-Droog
+    template: Gramk-Droog
+    # Capture needed
+    at:       [1.136, 29.326, -401.183, 48]
+    level:    [119, 119]
   17888088:
-    script: Vanquisher_Gramk-Droog
+    template: Vanquisher_Gramk-Droog
+    # Capture needed
+    at:       [1.136, 29.326, -401.183, 48]
+    level:    [119, 119]
   17888089:
-    script: Brawny_Adherent
+    template: Brawny_Adherent
+    at:       [2.133, 29.429, -406.108, 189]
+    # Capture needed
+    level:    [119, 119]
   17888090:
     script: Steadfast_Adherent
   17888091:
-    script: Occult_Adherent
+    template: Occult_Adherent
+    at:       [-0.007, 29.399, -403.727, 223]
+    # Capture needed
+    level:    [119, 119]
   17888092:
     script: Furtive_Adherent
   17888093:
@@ -1811,7 +4612,10 @@ spawns:
   17888094:
     script: Fleet_Adherent
   17888095:
-    script: Martial_Adherent
+    template: Martial_Adherent
+    at:       [0.724, 29.403, -402.988, 221]
+    # Capture needed
+    level:    [119, 119]
   17888096:
     script: Dhokmak
     at:     [-333.000, 29.413, 133.000, 32]

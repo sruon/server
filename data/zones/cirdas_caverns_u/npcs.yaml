@@ -19,6 +19,580 @@ npcs:
         model: 50
     widescan: true
 
+  17888114:
+    script:       _7i0
+    display_name: NPC
+    at:           [-200.000, 26.598, 420.000]
+    render:
+      look:
+        type: door
+      door_id:      812201823
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888115:
+    script:       _7i1
+    display_name: NPC
+    at:           [-160.000, 26.598, 380.000]
+    render:
+      look:
+        type: door
+      door_id:      828979039
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888116:
+    script:       _7i2
+    display_name: NPC
+    at:           [-100.000, 26.598, 280.000]
+    render:
+      look:
+        type: door
+      door_id:      845756255
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888117:
+    script:       _7i3
+    display_name: NPC
+    at:           [-60.000, 26.598, 280.000]
+    render:
+      look:
+        type: door
+      door_id:      862533471
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888118:
+    script:       _7i4
+    display_name: NPC
+    at:           [-240.000, 26.598, 220.000]
+    render:
+      look:
+        type: door
+      door_id:      879310687
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888119:
+    script:       _7i5
+    display_name: NPC
+    at:           [-280.000, 26.598, 60.000]
+    render:
+      look:
+        type: door
+      door_id:      896087903
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888120:
+    script:       _7i6
+    display_name: NPC
+    at:           [-40.000, 16.598, 100.000]
+    render:
+      look:
+        type: door
+      door_id:      912865119
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888121:
+    script:       _7i7
+    display_name: NPC
+    at:           [-40.000, 16.598, 60.000]
+    render:
+      look:
+        type: door
+      door_id:      929642335
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888122:
+    script:       _7i8
+    display_name: NPC
+    at:           [-20.000, 26.598, -40.000]
+    render:
+      look:
+        type: door
+      door_id:      946419551
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888123:
+    script:       _7i9
+    display_name: NPC
+    at:           [-80.000, 26.598, -20.000]
+    render:
+      look:
+        type: door
+      door_id:      963196767
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888124:
+    script:       _7ia
+    display_name: NPC
+    at:           [-160.000, 26.598, -20.000]
+    render:
+      look:
+        type: door
+      door_id:      1634285407
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888125:
+    script:       _7ib
+    display_name: NPC
+    at:           [-260.000, 26.598, -240.000]
+    render:
+      look:
+        type: door
+      door_id:      1651062623
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888126:
+    script:       _7ic
+    display_name: NPC
+    at:           [-160.000, 26.598, -220.000]
+    render:
+      look:
+        type: door
+      door_id:      1667839839
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888127:
+    script:       _7id
+    display_name: NPC
+    at:           [-80.000, 26.598, -220.000]
+    render:
+      look:
+        type: door
+      door_id:      1684617055
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888128:
+    script:       _7ie
+    display_name: NPC
+    at:           [0.000, 26.598, -340.000]
+    render:
+      look:
+        type: door
+      door_id:      1701394271
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888129:
+    script:       _7if
+    display_name: NPC
+    at:           [20.000, 16.598, -160.000]
+    render:
+      look:
+        type: door
+      door_id:      1718171487
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888130:
+    script:       _7ig
+    display_name: NPC
+    at:           [60.000, 16.598, -40.000]
+    render:
+      look:
+        type: door
+      door_id:      1734948703
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888131:
+    script:       _7ih
+    display_name: NPC
+    at:           [120.000, 16.598, -100.000]
+    render:
+      look:
+        type: door
+      door_id:      1751725919
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888132:
+    script:       _7ii
+    display_name: NPC
+    at:           [160.000, 16.598, -60.000]
+    render:
+      look:
+        type: door
+      door_id:      1768503135
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888134:
+    script:       _7ik
+    display_name: NPC
+    at:           [100.000, 6.598, 160.000]
+    render:
+      look:
+        type: door
+      door_id:      1802057567
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888135:
+    script:       _7il
+    display_name: NPC
+    at:           [140.000, 6.598, 200.000]
+    render:
+      look:
+        type: door
+      door_id:      1818834783
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888136:
+    script:       _7im
+    display_name: NPC
+    at:           [160.000, 16.598, 300.000]
+    render:
+      look:
+        type: door
+      door_id:      1835611999
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888137:
+    script:       _7in
+    display_name: NPC
+    at:           [120.000, 26.598, 380.000]
+    render:
+      look:
+        type: door
+      door_id:      1852389215
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888138:
+    script:       _7io
+    display_name: NPC
+    at:           [40.000, 26.598, 460.000]
+    render:
+      look:
+        type: door
+      door_id:      1869166431
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888139:
+    script:       _7ip
+    display_name: NPC
+    at:           [320.000, 26.598, 460.000]
+    render:
+      look:
+        type: door
+      door_id:      1885943647
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888140:
+    script:       _7iq
+    display_name: NPC
+    at:           [320.000, 26.598, 420.000]
+    render:
+      look:
+        type: door
+      door_id:      1902720863
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888141:
+    script:       _7ir
+    display_name: NPC
+    at:           [300.000, 26.598, 400.000]
+    render:
+      look:
+        type: door
+      door_id:      1919498079
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888142:
+    script:       _7is
+    display_name: NPC
+    at:           [300.000, 26.598, 320.000]
+    render:
+      look:
+        type: door
+      door_id:      1936275295
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888143:
+    script:       _7it
+    display_name: NPC
+    at:           [300.000, 16.598, 160.000]
+    render:
+      look:
+        type: door
+      door_id:      1953052511
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888144:
+    script:       _7iu
+    display_name: NPC
+    at:           [340.000, 26.598, 160.000]
+    render:
+      look:
+        type: door
+      door_id:      1969829727
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888145:
+    script:       _7iv
+    display_name: NPC
+    at:           [400.000, 26.598, 180.000]
+    render:
+      look:
+        type: door
+      door_id:      1986606943
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888147:
+    script:       _7ix
+    display_name: NPC
+    at:           [260.000, 26.598, -80.000]
+    render:
+      look:
+        type: door
+      door_id:      2020161375
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888148:
+    script:       _7iy
+    display_name: NPC
+    at:           [280.000, 26.598, -140.000]
+    render:
+      look:
+        type: door
+      door_id:      2036938591
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888149:
+    script:       _7iz
+    display_name: NPC
+    at:           [320.000, 26.598, -180.000]
+    render:
+      look:
+        type: door
+      door_id:      2053715807
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888150:
+    script:       _pi0
+    display_name: NPC
+    at:           [420.000, 26.598, -240.000]
+    render:
+      look:
+        type: door
+      door_id:      812216415
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888151:
+    script:       _pi1
+    display_name: NPC
+    at:           [560.000, 26.598, -140.000]
+    render:
+      look:
+        type: door
+      door_id:      828993631
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888152:
+    script:       _pi2
+    display_name: NPC
+    at:           [420.000, 26.598, -80.000]
+    render:
+      look:
+        type: door
+      door_id:      845770847
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888153:
+    script:       _pi3
+    display_name: NPC
+    at:           [500.000, 26.598, 400.000]
+    render:
+      look:
+        type: door
+      door_id:      862548063
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888154:
+    script:       _pi4
+    display_name: NPC
+    at:           [-220.000, 26.598, 320.000]
+    render:
+      look:
+        type: door
+      door_id:      879325279
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888155:
+    script:       _pi5
+    display_name: NPC
+    at:           [-60.000, 26.598, 480.000]
+    render:
+      look:
+        type: door
+      door_id:      896102495
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888156:
+    script:       _pi6
+    display_name: NPC
+    at:           [20.000, 26.598, 360.000]
+    render:
+      look:
+        type: door
+      door_id:      912879711
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
   17888157:
     script:       _pi7
     display_name: NPC
@@ -41,6 +615,146 @@ npcs:
       look:
         type: door
       door_id:      946434143
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888159:
+    script:       _pi9
+    display_name: NPC
+    at:           [-180.000, 26.598, -80.000]
+    render:
+      look:
+        type: door
+      door_id:      963211359
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888160:
+    script:       _pia
+    display_name: NPC
+    at:           [-60.000, 26.598, -120.000]
+    render:
+      look:
+        type: door
+      door_id:      1634299999
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888161:
+    script:       _pib
+    display_name: NPC
+    at:           [-60.000, 26.598, -360.000]
+    render:
+      look:
+        type: door
+      door_id:      1651077215
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888162:
+    script:       _pic
+    display_name: NPC
+    at:           [60.000, 16.598, -160.000]
+    render:
+      look:
+        type: door
+      door_id:      1667854431
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888163:
+    script:       _pid
+    display_name: NPC
+    at:           [100.000, 16.598, -160.000]
+    render:
+      look:
+        type: door
+      door_id:      1684631647
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888164:
+    script:       _pie
+    display_name: NPC
+    at:           [200.000, 26.598, 500.000]
+    render:
+      look:
+        type: door
+      door_id:      1701408863
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888165:
+    script:       _pif
+    display_name: NPC
+    at:           [220.000, 16.598, 320.000]
+    render:
+      look:
+        type: door
+      door_id:      1718186079
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888168:
+    script:       _pii
+    display_name: NPC
+    at:           [460.000, 26.598, 320.000]
+    render:
+      look:
+        type: door
+      door_id:      1768517727
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888169:
+    script:       _pij
+    display_name: NPC
+    at:           [440.000, 26.598, 20.000]
+    render:
+      look:
+        type: door
+      door_id:      1785294943
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17888170:
+    script:       _pik
+    display_name: NPC
+    at:           [480.000, 26.598, -100.000]
+    render:
+      look:
+        type: door
+      door_id:      1802072159
       entity_flags: 6147
       animation:    close_door
       moving:       1
@@ -291,7 +1005,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 2425
     widescan: true
 
   17888207:
@@ -300,7 +1014,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 2425
     widescan: true
 
   17888208:
@@ -309,7 +1023,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 2425
     widescan: true
 
   17888209:
@@ -318,7 +1032,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 2425
     widescan: true
 
   17888210:
@@ -327,7 +1041,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 2425
     widescan: true
 
   17888211:
@@ -336,7 +1050,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 2425
     widescan: true
 
   17888212:
@@ -539,62 +1253,77 @@ npcs:
   17888234:
     script:       Rusted_Transmitter
     display_name: Rusted Transmitter
+    at:           [-240.600, 30.000, 400.900]
     render:
       look:
         type:  standard
-        model: 50
+        model: 2789
+    status:   normal
     widescan: true
 
   17888235:
     script:       Rusted_Transmitter
     display_name: Rusted Transmitter
+    at:           [80.400, 30.000, 580.300]
     render:
       look:
         type:  standard
-        model: 50
+        model: 2789
+    status:   normal
     widescan: true
 
   17888236:
     script:       Rusted_Transmitter
     display_name: Rusted Transmitter
+    at:           [496.900, 30.200, 304.400]
     render:
       look:
         type:  standard
-        model: 50
+        model: 2789
+    status:   normal
     widescan: true
 
   17888237:
     script:       Rusted_Transmitter
     display_name: Rusted Transmitter
+    at:           [-140.100, 10.100, 59.200]
     render:
       look:
         type:  standard
-        model: 50
+        model: 2789
+    status:   normal
     widescan: true
 
   17888238:
     script:       Rusted_Transmitter
     display_name: Rusted Transmitter
+    # Capture needed
+    at:           [518.300, 30.000, -282.500]
     render:
       look:
         type:  standard
-        model: 50
+        model: 2789
+    status:   normal
     widescan: true
 
   17888239:
     script:       Rusted_Transmitter
     display_name: Rusted Transmitter
+    at:           [22.800, 30.200, -265.700]
     render:
       look:
         type:  standard
-        model: 50
+        model: 2789
+    status:   normal
     widescan: true
 
   17888240:
     script:       Rusted_Transmitter
     display_name: Rusted Transmitter
+    at:           [62.100, 28.000, -457.000]
     render:
       look:
         type:  standard
-        model: 50
+        model: 2789
+    status:   normal
     widescan: true

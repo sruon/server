@@ -1,12 +1,14 @@
 -----------------------------------
 -- Dynamis - San d'Oria [D], the shared one
 -----------------------------------
-local content = Instance:new()
+local content = InstanceDivergence:new()
+
+content.isExtended = false
 
 content.steps =
 {
-    { name = 'wave_1' },
-    { name = 'wave_2' },
+    { name = 'wave_1', boss = 'Overseers_Tombstone' },
+    { name = 'wave_2', boss = 'Halphas' },
 }
 
 -- The other choices of the footprints only ask how the area is doing.

@@ -11,6 +11,7 @@ zones[xi.zone.DYNAMIS_SAN_DORIA_D] =
         ITEM_OBTAINED                 = 6395, -- Obtained: <item>.
         GIL_OBTAINED                  = 6396, -- Obtained <number> gil.
         KEYITEM_OBTAINED              = 6398, -- Obtained key item: <keyitem>.
+        KEYITEM_LOST                  = 6399, -- Lost key item: <keyitem>.
         ITEMS_OBTAINED                = 6404, -- You obtain <number> <item>!
         NOTHING_OUT_OF_ORDINARY       = 6409, -- There is nothing out of the ordinary here.
         CARRIED_OVER_POINTS           = 7006, -- You have carried over <number> login point[/s].
@@ -18,6 +19,8 @@ zones[xi.zone.DYNAMIS_SAN_DORIA_D] =
         LOGIN_NUMBER                  = 7008, -- In celebration of your most recent login (login no. <number>), we have provided you with <number> points! You currently have a total of <number> points.
         MEMBERS_LEVELS_ARE_RESTRICTED = 7028, -- Your party is unable to participate because certain members' levels are restricted.
         CONQUEST_BASE                 = 7069, -- Tallying conquest results...
+        PARTY_FALLEN                  = 7228, -- All party members have fallen in battle. Exiting in <number> minute[/s].
+        STAY_EXTENDED                 = 7230, -- Your stay has been extended by <number> minute[/s].
     },
     mob =
     {

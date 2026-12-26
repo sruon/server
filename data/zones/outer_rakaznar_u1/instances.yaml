@@ -2,6 +2,14 @@
 
 entrances:
 
+  augural_conveyor:
+    zone:         outer_rakaznar
+    npc:          Augural_Conveyor
+    event:        5500
+    confirm:      8
+    member:       5504
+    ready_status: 8
+
   vagary_gate:
     zone:         outer_rakaznar
     npc:          Duskbrood_Gate
@@ -51,3 +59,27 @@ instances:
     warps:
       sector_b: [-330.000, -160.500, -290.000]
       sector_e: [-840.000, -190.500, 338.000]
+
+  skirmish_rakaznar:
+    entrance:    augural_conveyor
+    client_id:   826
+    min_level:   95
+    needs:       {key_item: rakaznar_simulacrum, leader_only: true}
+    time_limit:  50
+    start:       [280.000, 69.500, -320.000, 0]
+    exit: {event: 1000, manual_release: true, at: [-148.000, -170.000, 27.000]}
+    doors:
+      open: [_7m1, _7mq, _pma, _pmb]
+      shut: [_7mp, _pm9, _pmf]
+    npcs: [Treasure_Coffer]
+    mobs:
+      - Acrimonious_Dullahan
+      - Breathless_Clansman
+      - Burnished_Mimic
+      - Cantankerous_Yztarg
+      - Dismal_Djinn
+      - Effluvial_Acuex
+      - Impervious_Marolith
+      - Shambling_Naraka
+      - Unwavering_Ironclad
+      - Watchdog_Orthrus

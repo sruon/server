@@ -56,21 +56,877 @@ templates:
       spawn:
         type: [scripted]
 
+  Aurix:
+    id:      8435
+    species: dynamis_goblin
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1086
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
+  Squadron_Skullcrusher:
+    id:      8436
+    species: dynamis_orc
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1047
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+      stats:
+        hp: 55636
+
+  Squadron_Pugilist:
+    id:      8437
+    species: dynamis_orc
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1046
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
+  Squadron_Medic:
+    id:      8438
+    species: dynamis_orc
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1050
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
+  Squadrons_Avatar:
+    id:      8439
+    species: carbuncle
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 791
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+      stats:
+        hp: 32
+
+  Squadrons_Wyvern:
+    id:      8440
+    species: shadow_wyvern
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 761
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+      stats:
+        hp: 46
+
+  Squadron_Fleetfoot:
+    id:      8441
+    species: dynamis_orc
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1046
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
+  Squadron_Shinobi:
+    id:      8442
+    species: dynamis_orc
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1046
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+      stats:
+        hp: 53370
+
+  Squadron_Troubador:
+    id:      8443
+    species: dynamis_orc
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1049
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
+  Squadron_Tamer:
+    id:      8444
+    species: dynamis_orc
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1046
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
+  Squadrons_Rabbit:
+    id:      8445
+    species: rabbit
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 268
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
+  Squadron_Pirate:
+    id:      8446
+    species: dynamis_orc
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1046
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
+  Squadron_Enchanter:
+    id:      8447
+    species: dynamis_orc
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1050
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
+  Overseers_Tombstone:
+    id:      8448
+    species: orc_statue
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1057
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
+  Canoneer_Leader:
+    id:      8449
+    species: dynamis_orc
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1046
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
+  Mendicant_Leader:
+    id:      8450
+    species: dynamis_orc
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1046
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
+  Priest_Leader:
+    id:      8451
+    species: dynamis_orc
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1050
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
+  Leaders_Avatar:
+    id:      8452
+    species: ramuh
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 798
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
+  Regiment_Skullcrusher:
+    id:      8453
+    species: dynamis_orc
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1047
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
+  Regiment_Evoker:
+    id:      8454
+    species: dynamis_orc
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1049
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
+  Regiment_Pugilist:
+    id:      8455
+    species: dynamis_orc
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1046
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+      stats:
+        hp: 71030
+
+  Regiment_Medic:
+    id:      8456
+    species: dynamis_orc
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1050
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
+  Regiments_Avatar:
+    id:      8457
+    species: fenrir
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 792
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+      stats:
+        hp: 3240
+
+  Regiment_Fleetfoot:
+    id:      8458
+    species: dynamis_orc
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1046
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
+  Regiment_Knight:
+    id:      8459
+    species: dynamis_orc
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1048
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
+  Regiments_Wyvern:
+    id:      8460
+    species: shadow_wyvern
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 761
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+      stats:
+        hp: 10
+
+  Regiment_Troubador:
+    id:      8461
+    species: dynamis_orc
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1049
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
+  Regiment_Pirate:
+    id:      8462
+    species: dynamis_orc
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1046
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
+  Regiment_Tamer:
+    id:      8463
+    species: dynamis_orc
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1046
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
+  Regiments_Coeurl:
+    id:      8464
+    species: coeurl
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 367
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
+  Regiment_Enchanter:
+    id:      8465
+    species: dynamis_orc
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1050
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
+  Regiment_Shinobi:
+    id:      8466
+    species: dynamis_orc
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1046
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
+  Halphas:
+    id:      8467
+    species: masked_orc_s
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2072
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
+  Disjoined_Elvaan:
+    id:      8480
+    species: masked_orc_s
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2072
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
+  Priest_Commander:
+    id:      8468
+    species: dynamis_orc
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1050
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
+  Commanders_Avatar:
+    id:      8469
+    species: ramuh
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 798
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+      stats:
+        hp: 322
+
+  Invoker_Commander:
+    id:      8470
+    species: dynamis_orc
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1049
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
+  Warlock_Commander:
+    id:      8471
+    species: dynamis_orc
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1050
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
+  Cutpurse_Commander:
+    id:      8472
+    species: dynamis_orc
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1046
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
+  Stalwart_Commander:
+    id:      8473
+    species: dynamis_orc
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1048
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
+  Commanders_Wyvern:
+    id:      8474
+    species: shadow_wyvern
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 761
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+      stats:
+        hp: 15550
+
+  Hunter_Commander:
+    id:      8475
+    species: dynamis_orc
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1046
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
+  Commanders_Manticore:
+    id:      8476
+    species: manticore
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 402
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
+  Minstrel_Commander:
+    id:      8477
+    species: dynamis_orc
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1049
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
+  Kagemusha_Commander:
+    id:      8478
+    species: dynamis_orc
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1046
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
+  Canoneer_Commander:
+    id:      8479
+    species: dynamis_orc
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1046
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        type: [scripted]
+
 spawns:
   17981441:
-    script: Aurix
+    template: Aurix
+    at:       [115.907, 1.500, 13.897, 120]
+    level:    [127, 127]
   17981442:
     template: Corporal_Tombstone
     at:       [67.000, 1.500, -27.000]
     level:    [119, 119]
   17981443:
-    script: Squadron_Skullcrusher
+    template: Squadron_Skullcrusher
+    at:       [70.500, 1.500, -30.500, 0]
+    level:    [127, 127]
   17981444:
-    script: Squadron_Pugilist
+    template: Squadron_Pugilist
+    at:       [74.000, 1.500, -34.000, 0]
+    level:    [127, 127]
   17981445:
-    script: Squadron_Medic
+    template: Squadron_Medic
+    at:       [64.000, 1.500, -24.000, 0]
+    level:    [127, 127]
   17981446:
-    script: Squadrons_Avatar
+    template: Squadrons_Avatar
+    at:       [65.512, 1.518, -24.472, 32]
+    level:    [127, 127]
   17981447:
     template: Corporal_Tombstone
     at:       [75.000, 1.500, -19.000]
@@ -80,181 +936,403 @@ spawns:
     at:       [65.795, 1.578, -20.551]
     level:    [119, 119]
   17981449:
-    script: Squadrons_Wyvern
+    template: Squadrons_Wyvern
+    at:       [92.466, 1.623, -32.901, 116]
+    level:    [127, 127]
   17981450:
-    script: Squadron_Fleetfoot
+    template: Squadron_Fleetfoot
+    at:       [83.009, 1.500, -26.816, 29]
+    level:    [127, 127]
   17981451:
     template: Squadron_Evoker
     at:       [71.379, 1.500, -16.324]
     level:    [119, 119]
   17981452:
     template: Corporal_Tombstone
+    at:       [83.000, 1.500, -11.000, 32]
+    level:    [127, 127]
   17981453:
-    script: Squadron_Shinobi
+    template: Squadron_Shinobi
+    at:       [87.324, 1.500, -15.505, 36]
+    level:    [127, 127]
   17981454:
-    script: Squadron_Troubador
+    template: Squadron_Troubador
+    at:       [90.299, 1.500, -18.520, 42]
+    level:    [127, 127]
   17981455:
-    script: Squadron_Tamer
+    template: Squadron_Tamer
+    at:       [80.674, 1.500, -9.111, 41]
+    level:    [127, 127]
   17981456:
-    script: Squadrons_Rabbit
+    template: Squadrons_Rabbit
+    at:       [80.683, 1.500, -9.100, 32]
+    level:    [127, 127]
   17981457:
     template: Corporal_Tombstone
+    at:       [86.689, 1.986, 12.189, 96]
+    level:    [127, 127]
   17981458:
-    script: Squadron_Pirate
+    template: Squadron_Pirate
+    at:       [84.567, 1.500, 7.901, 62]
+    level:    [127, 127]
   17981459:
-    script: Squadron_Skullcrusher
+    template: Squadron_Skullcrusher
+    at:       [86.774, 2.013, 11.043, 78]
+    level:    [127, 127]
   17981460:
-    script: Squadron_Pugilist
+    template: Squadron_Pugilist
+    at:       [88.486, 2.758, 15.453, 117]
+    level:    [127, 127]
   17981461:
-    script: Squadron_Medic
+    template: Squadron_Medic
+    at:       [92.164, 3.500, 18.587, 115]
+    level:    [127, 127]
   17981462:
-    script: Squadrons_Avatar
+    template: Squadrons_Avatar
+    at:       [92.174, 3.500, 18.597, 76]
+    level:    [127, 127]
   17981463:
     template: Corporal_Tombstone
+    at:       [91.759, 1.891, 6.259, 96]
+    level:    [127, 127]
   17981464:
-    script: Squadron_Pirate
+    template: Squadron_Pirate
+    at:       [90.000, 1.500, 4.500, 0]
+    level:    [127, 127]
   17981465:
-    script: Squadron_Skullcrusher
+    template: Squadron_Skullcrusher
+    at:       [93.000, 2.250, 7.500, 0]
+    level:    [127, 127]
   17981466:
-    script: Squadron_Pugilist
+    template: Squadron_Pugilist
+    at:       [95.038, 2.222, 5.676, 93]
+    level:    [127, 127]
   17981467:
-    script: Squadron_Medic
+    template: Squadron_Medic
+    at:       [99.475, 3.500, 12.183, 49]
+    level:    [127, 127]
   17981468:
-    script: Squadrons_Avatar
+    template: Squadrons_Avatar
+    at:       [99.485, 3.500, 12.192, 49]
+    level:    [127, 127]
   17981469:
     template: Corporal_Tombstone
+    at:       [116.000, 1.500, 14.000, 128]
+    level:    [127, 127]
   17981470:
     template: Squadron_Knight
+    at:       [111.720, 2.010, 15.914, 91]
+    level:    [127, 127]
   17981471:
-    script: Squadrons_Wyvern
+    template: Squadrons_Wyvern
+    at:       [107.498, 3.033, 13.284, 7]
+    level:    [127, 127]
   17981472:
     template: Squadron_Evoker
+    at:       [113.000, 1.500, 10.500, 133]
+    level:    [127, 127]
   17981473:
     template: Squadron_Knight
+    at:       [117.308, 1.437, 16.257, 102]
+    level:    [127, 127]
   17981474:
-    script: Squadrons_Wyvern
+    template: Squadrons_Wyvern
+    at:       [108.446, 2.801, 12.330, 245]
+    level:    [127, 127]
   17981475:
     template: Squadron_Evoker
+    at:       [117.458, 1.445, 11.925, 158]
+    level:    [127, 127]
   17981476:
     template: Corporal_Tombstone
+    at:       [98.000, 3.500, 25.935, 64]
+    level:    [127, 127]
   17981477:
-    script: Squadron_Pugilist
+    template: Squadron_Pugilist
+    # Capture needed: at its statue
+    at:       [98.000, 3.500, 25.935, 64]
+    level:    [127, 127]
   17981478:
-    script: Squadron_Medic
+    template: Squadron_Medic
+    # Capture needed: at its statue
+    at:       [98.000, 3.500, 25.935, 64]
+    level:    [127, 127]
   17981479:
-    script: Squadrons_Avatar
+    template: Squadrons_Avatar
+    # Capture needed: at its statue
+    at:       [98.000, 3.500, 25.935, 64]
+    level:    [127, 127]
   17981480:
     template: Squadron_Knight
+    # Capture needed: at its statue
+    at:       [98.000, 3.500, 25.935, 64]
+    level:    [119, 119]
   17981481:
-    script: Squadrons_Wyvern
+    template: Squadrons_Wyvern
+    # Capture needed: at its statue
+    at:       [98.000, 3.500, 25.935, 64]
+    level:    [127, 127]
   17981482:
-    script: Squadron_Shinobi
+    template: Squadron_Shinobi
+    # Capture needed: at its statue
+    at:       [98.000, 3.500, 25.935, 64]
+    level:    [127, 127]
   17981483:
-    script: Squadron_Troubador
+    template: Squadron_Troubador
+    # Capture needed: at its statue
+    at:       [98.000, 3.500, 25.935, 64]
+    level:    [127, 127]
   17981484:
-    script: Squadron_Tamer
+    template: Squadron_Tamer
+    # Capture needed: at its statue
+    at:       [98.000, 3.500, 25.935, 64]
+    level:    [127, 127]
   17981485:
-    script: Squadrons_Rabbit
+    template: Squadrons_Rabbit
+    # Capture needed: at its statue
+    at:       [98.000, 3.500, 25.935, 64]
+    level:    [127, 127]
   17981486:
     template: Corporal_Tombstone
+    at:       [98.000, 3.500, 54.065, 192]
+    level:    [127, 127]
   17981487:
-    script: Squadron_Pugilist
+    template: Squadron_Pugilist
+    # Capture needed: at its statue
+    at:       [98.000, 3.500, 54.065, 192]
+    level:    [127, 127]
   17981488:
-    script: Squadron_Medic
+    template: Squadron_Medic
+    # Capture needed: at its statue
+    at:       [98.000, 3.500, 54.065, 192]
+    level:    [127, 127]
   17981489:
-    script: Squadrons_Avatar
+    template: Squadrons_Avatar
+    # Capture needed: at its statue
+    at:       [98.000, 3.500, 54.065, 192]
+    level:    [127, 127]
   17981490:
     template: Squadron_Knight
+    # Capture needed: at its statue
+    at:       [98.000, 3.500, 54.065, 192]
+    level:    [119, 119]
   17981491:
-    script: Squadrons_Wyvern
+    template: Squadrons_Wyvern
+    # Capture needed: at its statue
+    at:       [98.000, 3.500, 54.065, 192]
+    level:    [127, 127]
   17981492:
-    script: Squadron_Shinobi
+    template: Squadron_Shinobi
+    # Capture needed: at its statue
+    at:       [98.000, 3.500, 54.065, 192]
+    level:    [127, 127]
   17981493:
-    script: Squadron_Troubador
+    template: Squadron_Troubador
+    # Capture needed: at its statue
+    at:       [98.000, 3.500, 54.065, 192]
+    level:    [127, 127]
   17981494:
-    script: Squadron_Tamer
+    template: Squadron_Tamer
+    # Capture needed: at its statue
+    at:       [98.000, 3.500, 54.065, 192]
+    level:    [127, 127]
   17981495:
-    script: Squadrons_Rabbit
+    template: Squadrons_Rabbit
+    # Capture needed: at its statue
+    at:       [98.000, 3.500, 54.065, 192]
+    level:    [127, 127]
   17981496:
     template: Corporal_Tombstone
+    at:       [99.000, 3.500, 67.000, 96]
+    level:    [127, 127]
   17981497:
-    script: Squadron_Skullcrusher
+    template: Squadron_Skullcrusher
+    # Capture needed: at its statue
+    at:       [99.000, 3.500, 67.000, 96]
+    level:    [127, 127]
   17981498:
-    script: Squadron_Fleetfoot
+    template: Squadron_Fleetfoot
+    # Capture needed: at its statue
+    at:       [99.000, 3.500, 67.000, 96]
+    level:    [127, 127]
   17981499:
     template: Squadron_Evoker
+    # Capture needed: at its statue
+    at:       [99.000, 3.500, 67.000, 96]
+    level:    [119, 119]
   17981500:
-    script: Squadron_Skullcrusher
+    template: Squadron_Skullcrusher
+    # Capture needed: at its statue
+    at:       [99.000, 3.500, 67.000, 96]
+    level:    [127, 127]
   17981501:
-    script: Squadron_Fleetfoot
+    template: Squadron_Fleetfoot
+    # Capture needed: at its statue
+    at:       [99.000, 3.500, 67.000, 96]
+    level:    [127, 127]
   17981502:
     template: Squadron_Evoker
+    # Capture needed: at its statue
+    at:       [99.000, 3.500, 67.000, 96]
+    level:    [119, 119]
   17981503:
     template: Corporal_Tombstone
+    at:       [112.000, -0.500, 88.000, 128]
+    level:    [127, 127]
   17981504:
-    script: Squadron_Troubador
+    template: Squadron_Troubador
+    # Capture needed: at its statue
+    at:       [112.000, -0.500, 88.000, 128]
+    level:    [127, 127]
   17981505:
     template: Squadron_Knight
+    # Capture needed: at its statue
+    at:       [112.000, -0.500, 88.000, 128]
+    level:    [119, 119]
   17981506:
-    script: Squadrons_Wyvern
+    template: Squadrons_Wyvern
+    # Capture needed: at its statue
+    at:       [112.000, -0.500, 88.000, 128]
+    level:    [127, 127]
   17981507:
     template: Corporal_Tombstone
+    at:       [120.000, -0.500, 96.000, 192]
+    level:    [127, 127]
   17981508:
-    script: Squadron_Enchanter
+    template: Squadron_Enchanter
+    # Capture needed: at its statue
+    at:       [120.000, -0.500, 96.000, 192]
+    level:    [127, 127]
   17981509:
-    script: Squadron_Tamer
+    template: Squadron_Tamer
+    # Capture needed: at its statue
+    at:       [120.000, -0.500, 96.000, 192]
+    level:    [127, 127]
   17981510:
-    script: Squadrons_Rabbit
+    template: Squadrons_Rabbit
+    # Capture needed: at its statue
+    at:       [120.000, -0.500, 96.000, 192]
+    level:    [127, 127]
   17981511:
     template: Corporal_Tombstone
+    at:       [128.000, -0.500, 88.000, 0]
+    level:    [127, 127]
   17981512:
     template: Squadron_Evoker
+    # Capture needed: at its statue
+    at:       [128.000, -0.500, 88.000, 0]
+    level:    [119, 119]
   17981513:
-    script: Squadron_Pirate
+    template: Squadron_Pirate
+    # Capture needed: at its statue
+    at:       [128.000, -0.500, 88.000, 0]
+    level:    [127, 127]
   17981514:
     template: Corporal_Tombstone
+    at:       [120.000, -0.500, 80.000, 64]
+    level:    [127, 127]
   17981515:
-    script: Squadron_Medic
+    template: Squadron_Medic
+    # Capture needed: at its statue
+    at:       [120.000, -0.500, 80.000, 64]
+    level:    [127, 127]
   17981516:
-    script: Squadrons_Avatar
+    template: Squadrons_Avatar
+    # Capture needed: at its statue
+    at:       [120.000, -0.500, 80.000, 64]
+    level:    [127, 127]
   17981517:
-    script: Squadron_Pirate
+    template: Squadron_Pirate
+    # Capture needed: at its statue
+    at:       [120.000, -0.500, 80.000, 64]
+    level:    [127, 127]
   17981518:
     template: Corporal_Tombstone
+    at:       [138.000, -2.500, 114.000, 96]
+    level:    [127, 127]
   17981519:
     template: Squadron_Knight
+    # Capture needed: at its statue
+    at:       [138.000, -2.500, 114.000, 96]
+    level:    [119, 119]
   17981520:
-    script: Squadrons_Wyvern
+    template: Squadrons_Wyvern
+    # Capture needed: at its statue
+    at:       [138.000, -2.500, 114.000, 96]
+    level:    [127, 127]
   17981521:
     template: Squadron_Knight
+    # Capture needed: at its statue
+    at:       [138.000, -2.500, 114.000, 96]
+    level:    [119, 119]
   17981522:
-    script: Squadrons_Wyvern
+    template: Squadrons_Wyvern
+    # Capture needed: at its statue
+    at:       [138.000, -2.500, 114.000, 96]
+    level:    [127, 127]
   17981523:
     template: Squadron_Knight
+    # Capture needed: at its statue
+    at:       [138.000, -2.500, 114.000, 96]
+    level:    [119, 119]
   17981524:
-    script: Squadrons_Wyvern
+    template: Squadrons_Wyvern
+    # Capture needed: at its statue
+    at:       [138.000, -2.500, 114.000, 96]
+    level:    [127, 127]
   17981525:
     template: Corporal_Tombstone
+    at:       [146.000, -2.500, 106.000, 96]
+    level:    [127, 127]
   17981526:
-    script: Squadron_Medic
+    template: Squadron_Medic
+    # Capture needed: at its statue
+    at:       [146.000, -2.500, 106.000, 96]
+    level:    [127, 127]
   17981527:
-    script: Squadrons_Avatar
+    template: Squadrons_Avatar
+    # Capture needed: at its statue
+    at:       [146.000, -2.500, 106.000, 96]
+    level:    [127, 127]
   17981528:
-    script: Squadron_Medic
+    template: Squadron_Medic
+    # Capture needed: at its statue
+    at:       [146.000, -2.500, 106.000, 96]
+    level:    [127, 127]
   17981529:
-    script: Squadrons_Avatar
+    template: Squadrons_Avatar
+    # Capture needed: at its statue
+    at:       [146.000, -2.500, 106.000, 96]
+    level:    [127, 127]
   17981530:
-    script: Squadron_Medic
+    template: Squadron_Medic
+    # Capture needed: at its statue
+    at:       [146.000, -2.500, 106.000, 96]
+    level:    [127, 127]
   17981531:
-    script: Squadrons_Avatar
+    template: Squadrons_Avatar
+    # Capture needed: at its statue
+    at:       [146.000, -2.500, 106.000, 96]
+    level:    [127, 127]
   17981532:
     template: Corporal_Tombstone
+    at:       [157.437, -2.500, 125.437, 96]
+    level:    [127, 127]
   17981533:
-    script: Squadron_Fleetfoot
+    template: Squadron_Fleetfoot
+    # Capture needed: at its statue
+    at:       [157.437, -2.500, 125.437, 96]
+    level:    [127, 127]
   17981534:
-    script: Squadron_Fleetfoot
+    template: Squadron_Fleetfoot
+    # Capture needed: at its statue
+    at:       [157.437, -2.500, 125.437, 96]
+    level:    [127, 127]
   17981535:
-    script: Squadron_Fleetfoot
+    template: Squadron_Fleetfoot
+    # Capture needed: at its statue
+    at:       [157.437, -2.500, 125.437, 96]
+    level:    [127, 127]
   17981536:
     template: Corporal_Tombstone
   17981537:
@@ -271,278 +1349,616 @@ spawns:
     script: Squadron_Pirate
   17981543:
     template: Corporal_Tombstone
+    at:       [134.137, -0.500, 65.862, 32]
+    level:    [127, 127]
   17981544:
     template: Squadron_Evoker
+    # Capture needed: at its statue
+    at:       [134.137, -0.500, 65.862, 32]
+    level:    [119, 119]
   17981545:
     template: Squadron_Evoker
+    # Capture needed: at its statue
+    at:       [134.137, -0.500, 65.862, 32]
+    level:    [119, 119]
   17981546:
     template: Squadron_Evoker
+    # Capture needed: at its statue
+    at:       [134.137, -0.500, 65.862, 32]
+    level:    [119, 119]
   17981547:
-    script: Squadron_Tamer
+    template: Squadron_Tamer
+    # Capture needed: at its statue
+    at:       [134.137, -0.500, 65.862, 32]
+    level:    [127, 127]
   17981548:
-    script: Squadrons_Rabbit
+    template: Squadrons_Rabbit
+    # Capture needed: at its statue
+    at:       [134.137, -0.500, 65.862, 32]
+    level:    [127, 127]
   17981549:
-    script: Squadron_Tamer
+    template: Squadron_Tamer
+    # Capture needed: at its statue
+    at:       [134.137, -0.500, 65.862, 32]
+    level:    [127, 127]
   17981550:
-    script: Squadrons_Rabbit
+    template: Squadrons_Rabbit
+    # Capture needed: at its statue
+    at:       [134.137, -0.500, 65.862, 32]
+    level:    [127, 127]
   17981551:
-    script: Squadron_Tamer
+    template: Squadron_Tamer
+    # Capture needed: at its statue
+    at:       [134.137, -0.500, 65.862, 32]
+    level:    [127, 127]
   17981552:
-    script: Squadrons_Rabbit
+    template: Squadrons_Rabbit
+    # Capture needed: at its statue
+    at:       [134.137, -0.500, 65.862, 32]
+    level:    [127, 127]
   17981553:
     template: Corporal_Tombstone
+    at:       [148.000, -0.500, 39.320, 64]
+    level:    [127, 127]
   17981554:
-    script: Squadron_Pugilist
+    template: Squadron_Pugilist
+    # Capture needed: at its statue
+    at:       [148.000, -0.500, 39.320, 64]
+    level:    [127, 127]
   17981555:
-    script: Squadron_Pugilist
+    template: Squadron_Pugilist
+    # Capture needed: at its statue
+    at:       [148.000, -0.500, 39.320, 64]
+    level:    [127, 127]
   17981556:
-    script: Squadron_Pugilist
+    template: Squadron_Pugilist
+    # Capture needed: at its statue
+    at:       [148.000, -0.500, 39.320, 64]
+    level:    [127, 127]
   17981557:
     template: Squadron_Evoker
+    # Capture needed: at its statue
+    at:       [148.000, -0.500, 39.320, 64]
+    level:    [119, 119]
   17981558:
     template: Squadron_Evoker
+    # Capture needed: at its statue
+    at:       [148.000, -0.500, 39.320, 64]
+    level:    [119, 119]
   17981559:
     template: Squadron_Evoker
+    # Capture needed: at its statue
+    at:       [148.000, -0.500, 39.320, 64]
+    level:    [119, 119]
   17981560:
     template: Corporal_Tombstone
+    at:       [130.726, -0.500, 14.726, 96]
+    level:    [127, 127]
   17981561:
-    script: Squadron_Enchanter
+    template: Squadron_Enchanter
+    at:       [136.119, -0.500, 23.839, 90]
+    level:    [127, 127]
   17981562:
-    script: Squadron_Enchanter
+    template: Squadron_Enchanter
+    at:       [138.808, -0.500, 24.170, 47]
+    level:    [127, 127]
   17981563:
-    script: Squadron_Enchanter
+    template: Squadron_Enchanter
+    at:       [134.000, -0.500, 22.000, 78]
+    level:    [127, 127]
   17981564:
-    script: Squadron_Fleetfoot
+    template: Squadron_Fleetfoot
+    at:       [141.343, -0.500, 20.110, 77]
+    level:    [127, 127]
   17981565:
-    script: Squadron_Fleetfoot
+    template: Squadron_Fleetfoot
+    at:       [137.506, -0.500, 16.061, 74]
+    level:    [127, 127]
   17981566:
-    script: Squadron_Fleetfoot
+    template: Squadron_Fleetfoot
+    at:       [129.577, -0.500, 13.442, 64]
+    level:    [127, 127]
   17981567:
     template: Corporal_Tombstone
+    at:       [102.000, -4.500, 0.500, 224]
+    level:    [127, 127]
   17981568:
-    script: Squadron_Pugilist
+    template: Squadron_Pugilist
+    # Capture needed: at its statue
+    at:       [102.000, -4.500, 0.500, 224]
+    level:    [127, 127]
   17981569:
-    script: Squadron_Enchanter
+    template: Squadron_Enchanter
+    # Capture needed: at its statue
+    at:       [102.000, -4.500, 0.500, 224]
+    level:    [127, 127]
   17981570:
-    script: Squadron_Fleetfoot
+    template: Squadron_Fleetfoot
+    # Capture needed: at its statue
+    at:       [102.000, -4.500, 0.500, 224]
+    level:    [127, 127]
   17981571:
-    script: Squadron_Troubador
+    template: Squadron_Troubador
+    # Capture needed: at its statue
+    at:       [102.000, -4.500, 0.500, 224]
+    level:    [127, 127]
   17981572:
     template: Corporal_Tombstone
+    at:       [72.092, -6.699, -29.174, 96]
+    level:    [127, 127]
   17981573:
-    script: Squadron_Tamer
+    template: Squadron_Tamer
+    at:       [82.500, -7.900, -18.500, 215]
+    level:    [127, 127]
   17981574:
-    script: Squadrons_Rabbit
+    template: Squadrons_Rabbit
+    at:       [82.996, -7.812, -17.994, 223]
+    level:    [127, 127]
   17981575:
-    script: Squadron_Tamer
+    template: Squadron_Tamer
+    at:       [75.361, -7.900, -25.526, 221]
+    level:    [127, 127]
   17981576:
-    script: Squadrons_Rabbit
+    template: Squadrons_Rabbit
+    at:       [75.816, -7.900, -24.975, 220]
+    level:    [127, 127]
   17981577:
     template: Corporal_Tombstone
+    at:       [149.500, -7.300, 57.500, 96]
+    level:    [127, 127]
   17981578:
-    script: Squadron_Medic
+    template: Squadron_Medic
+    # Capture needed: at its statue
+    at:       [149.500, -7.300, 57.500, 96]
+    level:    [127, 127]
   17981579:
-    script: Squadrons_Avatar
+    template: Squadrons_Avatar
+    # Capture needed: at its statue
+    at:       [149.500, -7.300, 57.500, 96]
+    level:    [127, 127]
   17981580:
-    script: Squadron_Skullcrusher
+    template: Squadron_Skullcrusher
+    # Capture needed: at its statue
+    at:       [149.500, -7.300, 57.500, 96]
+    level:    [127, 127]
   17981581:
-    script: Squadron_Pugilist
+    template: Squadron_Pugilist
+    # Capture needed: at its statue
+    at:       [149.500, -7.300, 57.500, 96]
+    level:    [127, 127]
   17981582:
     template: Corporal_Tombstone
+    at:       [156.000, -7.300, 42.000, 128]
+    level:    [127, 127]
   17981583:
     template: Squadron_Knight
+    # Capture needed: at its statue
+    at:       [156.000, -7.300, 42.000, 128]
+    level:    [119, 119]
   17981584:
-    script: Squadrons_Wyvern
+    template: Squadrons_Wyvern
+    # Capture needed: at its statue
+    at:       [156.000, -7.300, 42.000, 128]
+    level:    [127, 127]
   17981585:
     template: Squadron_Evoker
+    # Capture needed: at its statue
+    at:       [156.000, -7.300, 42.000, 128]
+    level:    [119, 119]
   17981586:
-    script: Squadron_Enchanter
+    template: Squadron_Enchanter
+    # Capture needed: at its statue
+    at:       [156.000, -7.300, 42.000, 128]
+    level:    [127, 127]
   17981587:
     template: Corporal_Tombstone
+    at:       [147.500, -7.300, 24.500, 160]
+    level:    [127, 127]
   17981588:
-    script: Squadron_Troubador
+    template: Squadron_Troubador
+    # Capture needed: at its statue
+    at:       [147.500, -7.300, 24.500, 160]
+    level:    [127, 127]
   17981589:
-    script: Squadron_Shinobi
+    template: Squadron_Shinobi
+    # Capture needed: at its statue
+    at:       [147.500, -7.300, 24.500, 160]
+    level:    [127, 127]
   17981590:
-    script: Squadron_Pirate
+    template: Squadron_Pirate
+    # Capture needed: at its statue
+    at:       [147.500, -7.300, 24.500, 160]
+    level:    [127, 127]
   17981591:
     template: Corporal_Tombstone
+    at:       [40.000, 1.500, -38.000, 192]
+    level:    [127, 127]
   17981592:
     template: Squadron_Knight
+    at:       [39.990, 1.501, -40.300, 191]
+    level:    [127, 127]
   17981593:
-    script: Squadrons_Wyvern
+    template: Squadrons_Wyvern
+    at:       [52.158, 1.572, -23.650, 217]
+    level:    [127, 127]
   17981594:
-    script: Squadron_Skullcrusher
+    template: Squadron_Skullcrusher
+    at:       [40.202, 1.502, -45.307, 195]
+    level:    [127, 127]
   17981595:
-    script: Squadron_Pugilist
+    template: Squadron_Pugilist
+    at:       [40.179, 1.502, -51.334, 198]
+    level:    [127, 127]
   17981596:
     template: Squadron_Evoker
+    at:       [39.602, 1.502, -56.035, 222]
+    level:    [127, 127]
   17981597:
     template: Corporal_Tombstone
+    at:       [-40.000, 1.500, -38.000, 192]
+    level:    [127, 127]
   17981598:
     template: Squadron_Knight
+    at:       [-39.635, 1.501, -41.135, 199]
+    level:    [127, 127]
   17981599:
-    script: Squadrons_Wyvern
+    template: Squadrons_Wyvern
+    # Capture needed: at its statue
+    at:       [-40.000, 1.500, -38.000, 192]
+    level:    [127, 127]
   17981600:
-    script: Squadron_Skullcrusher
+    template: Squadron_Skullcrusher
+    at:       [-39.680, 1.502, -46.127, 198]
+    level:    [127, 127]
   17981601:
-    script: Squadron_Pugilist
+    template: Squadron_Pugilist
+    at:       [-39.507, 1.502, -52.115, 197]
+    level:    [127, 127]
   17981602:
     template: Squadron_Evoker
+    at:       [-38.160, 1.502, -56.144, 183]
+    level:    [127, 127]
   17981603:
     template: Corporal_Tombstone
+    at:       [-8.000, 1.500, -86.500, 192]
+    level:    [127, 127]
   17981604:
-    script: Squadron_Tamer
+    template: Squadron_Tamer
+    # Capture needed: at its statue
+    at:       [-8.000, 1.500, -86.500, 192]
+    level:    [127, 127]
   17981605:
-    script: Squadrons_Rabbit
+    template: Squadrons_Rabbit
+    # Capture needed: at its statue
+    at:       [-8.000, 1.500, -86.500, 192]
+    level:    [127, 127]
   17981606:
-    script: Squadron_Troubador
+    template: Squadron_Troubador
+    # Capture needed: at its statue
+    at:       [-8.000, 1.500, -86.500, 192]
+    level:    [127, 127]
   17981607:
-    script: Squadron_Shinobi
+    template: Squadron_Shinobi
+    # Capture needed: at its statue
+    at:       [-8.000, 1.500, -86.500, 192]
+    level:    [127, 127]
   17981608:
-    script: Squadron_Pirate
+    template: Squadron_Pirate
+    # Capture needed: at its statue
+    at:       [-8.000, 1.500, -86.500, 192]
+    level:    [127, 127]
   17981609:
     template: Corporal_Tombstone
+    at:       [-14.755, 1.500, -74.000, 0]
+    level:    [127, 127]
   17981610:
-    script: Squadron_Fleetfoot
+    template: Squadron_Fleetfoot
+    # Capture needed: at its statue
+    at:       [-14.755, 1.500, -74.000, 0]
+    level:    [127, 127]
   17981611:
-    script: Squadron_Tamer
+    template: Squadron_Tamer
+    # Capture needed: at its statue
+    at:       [-14.755, 1.500, -74.000, 0]
+    level:    [127, 127]
   17981612:
-    script: Squadrons_Rabbit
+    template: Squadrons_Rabbit
+    # Capture needed: at its statue
+    at:       [-14.755, 1.500, -74.000, 0]
+    level:    [127, 127]
   17981613:
-    script: Squadron_Medic
+    template: Squadron_Medic
+    # Capture needed: at its statue
+    at:       [-14.755, 1.500, -74.000, 0]
+    level:    [127, 127]
   17981614:
-    script: Squadrons_Avatar
+    template: Squadrons_Avatar
+    # Capture needed: at its statue
+    at:       [-14.755, 1.500, -74.000, 0]
+    level:    [127, 127]
   17981615:
-    script: Squadron_Troubador
+    template: Squadron_Troubador
+    # Capture needed: at its statue
+    at:       [-14.755, 1.500, -74.000, 0]
+    level:    [127, 127]
   17981616:
-    script: Squadron_Shinobi
+    template: Squadron_Shinobi
+    # Capture needed: at its statue
+    at:       [-14.755, 1.500, -74.000, 0]
+    level:    [127, 127]
   17981617:
-    script: Squadron_Pirate
+    template: Squadron_Pirate
+    # Capture needed: at its statue
+    at:       [-14.755, 1.500, -74.000, 0]
+    level:    [127, 127]
   17981618:
     template: Corporal_Tombstone
+    at:       [13.180, 1.500, -10.000, 128]
+    level:    [127, 127]
   17981619:
-    script: Squadron_Skullcrusher
+    template: Squadron_Skullcrusher
+    at:       [11.282, 1.500, -7.402, 33]
+    level:    [127, 127]
   17981620:
-    script: Squadron_Pugilist
+    template: Squadron_Pugilist
+    at:       [7.313, 1.500, -7.372, 32]
+    level:    [127, 127]
   17981621:
-    script: Squadron_Enchanter
+    template: Squadron_Enchanter
+    at:       [-4.962, 1.500, -7.591, 40]
+    level:    [127, 127]
   17981622:
-    script: Squadron_Fleetfoot
+    template: Squadron_Fleetfoot
+    at:       [-8.557, 1.500, -7.236, 28]
+    level:    [127, 127]
   17981623:
     template: Corporal_Tombstone
+    at:       [4.820, 1.500, -18.000, 0]
+    level:    [127, 127]
   17981624:
     template: Squadron_Knight
+    at:       [11.816, 1.500, -22.557, 12]
+    level:    [127, 127]
   17981625:
-    script: Squadrons_Wyvern
+    template: Squadrons_Wyvern
+    at:       [33.965, 1.728, -20.488, 31]
+    level:    [127, 127]
   17981626:
-    script: Squadron_Tamer
+    template: Squadron_Tamer
+    at:       [7.246, 1.500, -21.629, 244]
+    level:    [127, 127]
   17981627:
-    script: Squadrons_Rabbit
+    template: Squadrons_Rabbit
+    at:       [7.256, 1.500, -21.618, 244]
+    level:    [127, 127]
   17981628:
-    script: Squadron_Pirate
+    template: Squadron_Pirate
+    at:       [-4.771, 1.500, -20.550, 220]
+    level:    [127, 127]
   17981629:
-    script: Squadron_Pugilist
+    template: Squadron_Pugilist
+    at:       [-8.233, 1.500, -21.301, 240]
+    level:    [127, 127]
   17981630:
     template: Corporal_Tombstone
+    at:       [38.000, 1.500, -20.000, 0]
+    level:    [127, 127]
   17981631:
-    script: Squadron_Skullcrusher
+    template: Squadron_Skullcrusher
+    at:       [37.792, 1.500, -13.112, 237]
+    level:    [127, 127]
   17981632:
-    script: Squadron_Pugilist
+    template: Squadron_Pugilist
+    at:       [37.999, 1.500, -17.941, 254]
+    level:    [127, 127]
   17981633:
     template: Squadron_Evoker
+    at:       [36.534, 1.500, -23.927, 52]
+    level:    [127, 127]
   17981634:
-    script: Squadron_Enchanter
+    template: Squadron_Enchanter
+    at:       [37.491, 1.500, -27.332, 29]
+    level:    [127, 127]
   17981635:
     template: Corporal_Tombstone
+    at:       [-38.000, 1.500, -20.000, 128]
+    level:    [127, 127]
   17981636:
-    script: Squadron_Fleetfoot
+    template: Squadron_Fleetfoot
+    at:       [-36.000, 1.500, -14.000, 0]
+    level:    [127, 127]
   17981637:
-    script: Squadron_Shinobi
+    template: Squadron_Shinobi
+    at:       [-36.000, 1.500, -18.000, 0]
+    level:    [127, 127]
   17981638:
-    script: Squadron_Troubador
+    template: Squadron_Troubador
+    at:       [-36.000, 1.500, -22.000, 0]
+    level:    [127, 127]
   17981639:
-    script: Squadron_Pirate
+    template: Squadron_Pirate
+    at:       [-36.000, 1.500, -26.000, 0]
+    level:    [127, 127]
   17981640:
     template: Corporal_Tombstone
+    at:       [-69.176, 1.500, -29.176, 224]
+    level:    [127, 127]
   17981641:
-    script: Squadron_Skullcrusher
+    template: Squadron_Skullcrusher
+    at:       [-61.294, 1.500, -24.128, 206]
+    level:    [127, 127]
   17981642:
-    script: Squadron_Medic
+    template: Squadron_Medic
+    at:       [-78.104, 1.500, -34.887, 252]
+    level:    [127, 127]
   17981643:
-    script: Squadrons_Avatar
+    template: Squadrons_Avatar
+    at:       [-78.094, 1.500, -34.876, 234]
+    level:    [127, 127]
   17981644:
     template: Corporal_Tombstone
+    at:       [-76.781, 1.500, -20.781, 96]
+    level:    [127, 127]
   17981645:
-    script: Squadron_Pugilist
+    template: Squadron_Pugilist
+    at:       [-71.984, 1.500, -17.752, 133]
+    level:    [127, 127]
   17981646:
     template: Squadron_Knight
+    at:       [-84.801, 1.500, -27.077, 1]
+    level:    [127, 127]
   17981647:
-    script: Squadrons_Wyvern
+    template: Squadrons_Wyvern
+    at:       [-74.817, 1.522, -45.413, 44]
+    level:    [127, 127]
   17981648:
     template: Corporal_Tombstone
+    at:       [-84.890, 1.500, -12.890, 224]
+    level:    [127, 127]
   17981649:
-    script: Squadron_Fleetfoot
+    template: Squadron_Fleetfoot
+    at:       [-78.422, 1.500, -12.565, 70]
+    level:    [127, 127]
   17981650:
-    script: Squadron_Tamer
+    template: Squadron_Tamer
+    at:       [-94.224, 1.500, -19.251, 7]
+    level:    [127, 127]
   17981651:
-    script: Squadrons_Rabbit
+    template: Squadrons_Rabbit
+    at:       [-94.566, 1.517, -21.852, 81]
+    level:    [127, 127]
   17981652:
     template: Corporal_Tombstone
+    at:       [-72.650, 1.500, -11.349, 32]
+    level:    [127, 127]
   17981653:
-    script: Squadron_Shinobi
+    template: Squadron_Shinobi
+    at:       [-72.000, 1.500, -12.000, 0]
+    level:    [127, 127]
   17981654:
-    script: Squadron_Pirate
+    template: Squadron_Pirate
+    at:       [-76.000, 1.500, -8.000, 0]
+    level:    [127, 127]
   17981655:
-    script: Squadron_Pirate
+    template: Squadron_Pirate
+    at:       [-80.000, 1.500, -4.000, 0]
+    level:    [127, 127]
   17981656:
     template: Corporal_Tombstone
+    at:       [-96.000, -2.500, 20.000, 32]
+    level:    [127, 127]
   17981657:
     template: Squadron_Knight
+    # Capture needed: at its statue
+    at:       [-96.000, -2.500, 20.000, 32]
+    level:    [119, 119]
   17981658:
-    script: Squadrons_Wyvern
+    template: Squadrons_Wyvern
+    # Capture needed: at its statue
+    at:       [-96.000, -2.500, 20.000, 32]
+    level:    [127, 127]
   17981659:
-    script: Squadron_Medic
+    template: Squadron_Medic
+    # Capture needed: at its statue
+    at:       [-96.000, -2.500, 20.000, 32]
+    level:    [127, 127]
   17981660:
-    script: Squadrons_Avatar
+    template: Squadrons_Avatar
+    # Capture needed: at its statue
+    at:       [-96.000, -2.500, 20.000, 32]
+    level:    [127, 127]
   17981661:
-    script: Squadron_Troubador
+    template: Squadron_Troubador
+    # Capture needed: at its statue
+    at:       [-96.000, -2.500, 20.000, 32]
+    level:    [127, 127]
   17981662:
     template: Squadron_Evoker
+    # Capture needed: at its statue
+    at:       [-96.000, -2.500, 20.000, 32]
+    level:    [119, 119]
   17981663:
     template: Corporal_Tombstone
+    at:       [-100.000, -2.500, 16.000, 32]
+    level:    [127, 127]
   17981664:
     template: Squadron_Knight
+    # Capture needed: at its statue
+    at:       [-100.000, -2.500, 16.000, 32]
+    level:    [119, 119]
   17981665:
-    script: Squadrons_Wyvern
+    template: Squadrons_Wyvern
+    # Capture needed: at its statue
+    at:       [-100.000, -2.500, 16.000, 32]
+    level:    [127, 127]
   17981666:
-    script: Squadron_Medic
+    template: Squadron_Medic
+    # Capture needed: at its statue
+    at:       [-100.000, -2.500, 16.000, 32]
+    level:    [127, 127]
   17981667:
-    script: Squadrons_Avatar
+    template: Squadrons_Avatar
+    # Capture needed: at its statue
+    at:       [-100.000, -2.500, 16.000, 32]
+    level:    [127, 127]
   17981668:
-    script: Squadron_Troubador
+    template: Squadron_Troubador
+    # Capture needed: at its statue
+    at:       [-100.000, -2.500, 16.000, 32]
+    level:    [127, 127]
   17981669:
     template: Squadron_Evoker
+    # Capture needed: at its statue
+    at:       [-100.000, -2.500, 16.000, 32]
+    level:    [119, 119]
   17981670:
     template: Corporal_Tombstone
+    at:       [-97.514, -5.582, -3.841, 159]
+    level:    [127, 127]
   17981671:
-    script: Squadron_Fleetfoot
+    template: Squadron_Fleetfoot
+    # Capture needed: at its statue
+    at:       [-97.514, -5.582, -3.841, 159]
+    level:    [127, 127]
   17981672:
-    script: Squadron_Fleetfoot
+    template: Squadron_Fleetfoot
+    # Capture needed: at its statue
+    at:       [-97.514, -5.582, -3.841, 159]
+    level:    [127, 127]
   17981673:
-    script: Squadron_Fleetfoot
+    template: Squadron_Fleetfoot
+    # Capture needed: at its statue
+    at:       [-97.514, -5.582, -3.841, 159]
+    level:    [127, 127]
   17981674:
     template: Corporal_Tombstone
+    at:       [-92.000, -4.500, 44.000, 96]
+    level:    [127, 127]
   17981675:
-    script: Squadron_Skullcrusher
+    template: Squadron_Skullcrusher
+    # Capture needed: at its statue
+    at:       [-92.000, -4.500, 44.000, 96]
+    level:    [127, 127]
   17981676:
-    script: Squadron_Pugilist
+    template: Squadron_Pugilist
+    # Capture needed: at its statue
+    at:       [-92.000, -4.500, 44.000, 96]
+    level:    [127, 127]
   17981677:
-    script: Squadron_Enchanter
+    template: Squadron_Enchanter
+    # Capture needed: at its statue
+    at:       [-92.000, -4.500, 44.000, 96]
+    level:    [127, 127]
   17981678:
-    script: Squadron_Medic
+    template: Squadron_Medic
+    # Capture needed: at its statue
+    at:       [-92.000, -4.500, 44.000, 96]
+    level:    [127, 127]
   17981679:
-    script: Squadrons_Avatar
+    template: Squadrons_Avatar
+    # Capture needed: at its statue
+    at:       [-92.000, -4.500, 44.000, 96]
+    level:    [127, 127]
   17981680:
     template: Corporal_Tombstone
   17981681:
@@ -601,10 +2017,18 @@ spawns:
     script: Squadron_Troubador
   17981708:
     template: Corporal_Tombstone
+    at:       [-138.300, -11.300, 65.699, 32]
+    level:    [127, 127]
   17981709:
-    script: Squadron_Shinobi
+    template: Squadron_Shinobi
+    # Capture needed: at its statue
+    at:       [-138.300, -11.300, 65.699, 32]
+    level:    [127, 127]
   17981710:
-    script: Squadron_Shinobi
+    template: Squadron_Shinobi
+    # Capture needed: at its statue
+    at:       [-138.300, -11.300, 65.699, 32]
+    level:    [127, 127]
   17981711:
     template: Corporal_Tombstone
   17981712:
@@ -617,68 +2041,158 @@ spawns:
     template: Squadron_Evoker
   17981716:
     template: Corporal_Tombstone
+    at:       [-118.000, -2.500, 22.000, 0]
+    level:    [127, 127]
   17981717:
-    script: Squadron_Fleetfoot
+    template: Squadron_Fleetfoot
+    # Capture needed: at its statue
+    at:       [-118.000, -2.500, 22.000, 0]
+    level:    [127, 127]
   17981718:
-    script: Squadron_Enchanter
+    template: Squadron_Enchanter
+    # Capture needed: at its statue
+    at:       [-118.000, -2.500, 22.000, 0]
+    level:    [127, 127]
   17981719:
-    script: Squadron_Enchanter
+    template: Squadron_Enchanter
+    # Capture needed: at its statue
+    at:       [-118.000, -2.500, 22.000, 0]
+    level:    [127, 127]
   17981720:
     template: Corporal_Tombstone
+    at:       [-130.000, -2.500, 18.000, 128]
+    level:    [127, 127]
   17981721:
-    script: Squadron_Shinobi
+    template: Squadron_Shinobi
+    # Capture needed: at its statue
+    at:       [-130.000, -2.500, 18.000, 128]
+    level:    [127, 127]
   17981722:
-    script: Squadron_Pirate
+    template: Squadron_Pirate
+    # Capture needed: at its statue
+    at:       [-130.000, -2.500, 18.000, 128]
+    level:    [127, 127]
   17981723:
-    script: Squadron_Pirate
+    template: Squadron_Pirate
+    # Capture needed: at its statue
+    at:       [-130.000, -2.500, 18.000, 128]
+    level:    [127, 127]
   17981724:
     template: Corporal_Tombstone
+    at:       [-138.000, -2.500, 18.000, 0]
+    level:    [127, 127]
   17981725:
     template: Squadron_Knight
+    # Capture needed: at its statue
+    at:       [-138.000, -2.500, 18.000, 0]
+    level:    [119, 119]
   17981726:
-    script: Squadrons_Wyvern
+    template: Squadrons_Wyvern
+    # Capture needed: at its statue
+    at:       [-138.000, -2.500, 18.000, 0]
+    level:    [127, 127]
   17981727:
     template: Squadron_Knight
+    # Capture needed: at its statue
+    at:       [-138.000, -2.500, 18.000, 0]
+    level:    [119, 119]
   17981728:
-    script: Squadrons_Wyvern
+    template: Squadrons_Wyvern
+    # Capture needed: at its statue
+    at:       [-138.000, -2.500, 18.000, 0]
+    level:    [127, 127]
   17981729:
-    script: Squadron_Tamer
+    template: Squadron_Tamer
+    # Capture needed: at its statue
+    at:       [-138.000, -2.500, 18.000, 0]
+    level:    [127, 127]
   17981730:
-    script: Squadrons_Rabbit
+    template: Squadrons_Rabbit
+    # Capture needed: at its statue
+    at:       [-138.000, -2.500, 18.000, 0]
+    level:    [127, 127]
   17981731:
-    script: Squadron_Tamer
+    template: Squadron_Tamer
+    # Capture needed: at its statue
+    at:       [-138.000, -2.500, 18.000, 0]
+    level:    [127, 127]
   17981732:
-    script: Squadrons_Rabbit
+    template: Squadrons_Rabbit
+    # Capture needed: at its statue
+    at:       [-138.000, -2.500, 18.000, 0]
+    level:    [127, 127]
   17981733:
     template: Corporal_Tombstone
+    at:       [-150.000, -8.574, 31.642, 192]
+    level:    [127, 127]
   17981734:
-    script: Squadron_Medic
+    template: Squadron_Medic
+    # Capture needed: at its statue
+    at:       [-150.000, -8.574, 31.642, 192]
+    level:    [127, 127]
   17981735:
-    script: Squadrons_Avatar
+    template: Squadrons_Avatar
+    # Capture needed: at its statue
+    at:       [-150.000, -8.574, 31.642, 192]
+    level:    [127, 127]
   17981736:
-    script: Squadron_Troubador
+    template: Squadron_Troubador
+    # Capture needed: at its statue
+    at:       [-150.000, -8.574, 31.642, 192]
+    level:    [127, 127]
   17981737:
     template: Corporal_Tombstone
+    at:       [-180.500, -1.500, 31.500, 224]
+    level:    [127, 127]
   17981738:
-    script: Squadron_Skullcrusher
+    template: Squadron_Skullcrusher
+    # Capture needed: at its statue
+    at:       [-180.500, -1.500, 31.500, 224]
+    level:    [127, 127]
   17981739:
-    script: Squadron_Pugilist
+    template: Squadron_Pugilist
+    # Capture needed: at its statue
+    at:       [-180.500, -1.500, 31.500, 224]
+    level:    [127, 127]
   17981740:
-    script: Squadron_Fleetfoot
+    template: Squadron_Fleetfoot
+    # Capture needed: at its statue
+    at:       [-180.500, -1.500, 31.500, 224]
+    level:    [127, 127]
   17981741:
-    script: Squadron_Shinobi
+    template: Squadron_Shinobi
+    # Capture needed: at its statue
+    at:       [-180.500, -1.500, 31.500, 224]
+    level:    [127, 127]
   17981742:
-    script: Squadron_Skullcrusher
+    template: Squadron_Skullcrusher
+    # Capture needed: at its statue
+    at:       [-180.500, -1.500, 31.500, 224]
+    level:    [127, 127]
   17981743:
-    script: Squadron_Pugilist
+    template: Squadron_Pugilist
+    # Capture needed: at its statue
+    at:       [-180.500, -1.500, 31.500, 224]
+    level:    [127, 127]
   17981744:
     template: Corporal_Tombstone
+    at:       [-184.000, -1.500, 28.000, 224]
+    level:    [127, 127]
   17981745:
     template: Squadron_Evoker
+    # Capture needed: at its statue
+    at:       [-184.000, -1.500, 28.000, 224]
+    level:    [119, 119]
   17981746:
-    script: Squadron_Enchanter
+    template: Squadron_Enchanter
+    # Capture needed: at its statue
+    at:       [-184.000, -1.500, 28.000, 224]
+    level:    [127, 127]
   17981747:
-    script: Squadron_Troubador
+    template: Squadron_Troubador
+    # Capture needed: at its statue
+    at:       [-184.000, -1.500, 28.000, 224]
+    level:    [127, 127]
   17981748:
     template: Corporal_Tombstone
   17981749:
@@ -724,9 +2238,13 @@ spawns:
   17981769:
     script: Squadron_Pirate
   17981770:
-    script: Overseers_Tombstone
+    template: Overseers_Tombstone
+    at:       [0.000, -1.832, 36.000, 64]
+    level:    [132, 132]
   17981771:
     template: Corporal_Tombstone
+    at:       [99.500, 0.500, 104.500, 32]
+    level:    [129, 129]
   17981772:
     script: Stalwart_Leader
   17981773:
@@ -735,10 +2253,16 @@ spawns:
     script: Warlock_Leader
   17981775:
     template: Corporal_Tombstone
+    at:       [55.750, -9.100, -30.000, 192]
+    level:    [129, 129]
   17981776:
-    script: Canoneer_Leader
+    template: Canoneer_Leader
+    at:       [55.750, -9.100, -32.000, 62]
+    level:    [129, 129]
   17981777:
     template: Corporal_Tombstone
+    at:       [2.530, -3.500, -34.000, 0]
+    level:    [129, 129]
   17981778:
     script: Cutpurse_Leader
   17981779:
@@ -751,12 +2275,20 @@ spawns:
     script: Minstrel_Leader
   17981783:
     template: Corporal_Tombstone
+    at:       [-102.500, 0.500, -46.500, 224]
+    level:    [129, 129]
   17981784:
-    script: Mendicant_Leader
+    template: Mendicant_Leader
+    at:       [-101.500, 0.500, -42.500, 0]
+    level:    [129, 129]
   17981785:
-    script: Priest_Leader
+    template: Priest_Leader
+    at:       [-98.500, 0.500, -45.500, 0]
+    level:    [129, 129]
   17981786:
-    script: Leaders_Avatar
+    template: Leaders_Avatar
+    at:       [-98.513, 0.666, -45.494, 230]
+    level:    [129, 129]
   17981787:
     template: Corporal_Tombstone
   17981788:
@@ -767,214 +2299,468 @@ spawns:
     script: Leaders_Manticore
   17981791:
     template: Corporal_Tombstone
+    at:       [0.000, 0.832, 8.000, 192]
+    level:    [134, 134]
   17981792:
-    script: Regiment_Skullcrusher
+    template: Regiment_Skullcrusher
+    at:       [-0.532, 1.396, 1.195, 174]
+    level:    [134, 134]
   17981793:
-    script: Regiment_Evoker
+    template: Regiment_Evoker
+    at:       [-4.742, 0.794, 8.329, 245]
+    level:    [134, 134]
   17981794:
-    script: Regiment_Evoker
+    template: Regiment_Evoker
+    at:       [6.711, 0.497, 9.034, 216]
+    level:    [134, 134]
   17981795:
     template: Corporal_Tombstone
+    at:       [-12.000, 1.599, 8.000, 0]
+    level:    [134, 134]
   17981796:
-    script: Regiment_Pugilist
+    template: Regiment_Pugilist
+    at:       [-20.000, 1.599, 8.000, 0]
+    level:    [134, 134]
   17981797:
-    script: Regiment_Medic
+    template: Regiment_Medic
+    at:       [-16.000, 1.599, 8.000, 0]
+    level:    [134, 134]
   17981798:
-    script: Regiments_Avatar
+    template: Regiments_Avatar
+    at:       [-14.036, 1.378, 9.237, 209]
+    level:    [134, 134]
   17981799:
-    script: Regiment_Fleetfoot
+    template: Regiment_Fleetfoot
+    at:       [-20.000, 1.599, 4.000, 0]
+    level:    [134, 134]
   17981800:
-    script: Regiment_Knight
+    template: Regiment_Knight
+    at:       [-16.000, 1.599, 4.000, 0]
+    level:    [134, 134]
   17981801:
-    script: Regiments_Wyvern
+    template: Regiments_Wyvern
+    at:       [-3.192, -0.742, 29.290, 215]
+    level:    [134, 134]
   17981802:
     template: Corporal_Tombstone
+    at:       [12.000, 1.599, 8.000, 0]
+    level:    [134, 134]
   17981803:
-    script: Regiment_Pugilist
+    template: Regiment_Pugilist
+    at:       [18.938, 1.599, 10.373, 174]
+    level:    [134, 134]
   17981804:
-    script: Regiment_Medic
+    template: Regiment_Medic
+    at:       [16.300, 1.599, 9.264, 201]
+    level:    [134, 134]
   17981805:
-    script: Regiments_Avatar
+    template: Regiments_Avatar
+    at:       [15.305, 1.435, 10.610, 219]
+    level:    [134, 134]
   17981806:
-    script: Regiment_Fleetfoot
+    template: Regiment_Fleetfoot
+    at:       [17.612, 1.599, 5.029, 144]
+    level:    [134, 134]
   17981807:
-    script: Regiment_Knight
+    template: Regiment_Knight
+    at:       [15.480, 1.599, 5.714, 200]
+    level:    [134, 134]
   17981808:
-    script: Regiments_Wyvern
+    template: Regiments_Wyvern
+    at:       [30.290, -0.355, 30.986, 204]
+    level:    [134, 134]
   17981809:
     template: Corporal_Tombstone
+    at:       [0.000, 1.500, -0.330, 64]
+    level:    [134, 134]
   17981810:
-    script: Regiment_Skullcrusher
+    template: Regiment_Skullcrusher
+    at:       [-0.594, 1.500, -3.918, 133]
+    level:    [134, 134]
   17981811:
-    script: Regiment_Troubador
+    template: Regiment_Troubador
+    at:       [-0.791, 1.478, -7.619, 147]
+    level:    [134, 134]
   17981812:
-    script: Regiment_Pirate
+    template: Regiment_Pirate
+    at:       [-0.046, 1.500, -11.401, 188]
+    level:    [134, 134]
   17981813:
-    script: Regiment_Tamer
+    template: Regiment_Tamer
+    at:       [-0.222, 1.500, -15.442, 176]
+    level:    [134, 134]
   17981814:
-    script: Regiments_Coeurl
+    template: Regiments_Coeurl
+    at:       [-0.260, 1.500, -11.532, 191]
+    level:    [134, 134]
   17981815:
     template: Corporal_Tombstone
+    at:       [-18.000, 1.599, 0.000, 0]
+    level:    [134, 134]
   17981816:
-    script: Regiment_Skullcrusher
+    template: Regiment_Skullcrusher
+    at:       [-15.328, 1.560, -0.312, 234]
+    level:    [134, 134]
   17981817:
-    script: Regiment_Fleetfoot
+    template: Regiment_Fleetfoot
+    at:       [-18.000, 1.500, -8.000, 0]
+    level:    [134, 134]
   17981818:
-    script: Regiment_Troubador
+    template: Regiment_Troubador
+    at:       [-14.830, 1.500, -10.769, 240]
+    level:    [134, 134]
   17981819:
-    script: Regiment_Pirate
+    template: Regiment_Pirate
+    at:       [-18.000, 1.500, -16.000, 0]
+    level:    [134, 134]
   17981820:
     template: Corporal_Tombstone
+    at:       [18.000, 1.599, 0.000, 0]
+    level:    [134, 134]
   17981821:
-    script: Regiment_Skullcrusher
+    template: Regiment_Skullcrusher
+    at:       [18.000, 1.599, -4.000, 0]
+    level:    [134, 134]
   17981822:
-    script: Regiment_Fleetfoot
+    template: Regiment_Fleetfoot
+    at:       [18.000, 1.500, -8.000, 0]
+    level:    [134, 134]
   17981823:
-    script: Regiment_Troubador
+    template: Regiment_Troubador
+    at:       [18.000, 1.500, -12.000, 0]
+    level:    [134, 134]
   17981824:
-    script: Regiment_Pirate
+    template: Regiment_Pirate
+    at:       [18.000, 1.500, -16.000, 0]
+    level:    [134, 134]
   17981825:
     template: Corporal_Tombstone
+    at:       [-40.000, 1.500, -13.630, 192]
+    level:    [134, 134]
   17981826:
-    script: Regiment_Pugilist
+    template: Regiment_Pugilist
+    at:       [-36.000, 1.500, -12.000, 0]
+    level:    [134, 134]
   17981827:
-    script: Regiment_Medic
+    template: Regiment_Medic
+    at:       [-36.000, 1.500, -16.000, 0]
+    level:    [134, 134]
   17981828:
-    script: Regiments_Avatar
+    template: Regiments_Avatar
+    at:       [-35.568, 1.500, -15.430, 190]
+    level:    [134, 134]
   17981829:
-    script: Regiment_Enchanter
+    template: Regiment_Enchanter
+    at:       [-35.203, 1.500, -21.360, 191]
+    level:    [134, 134]
   17981830:
-    script: Regiment_Tamer
+    template: Regiment_Tamer
+    at:       [-35.103, 1.500, -21.004, 189]
+    level:    [134, 134]
   17981831:
-    script: Regiments_Coeurl
+    template: Regiments_Coeurl
+    at:       [-33.501, 1.500, -20.556, 206]
+    level:    [134, 134]
   17981832:
     template: Corporal_Tombstone
+    at:       [40.000, 1.500, -14.110, 192]
+    level:    [134, 134]
   17981833:
-    script: Regiment_Pugilist
+    template: Regiment_Pugilist
+    at:       [36.000, 1.500, -12.000, 0]
+    level:    [134, 134]
   17981834:
-    script: Regiment_Medic
+    template: Regiment_Medic
+    at:       [36.000, 1.500, -16.000, 0]
+    level:    [134, 134]
   17981835:
-    script: Regiments_Avatar
+    template: Regiments_Avatar
+    at:       [35.618, 1.500, -15.409, 193]
+    level:    [134, 134]
   17981836:
-    script: Regiment_Enchanter
+    template: Regiment_Enchanter
+    at:       [36.000, 1.500, -24.000, 0]
+    level:    [134, 134]
   17981837:
-    script: Regiment_Tamer
+    template: Regiment_Tamer
+    at:       [35.771, 1.500, -27.338, 174]
+    level:    [134, 134]
   17981838:
-    script: Regiments_Coeurl
+    template: Regiments_Coeurl
+    at:       [34.497, 1.500, -24.616, 174]
+    level:    [134, 134]
   17981839:
     template: Corporal_Tombstone
+    at:       [-26.000, 1.500, -70.000, 160]
+    level:    [134, 134]
   17981840:
-    script: Regiment_Enchanter
+    template: Regiment_Enchanter
+    # Capture needed: at its statue
+    at:       [-26.000, 1.500, -70.000, 160]
+    level:    [134, 134]
   17981841:
-    script: Regiment_Pirate
+    template: Regiment_Pirate
+    # Capture needed: at its statue
+    at:       [-26.000, 1.500, -70.000, 160]
+    level:    [134, 134]
   17981842:
-    script: Regiment_Tamer
+    template: Regiment_Tamer
+    # Capture needed: at its statue
+    at:       [-26.000, 1.500, -70.000, 160]
+    level:    [134, 134]
   17981843:
-    script: Regiments_Coeurl
+    template: Regiments_Coeurl
+    # Capture needed: at its statue
+    at:       [-26.000, 1.500, -70.000, 160]
+    level:    [134, 134]
   17981844:
     template: Corporal_Tombstone
+    at:       [26.000, 1.500, -70.000, 224]
+    level:    [134, 134]
   17981845:
-    script: Regiment_Enchanter
+    template: Regiment_Enchanter
+    # Capture needed: at its statue
+    at:       [26.000, 1.500, -70.000, 224]
+    level:    [134, 134]
   17981846:
-    script: Regiment_Pirate
+    template: Regiment_Pirate
+    # Capture needed: at its statue
+    at:       [26.000, 1.500, -70.000, 224]
+    level:    [134, 134]
   17981847:
-    script: Regiment_Tamer
+    template: Regiment_Tamer
+    # Capture needed: at its statue
+    at:       [26.000, 1.500, -70.000, 224]
+    level:    [134, 134]
   17981848:
-    script: Regiments_Coeurl
+    template: Regiments_Coeurl
+    # Capture needed: at its statue
+    at:       [26.000, 1.500, -70.000, 224]
+    level:    [134, 134]
   17981849:
     template: Corporal_Tombstone
+    at:       [5.795, 1.500, -78.000, 128]
+    level:    [134, 134]
   17981850:
-    script: Regiment_Skullcrusher
+    template: Regiment_Skullcrusher
+    # Capture needed: at its statue
+    at:       [5.795, 1.500, -78.000, 128]
+    level:    [134, 134]
   17981851:
-    script: Regiment_Pugilist
+    template: Regiment_Pugilist
+    # Capture needed: at its statue
+    at:       [5.795, 1.500, -78.000, 128]
+    level:    [134, 134]
   17981852:
-    script: Regiment_Medic
+    template: Regiment_Medic
+    # Capture needed: at its statue
+    at:       [5.795, 1.500, -78.000, 128]
+    level:    [134, 134]
   17981853:
-    script: Regiments_Avatar
+    template: Regiments_Avatar
+    # Capture needed: at its statue
+    at:       [5.795, 1.500, -78.000, 128]
+    level:    [134, 134]
   17981854:
-    script: Regiment_Evoker
+    template: Regiment_Evoker
+    # Capture needed: at its statue
+    at:       [5.795, 1.500, -78.000, 128]
+    level:    [134, 134]
   17981855:
-    script: Regiment_Fleetfoot
+    template: Regiment_Fleetfoot
+    # Capture needed: at its statue
+    at:       [5.795, 1.500, -78.000, 128]
+    level:    [134, 134]
   17981856:
-    script: Regiment_Knight
+    template: Regiment_Knight
+    # Capture needed: at its statue
+    at:       [5.795, 1.500, -78.000, 128]
+    level:    [134, 134]
   17981857:
-    script: Regiments_Wyvern
+    template: Regiments_Wyvern
+    # Capture needed: at its statue
+    at:       [5.795, 1.500, -78.000, 128]
+    level:    [134, 134]
   17981858:
     template: Corporal_Tombstone
+    at:       [-70.500, 1.500, -30.500, 224]
+    level:    [134, 134]
   17981859:
-    script: Regiment_Skullcrusher
+    template: Regiment_Skullcrusher
+    at:       [-63.682, 1.500, -24.821, 236]
+    level:    [134, 134]
   17981860:
-    script: Regiment_Enchanter
+    template: Regiment_Enchanter
+    at:       [-72.185, 1.500, -32.157, 224]
+    level:    [134, 134]
   17981861:
     template: Corporal_Tombstone
+    at:       [-78.500, 1.500, -22.500, 224]
+    level:    [134, 134]
   17981862:
-    script: Regiment_Pugilist
+    template: Regiment_Pugilist
+    # Capture needed: at its statue
+    at:       [-78.500, 1.500, -22.500, 224]
+    level:    [134, 134]
   17981863:
-    script: Regiment_Evoker
+    template: Regiment_Evoker
+    # Capture needed: at its statue
+    at:       [-78.500, 1.500, -22.500, 224]
+    level:    [134, 134]
   17981864:
     template: Corporal_Tombstone
+    at:       [-86.500, 1.500, -14.500, 224]
+    level:    [134, 134]
   17981865:
-    script: Regiment_Tamer
+    template: Regiment_Tamer
+    # Capture needed: at its statue
+    at:       [-86.500, 1.500, -14.500, 224]
+    level:    [134, 134]
   17981866:
-    script: Regiments_Coeurl
+    template: Regiments_Coeurl
+    # Capture needed: at its statue
+    at:       [-86.500, 1.500, -14.500, 224]
+    level:    [134, 134]
   17981867:
-    script: Regiment_Troubador
+    template: Regiment_Troubador
+    # Capture needed: at its statue
+    at:       [-86.500, 1.500, -14.500, 224]
+    level:    [134, 134]
   17981868:
     template: Corporal_Tombstone
+    at:       [-70.092, 1.500, -6.092, 224]
+    level:    [134, 134]
   17981869:
-    script: Regiment_Medic
+    template: Regiment_Medic
+    # Capture needed: at its statue
+    at:       [-70.092, 1.500, -6.092, 224]
+    level:    [134, 134]
   17981870:
-    script: Regiments_Avatar
+    template: Regiments_Avatar
+    # Capture needed: at its statue
+    at:       [-70.092, 1.500, -6.092, 224]
+    level:    [134, 134]
   17981871:
-    script: Regiment_Fleetfoot
+    template: Regiment_Fleetfoot
+    # Capture needed: at its statue
+    at:       [-70.092, 1.500, -6.092, 224]
+    level:    [134, 134]
   17981872:
-    script: Regiment_Knight
+    template: Regiment_Knight
+    # Capture needed: at its statue
+    at:       [-70.092, 1.500, -6.092, 224]
+    level:    [134, 134]
   17981873:
-    script: Regiments_Wyvern
+    template: Regiments_Wyvern
+    # Capture needed: at its statue
+    at:       [-70.092, 1.500, -6.092, 224]
+    level:    [134, 134]
   17981874:
-    script: Regiment_Shinobi
+    template: Regiment_Shinobi
+    # Capture needed: at its statue
+    at:       [-70.092, 1.500, -6.092, 224]
+    level:    [134, 134]
   17981875:
-    script: Regiment_Pirate
+    template: Regiment_Pirate
+    # Capture needed: at its statue
+    at:       [-70.092, 1.500, -6.092, 224]
+    level:    [134, 134]
   17981876:
     template: Corporal_Tombstone
+    at:       [-95.326, -0.255, 7.326, 32]
+    level:    [134, 134]
   17981877:
-    script: Regiment_Skullcrusher
+    template: Regiment_Skullcrusher
+    # Capture needed: at its statue
+    at:       [-95.326, -0.255, 7.326, 32]
+    level:    [134, 134]
   17981878:
-    script: Regiment_Evoker
+    template: Regiment_Evoker
+    # Capture needed: at its statue
+    at:       [-95.326, -0.255, 7.326, 32]
+    level:    [134, 134]
   17981879:
-    script: Regiment_Skullcrusher
+    template: Regiment_Skullcrusher
+    # Capture needed: at its statue
+    at:       [-95.326, -0.255, 7.326, 32]
+    level:    [134, 134]
   17981880:
     template: Corporal_Tombstone
+    at:       [-87.638, 0.540, 10.638, 32]
+    level:    [134, 134]
   17981881:
-    script: Regiment_Fleetfoot
+    template: Regiment_Fleetfoot
+    # Capture needed: at its statue
+    at:       [-87.638, 0.540, 10.638, 32]
+    level:    [134, 134]
   17981882:
-    script: Regiment_Troubador
+    template: Regiment_Troubador
+    # Capture needed: at its statue
+    at:       [-87.638, 0.540, 10.638, 32]
+    level:    [134, 134]
   17981883:
-    script: Regiment_Fleetfoot
+    template: Regiment_Fleetfoot
+    # Capture needed: at its statue
+    at:       [-87.638, 0.540, 10.638, 32]
+    level:    [134, 134]
   17981884:
     template: Corporal_Tombstone
+    at:       [-88.045, -0.516, 16.045, 32]
+    level:    [134, 134]
   17981885:
-    script: Regiment_Shinobi
+    template: Regiment_Shinobi
+    # Capture needed: at its statue
+    at:       [-88.045, -0.516, 16.045, 32]
+    level:    [134, 134]
   17981886:
-    script: Regiment_Skullcrusher
+    template: Regiment_Skullcrusher
+    # Capture needed: at its statue
+    at:       [-88.045, -0.516, 16.045, 32]
+    level:    [134, 134]
   17981887:
-    script: Regiment_Shinobi
+    template: Regiment_Shinobi
+    # Capture needed: at its statue
+    at:       [-88.045, -0.516, 16.045, 32]
+    level:    [134, 134]
   17981888:
     template: Corporal_Tombstone
+    at:       [-94.000, -4.500, 42.000, 96]
+    level:    [134, 134]
   17981889:
-    script: Regiment_Skullcrusher
+    template: Regiment_Skullcrusher
+    # Capture needed: at its statue
+    at:       [-94.000, -4.500, 42.000, 96]
+    level:    [134, 134]
   17981890:
-    script: Regiment_Pugilist
+    template: Regiment_Pugilist
+    # Capture needed: at its statue
+    at:       [-94.000, -4.500, 42.000, 96]
+    level:    [134, 134]
   17981891:
-    script: Regiment_Medic
+    template: Regiment_Medic
+    # Capture needed: at its statue
+    at:       [-94.000, -4.500, 42.000, 96]
+    level:    [134, 134]
   17981892:
-    script: Regiments_Avatar
+    template: Regiments_Avatar
+    # Capture needed: at its statue
+    at:       [-94.000, -4.500, 42.000, 96]
+    level:    [134, 134]
   17981893:
-    script: Regiment_Evoker
+    template: Regiment_Evoker
+    # Capture needed: at its statue
+    at:       [-94.000, -4.500, 42.000, 96]
+    level:    [134, 134]
   17981894:
-    script: Regiment_Enchanter
+    template: Regiment_Enchanter
+    # Capture needed: at its statue
+    at:       [-94.000, -4.500, 42.000, 96]
+    level:    [134, 134]
   17981895:
-    script: Regiment_Fleetfoot
+    template: Regiment_Fleetfoot
+    # Capture needed: at its statue
+    at:       [-94.000, -4.500, 42.000, 96]
+    level:    [134, 134]
   17981896:
     template: Corporal_Tombstone
   17981897:
@@ -1021,10 +2807,18 @@ spawns:
     script: Regiment_Shinobi
   17981918:
     template: Corporal_Tombstone
+    at:       [-135.199, -11.300, 62.599, 96]
+    level:    [134, 134]
   17981919:
-    script: Regiment_Evoker
+    template: Regiment_Evoker
+    # Capture needed: at its statue
+    at:       [-135.199, -11.300, 62.599, 96]
+    level:    [134, 134]
   17981920:
-    script: Regiment_Enchanter
+    template: Regiment_Enchanter
+    # Capture needed: at its statue
+    at:       [-135.199, -11.300, 62.599, 96]
+    level:    [134, 134]
   17981921:
     template: Corporal_Tombstone
   17981922:
@@ -1053,42 +2847,92 @@ spawns:
     script: Regiment_Enchanter
   17981934:
     template: Corporal_Tombstone
+    at:       [-154.000, -2.700, 26.000, 64]
+    level:    [134, 134]
   17981935:
-    script: Regiment_Medic
+    template: Regiment_Medic
+    # Capture needed: at its statue
+    at:       [-154.000, -2.700, 26.000, 64]
+    level:    [134, 134]
   17981936:
-    script: Regiments_Avatar
+    template: Regiments_Avatar
+    # Capture needed: at its statue
+    at:       [-154.000, -2.700, 26.000, 64]
+    level:    [134, 134]
   17981937:
-    script: Regiment_Fleetfoot
+    template: Regiment_Fleetfoot
+    # Capture needed: at its statue
+    at:       [-154.000, -2.700, 26.000, 64]
+    level:    [134, 134]
   17981938:
     template: Corporal_Tombstone
+    at:       [-158.000, -1.500, 18.000, 0]
+    level:    [134, 134]
   17981939:
-    script: Regiment_Shinobi
+    template: Regiment_Shinobi
+    at:       [-153.177, -2.117, 19.180, 46]
+    level:    [134, 134]
   17981940:
-    script: Regiment_Pirate
+    template: Regiment_Pirate
+    at:       [-154.000, -2.000, 18.000, 6]
+    level:    [134, 134]
   17981941:
-    script: Regiment_Troubador
+    template: Regiment_Troubador
+    at:       [-152.241, -2.236, 14.076, 19]
+    level:    [134, 134]
   17981942:
     template: Corporal_Tombstone
+    at:       [-171.000, -1.500, 29.000, 224]
+    level:    [134, 134]
   17981943:
-    script: Regiment_Knight
+    template: Regiment_Knight
+    # Capture needed: at its statue
+    at:       [-171.000, -1.500, 29.000, 224]
+    level:    [134, 134]
   17981944:
-    script: Regiments_Wyvern
+    template: Regiments_Wyvern
+    # Capture needed: at its statue
+    at:       [-171.000, -1.500, 29.000, 224]
+    level:    [134, 134]
   17981945:
-    script: Regiment_Tamer
+    template: Regiment_Tamer
+    # Capture needed: at its statue
+    at:       [-171.000, -1.500, 29.000, 224]
+    level:    [134, 134]
   17981946:
-    script: Regiments_Coeurl
+    template: Regiments_Coeurl
+    # Capture needed: at its statue
+    at:       [-171.000, -1.500, 29.000, 224]
+    level:    [134, 134]
   17981947:
-    script: Regiment_Evoker
+    template: Regiment_Evoker
+    # Capture needed: at its statue
+    at:       [-171.000, -1.500, 29.000, 224]
+    level:    [134, 134]
   17981948:
     template: Corporal_Tombstone
+    at:       [-178.263, -1.500, 33.736, 224]
+    level:    [134, 134]
   17981949:
-    script: Regiment_Medic
+    template: Regiment_Medic
+    # Capture needed: at its statue
+    at:       [-178.263, -1.500, 33.736, 224]
+    level:    [134, 134]
   17981950:
-    script: Regiments_Avatar
+    template: Regiments_Avatar
+    # Capture needed: at its statue
+    at:       [-178.263, -1.500, 33.736, 224]
+    level:    [134, 134]
   17981951:
-    script: Regiment_Skullcrusher
+    template: Regiment_Skullcrusher
+    # Capture needed: at its statue
+    at:       [-178.263, -1.500, 33.736, 224]
+    level:    [134, 134]
   17981952:
-    script: Regiment_Pugilist
+    template: Regiment_Pugilist
+    # Capture needed: at its statue
+    at:       [-178.263, -1.500, 33.736, 224]
+    level:    [134, 134]
   17981953:
     template: Corporal_Tombstone
   17981954:
@@ -1175,190 +3019,425 @@ spawns:
     script: Regiment_Evoker
   17981995:
     template: Corporal_Tombstone
+    at:       [85.349, 1.500, -29.299, 160]
+    level:    [134, 134]
   17981996:
-    script: Regiment_Knight
+    template: Regiment_Knight
+    at:       [83.000, 1.500, -27.000, 0]
+    level:    [134, 134]
   17981997:
-    script: Regiments_Wyvern
+    template: Regiments_Wyvern
+    at:       [76.444, 1.631, -38.510, 26]
+    level:    [134, 134]
   17981998:
-    script: Regiment_Enchanter
+    template: Regiment_Enchanter
+    at:       [91.000, 1.500, -19.000, 0]
+    level:    [134, 134]
   17981999:
-    script: Regiment_Pirate
+    template: Regiment_Pirate
+    at:       [75.000, 1.500, -35.000, 0]
+    level:    [134, 134]
   17982000:
     template: Corporal_Tombstone
+    at:       [93.300, 0.500, -50.599, 160]
+    level:    [134, 134]
   17982001:
-    script: Regiment_Skullcrusher
+    template: Regiment_Skullcrusher
+    at:       [89.826, 0.500, -50.794, 74]
+    level:    [134, 134]
   17982002:
-    script: Regiment_Medic
+    template: Regiment_Medic
+    at:       [88.413, 0.500, -51.937, 51]
+    level:    [134, 134]
   17982003:
-    script: Regiments_Avatar
+    template: Regiments_Avatar
+    at:       [89.707, 0.500, -53.009, 55]
+    level:    [134, 134]
   17982004:
-    script: Regiment_Evoker
+    template: Regiment_Evoker
+    at:       [93.883, 0.500, -48.140, 55]
+    level:    [134, 134]
   17982005:
-    script: Regiment_Fleetfoot
+    template: Regiment_Fleetfoot
+    at:       [89.080, 0.500, -55.769, 86]
+    level:    [134, 134]
   17982006:
-    script: Regiment_Troubador
+    template: Regiment_Troubador
+    at:       [94.938, 0.500, -50.698, 79]
+    level:    [134, 134]
   17982007:
     template: Corporal_Tombstone
+    at:       [106.699, 0.500, -37.299, 160]
+    level:    [134, 134]
   17982008:
-    script: Regiment_Pugilist
+    template: Regiment_Pugilist
+    at:       [101.401, 0.546, -34.688, 126]
+    level:    [134, 134]
   17982009:
-    script: Regiment_Evoker
+    template: Regiment_Evoker
+    at:       [101.300, 0.500, -37.299, 135]
+    level:    [134, 134]
   17982010:
-    script: Regiment_Tamer
+    template: Regiment_Tamer
+    at:       [105.825, 0.500, -32.962, 94]
+    level:    [134, 134]
   17982011:
-    script: Regiments_Coeurl
+    template: Regiments_Coeurl
+    at:       [105.099, 0.608, -34.577, 93]
+    level:    [134, 134]
   17982012:
-    script: Regiment_Shinobi
+    template: Regiment_Shinobi
+    at:       [101.649, 0.500, -38.889, 146]
+    level:    [134, 134]
   17982013:
-    script: Regiment_Pirate
+    template: Regiment_Pirate
+    at:       [106.700, 0.500, -34.755, 127]
+    level:    [134, 134]
   17982014:
     template: Corporal_Tombstone
+    at:       [67.000, 1.500, -11.000, 32]
+    level:    [134, 134]
   17982015:
-    script: Regiment_Skullcrusher
+    template: Regiment_Skullcrusher
+    at:       [70.000, 1.500, -14.000, 139]
+    level:    [134, 134]
   17982016:
-    script: Regiment_Pugilist
+    template: Regiment_Pugilist
+    at:       [71.035, 1.500, -16.625, 135]
+    level:    [134, 134]
   17982017:
     template: Corporal_Tombstone
+    at:       [68.000, 1.500, -4.000, 32]
+    level:    [134, 134]
   17982018:
-    script: Regiment_Medic
+    template: Regiment_Medic
+    # Capture needed: at its statue
+    at:       [68.000, 1.500, -4.000, 32]
+    level:    [134, 134]
   17982019:
-    script: Regiments_Avatar
+    template: Regiments_Avatar
+    # Capture needed: at its statue
+    at:       [68.000, 1.500, -4.000, 32]
+    level:    [134, 134]
   17982020:
-    script: Regiment_Evoker
+    template: Regiment_Evoker
+    # Capture needed: at its statue
+    at:       [68.000, 1.500, -4.000, 32]
+    level:    [134, 134]
   17982021:
-    script: Regiment_Enchanter
+    template: Regiment_Enchanter
+    # Capture needed: at its statue
+    at:       [68.000, 1.500, -4.000, 32]
+    level:    [134, 134]
   17982022:
     template: Corporal_Tombstone
+    at:       [75.000, 1.500, -3.000, 32]
+    level:    [134, 134]
   17982023:
-    script: Regiment_Fleetfoot
+    template: Regiment_Fleetfoot
+    # Capture needed: at its statue
+    at:       [75.000, 1.500, -3.000, 32]
+    level:    [134, 134]
   17982024:
-    script: Regiment_Shinobi
+    template: Regiment_Shinobi
+    # Capture needed: at its statue
+    at:       [75.000, 1.500, -3.000, 32]
+    level:    [134, 134]
   17982025:
     template: Corporal_Tombstone
+    at:       [89.280, 1.550, 4.280, 96]
+    level:    [134, 134]
   17982026:
-    script: Regiment_Skullcrusher
+    template: Regiment_Skullcrusher
+    # Capture needed: at its statue
+    at:       [89.280, 1.550, 4.280, 96]
+    level:    [134, 134]
   17982027:
-    script: Regiment_Pugilist
+    template: Regiment_Pugilist
+    # Capture needed: at its statue
+    at:       [89.280, 1.550, 4.280, 96]
+    level:    [134, 134]
   17982028:
-    script: Regiment_Troubador
+    template: Regiment_Troubador
+    # Capture needed: at its statue
+    at:       [89.280, 1.550, 4.280, 96]
+    level:    [134, 134]
   17982029:
     template: Corporal_Tombstone
+    at:       [86.482, 1.951, 11.482, 224]
+    level:    [134, 134]
   17982030:
-    script: Regiment_Medic
+    template: Regiment_Medic
+    # Capture needed: at its statue
+    at:       [86.482, 1.951, 11.482, 224]
+    level:    [134, 134]
   17982031:
-    script: Regiments_Avatar
+    template: Regiments_Avatar
+    # Capture needed: at its statue
+    at:       [86.482, 1.951, 11.482, 224]
+    level:    [134, 134]
   17982032:
-    script: Regiment_Evoker
+    template: Regiment_Evoker
+    # Capture needed: at its statue
+    at:       [86.482, 1.951, 11.482, 224]
+    level:    [134, 134]
   17982033:
-    script: Regiment_Knight
+    template: Regiment_Knight
+    # Capture needed: at its statue
+    at:       [86.482, 1.951, 11.482, 224]
+    level:    [134, 134]
   17982034:
-    script: Regiments_Wyvern
+    template: Regiments_Wyvern
+    # Capture needed: at its statue
+    at:       [86.482, 1.951, 11.482, 224]
+    level:    [134, 134]
   17982035:
     template: Corporal_Tombstone
+    at:       [108.106, 2.973, 14.000, 128]
+    level:    [134, 134]
   17982036:
-    script: Regiment_Tamer
+    template: Regiment_Tamer
+    # Capture needed: at its statue
+    at:       [108.106, 2.973, 14.000, 128]
+    level:    [134, 134]
   17982037:
-    script: Regiments_Coeurl
+    template: Regiments_Coeurl
+    # Capture needed: at its statue
+    at:       [108.106, 2.973, 14.000, 128]
+    level:    [134, 134]
   17982038:
-    script: Regiment_Shinobi
+    template: Regiment_Shinobi
+    # Capture needed: at its statue
+    at:       [108.106, 2.973, 14.000, 128]
+    level:    [134, 134]
   17982039:
     template: Corporal_Tombstone
+    at:       [125.115, -0.278, 14.000, 0]
+    level:    [134, 134]
   17982040:
-    script: Regiment_Skullcrusher
+    template: Regiment_Skullcrusher
+    # Capture needed: at its statue
+    at:       [125.115, -0.278, 14.000, 0]
+    level:    [134, 134]
   17982041:
-    script: Regiment_Enchanter
+    template: Regiment_Enchanter
+    # Capture needed: at its statue
+    at:       [125.115, -0.278, 14.000, 0]
+    level:    [134, 134]
   17982042:
     template: Corporal_Tombstone
+    at:       [142.000, -0.500, 30.000, 160]
+    level:    [134, 134]
   17982043:
-    script: Regiment_Pugilist
+    template: Regiment_Pugilist
+    # Capture needed: at its statue
+    at:       [142.000, -0.500, 30.000, 160]
+    level:    [134, 134]
   17982044:
-    script: Regiment_Medic
+    template: Regiment_Medic
+    # Capture needed: at its statue
+    at:       [142.000, -0.500, 30.000, 160]
+    level:    [134, 134]
   17982045:
-    script: Regiments_Avatar
+    template: Regiments_Avatar
+    # Capture needed: at its statue
+    at:       [142.000, -0.500, 30.000, 160]
+    level:    [134, 134]
   17982046:
-    script: Regiment_Knight
+    template: Regiment_Knight
+    # Capture needed: at its statue
+    at:       [142.000, -0.500, 30.000, 160]
+    level:    [134, 134]
   17982047:
-    script: Regiments_Wyvern
+    template: Regiments_Wyvern
+    # Capture needed: at its statue
+    at:       [142.000, -0.500, 30.000, 160]
+    level:    [134, 134]
   17982048:
-    script: Regiment_Tamer
+    template: Regiment_Tamer
+    # Capture needed: at its statue
+    at:       [142.000, -0.500, 30.000, 160]
+    level:    [134, 134]
   17982049:
-    script: Regiments_Coeurl
+    template: Regiments_Coeurl
+    # Capture needed: at its statue
+    at:       [142.000, -0.500, 30.000, 160]
+    level:    [134, 134]
   17982050:
-    script: Regiment_Troubador
+    template: Regiment_Troubador
+    # Capture needed: at its statue
+    at:       [142.000, -0.500, 30.000, 160]
+    level:    [134, 134]
   17982051:
     template: Corporal_Tombstone
+    at:       [152.000, -0.500, 42.000, 0]
+    level:    [134, 134]
   17982052:
-    script: Regiment_Skullcrusher
+    template: Regiment_Skullcrusher
+    # Capture needed: at its statue
+    at:       [152.000, -0.500, 42.000, 0]
+    level:    [134, 134]
   17982053:
-    script: Regiment_Evoker
+    template: Regiment_Evoker
+    # Capture needed: at its statue
+    at:       [152.000, -0.500, 42.000, 0]
+    level:    [134, 134]
   17982054:
-    script: Regiment_Enchanter
+    template: Regiment_Enchanter
+    # Capture needed: at its statue
+    at:       [152.000, -0.500, 42.000, 0]
+    level:    [134, 134]
   17982055:
-    script: Regiment_Fleetfoot
+    template: Regiment_Fleetfoot
+    # Capture needed: at its statue
+    at:       [152.000, -0.500, 42.000, 0]
+    level:    [134, 134]
   17982056:
     template: Corporal_Tombstone
+    at:       [145.801, -0.500, 53.801, 96]
+    level:    [134, 134]
   17982057:
-    script: Regiment_Pugilist
+    template: Regiment_Pugilist
+    at:       [152.843, -0.500, 45.494, 185]
+    level:    [134, 134]
   17982058:
-    script: Regiment_Medic
+    template: Regiment_Medic
+    at:       [147.945, -0.500, 50.107, 223]
+    level:    [134, 134]
   17982059:
-    script: Regiments_Avatar
+    template: Regiments_Avatar
+    at:       [147.955, -0.500, 50.117, 223]
+    level:    [134, 134]
   17982060:
-    script: Regiment_Knight
+    template: Regiment_Knight
+    at:       [151.835, -0.500, 48.504, 206]
+    level:    [134, 134]
   17982061:
-    script: Regiments_Wyvern
+    template: Regiments_Wyvern
+    at:       [151.845, -0.500, 48.513, 206]
+    level:    [134, 134]
   17982062:
-    script: Regiment_Tamer
+    template: Regiment_Tamer
+    at:       [143.000, -0.500, 53.700, 63]
+    level:    [134, 134]
   17982063:
-    script: Regiments_Coeurl
+    template: Regiments_Coeurl
+    at:       [143.169, -0.500, 52.376, 74]
+    level:    [134, 134]
   17982064:
-    script: Regiment_Troubador
+    template: Regiment_Troubador
+    at:       [142.662, -0.500, 55.001, 255]
+    level:    [134, 134]
   17982065:
     template: Corporal_Tombstone
+    at:       [98.000, 3.500, 54.540, 192]
+    level:    [134, 134]
   17982066:
-    script: Regiment_Skullcrusher
+    template: Regiment_Skullcrusher
+    # Capture needed: at its statue
+    at:       [98.000, 3.500, 54.540, 192]
+    level:    [134, 134]
   17982067:
-    script: Regiment_Pugilist
+    template: Regiment_Pugilist
+    # Capture needed: at its statue
+    at:       [98.000, 3.500, 54.540, 192]
+    level:    [134, 134]
   17982068:
-    script: Regiment_Evoker
+    template: Regiment_Evoker
+    # Capture needed: at its statue
+    at:       [98.000, 3.500, 54.540, 192]
+    level:    [134, 134]
   17982069:
-    script: Regiment_Enchanter
+    template: Regiment_Enchanter
+    # Capture needed: at its statue
+    at:       [98.000, 3.500, 54.540, 192]
+    level:    [134, 134]
   17982070:
-    script: Regiment_Fleetfoot
+    template: Regiment_Fleetfoot
+    # Capture needed: at its statue
+    at:       [98.000, 3.500, 54.540, 192]
+    level:    [134, 134]
   17982071:
-    script: Regiment_Troubador
+    template: Regiment_Troubador
+    # Capture needed: at its statue
+    at:       [98.000, 3.500, 54.540, 192]
+    level:    [134, 134]
   17982072:
     template: Corporal_Tombstone
+    at:       [106.000, 3.500, 38.000, 128]
+    level:    [134, 134]
   17982073:
-    script: Regiment_Medic
+    template: Regiment_Medic
+    # Capture needed: at its statue
+    at:       [106.000, 3.500, 38.000, 128]
+    level:    [134, 134]
   17982074:
-    script: Regiments_Avatar
+    template: Regiments_Avatar
+    # Capture needed: at its statue
+    at:       [106.000, 3.500, 38.000, 128]
+    level:    [134, 134]
   17982075:
-    script: Regiment_Troubador
+    template: Regiment_Troubador
+    # Capture needed: at its statue
+    at:       [106.000, 3.500, 38.000, 128]
+    level:    [134, 134]
   17982076:
     template: Corporal_Tombstone
+    at:       [92.000, 3.299, 43.000, 0]
+    level:    [134, 134]
   17982077:
-    script: Regiment_Knight
+    template: Regiment_Knight
+    # Capture needed: at its statue
+    at:       [92.000, 3.299, 43.000, 0]
+    level:    [134, 134]
   17982078:
-    script: Regiments_Wyvern
+    template: Regiments_Wyvern
+    # Capture needed: at its statue
+    at:       [92.000, 3.299, 43.000, 0]
+    level:    [134, 134]
   17982079:
-    script: Regiment_Shinobi
+    template: Regiment_Shinobi
+    # Capture needed: at its statue
+    at:       [92.000, 3.299, 43.000, 0]
+    level:    [134, 134]
   17982080:
     template: Corporal_Tombstone
+    at:       [106.000, 3.500, 56.000, 128]
+    level:    [134, 134]
   17982081:
-    script: Regiment_Tamer
+    template: Regiment_Tamer
+    # Capture needed: at its statue
+    at:       [106.000, 3.500, 56.000, 128]
+    level:    [134, 134]
   17982082:
-    script: Regiments_Coeurl
+    template: Regiments_Coeurl
+    # Capture needed: at its statue
+    at:       [106.000, 3.500, 56.000, 128]
+    level:    [134, 134]
   17982083:
-    script: Regiment_Pirate
+    template: Regiment_Pirate
+    # Capture needed: at its statue
+    at:       [106.000, 3.500, 56.000, 128]
+    level:    [134, 134]
   17982084:
     template: Corporal_Tombstone
+    at:       [92.000, 3.299, 68.000, 0]
+    level:    [134, 134]
   17982085:
-    script: Regiment_Tamer
+    template: Regiment_Tamer
+    # Capture needed: at its statue
+    at:       [92.000, 3.299, 68.000, 0]
+    level:    [134, 134]
   17982086:
-    script: Regiments_Coeurl
+    template: Regiments_Coeurl
+    # Capture needed: at its statue
+    at:       [92.000, 3.299, 68.000, 0]
+    level:    [134, 134]
   17982087:
-    script: Regiment_Shinobi
+    template: Regiment_Shinobi
+    # Capture needed: at its statue
+    at:       [92.000, 3.299, 68.000, 0]
+    level:    [134, 134]
   17982088:
     template: Corporal_Tombstone
   17982089:
@@ -1383,82 +3462,165 @@ spawns:
     script: Regiment_Enchanter
   17982099:
     template: Corporal_Tombstone
+    at:       [133.998, -0.649, 88.000, 0]
+    level:    [134, 134]
   17982100:
-    script: Regiment_Fleetfoot
+    template: Regiment_Fleetfoot
+    # Capture needed: at its statue
+    at:       [133.998, -0.649, 88.000, 0]
+    level:    [134, 134]
   17982101:
-    script: Regiment_Fleetfoot
+    template: Regiment_Fleetfoot
+    # Capture needed: at its statue
+    at:       [133.998, -0.649, 88.000, 0]
+    level:    [134, 134]
   17982102:
-    script: Regiment_Knight
+    template: Regiment_Knight
+    # Capture needed: at its statue
+    at:       [133.998, -0.649, 88.000, 0]
+    level:    [134, 134]
   17982103:
-    script: Regiments_Wyvern
+    template: Regiments_Wyvern
+    # Capture needed: at its statue
+    at:       [133.998, -0.649, 88.000, 0]
+    level:    [134, 134]
   17982104:
-    script: Regiment_Pirate
+    template: Regiment_Pirate
+    # Capture needed: at its statue
+    at:       [133.998, -0.649, 88.000, 0]
+    level:    [134, 134]
   17982105:
     template: Corporal_Tombstone
+    at:       [120.000, -0.500, 78.570, 192]
+    level:    [134, 134]
   17982106:
-    script: Regiment_Shinobi
+    template: Regiment_Shinobi
+    # Capture needed: at its statue
+    at:       [120.000, -0.500, 78.570, 192]
+    level:    [134, 134]
   17982107:
-    script: Regiment_Shinobi
+    template: Regiment_Shinobi
+    # Capture needed: at its statue
+    at:       [120.000, -0.500, 78.570, 192]
+    level:    [134, 134]
   17982108:
-    script: Regiment_Medic
+    template: Regiment_Medic
+    # Capture needed: at its statue
+    at:       [120.000, -0.500, 78.570, 192]
+    level:    [134, 134]
   17982109:
-    script: Regiments_Avatar
+    template: Regiments_Avatar
+    # Capture needed: at its statue
+    at:       [120.000, -0.500, 78.570, 192]
+    level:    [134, 134]
   17982110:
-    script: Regiment_Medic
+    template: Regiment_Medic
+    # Capture needed: at its statue
+    at:       [120.000, -0.500, 78.570, 192]
+    level:    [134, 134]
   17982111:
-    script: Regiments_Avatar
+    template: Regiments_Avatar
+    # Capture needed: at its statue
+    at:       [120.000, -0.500, 78.570, 192]
+    level:    [134, 134]
   17982112:
-    script: Halphas
+    template: Halphas
+    at:       [144.000, -2.500, 112.000, 96]
+    level:    [139, 139]
   17982113:
     template: Corporal_Tombstone
   17982114:
     script: Ravager_Commander
   17982115:
     template: Corporal_Tombstone
+    at:       [-156.000, -2.500, 60.000, 128]
+    level:    [137, 137]
   17982116:
     script: Mendicant_Commander
   17982117:
     template: Corporal_Tombstone
+    at:       [-55.799, -9.100, -31.000, 192]
+    level:    [137, 137]
   17982118:
-    script: Priest_Commander
+    template: Priest_Commander
+    at:       [-55.799, -9.100, -33.000, 77]
+    level:    [137, 137]
   17982119:
-    script: Commanders_Avatar
+    template: Commanders_Avatar
+    at:       [-55.789, -9.100, -32.990, 69]
+    level:    [137, 137]
   17982120:
     template: Corporal_Tombstone
+    at:       [-96.000, 0.500, -53.000, 224]
+    level:    [137, 137]
   17982121:
-    script: Invoker_Commander
+    template: Invoker_Commander
+    at:       [-93.300, 0.500, -50.299, 56]
+    level:    [137, 137]
   17982122:
     template: Corporal_Tombstone
+    at:       [-109.000, 0.500, -40.000, 224]
+    level:    [137, 137]
   17982123:
-    script: Warlock_Commander
+    template: Warlock_Commander
+    at:       [-106.300, 0.500, -37.299, 0]
+    level:    [137, 137]
   17982124:
     template: Corporal_Tombstone
+    at:       [76.564, -6.346, -24.735, 96]
+    level:    [137, 137]
   17982125:
-    script: Cutpurse_Commander
+    template: Cutpurse_Commander
+    at:       [82.599, -7.900, -18.600, 0]
+    level:    [137, 137]
   17982126:
     template: Corporal_Tombstone
+    at:       [104.000, 0.500, -48.000, 160]
+    level:    [137, 137]
   17982127:
-    script: Stalwart_Commander
+    template: Stalwart_Commander
+    at:       [102.000, 0.500, -46.000, 0]
+    level:    [137, 137]
   17982128:
-    script: Commanders_Wyvern
+    template: Commanders_Wyvern
+    at:       [102.010, 0.500, -45.990, 77]
+    level:    [137, 137]
   17982129:
     template: Corporal_Tombstone
+    at:       [115.795, -0.500, 76.204, 32]
+    level:    [137, 137]
   17982130:
-    script: Hunter_Commander
+    template: Hunter_Commander
+    at:       [112.000, -0.500, 80.000, 31]
+    level:    [137, 137]
   17982131:
-    script: Commanders_Manticore
+    template: Commanders_Manticore
+    at:       [114.396, -0.500, 78.934, 17]
+    level:    [137, 137]
   17982132:
     template: Corporal_Tombstone
+    at:       [132.000, -0.500, 84.000, 224]
+    level:    [137, 137]
   17982133:
-    script: Minstrel_Commander
+    template: Minstrel_Commander
+    at:       [128.000, -0.500, 80.000, 64]
+    level:    [137, 137]
   17982134:
     template: Corporal_Tombstone
+    at:       [129.791, -0.500, 94.208, 32]
+    level:    [137, 137]
   17982135:
-    script: Kagemusha_Commander
+    template: Kagemusha_Commander
+    at:       [128.462, -0.500, 94.054, 54]
+    level:    [137, 137]
   17982136:
     template: Corporal_Tombstone
+    at:       [113.165, -0.500, 97.165, 224]
+    level:    [137, 137]
   17982137:
-    script: Canoneer_Commander
+    template: Canoneer_Commander
+    at:       [112.000, -0.500, 96.000, 0]
+    level:    [137, 137]
   17982138:
     script: Fire_Circle
   17982139:
@@ -1660,7 +3822,10 @@ spawns:
   17982237:
     script: Volte_Duelist
   17982238:
-    script: Disjoined_Elvaan
+    template: Disjoined_Elvaan
+    # Capture needed: at its statue
+    at:       [144.000, -2.500, 112.000, 96]
+    level:    [140, 140]
   17982239:
     script: Disjoineds_Odin
   17982240:

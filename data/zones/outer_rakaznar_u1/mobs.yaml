@@ -1293,19 +1293,951 @@ templates:
       spawn:
         type: [scripted]
 
+  Acrimonious_Dullahan:
+    id:      8383
+    species: dullahan
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2605
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        respawn: 360
+
+  Cantankerous_Yztarg:
+    id:      8384
+    species: yztarg
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2195
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        respawn: 360
+
+  Impervious_Marolith:
+    id:      8385
+    species: marolith
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1940
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        respawn: 360
+
+  Shambling_Naraka:
+    id:      8386
+    species: green_naraka
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2065
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        respawn: 360
+      stats:
+        hp: 25836
+
+  Watchdog_Orthrus:
+    id:      8387
+    species: cerberus
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1794
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        respawn: 360
+      stats:
+        hp: 13751
+
+  Unwavering_Ironclad:
+    id:      8388
+    species: iron_giant
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2136
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        respawn: 360
+
+  Breathless_Clansman:
+    id:      8389
+    species: skeleton
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 572
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        respawn: 360
+      stats:
+        hp: 6595
+
+  Effluvial_Acuex:
+    id:      8390
+    species: acuex
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2570
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        respawn: 360
+      stats:
+        hp: 4166
+
+  Dismal_Djinn:
+    id:      8391
+    species: djinn
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2244
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        respawn: 360
+      stats:
+        hp: 6480
+
+  Burnished_Mimic:
+    id:      8392
+    species: mimic
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1932
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      spawn:
+        respawn: 360
+
+  Putraxia:
+    id:      8393
+    species: unclassified
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2621
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Fire_Elemental:
+    id:      8394
+    species: fire_elemental
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 436
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 10116
+
+  Ice_Elemental:
+    id:      8395
+    species: ice_elemental
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 437
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 10548
+
+  Earth_Elemental:
+    id:      8396
+    species: earth_elemental
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 439
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 10542
+
+  Air_Elemental:
+    id:      8397
+    species: air_elemental
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 438
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 10606
+
+  Thunder_Elemental:
+    id:      8398
+    species: thunder_elemental
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 441
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Water_Elemental:
+    id:      8399
+    species: water_elemental
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 440
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 11111
+
+  Light_Elemental:
+    id:      8400
+    species: light_elemental
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 442
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 10832
+
+  Dark_Elemental:
+    id:      8401
+    species: dark_elemental
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 443
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 10410
+
+  Wicked_Baelfyr:
+    id:      8402
+    species: baelfyr
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2149
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 12808
+
+  Conniving_Gefyrst:
+    id:      8403
+    species: gefyrst
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2151
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 8604
+
+  Vile_Byrgen:
+    id:      8404
+    species: byrgen
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2148
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 8150
+
+  Reckless_Ungeweder:
+    id:      8405
+    species: ungeweder
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2150
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Blightslither:
+    id:      8406
+    species: umbril
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2565
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Spiteful_Byrgen:
+    id:      8407
+    species: byrgen
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2148
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 10604
+
+  Psychotic_Gefyrst:
+    id:      8408
+    species: gefyrst
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2151
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 10562
+
+  Insidivo:
+    id:      8409
+    species: pixie
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2032
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Corrupt_Baelfyr:
+    id:      8410
+    species: baelfyr
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2149
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 10584
+
+  Insidious_Ungeweder:
+    id:      8411
+    species: ungeweder
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2150
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 10497
+
+  Palloritus:
+    id:      8412
+    species: unclassified
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2631
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Spurned_Saboteur:
+    id:      8413
+    species: fomor
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2891
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Spurned_Fluteslinger:
+    id:      8414
+    species: fomor
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2893
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 15411
+
+  Spurned_Nightstalker:
+    id:      8415
+    species: fomor
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2895
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Spurned_Deeparrow:
+    id:      8416
+    species: fomor
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2897
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Spurned_Hexer:
+    id:      8417
+    species: fomor
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2899
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 14154
+
+  Spurned_Elementalist:
+    id:      8418
+    species: fomor
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2901
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 15694
+
+  Spurned_Engraver:
+    id:      8419
+    species: fomor
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2903
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 16416
+
+  Spurned_Valiant:
+    id:      8420
+    species: fomor
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2905
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 15816
+
+  Shunned_Saboteur:
+    id:      8421
+    species: fomor
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2890
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 15663
+
+  Shunned_Nightstalker:
+    id:      8422
+    species: fomor
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2894
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 15060
+
+  Shunned_Deeparrow:
+    id:      8423
+    species: fomor
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2896
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 14964
+
+  Shunned_Fluteslinger:
+    id:      8424
+    species: fomor
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2892
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 15550
+
+  Shunned_Hexer:
+    id:      8425
+    species: fomor
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2898
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 15828
+
+  Shunned_Elementalist:
+    id:      8426
+    species: fomor
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2900
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 15340
+
+  Shunned_Engraver:
+    id:      8427
+    species: fomor
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2902
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 16556
+
+  Shunned_Valiant:
+    id:      8428
+    species: fomor
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2904
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 15978
+
+  Wailing_Corse:
+    id:      8429
+    species: corse
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1363
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 15118
+
+  Lightreaper:
+    id:      8430
+    species: dullahan
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2605
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Disdained_One:
+    id:      8431
+    species: unclassified
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2682
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 56682
+
+  Disdaineds_Hound:
+    id:      8432
+    species: hound
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 364
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Disdaineds_Wyvern:
+    id:      8433
+    species: wyvern
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 398
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Luopan:
+    id:      8434
+    species: unclassified
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2862
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
 spawns:
   17903617:
-    script: Acrimonious_Dullahan
+    template: Acrimonious_Dullahan
+    at:       [900.508, 79.488, -210.696, 216]
+    level:    [118, 118]
   17903618:
-    script: Cantankerous_Yztarg
+    template: Cantankerous_Yztarg
+    at:       [901.102, 79.496, -150.034, 65]
+    level:    [118, 118]
   17903619:
-    script: Impervious_Marolith
+    template: Impervious_Marolith
+    at:       [699.405, 89.500, -289.807, 64]
+    level:    [118, 118]
   17903620:
-    script: Shambling_Naraka
+    template: Shambling_Naraka
+    at:       [710.224, 79.486, -377.691, 29]
+    level:    [118, 118]
   17903621:
-    script: Watchdog_Orthrus
+    template: Watchdog_Orthrus
+    at:       [724.631, 99.250, -213.449, 201]
+    level:    [118, 118]
   17903622:
-    script: Unwavering_Ironclad
+    template: Unwavering_Ironclad
+    at:       [740.111, 109.254, -43.008, 17]
+    level:    [118, 118]
   17903623:
     script: Jaunting_Yecuex
   17903624:
@@ -1321,23 +2253,41 @@ spawns:
   17903629:
     script: Splenetic_Umbril
   17903630:
-    script: Breathless_Clansman
+    template: Breathless_Clansman
+    at:       [549.097, 69.210, -312.640, 177]
+    level:    [117, 117]
   17903631:
-    script: Breathless_Clansman
+    template: Breathless_Clansman
+    at:       [605.704, 69.249, -337.312, 225]
+    level:    [117, 117]
   17903632:
-    script: Breathless_Clansman
+    template: Breathless_Clansman
+    at:       [539.077, 69.293, -309.963, 62]
+    level:    [117, 117]
   17903633:
-    script: Effluvial_Acuex
+    template: Effluvial_Acuex
+    at:       [738.221, 99.250, -162.789, 73]
+    level:    [117, 117]
   17903634:
-    script: Effluvial_Acuex
+    template: Effluvial_Acuex
+    at:       [724.517, 99.252, -214.399, 76]
+    level:    [117, 117]
   17903635:
-    script: Effluvial_Acuex
+    template: Effluvial_Acuex
+    at:       [727.248, 99.284, -157.273, 90]
+    level:    [117, 117]
   17903636:
-    script: Dismal_Djinn
+    template: Dismal_Djinn
+    at:       [905.634, 79.499, -224.404, 227]
+    level:    [117, 117]
   17903637:
-    script: Dismal_Djinn
+    template: Dismal_Djinn
+    at:       [859.283, 69.498, -342.583, 184]
+    level:    [117, 117]
   17903638:
-    script: Dismal_Djinn
+    template: Dismal_Djinn
+    at:       [887.610, 69.252, -336.378, 99]
+    level:    [117, 117]
   17903639:
     script: Splenetic_Umbril
   17903640:
@@ -1345,11 +2295,17 @@ spawns:
   17903641:
     script: Splenetic_Umbril
   17903642:
-    script: Breathless_Clansman
+    template: Breathless_Clansman
+    at:       [722.665, 99.250, -140.971, 251]
+    level:    [117, 117]
   17903643:
-    script: Breathless_Clansman
+    template: Breathless_Clansman
+    at:       [734.286, 99.250, -165.232, 122]
+    level:    [117, 117]
   17903644:
-    script: Breathless_Clansman
+    template: Breathless_Clansman
+    at:       [739.274, 99.446, -213.777, 7]
+    level:    [117, 117]
   17903645:
     script: Effluvial_Acuex
   17903646:
@@ -1369,209 +2325,403 @@ spawns:
   17903653:
     script: Burnished_Mimic
   17903654:
-    script: Burnished_Mimic
+    template: Burnished_Mimic
+    at:       [909.486, 79.500, -218.802, 114]
+    level:    [117, 117]
   17903655:
     script: Burnished_Mimic
   17903656:
     script: Spooked_Heartwing
   17903657:
-    script: Putraxia
+    template: Putraxia
+    at:       [580.000, 109.250, -160.000, 64]
+    level:    [128, 128]
   17903658:
-    script: Fire_Elemental
+    template: Fire_Elemental
+    at:       [583.488, 109.363, -161.305, 26]
+    level:    [123, 123]
   17903659:
-    script: Ice_Elemental
+    template: Ice_Elemental
+    at:       [579.752, 109.303, -198.638, 226]
+    level:    [123, 123]
   17903660:
-    script: Earth_Elemental
+    template: Earth_Elemental
+    at:       [589.126, 109.499, -186.948, 54]
+    level:    [123, 123]
   17903661:
-    script: Air_Elemental
+    template: Air_Elemental
+    at:       [587.316, 109.455, -165.795, 27]
+    level:    [123, 123]
   17903662:
-    script: Thunder_Elemental
+    template: Thunder_Elemental
+    at:       [586.914, 109.450, -192.709, 224]
+    level:    [123, 123]
   17903663:
-    script: Water_Elemental
+    template: Water_Elemental
+    at:       [579.387, 109.500, -182.298, 245]
+    level:    [123, 123]
   17903664:
-    script: Light_Elemental
+    template: Light_Elemental
+    at:       [584.505, 109.499, -175.705, 216]
+    level:    [123, 123]
   17903665:
-    script: Dark_Elemental
+    template: Dark_Elemental
+    at:       [575.122, 109.495, -169.934, 246]
+    level:    [123, 123]
   17903666:
-    script: Fire_Elemental
+    template: Fire_Elemental
+    at:       [778.892, 83.439, 266.838, 192]
+    level:    [123, 123]
   17903667:
-    script: Fire_Elemental
+    template: Fire_Elemental
+    at:       [698.657, 89.274, 221.329, 64]
+    level:    [123, 123]
   17903668:
-    script: Fire_Elemental
+    template: Fire_Elemental
+    at:       [720.779, 79.590, 299.224, 2]
+    level:    [123, 123]
   17903669:
-    script: Fire_Elemental
+    template: Fire_Elemental
+    at:       [699.261, 80.880, 274.952, 191]
+    level:    [123, 123]
   17903670:
-    script: Fire_Elemental
+    template: Fire_Elemental
+    at:       [775.894, 79.250, 301.224, 31]
+    level:    [123, 123]
   17903671:
-    script: Fire_Elemental
+    template: Fire_Elemental
+    at:       [779.319, 89.350, 220.096, 5]
+    level:    [123, 123]
   17903672:
-    script: Fire_Elemental
+    template: Fire_Elemental
+    at:       [779.931, 82.778, 268.883, 64]
+    level:    [123, 123]
   17903673:
-    script: Fire_Elemental
+    template: Fire_Elemental
+    at:       [778.997, 89.305, 220.408, 42]
+    level:    [123, 123]
   17903674:
-    script: Wicked_Baelfyr
+    template: Wicked_Baelfyr
+    at:       [780.361, 84.825, 257.623, 192]
+    level:    [123, 123]
   17903675:
-    script: Ice_Elemental
+    template: Ice_Elemental
+    at:       [712.461, 99.276, 127.372, 152]
+    level:    [123, 123]
   17903676:
-    script: Ice_Elemental
+    template: Ice_Elemental
+    at:       [707.339, 99.250, 121.356, 199]
+    level:    [123, 123]
   17903677:
-    script: Ice_Elemental
+    template: Ice_Elemental
+    at:       [709.336, 99.259, 130.264, 152]
+    level:    [123, 123]
   17903678:
-    script: Ice_Elemental
+    template: Ice_Elemental
+    at:       [706.819, 99.250, 122.275, 220]
+    level:    [123, 123]
   17903679:
-    script: Ice_Elemental
+    template: Ice_Elemental
+    at:       [700.915, 99.254, 113.954, 68]
+    level:    [123, 123]
   17903680:
-    script: Ice_Elemental
+    template: Ice_Elemental
+    at:       [701.301, 99.252, 117.694, 103]
+    level:    [123, 123]
   17903681:
-    script: Ice_Elemental
+    template: Ice_Elemental
+    at:       [701.736, 99.250, 122.814, 167]
+    level:    [123, 123]
   17903682:
-    script: Ice_Elemental
+    template: Ice_Elemental
+    at:       [711.242, 99.250, 111.343, 246]
+    level:    [123, 123]
   17903683:
-    script: Conniving_Gefyrst
+    template: Conniving_Gefyrst
+    at:       [708.520, 99.280, 115.764, 232]
+    level:    [123, 123]
   17903684:
-    script: Earth_Elemental
+    template: Earth_Elemental
+    at:       [778.081, 99.250, 113.929, 152]
+    level:    [123, 123]
   17903685:
     script: Earth_Elemental
   17903686:
-    script: Earth_Elemental
+    template: Earth_Elemental
+    at:       [772.900, 99.250, 131.678, 201]
+    level:    [123, 123]
   17903687:
     script: Earth_Elemental
   17903688:
-    script: Earth_Elemental
+    template: Earth_Elemental
+    at:       [778.587, 99.250, 110.262, 4]
+    level:    [123, 123]
   17903689:
-    script: Earth_Elemental
+    template: Earth_Elemental
+    at:       [764.163, 99.444, 119.691, 182]
+    level:    [123, 123]
   17903690:
     script: Earth_Elemental
   17903691:
-    script: Earth_Elemental
+    template: Earth_Elemental
+    at:       [779.920, 99.250, 123.017, 201]
+    level:    [123, 123]
   17903692:
-    script: Vile_Byrgen
+    template: Vile_Byrgen
+    at:       [770.136, 99.250, 126.139, 23]
+    level:    [123, 123]
   17903693:
-    script: Air_Elemental
+    template: Air_Elemental
+    at:       [937.456, 79.490, 109.730, 219]
+    level:    [123, 123]
   17903694:
-    script: Air_Elemental
+    template: Air_Elemental
+    at:       [854.075, 89.461, 176.291, 97]
+    level:    [123, 123]
   17903695:
-    script: Air_Elemental
+    template: Air_Elemental
+    at:       [889.908, 86.194, 100.298, 0]
+    level:    [123, 123]
   17903696:
-    script: Air_Elemental
+    template: Air_Elemental
+    at:       [858.692, 89.597, 150.458, 63]
+    level:    [123, 123]
   17903697:
-    script: Air_Elemental
+    template: Air_Elemental
+    at:       [940.744, 79.370, 97.722, 152]
+    level:    [123, 123]
   17903698:
-    script: Air_Elemental
+    template: Air_Elemental
+    at:       [880.381, 88.798, 179.611, 0]
+    level:    [123, 123]
   17903699:
-    script: Air_Elemental
+    template: Air_Elemental
+    at:       [931.346, 79.486, 94.892, 49]
+    level:    [123, 123]
   17903700:
-    script: Air_Elemental
+    template: Air_Elemental
+    at:       [939.114, 79.559, 116.958, 65]
+    level:    [123, 123]
   17903701:
-    script: Reckless_Ungeweder
+    template: Reckless_Ungeweder
+    at:       [890.306, 86.216, 99.134, 0]
+    level:    [123, 123]
   17903702:
-    script: Thunder_Elemental
+    template: Thunder_Elemental
+    at:       [876.865, 69.500, -41.204, 51]
+    level:    [123, 123]
   17903703:
-    script: Thunder_Elemental
+    template: Thunder_Elemental
+    at:       [885.318, 69.494, -36.315, 222]
+    level:    [123, 123]
   17903704:
-    script: Thunder_Elemental
+    template: Thunder_Elemental
+    at:       [887.449, 69.494, -36.550, 201]
+    level:    [123, 123]
   17903705:
-    script: Thunder_Elemental
+    template: Thunder_Elemental
+    at:       [878.686, 69.720, -40.768, 202]
+    level:    [123, 123]
   17903706:
-    script: Thunder_Elemental
+    template: Thunder_Elemental
+    at:       [875.047, 69.494, -34.687, 246]
+    level:    [123, 123]
   17903707:
-    script: Thunder_Elemental
+    template: Thunder_Elemental
+    at:       [876.644, 69.335, -46.245, 219]
+    level:    [123, 123]
   17903708:
-    script: Thunder_Elemental
+    template: Thunder_Elemental
+    at:       [881.351, 69.500, -35.551, 184]
+    level:    [123, 123]
   17903709:
-    script: Thunder_Elemental
+    template: Thunder_Elemental
+    at:       [879.562, 69.496, -35.673, 212]
+    level:    [123, 123]
   17903710:
-    script: Reckless_Ungeweder
+    template: Reckless_Ungeweder
+    at:       [879.720, 69.547, -35.600, 211]
+    level:    [123, 123]
   17903711:
-    script: Water_Elemental
+    template: Water_Elemental
+    at:       [818.484, 89.474, -220.833, 106]
+    level:    [123, 123]
   17903712:
-    script: Water_Elemental
+    template: Water_Elemental
+    at:       [814.711, 89.500, -224.015, 220]
+    level:    [123, 123]
   17903713:
-    script: Water_Elemental
+    template: Water_Elemental
+    at:       [906.913, 79.468, -139.051, 196]
+    level:    [123, 123]
   17903714:
-    script: Water_Elemental
+    template: Water_Elemental
+    at:       [821.156, 89.589, -197.848, 187]
+    level:    [123, 123]
   17903715:
-    script: Water_Elemental
+    template: Water_Elemental
+    at:       [902.318, 79.498, -148.689, 96]
+    level:    [123, 123]
   17903716:
-    script: Water_Elemental
+    template: Water_Elemental
+    at:       [842.550, 88.732, -139.156, 6]
+    level:    [123, 123]
   17903717:
-    script: Water_Elemental
+    template: Water_Elemental
+    at:       [822.919, 89.250, -217.820, 105]
+    level:    [123, 123]
   17903718:
-    script: Water_Elemental
+    template: Water_Elemental
+    at:       [908.915, 79.469, -138.520, 7]
+    level:    [123, 123]
   17903719:
-    script: Conniving_Gefyrst
+    template: Conniving_Gefyrst
+    at:       [820.192, 89.599, -188.071, 64]
+    level:    [123, 123]
   17903720:
-    script: Light_Elemental
+    template: Light_Elemental
+    at:       [873.621, 69.339, -325.061, 221]
+    level:    [123, 123]
   17903721:
-    script: Light_Elemental
+    template: Light_Elemental
+    at:       [888.034, 69.492, -319.645, 228]
+    level:    [123, 123]
   17903722:
-    script: Light_Elemental
+    template: Light_Elemental
+    at:       [869.161, 69.389, -323.057, 190]
+    level:    [123, 123]
   17903723:
-    script: Light_Elemental
+    template: Light_Elemental
+    at:       [870.626, 69.500, -319.781, 152]
+    level:    [123, 123]
   17903724:
-    script: Light_Elemental
+    template: Light_Elemental
+    at:       [888.916, 69.330, -325.875, 191]
+    level:    [123, 123]
   17903725:
-    script: Light_Elemental
+    template: Light_Elemental
+    at:       [888.361, 69.428, -316.596, 59]
+    level:    [123, 123]
   17903726:
-    script: Light_Elemental
+    template: Light_Elemental
+    at:       [884.182, 69.500, -317.233, 162]
+    level:    [123, 123]
   17903727:
-    script: Light_Elemental
+    template: Light_Elemental
+    at:       [867.548, 69.307, -313.053, 177]
+    level:    [123, 123]
   17903728:
-    script: Wicked_Baelfyr
+    template: Wicked_Baelfyr
+    at:       [888.621, 69.250, -330.802, 218]
+    level:    [123, 123]
   17903729:
-    script: Dark_Elemental
+    template: Dark_Elemental
+    at:       [728.728, 99.250, -211.645, 181]
+    level:    [123, 123]
   17903730:
-    script: Dark_Elemental
+    template: Dark_Elemental
+    at:       [728.550, 99.250, -212.361, 183]
+    level:    [123, 123]
   17903731:
-    script: Dark_Elemental
+    template: Dark_Elemental
+    at:       [716.303, 99.352, -211.103, 209]
+    level:    [123, 123]
   17903732:
-    script: Dark_Elemental
+    template: Dark_Elemental
+    at:       [712.410, 99.250, -208.225, 176]
+    level:    [123, 123]
   17903733:
-    script: Dark_Elemental
+    template: Dark_Elemental
+    at:       [712.901, 99.251, -207.708, 169]
+    level:    [123, 123]
   17903734:
-    script: Dark_Elemental
+    template: Dark_Elemental
+    at:       [724.266, 99.250, -221.235, 92]
+    level:    [123, 123]
   17903735:
-    script: Dark_Elemental
+    template: Dark_Elemental
+    at:       [729.527, 99.250, -216.170, 230]
+    level:    [123, 123]
   17903736:
-    script: Dark_Elemental
+    template: Dark_Elemental
+    at:       [716.509, 99.370, -206.427, 136]
+    level:    [123, 123]
   17903737:
-    script: Vile_Byrgen
+    template: Vile_Byrgen
+    at:       [726.637, 99.306, -205.436, 4]
+    level:    [123, 123]
   17903738:
-    script: Blightslither
+    template: Blightslither
+    at:       [887.866, 69.497, -7.647, 52]
+    level:    [125, 125]
   17903739:
-    script: Spiteful_Byrgen
+    template: Spiteful_Byrgen
+    at:       [889.404, 69.278, 7.800, 94]
+    level:    [123, 123]
   17903740:
-    script: Spiteful_Byrgen
+    template: Spiteful_Byrgen
+    at:       [880.721, 69.490, 0.659, 59]
+    level:    [123, 123]
   17903741:
-    script: Spiteful_Byrgen
+    template: Spiteful_Byrgen
+    at:       [891.200, 69.436, 1.397, 83]
+    level:    [123, 123]
   17903742:
-    script: Spiteful_Byrgen
+    template: Spiteful_Byrgen
+    at:       [889.491, 69.438, 1.907, 55]
+    level:    [123, 123]
   17903743:
-    script: Psychotic_Gefyrst
+    template: Psychotic_Gefyrst
+    at:       [875.720, 69.309, 11.008, 13]
+    level:    [123, 123]
   17903744:
-    script: Psychotic_Gefyrst
+    template: Psychotic_Gefyrst
+    at:       [885.010, 69.415, 8.714, 135]
+    level:    [123, 123]
   17903745:
-    script: Psychotic_Gefyrst
+    template: Psychotic_Gefyrst
+    at:       [876.836, 69.500, -0.329, 139]
+    level:    [123, 123]
   17903746:
-    script: Psychotic_Gefyrst
+    template: Psychotic_Gefyrst
+    at:       [882.397, 69.499, 7.188, 187]
+    level:    [123, 123]
   17903747:
-    script: Insidivo
+    template: Insidivo
+    at:       [714.654, 99.296, -154.467, 120]
+    level:    [125, 125]
   17903748:
-    script: Corrupt_Baelfyr
+    template: Corrupt_Baelfyr
+    at:       [724.369, 99.250, -144.121, 55]
+    level:    [123, 123]
   17903749:
-    script: Corrupt_Baelfyr
+    template: Corrupt_Baelfyr
+    at:       [730.520, 99.250, -146.305, 248]
+    level:    [123, 123]
   17903750:
-    script: Corrupt_Baelfyr
+    template: Corrupt_Baelfyr
+    at:       [719.400, 99.250, -141.185, 30]
+    level:    [123, 123]
   17903751:
-    script: Corrupt_Baelfyr
+    template: Corrupt_Baelfyr
+    at:       [730.400, 99.250, -140.596, 52]
+    level:    [123, 123]
   17903752:
-    script: Insidious_Ungeweder
+    template: Insidious_Ungeweder
+    at:       [717.045, 99.428, -153.426, 13]
+    level:    [123, 123]
   17903753:
-    script: Insidious_Ungeweder
+    template: Insidious_Ungeweder
+    at:       [729.926, 99.251, -144.614, 28]
+    level:    [123, 123]
   17903754:
-    script: Insidious_Ungeweder
+    template: Insidious_Ungeweder
+    at:       [716.913, 99.250, -140.732, 27]
+    level:    [123, 123]
   17903755:
-    script: Insidious_Ungeweder
+    template: Insidious_Ungeweder
+    at:       [715.865, 99.443, -153.358, 8]
+    level:    [123, 123]
   17903756:
     script: Rancibus
   17903762:
@@ -1767,117 +2917,227 @@ spawns:
   17903857:
     script: Jaundiced_Slime
   17903858:
-    script: Palloritus
+    template: Palloritus
+    at:       [317.515, 99.500, -660.554, 41]
+    level:    [128, 128]
   17903859:
-    script: Spurned_Saboteur
+    template: Spurned_Saboteur
+    at:       [316.561, 99.382, -654.759, 97]
+    level:    [123, 123]
   17903860:
-    script: Spurned_Fluteslinger
+    template: Spurned_Fluteslinger
+    at:       [314.086, 99.756, -661.550, 91]
+    level:    [123, 123]
   17903861:
-    script: Spurned_Nightstalker
+    template: Spurned_Nightstalker
+    at:       [314.625, 99.911, -664.421, 153]
+    level:    [123, 123]
   17903862:
-    script: Spurned_Deeparrow
+    template: Spurned_Deeparrow
+    at:       [317.000, 99.375, -665.650, 213]
+    level:    [123, 123]
   17903863:
-    script: Spurned_Hexer
+    template: Spurned_Hexer
+    at:       [313.815, 99.524, -653.165, 155]
+    level:    [123, 123]
   17903864:
-    script: Spurned_Elementalist
+    template: Spurned_Elementalist
+    at:       [317.045, 99.367, -658.399, 103]
+    level:    [123, 123]
   17903865:
-    script: Spurned_Engraver
+    template: Spurned_Engraver
+    at:       [314.374, 99.741, -663.915, 147]
+    level:    [123, 123]
   17903866:
-    script: Spurned_Valiant
+    template: Spurned_Valiant
+    at:       [314.452, 99.500, -662.996, 141]
+    level:    [123, 123]
   17903867:
-    script: Shunned_Saboteur
+    template: Shunned_Saboteur
+    at:       [317.000, 99.250, -660.000, 128]
+    level:    [123, 123]
   17903868:
-    script: Shunned_Nightstalker
+    template: Shunned_Nightstalker
+    at:       [317.000, 99.375, -665.650, 128]
+    level:    [123, 123]
   17903869:
-    script: Shunned_Deeparrow
+    template: Shunned_Deeparrow
+    at:       [317.000, 99.375, -654.349, 128]
+    level:    [123, 123]
   17903870:
-    script: Shunned_Fluteslinger
+    template: Shunned_Fluteslinger
+    at:       [322.000, 99.250, -660.000, 128]
+    level:    [123, 123]
   17903871:
-    script: Shunned_Hexer
+    template: Shunned_Hexer
+    at:       [322.000, 99.500, -654.349, 128]
+    level:    [123, 123]
   17903872:
-    script: Shunned_Elementalist
+    template: Shunned_Elementalist
+    at:       [322.000, 99.500, -665.650, 128]
+    level:    [123, 123]
   17903873:
-    script: Shunned_Engraver
+    template: Shunned_Engraver
+    at:       [300.000, 99.452, -667.000, 64]
+    level:    [123, 123]
   17903874:
-    script: Shunned_Valiant
+    template: Shunned_Valiant
+    at:       [300.000, 99.452, -653.000, 64]
+    level:    [123, 123]
   17903875:
-    script: Shunned_Saboteur
+    template: Shunned_Saboteur
+    at:       [278.000, 99.250, -660.000, 203]
+    level:    [123, 123]
   17903876:
-    script: Shunned_Fluteslinger
+    template: Shunned_Fluteslinger
+    at:       [300.000, 99.249, -682.000, 166]
+    level:    [123, 123]
   17903877:
-    script: Shunned_Nightstalker
+    template: Shunned_Nightstalker
+    at:       [300.000, 99.250, -637.000, 99]
+    level:    [123, 123]
   17903878:
-    script: Shunned_Deeparrow
+    template: Shunned_Deeparrow
+    at:       [278.000, 99.250, -660.000, 64]
+    level:    [123, 123]
   17903879:
-    script: Shunned_Hexer
+    template: Shunned_Hexer
+    at:       [299.478, 99.273, -682.202, 166]
+    level:    [123, 123]
   17903880:
-    script: Shunned_Elementalist
+    template: Shunned_Elementalist
+    at:       [300.000, 99.250, -637.000, 101]
+    level:    [123, 123]
   17903881:
-    script: Shunned_Engraver
+    template: Shunned_Engraver
+    at:       [278.000, 99.250, -660.000, 147]
+    level:    [123, 123]
   17903882:
-    script: Shunned_Valiant
+    template: Shunned_Valiant
+    at:       [300.000, 99.249, -682.000, 64]
+    level:    [123, 123]
   17903883:
-    script: Shunned_Saboteur
+    template: Shunned_Saboteur
+    at:       [300.374, 99.278, -637.969, 102]
+    level:    [123, 123]
   17903884:
-    script: Shunned_Fluteslinger
+    template: Shunned_Fluteslinger
+    at:       [277.197, 99.413, -660.761, 151]
+    level:    [123, 123]
   17903885:
-    script: Shunned_Nightstalker
+    template: Shunned_Nightstalker
+    at:       [300.000, 99.249, -682.000, 148]
+    level:    [123, 123]
   17903886:
-    script: Shunned_Deeparrow
+    template: Shunned_Deeparrow
+    at:       [300.000, 99.250, -637.000, 105]
+    level:    [123, 123]
   17903887:
-    script: Shunned_Hexer
+    template: Shunned_Hexer
+    at:       [278.000, 99.250, -660.000, 129]
+    level:    [123, 123]
   17903888:
-    script: Shunned_Elementalist
+    template: Shunned_Elementalist
+    at:       [300.000, 99.249, -682.000, 158]
+    level:    [123, 123]
   17903889:
-    script: Shunned_Engraver
+    template: Shunned_Engraver
+    at:       [300.000, 99.250, -637.000, 99]
+    level:    [123, 123]
   17903890:
-    script: Shunned_Valiant
+    template: Shunned_Valiant
+    at:       [277.340, 99.462, -660.771, 150]
+    level:    [123, 123]
   17903891:
-    script: Wailing_Corse
+    template: Wailing_Corse
+    at:       [315.722, 99.292, -660.234, 120]
+    level:    [123, 123]
   17903892:
-    script: Wailing_Corse
+    template: Wailing_Corse
+    at:       [317.000, 99.375, -654.349, 42]
+    level:    [123, 123]
   17903893:
-    script: Wailing_Corse
+    template: Wailing_Corse
+    at:       [315.320, 99.405, -664.761, 147]
+    level:    [123, 123]
   17903894:
-    script: Wailing_Corse
+    template: Wailing_Corse
+    at:       [314.244, 99.395, -661.488, 120]
+    level:    [123, 123]
   17903895:
-    script: Wailing_Corse
+    template: Wailing_Corse
+    at:       [315.589, 99.500, -658.967, 102]
+    level:    [123, 123]
   17903896:
-    script: Wailing_Corse
+    template: Wailing_Corse
+    at:       [314.447, 99.500, -663.331, 140]
+    level:    [123, 123]
   17903897:
-    script: Lightreaper
+    template: Lightreaper
+    at:       [317.447, 99.415, -661.820, 124]
+    level:    [125, 125]
   17903898:
-    script: Disdained_One
+    template: Disdained_One
+    at:       [317.000, 99.375, -665.650, 128]
+    level:    [125, 125]
   17903899:
-    script: Disdained_One
+    template: Disdained_One
+    at:       [317.000, 99.250, -660.000, 128]
+    level:    [125, 125]
   17903900:
-    script: Disdained_One
+    template: Disdained_One
+    at:       [317.000, 99.375, -654.349, 128]
+    level:    [125, 125]
   17903901:
     script: Disdaineds_Prime
   17903902:
-    script: Disdained_One
+    template: Disdained_One
+    at:       [283.000, 99.250, -660.000, 0]
+    level:    [125, 125]
   17903903:
-    script: Disdained_One
+    template: Disdained_One
+    at:       [283.000, 99.375, -654.349, 0]
+    level:    [125, 125]
   17903904:
-    script: Disdaineds_Hound
+    template: Disdaineds_Hound
+    at:       [261.239, 99.672, -657.097, 104]
+    level:    [125, 125]
   17903905:
-    script: Disdained_One
+    template: Disdained_One
+    at:       [283.000, 99.375, -665.650, 0]
+    level:    [125, 125]
   17903906:
-    script: Disdained_One
+    template: Disdained_One
+    at:       [294.250, 99.375, -677.000, 192]
+    level:    [125, 125]
   17903907:
-    script: Disdaineds_Wyvern
+    template: Disdaineds_Wyvern
+    at:       [278.386, 99.500, -672.263, 84]
+    level:    [125, 125]
   17903908:
-    script: Disdained_One
+    template: Disdained_One
+    at:       [300.000, 99.249, -677.000, 192]
+    level:    [125, 125]
   17903909:
-    script: Disdained_One
+    template: Disdained_One
+    at:       [305.750, 99.375, -677.000, 192]
+    level:    [125, 125]
   17903910:
-    script: Disdained_One
+    template: Disdained_One
+    at:       [300.000, 99.250, -643.000, 64]
+    level:    [125, 125]
   17903911:
-    script: Disdained_One
+    template: Disdained_One
+    at:       [305.750, 99.375, -643.000, 64]
+    level:    [125, 125]
   17903912:
-    script: Luopan
+    template: Luopan
+    at:       [261.010, 99.250, -670.926, 64]
+    level:    [125, 125]
   17903913:
-    script: Disdained_One
+    template: Disdained_One
+    at:       [294.250, 99.375, -643.000, 64]
+    level:    [125, 125]
   17903914:
     template: Perfidien
     # Capture needed

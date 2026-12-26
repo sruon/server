@@ -8,7 +8,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 2425
 
   17903918:
     script:       Treasure_Coffer
@@ -16,7 +16,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 2425
 
   17903919:
     script:       Treasure_Coffer
@@ -24,7 +24,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 2425
 
   17903920:
     script:       Treasure_Coffer
@@ -32,7 +32,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 2425
 
   17903921:
     script:       Treasure_Coffer
@@ -40,7 +40,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 2425
 
   17903922:
     script:       Achieve_Master
@@ -136,7 +136,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 2425
 
   17903948:
     script:       Treasure_Coffer
@@ -144,7 +144,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 2425
 
   17903949:
     script:       Treasure_Coffer
@@ -152,7 +152,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 2425
 
   17903950:
     script:       Treasure_Coffer
@@ -160,7 +160,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 2425
 
   17903951:
     script:       Treasure_Coffer
@@ -168,7 +168,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 2425
 
   17903952:
     script:       Treasure_Coffer
@@ -176,7 +176,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 2425
 
   17903953:
     script:       Anomaly_Trigger_#1
@@ -313,3 +313,171 @@ npcs:
     speed:           40
     animation_speed: 40
     content:         soa
+
+  17903968:
+    script:       _7m0
+    display_name: NPC
+    at:           [740.000, 98.000, 119.999]
+    render:
+      look:
+        type: door
+      door_id:      812463967
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17903969:
+    script:       _7m1
+    display_name: NPC
+    at:           [720.000, 98.000, -180.000]
+    render:
+      look:
+        type: door
+      door_id:      829241183
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17903993:
+    script:       _7mp
+    display_name: NPC
+    at:           [900.000, 78.000, -123.000]
+    render:
+      look:
+        type: door
+      door_id:      1886205791
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17903994:
+    script:       _7mq
+    display_name: NPC
+    at:           [700.000, 98.000, -125.000]
+    render:
+      look:
+        type: door
+      door_id:      1902983007
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17903995:
+    script:       _7mr
+    display_name: NPC
+    at:           [685.000, 98.000, 100.000]
+    render:
+      look:
+        type: door
+      door_id:      1919760223
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17904013:
+    script:       _pm7
+    display_name: NPC
+    at:           [940.000, 78.000, 83.000]
+    render:
+      look:
+        type: door
+      door_id:      929919071
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17904014:
+    script:       _pm8
+    display_name: NPC
+    at:           [683.000, 78.000, 300.000]
+    render:
+      look:
+        type: door
+      door_id:      946696287
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17904015:
+    script:       _pm9
+    display_name: NPC
+    at:           [780.000, 98.000, 85.000]
+    render:
+      look:
+        type: door
+      door_id:      963473503
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17904016:
+    script:       _pma
+    display_name: NPC
+    at:           [803.000, 88.000, -140.000]
+    render:
+      look:
+        type: door
+      door_id:      1634562143
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17904017:
+    script:       _pmb
+    display_name: NPC
+    at:           [740.000, 98.000, -235.000]
+    render:
+      look:
+        type: door
+      door_id:      1651339359
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17904021:
+    script:       _pmf
+    display_name: NPC
+    at:           [618.000, 102.000, -20.000]
+    render:
+      look:
+        type: door
+      door_id:      1718448223
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true
+
+  17904024:
+    script:       _pmi
+    display_name: NPC
+    at:           [250.402, 98.000, -660.000]
+    render:
+      look:
+        type: door
+      door_id:      1768779871
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
+    widescan: true

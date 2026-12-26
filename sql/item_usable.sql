@@ -1855,7 +1855,7 @@ INSERT INTO `item_usable` VALUES (5988,'scroll_of_instant_protect',1,2.5,30,0,0,
 INSERT INTO `item_usable` VALUES (5989,'scroll_of_instant_shell',1,2.5,32,0,0,0,0,0);
 INSERT INTO `item_usable` VALUES (5990,'scroll_of_instant_stoneskin',1,7,8,0,0,0,0,0);
 INSERT INTO `item_usable` VALUES (5991,'farewell_fly',1,10,0,0,0,0,0,0);    -- TODO: Not implemented
-INSERT INTO `item_usable` VALUES (5992,'fenestral_key',1,10,0,0,0,0,0,0);   -- TODO: Not implemented
+INSERT INTO `item_usable` VALUES (5992,'fenestral_key',1,10,0,0,0,0,0,0);
 INSERT INTO `item_usable` VALUES (5993,'senroh_frog',1,1,0,0,0,0,0,0);     -- TODO: Not implemented
 INSERT INTO `item_usable` VALUES (5995,'malicious_perch',1,1,0,0,0,0,0,0); -- TODO: Not implemented
 INSERT INTO `item_usable` VALUES (5997,'shen',1,1,0,0,0,0,0,0);            -- TODO: Not implemented

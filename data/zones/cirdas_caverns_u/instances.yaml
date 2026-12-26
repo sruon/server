@@ -10,6 +10,30 @@ entrances:
     member:       5504
     ready_status: 8
 
+  foret_veil:
+    zone:         foret_de_hennetiel
+    npc:          Veil
+    event:        5501
+    confirm:      8
+    member:       5504
+    ready_status: 8
+
+  morimar_veil:
+    zone:         morimar_basalt_fields
+    npc:          Veil
+    event:        5501
+    confirm:      8
+    member:       5504
+    ready_status: 8
+
+  augural_conveyor:
+    zone:         cirdas_caverns
+    npc:          Augural_Conveyor
+    event:        5500
+    confirm:      8
+    member:       5504
+    ready_status: 8
+
   weathered_canvas:
     zone:         marjami_ravine
     npc:          Weathered_Canvas
@@ -20,34 +44,189 @@ entrances:
 
 instances:
 
-  # Bare: two of the notorious monsters and the boss. A bead takes one of them out.
   delve_ceizak:
-    entrance:   ceizak_veil
-    client_id:  821
-    min_level:  95
-    args:       [0, 2296]
-    alliance:   true
-    needs:      {key_item: celadon_yantric_planchette, leader_only: true}
-    time_limit: 45
-    start:      [-180.000, 30.500, 450.000]
-    exit: {event: 10000, manual_release: true, at: [-80.000, 0.000, -34.000]}
+    entrance:    ceizak_veil
+    client_id:   821
+    min_level:   95
+    min_players: 3
+    args:        [0, 2296]
+    alliance:    true
+    needs:       {key_item: celadon_yantric_planchette, leader_only: true}
+    time_limit:  45
+    start:       [-280.000, 30.000, 360.000, 222]
+    exit: {event: 1000, manual_release: true, at: [-77.000, 0.000, -42.000, 30]}
+    doors:
+      open: [_7i1, _7io]
+      shut: [_7i0, _7i2, _7i3, _pi4, _pi5, _pi6, _pie]
+    mobs:        [Fugacious_Beetle, Fugacious_Diremite, Fugacious_Eruca, Fugacious_Luckybug]
     groups:
-      leafkin: [Resolute_Leafkin]
-      umbril:  [Pustulous_Umbril]
-      boss:    [Primogenial_Marolith]
+      twitherym: [Unfettered_Twitherym]
+      chapuli:   [Supernal_Chapuli]
+      scorpion:  [Transcendent_Scorpion]
+      mastop:    [Mastop]
+      taxet:     [Taxet]
+      muyingwa:  [Muyingwa]
 
-  # Bare: one of the six Velkk, and the transmitter to it.
-  incursion:
-    entrance:   weathered_canvas
-    client_id:  856
-    min_level:  99
-    args:       [0, 0]
-    alliance:   true
-    time_limit: 45
-    start:      [-180.000, 30.500, 450.000]
-    exit: {event: 10000, manual_release: true, at: [113.000, 39.580, -154.000]}
-    groups:
-      velkk: [Resolute_Leafkin]
+  delve_foret:
+    entrance:    foret_veil
+    client_id:   822
+    min_level:   95
+    min_players: 3
+    args:        [0, 2297]
+    alliance:    true
+    needs:       {key_item: zaffre_yantric_planchette, leader_only: true}
+    time_limit:  45
+    start:       [400.000, 30.000, 480.000, 96]
     # Capture needed
+    exit: {event: 1000, manual_release: true, at: [-429.000, -8.000, 178.000]}
+    doors:
+      open: [_7io, _7ip]
+      shut: [_7iq, _pi3, _pi5, _pie, _pii]
+    mobs:        [Fugacious_Crab, Fugacious_Kraken, Fugacious_Toad]
+    groups:
+      craklaw:    [Faded_Craklaw]
+      uragnite:   [Aberrant_Uragnite]
+      jagil:      [Divagating_Jagil]
+      nerrivik:   [Nerrivik]
+      krabakarpo: [Krabakarpo]
+      dakuwaqa:   [Dakuwaqa]
+
+  delve_morimar:
+    entrance:    morimar_veil
+    client_id:   823
+    min_level:   95
+    min_players: 3
+    args:        [0, 2298]
+    alliance:    true
+    needs:       {key_item: alizarin_yantric_planchette, leader_only: true}
+    time_limit:  45
+    start:       [-246.000, 30.300, 42.000, 7]
+    exit: {event: 1000, manual_release: true, at: [235.000, 0.080, 415.000, 32]}
+    doors:
+      open: [_7ia, _7id]
+      shut: [_7i5, _7i8, _7i9, _7ic, _7ie, _pi9, _pia, _pib]
+    mobs:        [Fugacious_Bugard, Fugacious_Eft, Fugacious_Lizard, Fugacious_Wivre]
+    groups:
+      matamata:     [Volatile_Matamata]
+      raptor:       [Perdurable_Raptor]
+      tarichuk:     [Shimmering_Tarichuk]
+      tutewehiwehi: [Tutewehiwehi]
+      kurma:        [Kurma]
+      tojil:        [Tojil]
+
+  # TODO: Capture which rooms have which monsters. Every run has about half of these
+  incursion:
+    entrance:    weathered_canvas
+    client_id:   856
+    min_level:   95
+    min_players: 3
+    args:        [0, 0]
+    alliance:    true
+    needs:       {key_item: velkk_fetish, leader_only: true}
+    time_limit:  45
+    start:       [-277.300, 29.900, 363.000, 223]
+    exit: {event: 1000, at: [108.860, 40.350, -158.640, 129]}
+    music: {day: 170, night: 170, battle_solo: 170, battle_party: 170}
+    doors:
+      open: [_7i1, _7i2, _7i3, _7i4, _7i5, _7i6, _7i7, _7i8, _7i9, _7ia, _7ic, _7id, _7ie, _7if, _7ig, _7ih, _7io, _7ip, _7iq, _7ir, _7it, _7iu, _7iv, _7iy, _7iz, _pi1, _pi2, _pi4, _pi6, _pi7, _pi8, _pi9, _pia, _pib, _pic, _pid, _pie, _pii, _pij, _pik]
+      shut: [_7i0, _7ib, _7ii, _7ix, _pi0]
+    npcs: [Rusted_Transmitter]
+    mobs:
+      - Adit_Crab
+      - Bellicosiraptor
+      - Bunkerback_Craklaw
+      - Burbling_Snapweed
+      - Durs-Vike_Deathspell
+      - Hulking_Matamata
+      - Ignor-Mnt_Stealthslayer
+      - Liij-Vok_Waxwane
+      - Mudmange_Lapinion
+      - Prickly_Wasp
+      - Stoneripper_Chapuli
+      - Trunktusk_Razz
+      - Tryl-Wuj_Wingrip
+      - Tryl-Wujs_Peapuk
+      - Velkk_Campaigner
+      - Velkk_Factotum
+      - Velkk_Prophet
+      - Velkk_Serpentslasher
+      - Velkk_Shadesifter
+      - Velkk_Skullgrinder
+      - Velkk_Spellslinger
+      - Velkks_Puk
+      - Wasptrap
+      - Ymmr-Ulvid_Gloomlight
+    groups:
+      ymmr_ulvid_adherents:
+        - Occult_Adherent: [17887992]
+        - Fleet_Adherent: [17887995]
+      durs_vike_adherents:
+        - Steadfast_Adherent: [17888005]
+        - Occult_Adherent: [17888006]
+        - Hexbreaking_Adherent: [17888007]
+        - Furtive_Adherent: [17888008]
+        - Honed_Adherent: [17888010]
+        - Martial_Adherent: [17888011]
+      ignor_mnt_adherents:
+        - Steadfast_Adherent: [17888021]
+        - Furtive_Adherent: [17888023]
+        - Fleet_Adherent: [17888025]
+      tryl_wuj_adherents:
+        - Insidious_Adherent: [17888044]
+        - Fleet_Adherent: [17888045]
+      liij_vok_adherents:
+        - Steadfast_Adherent: [17888055]
+        - Occult_Adherent: [17888056]
+        - Hexbreaking_Adherent: [17888057]
+        - Insidious_Adherent: [17888059]
+        - Honed_Adherent: [17888060]
+        - Martial_Adherent: [17888061]
+      gramk_droog_adherents:
+        - Brawny_Adherent: [17888089]
+        - Occult_Adherent: [17888091]
+        - Martial_Adherent: [17888095]
+      brash:       [Brash_Gramk-Droog]
+      gramk_droog: [Gramk-Droog]
+      vanquisher:  [Vanquisher_Gramk-Droog]
     warps:
-      velkk: [-182.000, 30.800, 440.000]
+      # Where the client's event moves players to.
+      hall:        [-237.719, 29.999, 400.727, 0]
+      ymmr_ulvid:  [82.436, 29.955, 580.055, 7]
+      ignor_mnt:   [497.886, 30.150, 301.515, 51]
+      durs_vike:   [-139.879, 10.185, 56.409, 60]
+      tryl_wuj:    [518.254, 29.999, -280.187, 193]
+      liij_vok:    [22.263, 30.228, -263.298, 179]
+      gramk_droog: [61.952, 28.011, -454.433, 189]
+
+  # Capture needed: which rank this map is for. The number of the client goes with it
+  skirmish_cirdas:
+    entrance:    augural_conveyor
+    client_id:   818
+    min_level:   95
+    needs:       {key_item: cirdas_simulacrum, leader_only: true}
+    time_limit:  50
+    start:       [100.000, 20.000, 220.000, 192]
+    exit: {event: 1000, manual_release: true, at: [75.500, 29.400, 580.000, 0]}
+    doors:
+      open: [_7i3, _7im, _7in, _7ir, _7is, _pi7, _pif]
+      shut: [_7i1, _7i2, _7i6, _7i7, _7ik, _7il, _7ip, _7iq, _7it, _7iu, _7iv, _pi6]
+    npcs: [Treasure_Coffer]
+    mobs:
+      - Abrupta_Spawn
+      - Alruna
+      - Bloodcurdling_Acuex
+      - Brumeblister_Obdella
+      - Crustguzzler_Worm
+      - Doline_Bats
+      - Estavelle_Acuex
+      - Flinthaze_Umbril
+      - Funguar_Abrupta
+      - Hornblende_Lizard
+      - Mistgorger_Lizard
+      - Nightmist_Umbril
+      - Pungent_Fungus
+      - Pustulous_Obdella
+      - Recalcitrant_Umbril
+      - Rufescent_Bat
+      - Shadeshawl_Obdella
+      - Wrinkled_Toad
