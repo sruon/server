@@ -5,7 +5,7 @@ npcs:
   17035292:
     script:       Imperial_Stormer
     display_name: Imperial Stormer
-    at:           [-476.615, -10.461, -355.162, 117]
+    at:           [-474.089, -10.445, -363.407, 243]
     render:
       look:
         type:  equipped
@@ -20,14 +20,14 @@ npcs:
         sub:   28714
       entity_flags: 1179
       name_vis:        1
-    status:   cutscene_only
+    status:   normal
     widescan: true
     content:  toau
 
   17035293:
     script:       Imperial_Stormer
     display_name: Imperial Stormer
-    at:           [-476.615, -10.461, -355.162, 117]
+    at:           [-472.567, -10.285, -361.939, 57]
     render:
       look:
         type:  equipped
@@ -42,14 +42,14 @@ npcs:
         sub:   28716
       entity_flags: 1179
       name_vis:        1
-    status:   cutscene_only
+    status:   normal
     widescan: true
     content:  toau
 
   17035294:
     script:       Imperial_Stormer
     display_name: Imperial Stormer
-    at:           [-476.615, -10.461, -355.162, 117]
+    at:           [-391.182, -10.373, -399.507, 118]
     render:
       look:
         type:  equipped
@@ -64,14 +64,14 @@ npcs:
         sub:   28716
       entity_flags: 1179
       name_vis:        1
-    status:   cutscene_only
+    status:   normal
     widescan: true
     content:  toau
 
   17035295:
     script:       Imperial_Stormer
     display_name: Imperial Stormer
-    at:           [-476.615, -10.461, -355.162, 117]
+    at:           [-396.652, -10.119, -396.275, 141]
     render:
       look:
         type:  equipped
@@ -86,14 +86,14 @@ npcs:
         sub:   28717
       entity_flags: 1179
       name_vis:        1
-    status:   cutscene_only
+    status:   normal
     widescan: true
     content:  toau
 
   17035296:
     script:       Imperial_Stormer
     display_name: Imperial Stormer
-    at:           [-476.615, -10.461, -355.162, 117]
+    at:           [-159.197, -9.475, -341.393, 215]
     render:
       look:
         type:  equipped
@@ -108,14 +108,14 @@ npcs:
         sub:   28714
       entity_flags: 1179
       name_vis:        1
-    status:   cutscene_only
+    status:   normal
     widescan: true
     content:  toau
 
   17035297:
     script:       Imperial_Stormer
     display_name: Imperial Stormer
-    at:           [-476.615, -10.461, -355.162, 117]
+    at:           [-155.581, -9.961, -340.858, 156]
     render:
       look:
         type:  equipped
@@ -130,14 +130,14 @@ npcs:
         sub:   28716
       entity_flags: 1179
       name_vis:        1
-    status:   cutscene_only
+    status:   normal
     widescan: true
     content:  toau
 
   17035298:
     script:       Imperial_Stormer
     display_name: Imperial Stormer
-    at:           [-476.615, -10.461, -355.162, 117]
+    at:           [-170.654, -10.765, -356.063, 175]
     render:
       look:
         type:  equipped
@@ -152,14 +152,14 @@ npcs:
         sub:   28717
       entity_flags: 1179
       name_vis:        1
-    status:   cutscene_only
+    status:   normal
     widescan: true
     content:  toau
 
   17035299:
     script:       Imperial_Stormer
     display_name: Imperial Stormer
-    at:           [-476.615, -10.461, -355.162, 117]
+    at:           [-510.760, -10.311, -75.523, 159]
     render:
       look:
         type:  equipped
@@ -174,14 +174,14 @@ npcs:
         sub:   28714
       entity_flags: 1179
       name_vis:        1
-    status:   cutscene_only
+    status:   normal
     widescan: true
     content:  toau
 
   17035300:
     script:       Imperial_Stormer
     display_name: Imperial Stormer
-    at:           [-476.615, -10.461, -355.162, 117]
+    at:           [-511.339, -10.396, -78.760, 110]
     render:
       look:
         type:  equipped
@@ -196,14 +196,14 @@ npcs:
         sub:   28716
       entity_flags: 1179
       name_vis:        1
-    status:   cutscene_only
+    status:   normal
     widescan: true
     content:  toau
 
   17035301:
     script:       Imperial_Stormer
     display_name: Imperial Stormer
-    at:           [-476.615, -10.461, -355.162, 117]
+    at:           [-560.762, -10.357, -78.388, 27]
     render:
       look:
         type:  equipped
@@ -218,14 +218,14 @@ npcs:
         sub:   28717
       entity_flags: 1179
       name_vis:        1
-    status:   cutscene_only
+    status:   normal
     widescan: true
     content:  toau
 
   17035302:
     script:       Imperial_Stormer
     display_name: Imperial Stormer
-    at:           [-476.615, -10.461, -355.162, 117]
+    at:           [-308.647, -10.225, -54.711, 172]
     render:
       look:
         type:  equipped
@@ -240,14 +240,14 @@ npcs:
         sub:   28714
       entity_flags: 1179
       name_vis:        1
-    status:   cutscene_only
+    status:   normal
     widescan: true
     content:  toau
 
   17035303:
     script:       Imperial_Stormer
     display_name: Imperial Stormer
-    at:           [-476.615, -10.461, -355.162, 117]
+    at:           [-305.410, -10.340, -58.984, 96]
     render:
       look:
         type:  equipped
@@ -262,161 +262,217 @@ npcs:
         sub:   28717
       entity_flags: 1179
       name_vis:        1
-    status:   cutscene_only
+    status:   normal
     widescan: true
     content:  toau
 
   17035336:
     script:       Lebros_Apkallu
     display_name: Lebros Apkallu
+    at:           [-99.900, -30.361, 245.423, 191]
     render:
       look:
         type:  standard
-        model: 50
-    status:          status_7
+        model: 1725
+      entity_flags: 1157
+      animation_sub: 4
+    speed:    28
+    status:          normal
     animation_speed: 57
     widescan:        true
 
   17035337:
     script:       Lebros_Apkallu
     display_name: Lebros Apkallu
+    at:           [-26.558, -29.331, 348.081, 139]
     render:
       look:
         type:  standard
-        model: 50
-    status:          status_7
+        model: 1725
+      entity_flags: 1157
+      animation_sub: 4
+    speed:    28
+    status:          normal
     animation_speed: 57
     widescan:        true
 
   17035338:
     script:       Lebros_Apkallu
     display_name: Lebros Apkallu
+    at:           [-61.049, -28.485, 281.427, 192]
     render:
       look:
         type:  standard
-        model: 50
-    status:          status_7
+        model: 1725
+      entity_flags: 1157
+      animation_sub: 4
+    speed:    28
+    status:          normal
     animation_speed: 57
     widescan:        true
 
   17035339:
     script:       Lebros_Apkallu
     display_name: Lebros Apkallu
+    at:           [-54.956, -29.184, 268.426, 249]
     render:
       look:
         type:  standard
-        model: 50
-    status:          status_7
+        model: 1725
+      entity_flags: 1157
+      animation_sub: 4
+    speed:    28
+    status:          normal
     animation_speed: 57
     widescan:        true
 
   17035340:
     script:       Lebros_Apkallu
     display_name: Lebros Apkallu
+    at:           [-23.308, -28.930, 250.617, 187]
     render:
       look:
         type:  standard
-        model: 50
-    status:          status_7
+        model: 1725
+      entity_flags: 1157
+      animation_sub: 4
+    speed:    28
+    status:          normal
     animation_speed: 57
     widescan:        true
 
   17035341:
     script:       Lebros_Apkallu
     display_name: Lebros Apkallu
+    at:           [-96.946, -28.997, 307.577, 156]
     render:
       look:
         type:  standard
-        model: 50
-    status:          status_7
+        model: 1725
+      entity_flags: 1157
+      animation_sub: 4
+    speed:    28
+    status:          normal
     animation_speed: 57
     widescan:        true
 
   17035342:
     script:       Lebros_Apkallu
     display_name: Lebros Apkallu
+    at:           [-60.595, -30.582, 324.104, 80]
     render:
       look:
         type:  standard
-        model: 50
-    status:          status_7
+        model: 1725
+      entity_flags: 1157
+      animation_sub: 4
+    speed:    28
+    status:          normal
     animation_speed: 57
     widescan:        true
 
   17035343:
     script:       Lebros_Apkallu
     display_name: Lebros Apkallu
+    at:           [-22.609, -30.772, 339.776, 69]
     render:
       look:
         type:  standard
-        model: 50
-    status:          status_7
+        model: 1725
+      entity_flags: 1157
+      animation_sub: 4
+    speed:    28
+    status:          normal
     animation_speed: 57
     widescan:        true
 
   17035344:
     script:       Lebros_Apkallu
     display_name: Lebros Apkallu
+    at:           [25.373, -28.928, 177.481, 235]
     render:
       look:
         type:  standard
-        model: 50
-    status:          status_7
+        model: 1725
+      entity_flags: 1153
+      animation_sub: 4
+    speed:    28
+    status:          normal
     animation_speed: 57
     widescan:        true
 
   17035345:
     script:       Lebros_Apkallu
     display_name: Lebros Apkallu
+    at:           [17.972, -28.580, 160.706, 69]
     render:
       look:
         type:  standard
-        model: 50
-    status:          status_7
+        model: 1725
+      entity_flags: 1153
+      animation_sub: 4
+    speed:    28
+    status:          normal
     animation_speed: 57
     widescan:        true
 
   17035346:
     script:       Lebros_Apkallu
     display_name: Lebros Apkallu
+    at:           [19.343, -30.501, 227.072, 155]
     render:
       look:
         type:  standard
-        model: 50
-    status:          status_7
+        model: 1725
+      entity_flags: 1153
+      animation_sub: 4
+    speed:    28
+    status:          normal
     animation_speed: 57
     widescan:        true
 
   17035347:
     script:       Lebros_Apkallu
     display_name: Lebros Apkallu
+    at:           [56.279, -29.147, 225.946, 201]
     render:
       look:
         type:  standard
-        model: 50
-    status:          status_7
+        model: 1725
+      entity_flags: 1153
+      animation_sub: 4
+    speed:    28
+    status:          normal
     animation_speed: 57
     widescan:        true
 
   17035348:
     script:       Lebros_Apkallu
     display_name: Lebros Apkallu
+    at:           [53.163, -29.224, 301.828, 215]
     render:
       look:
         type:  standard
-        model: 50
-    status:          status_7
+        model: 1725
+      entity_flags: 1153
+      animation_sub: 4
+    speed:    28
+    status:          normal
     animation_speed: 57
     widescan:        true
 
   17035349:
     script:       Lebros_Apkallu
     display_name: Lebros Apkallu
+    at:           [30.194, -29.029, 301.189, 152]
     render:
       look:
         type:  standard
-        model: 50
-    status:          status_7
+        model: 1725
+      entity_flags: 1153
+      animation_sub: 4
+    speed:    28
+    status:          normal
     animation_speed: 57
     widescan:        true
 
@@ -426,195 +482,26 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
-    status:          status_7
+        model: 1725
+      entity_flags: 1157
+      animation_sub: 4
+    speed:    28
+    status:          normal
     animation_speed: 57
     widescan:        true
 
   17035351:
     script:       Lebros_Apkallu
     display_name: Lebros Apkallu
+    at:           [-23.154, -40.478, 137.902, 147]
     render:
       look:
         type:  standard
-        model: 50
-    status:          status_7
-    animation_speed: 57
-    widescan:        true
-
-  17035380:
-    script:       Lebros_Apkallu
-    display_name: Lebros Apkallu
-    render:
-      look:
-        type:  standard
-        model: 50
-    status:          status_7
-    animation_speed: 57
-    widescan:        true
-
-  17035381:
-    script:       Lebros_Apkallu
-    display_name: Lebros Apkallu
-    render:
-      look:
-        type:  standard
-        model: 50
-    status:          status_7
-    animation_speed: 57
-    widescan:        true
-
-  17035382:
-    script:       Lebros_Apkallu
-    display_name: Lebros Apkallu
-    render:
-      look:
-        type:  standard
-        model: 50
-    status:          status_7
-    animation_speed: 57
-    widescan:        true
-
-  17035383:
-    script:       Lebros_Apkallu
-    display_name: Lebros Apkallu
-    render:
-      look:
-        type:  standard
-        model: 50
-    status:          status_7
-    animation_speed: 57
-    widescan:        true
-
-  17035384:
-    script:       Lebros_Apkallu
-    display_name: Lebros Apkallu
-    render:
-      look:
-        type:  standard
-        model: 50
-    status:          status_7
-    animation_speed: 57
-    widescan:        true
-
-  17035385:
-    script:       Lebros_Apkallu
-    display_name: Lebros Apkallu
-    render:
-      look:
-        type:  standard
-        model: 50
-    status:          status_7
-    animation_speed: 57
-    widescan:        true
-
-  17035386:
-    script:       Lebros_Apkallu
-    display_name: Lebros Apkallu
-    render:
-      look:
-        type:  standard
-        model: 50
-    status:          status_7
-    animation_speed: 57
-    widescan:        true
-
-  17035387:
-    script:       Lebros_Apkallu
-    display_name: Lebros Apkallu
-    render:
-      look:
-        type:  standard
-        model: 50
-    status:          status_7
-    animation_speed: 57
-    widescan:        true
-
-  17035388:
-    script:       Lebros_Apkallu
-    display_name: Lebros Apkallu
-    render:
-      look:
-        type:  standard
-        model: 50
-    status:          status_7
-    animation_speed: 57
-    widescan:        true
-
-  17035389:
-    script:       Lebros_Apkallu
-    display_name: Lebros Apkallu
-    render:
-      look:
-        type:  standard
-        model: 50
-    status:          status_7
-    animation_speed: 57
-    widescan:        true
-
-  17035390:
-    script:       Lebros_Apkallu
-    display_name: Lebros Apkallu
-    render:
-      look:
-        type:  standard
-        model: 50
-    status:          status_7
-    animation_speed: 57
-    widescan:        true
-
-  17035391:
-    script:       Lebros_Apkallu
-    display_name: Lebros Apkallu
-    render:
-      look:
-        type:  standard
-        model: 50
-    status:          status_7
-    animation_speed: 57
-    widescan:        true
-
-  17035392:
-    script:       Lebros_Apkallu
-    display_name: Lebros Apkallu
-    render:
-      look:
-        type:  standard
-        model: 50
-    status:          status_7
-    animation_speed: 57
-    widescan:        true
-
-  17035393:
-    script:       Lebros_Apkallu
-    display_name: Lebros Apkallu
-    render:
-      look:
-        type:  standard
-        model: 50
-    status:          status_7
-    animation_speed: 57
-    widescan:        true
-
-  17035394:
-    script:       Lebros_Apkallu
-    display_name: Lebros Apkallu
-    render:
-      look:
-        type:  standard
-        model: 50
-    status:          status_7
-    animation_speed: 57
-    widescan:        true
-
-  17035395:
-    script:       Lebros_Apkallu
-    display_name: Lebros Apkallu
-    render:
-      look:
-        type:  standard
-        model: 50
-    status:          status_7
+        model: 1725
+      entity_flags: 1153
+      animation_sub: 4
+    speed:    28
+    status:          normal
     animation_speed: 57
     widescan:        true
 
@@ -673,13 +560,14 @@ npcs:
         sub:   28672
       entity_flags: 27
       name_prefix:  32
-    status:   cutscene_only
+    status:   normal
     widescan: true
     content:  toau
 
   17035481:
     script:       Switch
     display_name: Switch
+    at:           [91.999, -39.977, 19.999, 0]
     render:
       look:
         type:  standard
@@ -687,12 +575,13 @@ npcs:
       entity_flags: 27
       name_vis:     32
       name_prefix:  32
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17035482:
     script:       Switch
     display_name: Switch
+    at:           [267.999, -39.977, -179.999, 128]
     render:
       look:
         type:  standard
@@ -700,12 +589,13 @@ npcs:
       entity_flags: 27
       name_vis:     32
       name_prefix:  32
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17035483:
     script:       Switch
     display_name: Switch
+    at:           [107.999, -39.977, -59.999, 128]
     render:
       look:
         type:  standard
@@ -713,7 +603,7 @@ npcs:
       entity_flags: 27
       name_vis:     32
       name_prefix:  32
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17035484:
@@ -742,7 +632,7 @@ npcs:
         sub:   28672
       entity_flags: 27
       name_prefix:  32
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17035486:
@@ -763,7 +653,7 @@ npcs:
         sub:   28672
       entity_flags: 27
       name_prefix:  32
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17035487:
@@ -776,7 +666,7 @@ npcs:
         model: 122
       entity_flags: 27
       name_prefix:  32
-    status:   cutscene_only
+    status:   normal
     widescan: true
     content:  toau
 

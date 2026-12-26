@@ -60,19 +60,34 @@ instances:
     entrance:   runic_seal
     slot:       1
     time_limit: 30
-    start:      [-333.000, -9.921, -259.999, 255]
+    start:      [-333.000, -9.921, -259.999, 128]
     assault:
       mission:         lebros_supplies
       suggested_level: 60
+      points:          1000
+      release_grid:    H-8
+      rune_of_release: [-330.000, -10.000, -262.000, 128]
+      ancient_lockbox: [-330.000, -10.000, -265.000, 128]
+      loot:
+        appraisal:
+          - chance: 100
+            one_of:
+              '???_cape': 89
+              '???_box':  11
+        bonus:
+          - {item: hi-potion_+2, chance: 100}
+          - {item: hi-potion_tank, chance: 25}
+          - {item: reraiser, chance: 25}
     mobs:
-      - Crimson_Eruca
+      - Crimson_Eruca: [17035304, 17035305, 17035306, 17035307, 17035308, 17035309]
     npcs:
-      - Imperial_Stormer
       - Ancient_Lockbox
       - Rune_of_Release
+      - Imperial_Stormer
       - Yazuhma
-      - _1ri
-      - _1rp
+    doors:
+      open: [_1rp]
+      shut: [_1ri]
 
   troll_fugitives:
     entrance:   runic_seal
@@ -135,6 +150,230 @@ instances:
           - {item: hi-ether_tank, chance: 15}
     groups:
       wamouracampas: [Ranch_Wamouracampa]
+    npcs:
+      - Ancient_Lockbox
+      - Rune_of_Release
+
+  evade_and_escape:
+    entrance:   runic_seal
+    slot:       1
+    time_limit: 30
+    start:      [302.000, -29.399, 192.000, 64]
+    assault:
+      mission:         evade_and_escape
+      suggested_level: 70
+      points:          1000
+      release_grid:    H-8
+      rune_of_release: [301.000, -29.978, -62.000, 192]
+      ancient_lockbox: [299.000, -30.010, -62.000, 192]
+      loot:
+        appraisal:
+          - chance: 100
+            one_of:
+              '???_dagger': 71
+              '???_box':    29
+        bonus:
+          - {item: hi-potion_+3, chance: 100}
+          - {item: hi-potion_tank, chance: 24}
+          - {item: hi-ether_tank, chance: 27}
+          - {item: hi-reraiser, chance: 23}
+    mobs:
+      - Dahak
+    npcs:
+      - Ancient_Lockbox
+      - Rune_of_Release
+      - Switch
+    doors:
+      open: [_jrb, _jrc, _jrd, _jre, _jrf, _jrg, _jri, _jrj, _jrk]
+      shut: [_1rd, _1rg, _1rn, _1rs, _1ru, _1ry]
+    places:
+      switches:
+        - [525.999, -30.007, -279.999, 128]
+        - [267.999, -39.977, -179.999, 128]
+        - [91.999, -39.977, 19.999, 0]
+        - [457.999, -29.989, -99.999, 0]
+        - [107.999, -39.977, -59.999, 128]
+
+  siegemaster_assassination:
+    entrance:   runic_seal
+    slot:       1
+    time_limit: 30
+    start:      [0.000, -50.000, -319.999, 0]
+    assault:
+      mission:         siegemaster_assassination
+      suggested_level: 70
+      points:          1100
+      release_grid:    G-7
+      rune_of_release: [-1.000, -49.999, -320.999, 0]
+      ancient_lockbox: [-1.000, -49.999, -318.999, 0]
+      loot:
+        appraisal:
+          - chance: 100
+            one_of:
+              '???_polearm': 48
+              '???_box':     44
+              '???_axe':     8
+        bonus:
+          - {item: hi-potion_+3, chance: 100}
+          - {item: hi-potion_tank, chance: 26}
+          - {item: hi-reraiser, chance: 7}
+          - {item: hi-ether_tank, chance: 33}
+    mobs:
+      - Old_Troll
+    npcs:
+      - Ancient_Lockbox
+      - Rune_of_Release
+
+  apkallu_breeding:
+    entrance:   runic_seal
+    slot:       1
+    time_limit: 15
+    start:      [86.852, -29.528, 256.080, 22]
+    assault:
+      mission:         apkallu_breeding
+      suggested_level: 60
+      release_grid:    I-8
+      rune_of_release: [98.870, -29.958, 245.935, 158]
+      ancient_lockbox: [97.236, -30.442, 248.951, 156]
+      loot:
+        appraisal:
+          - chance: 100
+            one_of:
+              '???_box':     41
+              '???_earring': 32
+              '???_sash':    27
+        bonus:
+          - {item: hi-potion_+2, chance: 100}
+          - {item: hi-potion_tank, chance: 64}
+          - {item: reraiser, chance: 41}
+    mobs:
+      - Vulcanian_Bomb: [17035352, 17035353, 17035354, 17035356, 17035358]
+    npcs:
+      - Ancient_Lockbox
+      - Rune_of_Release
+      - Lebros_Apkallu: [17035336, 17035337, 17035338, 17035339, 17035340, 17035341, 17035342, 17035343, 17035344, 17035345, 17035346, 17035347, 17035348, 17035349, 17035351]
+      - Rhap_Nelhah: [17035485]
+    doors:
+      open: [_1r6, _1rb, _1rf]
+      shut: [_1r3, _1rc, _1rl]
+
+  egg_conservation:
+    entrance:   runic_seal
+    slot:       1
+    time_limit: 30
+    start:      [-140.540, -9.630, 468.960, 64]
+    assault:
+      mission:         egg_conservation
+      suggested_level: 70
+      release_grid:    I-8
+      rune_of_release: [-140.540, -9.630, 468.960, 64]
+      ancient_lockbox: [-136.720, -10.050, 459.540, 128]
+      loot:
+        appraisal:
+          - chance: 100
+            one_of:
+              '???_necklace': 40
+              '???_ring':     40
+              '???_box':      20
+        bonus:
+          - {item: hi-ether_tank, chance: 60}
+          - {item: hi-potion_+3, chance: 100}
+          - {item: hi-reraiser, chance: 40}
+    mobs:
+      - Lebros_Apkallu
+    groups:
+      egglers: [Qiqirn_Eggler]
+    npcs:
+      - Ancient_Lockbox
+      - Rune_of_Release
+      - Rhap_Nelhah: [17035486]
+    doors:
+      open: [_1r2]
+
+  operation_black_pearl:
+    entrance:   runic_seal
+    slot:       1
+    time_limit: 30
+    start:      [157.823, -39.999, 324.153, 66]
+    assault:
+      mission:         operation_black_pearl
+      suggested_level: 70
+      release_grid:    G-7
+      rune_of_release: [164.875, -40.067, 325.378, 95]
+      ancient_lockbox: [164.875, -42.067, 326.378, 95]
+      loot:
+        appraisal:
+          - chance: 100
+            one_of:
+              '???_earring': 38
+              '???_box':     37
+              '???_sash':    25
+        bonus:
+          - {item: hi-potion_+3, chance: 88}
+          - {item: hi-ether_tank, chance: 38}
+          - {item: hi-potion_tank, chance: 25}
+          - {item: hi-reraiser, chance: 50}
+    mobs:
+      - Kudjreel
+      - Yanshaal
+      - Djahama
+      - Kadjaya
+    groups:
+      wave_1:
+        - Wamouracampa: [17035407, 17035408, 17035409, 17035410, 17035411]
+        - Crimson_Eruca: [17035427, 17035428, 17035429, 17035430, 17035431]
+        - Vulcanian_Bomb: [17035447, 17035448, 17035449, 17035450, 17035451]
+        - Troll_Combatant: [17035403]
+      wave_2:
+        - Wamouracampa: [17035412, 17035413, 17035414, 17035415, 17035416]
+        - Crimson_Eruca: [17035432, 17035433, 17035434, 17035435, 17035436]
+        - Vulcanian_Bomb: [17035452, 17035453, 17035454, 17035455, 17035456]
+        - Troll_Combatant: [17035404]
+      wave_3:
+        - Wamouracampa: [17035417, 17035418, 17035419, 17035420, 17035421]
+        - Crimson_Eruca: [17035437, 17035438, 17035439, 17035440, 17035441]
+        - Vulcanian_Bomb: [17035457, 17035458, 17035459, 17035460, 17035461]
+        - Troll_Combatant: [17035405]
+      wave_4:
+        - Wamouracampa: [17035422, 17035423, 17035424, 17035425, 17035426]
+        - Crimson_Eruca: [17035442, 17035443, 17035444, 17035445, 17035446]
+        - Vulcanian_Bomb: [17035462, 17035463, 17035464, 17035465, 17035466]
+        - Troll_Combatant: [17035406]
+      jorporbor: [Jorporbor_the_Hellraker]
+    npcs:
+      - Ancient_Lockbox
+      - Rune_of_Release
+      - Whyjham
+    doors:
+      open: [_1rx]
+
+  better_than_one:
+    entrance:   runic_seal
+    slot:       1
+    time_limit: 30
+    start:      [420.000, -0.300, -460.000, 0]
+    assault:
+      mission:         better_than_one
+      suggested_level: 70
+      points:          1500
+      # Capture needed for these two
+      rune_of_release: [487.000, -0.500, -400.000, 128]
+      ancient_lockbox: [485.000, -0.500, -400.000, 128]
+      loot:
+        appraisal:
+          - chance: 100
+            one_of:
+              '???_box':       57
+              '???_headpiece': 29
+              '???_shield':    14
+        bonus:
+          - {item: hi-potion_+3, chance: 86}
+          - {item: hi-reraiser, chance: 29}
+          - {item: hi-ether_tank, chance: 57}
+          - {item: hi-potion_tank, chance: 29}
+    groups:
+      black_shuck: [Black_Shuck]
+      infernos: [Nocuous_Inferno]
     npcs:
       - Ancient_Lockbox
       - Rune_of_Release

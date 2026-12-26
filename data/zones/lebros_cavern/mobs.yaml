@@ -162,8 +162,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Dahak:
     id:         894
@@ -181,8 +179,6 @@ templates:
         hitbox:        39
       behaviors:
         aggressive: true
-      spawn:
-        type: [scripted]
 
   Djahama:
     id:         1070
@@ -198,8 +194,6 @@ templates:
           type:  misc
           model: 1963
         entity_flags: 3
-      spawn:
-        type: [scripted]
     allegiance: player
 
   Jorporbor_the_Hellraker:
@@ -242,8 +236,6 @@ templates:
           legs:  16559
           feet:  20640
           main:  24955
-      spawn:
-        type: [scripted]
     allegiance: player
 
   Kudjreel:
@@ -260,8 +252,6 @@ templates:
           type:  misc
           model: 1960
         entity_flags: 3
-      spawn:
-        type: [scripted]
     allegiance: player
 
   Nocuous_Inferno:
@@ -305,7 +295,7 @@ templates:
         aggressive: true
         links:      true
       spawn:
-        type: [scripted]
+        respawn: 225
       stats:
         hp: 4500
 
@@ -497,8 +487,6 @@ templates:
         entity_flags: 3
       behaviors:
         aggressive: true
-      spawn:
-        type: [scripted]
 
   Wamouracampa:
     id:         4281
@@ -533,8 +521,21 @@ templates:
           type:  misc
           model: 1961
         entity_flags: 3
-      spawn:
-        type: [scripted]
+    allegiance: player
+
+  Lebros_Apkallu:
+    id:         8500
+    species:    apkallu
+    skill_list: apkallu
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1725
+        entity_flags:  1153
+        animation_sub:    4
     allegiance: player
 
 spawns:
@@ -648,27 +649,27 @@ spawns:
     level:    [75, 75]
   17035304:
     template: Crimson_Eruca
-    at:       [-400.341, -9.500, -383.901, 79]
+    at:       [-398.215, -10.319, -357.863, 241]
     level:    [77, 78]
   17035305:
     template: Crimson_Eruca
-    at:       [-311.642, -8.924, -219.153, 137]
+    at:       [-332.899, -9.299, -212.733, 173]
     level:    [77, 78]
   17035306:
     template: Crimson_Eruca
-    at:       [-319.234, -8.581, -177.190, 131]
+    at:       [-253.616, -12.020, -185.178, 231]
     level:    [77, 78]
   17035307:
     template: Crimson_Eruca
-    at:       [-512.092, -10.054, -162.526, 235]
+    at:       [-520.972, -10.112, -149.153, 243]
     level:    [77, 78]
   17035308:
     template: Crimson_Eruca
-    at:       [-555.575, -10.872, -149.561, 201]
+    at:       [-562.332, -10.357, -152.760, 11]
     level:    [77, 78]
   17035309:
     template: Crimson_Eruca
-    at:       [-154.116, -10.063, -279.954, 230]
+    at:       [-161.733, -10.354, -280.002, 126]
     level:    [77, 78]
   17035310:
     template: Broken_Troll_Soldier_pld
@@ -747,58 +748,74 @@ spawns:
     level:    [77, 80]
   17035325:
     template: Dahak
-    level:    [75, 75]
+    at:       [334.952, -27.118, -69.825, 75]
+    level:    [81, 82]
   17035326:
     template: Dahak
-    level:    [75, 75]
+    at:       [336.976, -26.696, 100.432, 18]
+    level:    [81, 82]
   17035327:
     template: Dahak
-    level:    [75, 75]
+    at:       [241.995, -30.047, 25.127, 219]
+    level:    [81, 82]
   17035328:
     template: Old_Troll
-    level:    [75, 75]
+    at:       [67.156, -49.215, -379.648, 37]
+    level:    [75, 76]
   17035329:
     template: Old_Troll
-    level:    [75, 75]
+    at:       [91.632, -50.382, -363.164, 239]
+    level:    [75, 76]
   17035330:
     template: Old_Troll
-    level:    [75, 75]
+    at:       [83.930, -50.438, -362.977, 174]
+    level:    [75, 76]
   17035331:
     template: Old_Troll
-    level:    [75, 75]
+    at:       [51.210, -50.164, -391.577, 70]
+    level:    [75, 76]
   17035332:
     template: Old_Troll
-    level:    [75, 75]
+    at:       [72.086, -50.333, -368.099, 125]
+    level:    [75, 76]
   17035333:
     template: Old_Troll
-    level:    [75, 75]
+    at:       [85.224, -50.464, -360.208, 253]
+    level:    [75, 76]
   17035334:
     template: Old_Troll
-    level:    [75, 75]
+    at:       [86.002, -50.646, -395.592, 237]
+    level:    [75, 76]
   17035335:
     template: Old_Troll
-    level:    [75, 75]
+    at:       [76.047, -50.496, -349.575, 194]
+    level:    [75, 76]
   17035352:
     template: Vulcanian_Bomb
-    level:    [72, 74]
+    at:       [-26.103, -30.352, 184.213, 90]
+    level:    [70, 70]
   17035353:
     template: Vulcanian_Bomb
-    level:    [72, 74]
+    at:       [-19.079, -40.246, 90.577, 187]
+    level:    [70, 70]
   17035354:
     template: Vulcanian_Bomb
-    level:    [72, 74]
+    at:       [37.850, -30.461, 337.686, 253]
+    level:    [70, 70]
   17035355:
     template: Vulcanian_Bomb
-    level:    [72, 74]
+    level:    [70, 70]
   17035356:
     template: Vulcanian_Bomb
-    level:    [72, 74]
+    at:       [18.522, -30.537, 415.325, 70]
+    level:    [70, 70]
   17035357:
     template: Vulcanian_Bomb
-    level:    [72, 74]
+    level:    [70, 70]
   17035358:
     template: Vulcanian_Bomb
-    level:    [72, 74]
+    at:       [-47.815, -31.120, 379.312, 134]
+    level:    [70, 70]
   17035359:
     template: Ranch_Wamouracampa
     at:       [495.980, -40.090, 261.154, 5]
@@ -879,246 +896,401 @@ spawns:
   17035379:
     template: Ranch_Wamoura
     level:    [78, 78]
+  17035380:
+    template: Lebros_Apkallu
+    at:       [-172.457, -10.137, 440.268, 146]
+    level:    [75, 75]
+  17035381:
+    template: Lebros_Apkallu
+    at:       [-158.979, -10.469, 446.198, 49]
+    level:    [75, 75]
+  17035382:
+    template: Lebros_Apkallu
+    at:       [-172.411, -9.639, 433.973, 173]
+    level:    [75, 75]
+  17035383:
+    template: Lebros_Apkallu
+    at:       [-159.777, -10.502, 440.525, 27]
+    level:    [75, 75]
+  17035384:
+    template: Lebros_Apkallu
+    at:       [-152.056, -10.276, 432.666, 40]
+    level:    [75, 75]
+  17035385:
+    template: Lebros_Apkallu
+    at:       [-151.981, -10.393, 445.810, 105]
+    level:    [75, 75]
+  17035386:
+    template: Lebros_Apkallu
+    at:       [-144.569, -10.404, 431.962, 126]
+    level:    [75, 75]
+  17035387:
+    template: Lebros_Apkallu
+    at:       [-152.088, -10.435, 446.622, 83]
+    level:    [75, 75]
+  17035388:
+    template: Lebros_Apkallu
+    at:       [-171.149, -9.550, 434.220, 192]
+    level:    [75, 75]
+  17035389:
+    template: Lebros_Apkallu
+    at:       [-166.000, -10.277, 447.000, 64]
+    level:    [75, 75]
+  17035390:
+    template: Lebros_Apkallu
+    at:       [-161.500, -10.150, 431.299, 160]
+    level:    [75, 75]
+  17035391:
+    template: Lebros_Apkallu
+    at:       [-157.500, -10.634, 445.500, 80]
+    level:    [75, 75]
+  17035392:
+    template: Lebros_Apkallu
+    at:       [-155.300, -10.484, 437.600, 192]
+    level:    [75, 75]
+  17035393:
+    template: Lebros_Apkallu
+    at:       [-151.300, -10.345, 449.000, 64]
+    level:    [75, 75]
+  17035394:
+    template: Lebros_Apkallu
+    at:       [-143.100, -10.604, 432.000, 160]
+    level:    [75, 75]
+  17035395:
+    template: Lebros_Apkallu
+    at:       [-144.000, -9.500, 440.600, 222]
+    level:    [75, 75]
   17035396:
     template: Qiqirn_Eggler
+    at:       [-216.608, -9.502, 401.333, 255]
     level:    [77, 78]
   17035397:
     template: Qiqirn_Eggler
+    at:       [-208.536, -10.322, 452.496, 59]
     level:    [77, 78]
   17035398:
     template: Qiqirn_Eggler
+    at:       [-238.298, -10.044, 461.444, 7]
     level:    [77, 78]
   17035399:
     template: Qiqirn_Eggler
+    at:       [-191.525, -10.141, 442.099, 252]
     level:    [77, 78]
   17035400:
     template: Qiqirn_Eggler
+    at:       [-79.495, -10.470, 461.819, 128]
     level:    [77, 78]
   17035401:
     template: Qiqirn_Eggler
+    at:       [-80.531, -10.481, 461.806, 127]
     level:    [77, 78]
   17035402:
     template: Jorporbor_the_Hellraker
-    level:    [78, 78]
+    at:       [99.441, -40.546, 298.574, 236]
+    level:    [80, 80]
   17035403:
     template: Troll_Combatant
+    at:       [178.233, -37.763, 229.756, 0]
     level:    [75, 75]
   17035404:
     template: Troll_Combatant
+    at:       [177.580, -34.598, 213.525, 0]
     level:    [75, 75]
   17035405:
     template: Troll_Combatant
+    at:       [104.064, -40.846, 295.289, 0]
     level:    [75, 75]
   17035406:
     template: Troll_Combatant
+    at:       [184.285, -40.532, 417.378, 0]
     level:    [75, 75]
   17035407:
     template: Wamouracampa
-    level:    [75, 75]
+    at:       [117.705, -40.455, 300.347, 254]
+    level:    [70, 70]
   17035408:
     template: Wamouracampa
-    level:    [75, 75]
+    at:       [117.679, -40.477, 300.114, 255]
+    level:    [70, 70]
   17035409:
     template: Wamouracampa
-    level:    [75, 75]
+    at:       [178.593, -39.119, 241.932, 190]
+    level:    [70, 70]
   17035410:
     template: Wamouracampa
-    level:    [75, 75]
+    at:       [118.710, -40.467, 299.229, 255]
+    level:    [70, 70]
   17035411:
     template: Wamouracampa
-    level:    [75, 75]
+    at:       [183.813, -36.846, 223.767, 186]
+    level:    [70, 70]
   17035412:
     template: Wamouracampa
-    level:    [75, 75]
+    at:       [179.200, -38.935, 238.231, 190]
+    level:    [70, 70]
   17035413:
     template: Wamouracampa
-    level:    [75, 75]
+    at:       [118.816, -40.475, 298.324, 0]
+    level:    [70, 70]
   17035414:
     template: Wamouracampa
-    level:    [75, 75]
+    at:       [179.410, -40.155, 254.647, 190]
+    level:    [70, 70]
   17035415:
     template: Wamouracampa
-    level:    [75, 75]
+    at:       [118.912, -40.460, 298.439, 3]
+    level:    [70, 70]
   17035416:
     template: Wamouracampa
-    level:    [75, 75]
+    at:       [118.515, -40.487, 298.016, 0]
+    level:    [70, 70]
   17035417:
     template: Wamouracampa
-    level:    [75, 75]
+    at:       [117.220, -40.496, 298.186, 1]
+    level:    [70, 70]
   17035418:
     template: Wamouracampa
-    level:    [75, 75]
+    at:       [119.389, -40.484, 298.574, 3]
+    level:    [70, 70]
   17035419:
     template: Wamouracampa
-    level:    [75, 75]
+    at:       [119.529, -40.466, 298.725, 2]
+    level:    [70, 70]
   17035420:
     template: Wamouracampa
-    level:    [75, 75]
+    at:       [119.407, -40.492, 299.087, 2]
+    level:    [70, 70]
   17035421:
     template: Wamouracampa
-    level:    [75, 75]
+    at:       [113.803, -40.532, 298.815, 252]
+    level:    [70, 70]
   17035422:
     template: Wamouracampa
-    level:    [75, 75]
+    at:       [179.977, -40.667, 373.449, 57]
+    level:    [70, 70]
   17035423:
     template: Wamouracampa
-    level:    [75, 75]
+    at:       [180.208, -40.730, 372.797, 56]
+    level:    [70, 70]
   17035424:
     template: Wamouracampa
-    level:    [75, 75]
+    at:       [180.166, -40.704, 373.411, 56]
+    level:    [70, 70]
   17035425:
     template: Wamouracampa
-    level:    [75, 75]
+    at:       [180.291, -40.762, 372.879, 56]
+    level:    [70, 70]
   17035426:
     template: Wamouracampa
-    level:    [75, 75]
+    at:       [180.208, -40.762, 373.146, 56]
+    level:    [70, 70]
   17035427:
     template: Crimson_Eruca
-    level:    [77, 78]
+    at:       [179.172, -32.105, 205.318, 0]
+    level:    [81, 82]
   17035428:
     template: Crimson_Eruca
-    level:    [77, 78]
+    at:       [109.884, -40.487, 302.556, 0]
+    level:    [81, 82]
   17035429:
     template: Crimson_Eruca
-    level:    [77, 78]
+    at:       [108.321, -40.483, 299.179, 0]
+    level:    [81, 82]
   17035430:
     template: Crimson_Eruca
-    level:    [77, 78]
+    at:       [181.505, -38.325, 231.500, 0]
+    level:    [81, 82]
   17035431:
     template: Crimson_Eruca
-    level:    [77, 78]
+    at:       [178.652, -39.594, 241.128, 0]
+    level:    [81, 82]
   17035432:
     template: Crimson_Eruca
-    level:    [77, 78]
+    at:       [179.988, -33.860, 211.041, 0]
+    level:    [81, 82]
   17035433:
     template: Crimson_Eruca
-    level:    [77, 78]
+    at:       [108.051, -40.451, 300.723, 0]
+    level:    [81, 82]
   17035434:
     template: Crimson_Eruca
-    level:    [77, 78]
+    at:       [182.865, -31.556, 200.478, 0]
+    level:    [81, 82]
   17035435:
     template: Crimson_Eruca
-    level:    [77, 78]
+    at:       [186.758, -37.668, 229.124, 0]
+    level:    [81, 82]
   17035436:
     template: Crimson_Eruca
-    level:    [77, 78]
+    at:       [181.737, -30.789, 191.897, 0]
+    level:    [81, 82]
   17035437:
     template: Crimson_Eruca
-    level:    [77, 78]
+    at:       [98.913, -40.483, 295.120, 0]
+    level:    [81, 82]
   17035438:
     template: Crimson_Eruca
-    level:    [77, 78]
+    at:       [95.562, -40.799, 307.747, 0]
+    level:    [81, 82]
   17035439:
     template: Crimson_Eruca
-    level:    [77, 78]
+    at:       [107.759, -40.447, 300.431, 0]
+    level:    [81, 82]
   17035440:
     template: Crimson_Eruca
-    level:    [77, 78]
+    at:       [96.851, -40.449, 303.395, 0]
+    level:    [81, 82]
   17035441:
     template: Crimson_Eruca
-    level:    [77, 78]
+    at:       [107.753, -40.447, 299.747, 0]
+    level:    [81, 82]
   17035442:
     template: Crimson_Eruca
-    level:    [77, 78]
+    at:       [178.871, -39.700, 387.811, 72]
+    level:    [81, 82]
   17035443:
     template: Crimson_Eruca
-    level:    [77, 78]
+    at:       [179.819, -40.104, 393.610, 55]
+    level:    [81, 82]
   17035444:
     template: Crimson_Eruca
-    level:    [77, 78]
+    at:       [179.954, -40.115, 393.555, 54]
+    level:    [81, 82]
   17035445:
     template: Crimson_Eruca
-    level:    [77, 78]
+    at:       [179.746, -40.183, 395.571, 54]
+    level:    [81, 82]
   17035446:
     template: Crimson_Eruca
-    level:    [77, 78]
+    at:       [180.046, -40.191, 395.664, 55]
+    level:    [81, 82]
   17035447:
     template: Vulcanian_Bomb
-    level:    [72, 74]
+    at:       [178.449, -30.981, 192.265, 0]
+    level:    [70, 70]
   17035448:
     template: Vulcanian_Bomb
-    level:    [72, 74]
+    at:       [182.260, -39.416, 237.520, 0]
+    level:    [70, 70]
   17035449:
     template: Vulcanian_Bomb
-    level:    [72, 74]
+    at:       [177.736, -31.586, 200.115, 0]
+    level:    [70, 70]
   17035450:
     template: Vulcanian_Bomb
-    level:    [72, 74]
+    at:       [184.003, -37.562, 228.419, 0]
+    level:    [70, 70]
   17035451:
     template: Vulcanian_Bomb
-    level:    [72, 74]
+    at:       [102.528, -40.501, 307.550, 0]
+    level:    [70, 70]
   17035452:
     template: Vulcanian_Bomb
-    level:    [72, 74]
+    at:       [184.242, -37.527, 228.180, 0]
+    level:    [70, 70]
   17035453:
     template: Vulcanian_Bomb
-    level:    [72, 74]
+    at:       [181.279, -38.652, 232.802, 0]
+    level:    [70, 70]
   17035454:
     template: Vulcanian_Bomb
-    level:    [72, 74]
+    at:       [179.058, -30.485, 183.191, 0]
+    level:    [70, 70]
   17035455:
     template: Vulcanian_Bomb
-    level:    [72, 74]
+    at:       [103.790, -40.852, 295.563, 0]
+    level:    [70, 70]
   17035456:
     template: Vulcanian_Bomb
-    level:    [72, 74]
+    at:       [181.375, -31.285, 196.476, 0]
+    level:    [70, 70]
   17035457:
     template: Vulcanian_Bomb
-    level:    [72, 74]
+    at:       [101.923, -40.438, 306.523, 0]
+    level:    [70, 70]
   17035458:
     template: Vulcanian_Bomb
-    level:    [72, 74]
+    at:       [100.549, -40.479, 293.484, 0]
+    level:    [70, 70]
   17035459:
     template: Vulcanian_Bomb
-    level:    [72, 74]
+    at:       [100.525, -40.480, 293.508, 0]
+    level:    [70, 70]
   17035460:
     template: Vulcanian_Bomb
-    level:    [72, 74]
+    at:       [90.930, -40.500, 298.928, 0]
+    level:    [70, 70]
   17035461:
     template: Vulcanian_Bomb
-    level:    [72, 74]
+    at:       [103.149, -40.826, 294.086, 0]
+    level:    [70, 70]
   17035462:
     template: Vulcanian_Bomb
-    level:    [72, 74]
+    at:       [178.284, -40.600, 413.791, 0]
+    level:    [70, 70]
   17035463:
     template: Vulcanian_Bomb
-    level:    [72, 74]
+    at:       [184.046, -40.532, 417.617, 0]
+    level:    [70, 70]
   17035464:
     template: Vulcanian_Bomb
-    level:    [72, 74]
+    at:       [182.180, -40.551, 406.151, 0]
+    level:    [70, 70]
   17035465:
     template: Vulcanian_Bomb
-    level:    [72, 74]
+    at:       [92.596, -40.524, 297.090, 0]
+    level:    [70, 70]
   17035466:
     template: Vulcanian_Bomb
-    level:    [72, 74]
+    at:       [180.866, -40.498, 404.837, 0]
+    level:    [70, 70]
   17035467:
     template: Kudjreel
+    at:       [171.016, -40.500, 331.868, 217]
+    level:    [1, 1]
   17035468:
     template: Yanshaal
+    at:       [172.212, -40.661, 306.946, 36]
+    level:    [1, 1]
   17035469:
     template: Djahama
+    at:       [152.447, -40.354, 309.930, 107]
+    level:    [1, 1]
   17035470:
     template: Black_Shuck
     at:       [480.000, -0.500, -403.000, 64]
     level:    [80, 82]
   17035471:
     template: Nocuous_Inferno
+    # Capture needed
+    at:       [490.000, -0.500, -403.000, 0]
     level:    [75, 75]
   17035472:
     template: Nocuous_Inferno
+    # Capture needed
+    at:       [485.000, -0.500, -394.340, 0]
     level:    [75, 75]
   17035473:
     template: Nocuous_Inferno
+    # Capture needed
+    at:       [475.000, -0.500, -394.340, 0]
     level:    [75, 75]
   17035474:
     template: Nocuous_Inferno
+    # Capture needed
+    at:       [470.000, -0.500, -403.000, 0]
     level:    [75, 75]
   17035475:
     template: Nocuous_Inferno
+    # Capture needed
+    at:       [475.000, -0.500, -411.660, 0]
     level:    [75, 75]
   17035476:
     template: Nocuous_Inferno
+    # Capture needed
+    at:       [485.000, -0.500, -411.660, 0]
     level:    [75, 75]
   17035488:
     template: Kadjaya
+    at:       [161.572, -40.000, 322.178, 220]
+    level:    [75, 75]
