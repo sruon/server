@@ -1,23 +1,32 @@
 -----------------------------------
 -- Instance class: Ambuscade
+--
+-- The foes change every month, one set for each volume of the primer. The client only knows those of its month.
+-- Levels and rewards: https://wiki.ffo.jp/html/35531.html and https://wiki.ffo.jp/html/35562.html
+-- 500 hallmarks and 120 badges were captured on Normal, for four players and with one bonus.
 -----------------------------------
 require('scripts/globals/instance/base')
 -----------------------------------
 
-local veryEasy = 5
-
--- Tables organised by difficulty (VE, E, N, D, VD)
-local intenseHallmarks = { 200, 600, 1200, 2400, 3600 }
--- local regularHallmarks = { 100, 150,  200,  250,  300 }
-
--- Gallantry is later multiplied by the size of your party
-local intenseGallantry = { 20, 80, 180, 240, 300 }
--- local regularGallantry = { 10, 15,  20,  25,  30 }
+-- By slot, then by difficulty, the hardest first. The badges are for each other member of the party.
+local volumes =
+{
+    {
+        levels    = { 139, 134, 129, 124, 119 }, -- Capture needed (the first one)
+        hallmarks = { 3600, 2400, 1200, 800, 400 },
+        gallantry = { 300, 240, 180, 120, 40 },
+    },
+    {
+        levels    = { 129, 124, 119, 114, 109 }, -- Capture needed (the first one)
+        hallmarks = { 600, 500, 400, 300, 200 },
+        gallantry = { 60, 50, 40, 30, 20 },
+    },
+}
 
 ---@class TInstanceAmbuscade : TInstance
 InstanceAmbuscade = InstanceAmbuscade or Instance:extend()
 
--- The menu numbers every difficulty of every type: 1 to 5 intense, 6 to 10 regular, 11 light.
+-- The menu numbers every difficulty of every type: 1 to 5 expert, 6 to 10 normal, 11 light.
 function InstanceAmbuscade:readOption(player, option)
     local choice = bit.band(option, 0xFFF) - 1
     if math.floor(choice / 5) + 1 == self.slot then
@@ -25,39 +34,56 @@ function InstanceAmbuscade:readOption(player, option)
     end
 end
 
--- TODO: The other difficulties
-function InstanceAmbuscade:prepare(player, entry)
-    return entry.settings.difficulty == veryEasy
+-- Very easy for a run that a GM starts.
+function InstanceAmbuscade:getDifficulty(instance)
+    return instance:getSettings().difficulty or 5
 end
 
+function InstanceAmbuscade:onCreated(instance, leader)
+    instance:getData().bonus = 0
+end
+
+function InstanceAmbuscade:onFirstEnter(player, instance)
+    player:countdown(instance:getTimeLimit())
+end
+
+function InstanceAmbuscade:onMobSpawn(instance, mob)
+    mob:setMobLevel(volumes[self.slot].levels[self:getDifficulty(instance)])
+end
+
+-- Hallmarks on top of those for the win.
+function InstanceAmbuscade:addBonus(instance, amount)
+    local data = instance:getData()
+    data.bonus = data.bonus + amount
+
+    for _, player in pairs(instance:getChars()) do
+        player:messageSpecial(zones[player:getZoneID()].text.BONUS_HALLMARKS, amount)
+    end
+end
+
+-- The primer is only gone after a win.
+-- TODO: The Abdhaljs seal triples the badges
+-- TODO: The running total of badges is not stored
 function InstanceAmbuscade:onComplete(instance)
-    local chars    = instance:getChars()
-    local numChars = #chars
-    local difficulty = 1 -- TODO
-    --local version = 1 -- 1: Intense, 2: Regular -- TODO
-    for _, player in pairs(chars) do
-        -- Hallmarks -- TODO: Message
-        local hallmarksEarned = intenseHallmarks[difficulty] * numChars
-        player:addCurrency('current_hallmarks', hallmarksEarned)
+    local volume     = volumes[self.slot]
+    local difficulty = self:getDifficulty(instance)
+    local hallmarks  = volume.hallmarks[difficulty] + instance:getData().bonus
+    local players    = instance:getChars()
+    local gallantry  = volume.gallantry[difficulty] * (#players - 1)
 
-        -- Total Hallmarks -- TODO: Message
-        player:addCurrency('total_hallmarks', hallmarksEarned)
+    for _, player in pairs(players) do
+        local text = zones[player:getZoneID()].text
 
-        -- Gallantry -- TODO: Message
-        if numChars > 1 then
-            local multiplier = numChars - 1
-            player:addCurrency('gallantry', intenseGallantry[difficulty] * multiplier)
+        player:addCurrency('current_hallmarks', hallmarks)
+        player:addCurrency('total_hallmarks', hallmarks)
+        player:messageSpecial(text.HALLMARKS_RECEIVED, hallmarks, player:getCurrency('current_hallmarks'), player:getCurrency('total_hallmarks'))
+
+        if gallantry > 0 then
+            player:addCurrency('gallantry', gallantry)
+            player:messageSpecial(text.GALLANTRY_RECEIVED, gallantry, player:getCurrency('gallantry'), player:getCurrency('gallantry'))
         end
 
-        -- Remove KI
-        -- TODO: Message
-        if difficulty == 1 then
-            player:delKeyItem(xi.keyItem.AMBUSCADE_PRIMER_VOLUME_ONE)
-        elseif difficulty == 2 then
-            player:delKeyItem(xi.keyItem.AMBUSCADE_PRIMER_VOLUME_TWO)
-        end
-
-        -- TODO: Remove Abdhaljs Seal
-        --v:delStatusEffect(xi.effect.ABDHALJS_SEAL)
+        player:delKeyItem(self.needs.keyItem)
+        player:messageSpecial(text.KEYITEM_LOST, self.needs.keyItem)
     end
 end

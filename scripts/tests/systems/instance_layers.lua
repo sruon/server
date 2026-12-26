@@ -634,17 +634,72 @@ describe('Instances with floors or settings', function()
     end)
 
     describe('Ambuscade', function()
-        it('goes through the same queue', function()
-            spawnParty(xi.zone.MHAURA, xi.keyItem.AMBUSCADE_PRIMER_VOLUME_ONE, 'Ambuscade_Tome')
+        local function enter(option, primer)
+            spawnParty(xi.zone.MHAURA, primer, 'Ambuscade_Tome')
 
-            local instance = queueIn('Ambuscade_Tome', { apply = 374, enter = 378, member = 375 }, 5, xi.zone.MAQUETTE_ABDHALJS_LEGION_B)
-            assert(instance:getSettings().difficulty == 5, 'Wrong difficulty')
+            return queueIn('Ambuscade_Tome', { apply = 374, enter = 378, member = 375 }, option, xi.zone.MAQUETTE_ABDHALJS_LEGION_B)
+        end
+
+        local function engage(mob)
+            for _, player in ipairs({ leader, member }) do
+                player:setUnkillable(true)
+            end
+
+            leader.entities:moveTo(mob)
+            leader.actions:engage(mob)
+            wait(2)
+        end
+
+        it('has more foes when it is harder, each stronger once another fell', function()
+            for option, amount in pairs({ [3] = 6, [4] = 4, [5] = 3 }) do
+                local instance = enter(option, xi.keyItem.AMBUSCADE_PRIMER_VOLUME_ONE)
+                local foes     = findUp(instance, '^Sextuple')
+                assert(#foes == amount, string.format('%d foes for option %d', #foes, option))
+                assert(foes[1]:getMainLvl() == ({ [3] = 129, [4] = 124, [5] = 119 })[option], 'Wrong level')
+
+                if option == 5 then
+                    foes[1]:setHP(0)
+                    wait(1)
+                    assert(foes[3]:getMod(xi.mod.MATT) >= 50, 'No wisdom')
+                    foes[2]:addStatusEffect(xi.effect.SILENCE, { power = 1, duration = 60, origin = leader })
+                    assert(foes[2]:hasStatusEffect(xi.effect.SILENCE), 'Not silenced')
+                    wait(2)
+                    foes[2]:setHP(0)
+                    wait(1)
+                    assert(foes[3]:getMod(xi.mod.ATTP) >= 50, 'No prowess')
+                    foes[3]:setHP(0)
+                    wait(2)
+                    assert(instance:completed() and member:getCurrency('current_hallmarks') == 400, 'Not won')
+                    assert(member:getCurrency('gallantry') == 40, 'No badges')
+                    member.assert.no:hasKI(xi.keyItem.AMBUSCADE_PRIMER_VOLUME_ONE)
+                end
+            end
         end)
 
-        it('refuses the difficulties and types that do not exist yet', function()
+        it('Ibong Adarna: bombs that are worth a bonus', function()
+            local instance = enter(8, xi.keyItem.AMBUSCADE_PRIMER_VOLUME_TWO)
+            local ibong    = findUp(instance, '^Ibong')[1]
+            engage(ibong)
+            assert(#findUp(instance, 'Golden_Bomb') == 0, 'Too soon')
+
+            ibong:setHP(ibong:getMaxHP() * 0.4)
+            wait(2)
+            assert(instance:getData().reasons.hpp, 'No bomb')
+            for _, bomb in ipairs(findUp(instance, 'Golden_Bomb')) do
+                bomb:setHP(0)
+            end
+
+            wait(2)
+            ibong:setHP(0)
+            wait(2)
+            assert(leader:getCurrency('current_hallmarks') == 500, string.format('%d hallmarks', leader:getCurrency('current_hallmarks')))
+            leader.assert.no:hasKI(xi.keyItem.AMBUSCADE_PRIMER_VOLUME_TWO)
+        end)
+
+        it('refuses the types that do not exist', function()
             spawnParty(xi.zone.MHAURA, xi.keyItem.AMBUSCADE_PRIMER_VOLUME_ONE, 'Ambuscade_Tome')
 
-            for _, option in ipairs({ 0, 1, 4, 6, 10, 11 }) do
+            for _, option in ipairs({ 0, 6, 10, 11 }) do
                 leader.entities:gotoAndTrigger('Ambuscade_Tome')
                 leader.events:update(374, option)
                 leader.events:finish(374, 0)

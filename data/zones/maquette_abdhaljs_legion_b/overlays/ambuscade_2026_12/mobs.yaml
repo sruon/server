@@ -1,0 +1,53 @@
+# yaml-language-server: $schema=../../../../schemas/mobs.schema.json
+
+spawns:
+
+  21008483:
+    template: Sextuple_Razool_Ja
+    at:       [157.000, 12.000, -157.000, 160] # Capture needed
+    level:    [119, 119]
+
+  21008485:
+    template: Sextuple_Razool_Ja
+    at:       [161.000, 12.000, -153.000, 160] # Capture needed
+    level:    [119, 119]
+
+  21008486:
+    template: Sextuple_Razool_Ja
+    at:       [153.000, 12.000, -161.000, 160] # Capture needed
+    level:    [119, 119]
+
+  21008487:
+    template: Sextuple_Razool_Ja
+    at:       [161.000, 12.000, -161.000, 160] # Capture needed
+    level:    [119, 119]
+
+  21008488:
+    template: Sextuple_Razool_Ja
+    at:       [165.000, 12.000, -157.000, 160] # Capture needed
+    level:    [119, 119]
+
+  21008489:
+    template: Sextuple_Razool_Ja
+    at:       [157.000, 12.000, -165.000, 160] # Capture needed
+    level:    [119, 119]
+
+  21008490:
+    template: Ibong_Adarna
+    at:       [160.000, 12.000, -160.000, 160]
+    level:    [109, 109]
+
+  21008492:
+    template: Bozzetto_Golden_Bomb
+    at:       [160.000, 12.000, -160.000, 160]
+    level:    [109, 109]
+
+  21008493:
+    template: Bozzetto_Golden_Bomb
+    at:       [160.000, 12.000, -160.000, 160]
+    level:    [109, 109]
+
+  21008494:
+    template: Bozzetto_Golden_Bomb
+    at:       [160.000, 12.000, -160.000, 160]
+    level:    [109, 109]

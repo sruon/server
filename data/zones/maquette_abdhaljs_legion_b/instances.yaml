@@ -13,9 +13,31 @@ entrances:
 
 instances:
 
-  ambuscade:
+  # The two of December 2026, the month of the client. Each month has its own ids, so others can come in overlays.
+  # The start, the exit and the place of the boss are the same every month, from 142 captured runs.
+  sextuple_razool_ja:
     entrance:   ambuscade_tome
     slot:       1
+    overlay:    ambuscade_2026_12
+    needs:      {key_item: ambuscade_primer_volume_one}
     time_limit: 30
-    start:      [137.000, 12.500, -137.000, 32]
-    exit: {event: 10001, at: [-34.200, -16.000, 58.000, 32]}
+    start:      [137.000, 12.000, -137.000, 32]
+    exit: {event: 10001, at: [-34.200, -16.000, 58.060, 32]}
+    music: {day: 85, night: 85, battle_solo: 85, battle_party: 85}
+    groups:
+      front:       [{Sextuple_Razool_Ja: [21008483, 21008485, 21008486]}]
+      back_middle: [{Sextuple_Razool_Ja: [21008487]}]
+      back:        [{Sextuple_Razool_Ja: [21008487, 21008488, 21008489]}]
+
+  ibong_adarna:
+    entrance:   ambuscade_tome
+    slot:       2
+    overlay:    ambuscade_2026_12
+    needs:      {key_item: ambuscade_primer_volume_two}
+    time_limit: 30
+    start:      [137.000, 12.000, -137.000, 32]
+    exit: {event: 10001, at: [-34.200, -16.000, 58.060, 32]}
+    music: {day: 85, night: 85, battle_solo: 85, battle_party: 85}
+    groups:
+      ibong: [Ibong_Adarna]
+      bombs: [Bozzetto_Golden_Bomb]

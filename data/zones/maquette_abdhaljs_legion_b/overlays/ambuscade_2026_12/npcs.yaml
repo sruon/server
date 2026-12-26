@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../../../schemas/npcs.schema.json
+
+npcs:
+
+  21008499:
+    script:       Achieve_Master
+    display_name: Achieve Master
+    render:
+      look:
+        type:  standard
+        model: 50

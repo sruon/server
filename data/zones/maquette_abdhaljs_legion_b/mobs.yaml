@@ -2,6 +2,49 @@
 
 templates:
 
+  Bozzetto_Golden_Bomb:
+    id:         8493
+    species:    bomb
+    type:       [notorious]
+    skill_list: bomb
+    attributes:
+      combat:
+        skill: hand_to_hand
+      stats:
+        hp: 25500
+      render:
+        look:
+          type:  standard
+          model: 2964
+        entity_flags: 3
+        hitbox:       10
+      behaviors:
+        aggressive:     true
+        links:          true
+        true_detection: true
+
+  Ibong_Adarna:
+    id:         8494
+    species:    harpeia
+    type:       [notorious]
+    skill_list: harpeia
+    attributes:
+      combat:
+        skill: hand_to_hand
+      jobs: [brd, brd]
+      stats:
+        hp: 210600
+      render:
+        look:
+          type:  standard
+          model: 2106
+        entity_flags: 3
+        hitbox:       35
+      behaviors:
+        aggressive:     true
+        links:          true
+        true_detection: true
+
   Lofty_Adamantoise:
     id:         5746
     species:    adamantoise
@@ -521,6 +564,28 @@ templates:
         aggressive: true
       spawn:
         type: [scripted]
+
+  Sextuple_Razool_Ja:
+    id:         8495
+    species:    sage
+    type:       [notorious]
+    skill_list: mamool_ja_mage
+    attributes:
+      combat:
+        skill: staff
+      jobs: [blm, nin]
+      stats:
+        hp: 76300
+      render:
+        look:
+          type:  standard
+          model: 0
+        entity_flags: 3
+        hitbox:       10
+      behaviors:
+        aggressive:     true
+        links:          true
+        true_detection: true
 
   Soaring_Corse:
     id:         5797
