@@ -299,6 +299,30 @@ function Instance:isAnyAlive(instance, mobNames)
     return false
 end
 
+-- Those who help the players fight from when a player draws, or after this many seconds. For onTick().
+-- When that was is in instance:getData().beganAt.
+function Instance:letAlliesFight(instance, elapsed, seconds)
+    local data = instance:getData()
+    if not data.beganAt then
+        local hasBegun = seconds and elapsed >= seconds
+        for _, player in pairs(instance:getChars()) do
+            hasBegun = hasBegun or player:isEngaged()
+        end
+
+        if not hasBegun then
+            return
+        end
+
+        data.beganAt = elapsed
+    end
+
+    for _, mob in pairs(instance:getMobs()) do
+        if mob:isAlly() and mob:isAlive() then
+            xi.ally.startAssist(mob, xi.ally.ASSIST_PLAYER)
+        end
+    end
+end
+
 function Instance:openDoor(instance, name)
     for _, npc in pairs(instance:getNpcs()) do
         if npc:getName() == name then

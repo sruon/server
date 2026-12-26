@@ -15,8 +15,6 @@ mission.reward =
     nextMission = { xi.mission.log_id.WOTG, xi.mission.id.wotg.INTO_THE_BEASTS_MAW },
 }
 
--- NOTE: Instance entry at Excavated Snow is Event 28, Params 0, 31
-
 mission.sections =
 {
     {
@@ -101,21 +99,6 @@ mission.sections =
 
                 [39] = function(player, csid, option, npc)
                     mission:complete(player)
-                end,
-            },
-        },
-
-        [xi.zone.GHOYUS_REVERIE] =
-        {
-            onEventFinish =
-            {
-                [10000] = function(player, csid, option, npc)
-                    -- TODO: The assumption for this mission script is to catch Event 10000 which is
-                    -- sent once the battlefield has been cleared.  This needs to be verified upon
-                    -- implementation of the instance.
-
-                    mission:setVar(player, 'Status', 2)
-                    player:setPos(138.527, -16.197, -30.414, 211, xi.zone.XARCABARD_S)
                 end,
             },
         },

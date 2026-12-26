@@ -20,6 +20,14 @@ zones[xi.zone.GHOYUS_REVERIE] =
         TIME_REMAINING_MINUTES        = 7070, -- Time remaining: <number> [minute/minutes] (Earth time).
         TIME_REMAINING_SECONDS        = 7071, -- Time remaining: <number> [second/seconds] (Earth time).
         PARTY_FALLEN                  = 7072, -- All party members have fallen in battle. Exiting in <number> [minute/minutes].
+        EXCENMILLE_FALLEN             = 7300, -- Excenmille has fallen.
+        ALL_HOSTILES_CLEARED          = 7338, -- Operation successful! The caverns have been cleared of all hostiles. You should report back to Pesoso immediately.
+        DETONATIN_CHARGE              = 7343, -- Detonatin' explosive charge! Keep those legs pumpin', soldier!
+        YOUVE_FAILED_US               = 7345, -- You've failed us, soldier. Let everybody down. It's back to the captain with you!
+        MISSION_COMMENCED             = 7346, -- Mission commenced!
+        CHARGES_REMAINING             = 7347, -- Explosive charges remaining: <number>.
+        ALL_OPERATIVES_LEFT           = 7348, -- All operatives have evacuated. Report back to the captain!
+        MISSION_FAILED_REPORT         = 7349, -- Mission failed. Report back to the captain without delay!
     },
     mob =
     {

@@ -2,6 +2,24 @@
 
 entrances:
 
+  underpass_hatch:
+    zone:   batallia_downs_s
+    npc:    Underpass_Hatch
+    event:  204
+    member: 201
+
+  mossy_stump:
+    zone:   jugner_forest_s
+    npc:    Mossy_Stump
+    event:  4
+    member: 5
+
+  scrape_mark:
+    zone:   yughott_grotto
+    npc:    Scrape_Mark
+    event:  103
+    member: 102
+
   beastman_ensign:
     zone:   vunkerl_inlet_s
     npc:    Beastman_Ensign
@@ -18,14 +36,62 @@ instances:
       - King_Arthro
       - Lambton_Worm
 
-  # Bare: the campground of one op.
-  # TODO: Campaign Ops. Until then, anyone may go.
-  beastmen_campground:
+  a_nation_on_the_brink:
+    entrance:   underpass_hatch
+    args:       [0, 13]
+    needs:      {key_item: underpass_hatch_key, leader_only: true}
+    time_limit: 30
+    start:      [-158.000, 20.000, -156.000, 166]
+    exit: {event: 10000, at: [302.747, -1.000, -174.367, 31]}
+    music: {day: 249, night: 249, battle_solo: 249, battle_party: 249}
+    mobs:
+      - Rongelouts_N_Distaud
+      - Zazarg
+      - Romaa_Mihgo
+      - Iron_Ram_Knight
+      - 7th_Cohors_Legionnaire
+      - Cobra_Mercenary
+    groups:
+      orcs:    [Orcish_Gladiator, Orcish_Hexspinner]
+      quadav:  [Nickel_Quadav, Ruby_Quadav]
+      yagudo:  [Yagudo_Missionary, Yagudo_Abbot]
+      gwajboj: [One-eyed_Gwajboj]
+
+  bonds_that_never_die:
+    entrance:   mossy_stump
+    args:       [0, 0, 45]
+    needs:      {key_item: length_of_jugner_ivy, leader_only: true}
+    time_limit: 30
+    start:      [404.400, 0.520, 341.150, 242]
+    exit: {event: 10000, at: [-285.717, 0.500, 88.107, 98]}
+    music: {day: 217, night: 217, battle_solo: 217, battle_party: 217}
+    groups:
+      behemoth: [Young_Behemoth]
+
+  face_of_the_future:
+    entrance:   scrape_mark
+    args:       [0, 0, 61]
+    needs:      {key_item: orcish_infiltration_kit, leader_only: true}
+    time_limit: 30
+    start:      [409.630, 1.050, 409.160, 151]
+    exit: {event: 10000, at: [-184.678, -0.266, -112.093, 101]}
+    music: {day: 217, night: 217, battle_solo: 217, battle_party: 217}
+    mobs:
+      - Excenmille
+      - Maxcimille
+    groups:
+      colossus:    [Fangmonger_Colossus]
+      tombstones:  [Tombstone]
+      bostillette: [Bostillette]
+
+  honor_under_fire:
     entrance:   beastman_ensign
     args:       [0, 0, 43]
-    min_level:  10
+    needs:      {key_item: flare_grenade, leader_only: true}
     time_limit: 30
-    start:      [-195.000, 19.500, -72.000]
-    exit: {event: 10000, manual_release: true, at: [241.000, -31.995, 246.999, 86]}
+    start:      [-180.180, 0.800, 179.400, 0]
+    exit: {event: 10000, at: [241.000, -31.995, 242.999, 0]}
+    music: {day: 250, night: 250, battle_solo: 250, battle_party: 250}
     groups:
-      camp: [Nickel_Quadav, Ruby_Quadav]
+      ahriman: [Arch_Ahriman]
+      doubles: [Volker, Five_Moons, Nicolaus]

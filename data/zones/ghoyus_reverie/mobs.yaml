@@ -2,74 +2,9 @@
 
 templates:
 
-  2nd_Legion_Scout:
-    id:         9
-    species:    humes
-    skill_list: humanoid_hume
-    attributes:
-      combat:
-        skill: polearm
-      jobs: [drg, sch]
-      render:
-        look:
-          type:   equipped
-          race:   1
-          face:   5
-          head:   4101
-          body:   8197
-          hands:  12293
-          legs:   16389
-          feet:   20485
-          main:   24778
-          sub:    28672
-          ranged: 32820
-        entity_flags: 131
-        model_size:     1
-        hitbox:        12
-      spawn:
-        type: [scripted]
-
-  7th_Cohors_Engineer:
-    id:      7706
-    species: unclassified
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
   Anapos:
     id:      7707
     species: water_elemental
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
-  Antje:
-    id:      7708
-    species: unclassified
     type:    [battlefield]
     attributes:
       combat:
@@ -96,14 +31,12 @@ templates:
       render:
         look:
           type:  standard
-          model: 0
+          model: 356
         entity_flags: 3
       behaviors:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Aquarian_Caster:
     id:      205
@@ -264,8 +197,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Bloodwing_Maimer:
     id:         5815
@@ -284,8 +215,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   BoDhos_Shieldwarrior_GR:
     id:           5827
@@ -525,8 +454,6 @@ templates:
         entity_flags: 515
         model_size:     1
         hitbox:        12
-      spawn:
-        type: [scripted]
     allegiance: player
 
   Cobra_Mercenary_1:
@@ -552,8 +479,6 @@ templates:
         entity_flags: 515
         model_size:     1
         hitbox:        12
-      spawn:
-        type: [scripted]
     allegiance: player
 
   Cobra_Mercenary_2:
@@ -579,8 +504,7 @@ templates:
         entity_flags: 515
         model_size:     1
         hitbox:        12
-      spawn:
-        type: [scripted]
+    allegiance: player
 
   Cobra_Mercenary_3:
     id:         5819
@@ -605,8 +529,6 @@ templates:
         entity_flags: 515
         model_size:     1
         hitbox:        12
-      spawn:
-        type: [scripted]
     allegiance: player
 
   Cobra_Mercenary_4:
@@ -632,8 +554,6 @@ templates:
         entity_flags: 515
         model_size:     1
         hitbox:        12
-      spawn:
-        type: [scripted]
     allegiance: player
 
   Cobra_Mercenary_5:
@@ -659,8 +579,6 @@ templates:
         entity_flags: 515
         model_size:     1
         hitbox:        12
-      spawn:
-        type: [scripted]
     allegiance: player
 
   Cobra_Mercenary_6:
@@ -686,8 +604,6 @@ templates:
         entity_flags: 515
         model_size:     1
         hitbox:        12
-      spawn:
-        type: [scripted]
     allegiance: player
 
   Cobra_Mercenary_7:
@@ -713,8 +629,6 @@ templates:
         entity_flags: 515
         model_size:     1
         hitbox:        12
-      spawn:
-        type: [scripted]
     allegiance: player
 
   Cobra_Mercenary_8:
@@ -740,8 +654,7 @@ templates:
         entity_flags: 515
         model_size:     1
         hitbox:        12
-      spawn:
-        type: [scripted]
+    allegiance: player
 
   Colony_Bat:
     id:      7724
@@ -932,8 +845,6 @@ templates:
       behaviors:
         aggressive:     true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Egungun:
     id:      7731
@@ -975,7 +886,8 @@ templates:
         aggressive: true
         links:      true
       spawn:
-        type: [scripted]
+        type:    [scripted]
+        respawn: 30 # Capture needed
 
   Entremet:
     id:      7732
@@ -1014,9 +926,6 @@ templates:
         name_prefix:   32
         hitbox:        12
       behaviors:
-        aggressive: true
-      spawn:
-        type: [scripted]
     allegiance: player
 
   Extirpating_Weapon:
@@ -1048,14 +957,12 @@ templates:
       render:
         look:
           type:  standard
-          model: 0
+          model: 2248
         entity_flags: 3
       behaviors:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Federation_Garrison:
     id:      1315
@@ -1240,8 +1147,6 @@ templates:
         entity_flags: 157
       behaviors:
         aggressive: true
-      spawn:
-        type: [scripted]
 
   Gigas_Flanker:
     id:         1560
@@ -1372,8 +1277,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Goblin_Scrounger:
     id:      7746
@@ -1385,14 +1288,12 @@ templates:
       render:
         look:
           type:  standard
-          model: 0
+          model: 1383
         entity_flags: 3
       behaviors:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Goldwing:
     id:      7747
@@ -2024,25 +1925,6 @@ templates:
       spawn:
         type: [scripted]
 
-  Nhev_Befrathi:
-    id:      7775
-    species: unclassified
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
   Nickel_Quadav:
     id:         2837
     species:    quadav
@@ -2063,8 +1945,6 @@ templates:
       behaviors:
         aggressive: true
         links:      true
-      spawn:
-        type: [scripted]
 
   Nimble_Nelson:
     id:      7776
@@ -2180,7 +2060,8 @@ templates:
         aggressive: true
         links:      true
       spawn:
-        type: [scripted]
+        type:    [scripted]
+        respawn: 30 # Capture needed
 
   Onyx_Mine:
     id:      2985
@@ -2235,7 +2116,8 @@ templates:
         aggressive: true
         links:      true
       spawn:
-        type: [scripted]
+        type:    [scripted]
+        respawn: 30 # Capture needed
 
   Orcish_Footsoldier_past:
     id:         6280
@@ -2254,8 +2136,6 @@ templates:
       behaviors:
         aggressive: true
         links:      true
-      spawn:
-        type: [scripted]
 
   Orcish_Hexspinner_past:
     id:         5558
@@ -2276,8 +2156,6 @@ templates:
       behaviors:
         aggressive: true
         links:      true
-      spawn:
-        type: [scripted]
 
   Orcish_Impaler:
     id:         3020
@@ -2298,7 +2176,8 @@ templates:
         aggressive: true
         links:      true
       spawn:
-        type: [scripted]
+        type:    [scripted]
+        respawn: 30 # Capture needed
 
   Orcish_Mangler:
     id:      7782
@@ -2310,14 +2189,12 @@ templates:
       render:
         look:
           type:  standard
-          model: 0
+          model: 2037
         entity_flags: 3
       behaviors:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Orcish_Muscle:
     id:      7783
@@ -2329,14 +2206,12 @@ templates:
       render:
         look:
           type:  standard
-          model: 0
+          model: 2049
         entity_flags: 3
       behaviors:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Orcish_Trooper_past:
     id:         6284
@@ -2358,7 +2233,8 @@ templates:
         aggressive: true
         links:      true
       spawn:
-        type: [scripted]
+        type:    [scripted]
+        respawn: 30 # Capture needed
 
   Orcish_Turret:
     id:         3040
@@ -2460,25 +2336,6 @@ templates:
   Peiste:
     id:      7788
     species: peiste
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
-  Pesoso:
-    id:      7789
-    species: unclassified
     type:    [battlefield]
     attributes:
       combat:
@@ -2678,8 +2535,6 @@ templates:
         animation_sub:   8
         name_prefix:    32
         hitbox:         12
-      spawn:
-        type: [scripted]
     allegiance: player
 
   Sapphirine_Quadav:
@@ -2703,7 +2558,8 @@ templates:
         aggressive: true
         links:      true
       spawn:
-        type: [scripted]
+        type:    [scripted]
+        respawn: 30 # Capture needed
 
   Scorpion_Caster:
     id:      3504
@@ -2906,8 +2762,6 @@ templates:
       behaviors:
         aggressive: true
         links:      true
-      spawn:
-        type: [scripted]
 
   Skeleton:
     id:      7803
@@ -3194,25 +3048,6 @@ templates:
       spawn:
         type: [scripted]
 
-  Syu_Befrathi:
-    id:      7818
-    species: unclassified
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
   Tanihwa:
     id:      7819
     species: bugard
@@ -3482,8 +3317,6 @@ templates:
       behaviors:
         aggressive:     true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Wicked_Weapon:
     id:      7830
@@ -3625,7 +3458,8 @@ templates:
         aggressive: true
         links:      true
       spawn:
-        type: [scripted]
+        type:    [scripted]
+        respawn: 30 # Capture needed
 
   Yagudo_Guard:
     id:         4421
@@ -3685,7 +3519,8 @@ templates:
         aggressive: true
         links:      true
       spawn:
-        type: [scripted]
+        type:    [scripted]
+        respawn: 30 # Capture needed
 
   Yagudo_Interrogator_past:
     id:         5483
@@ -3706,7 +3541,8 @@ templates:
         aggressive: true
         links:      true
       spawn:
-        type: [scripted]
+        type:    [scripted]
+        respawn: 30 # Capture needed
 
   Yagudo_Kamari:
     id:      7833
@@ -3718,14 +3554,12 @@ templates:
       render:
         look:
           type:  standard
-          model: 0
+          model: 2079
         entity_flags: 3
       behaviors:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Yagudo_Neophyte:
     id:         4435
@@ -3764,7 +3598,8 @@ templates:
         aggressive: true
         links:      true
       spawn:
-        type: [scripted]
+        type:    [scripted]
+        respawn: 30 # Capture needed
 
   Yagudo_Prior_past:
     id:         5491
@@ -3842,7 +3677,8 @@ templates:
         aggressive: true
         links:      true
       spawn:
-        type: [scripted]
+        type:    [scripted]
+        respawn: 30 # Capture needed
 
   Yagudo_Votary_past:
     id:         5489
@@ -3864,7 +3700,8 @@ templates:
         aggressive: true
         links:      true
       spawn:
-        type: [scripted]
+        type:    [scripted]
+        respawn: 30 # Capture needed
 
   Yellow_Pillywiggin:
     id:      7834
@@ -3905,8 +3742,6 @@ templates:
       behaviors:
         aggressive: true
         links:      true
-      spawn:
-        type: [scripted]
 
 spawns:
   17305601:
@@ -4004,53 +3839,91 @@ spawns:
   17305647:
     template: Yagudo_Priest_past
     script:   Yagudo_Priest
+    at:       [-119.464, 8.808, 299.559, 141]
+    level:    [99, 99]
   17305648:
     template: Yagudo_Priest_past
     script:   Yagudo_Priest
+    at:       [-103.351, 0.139, 285.208, 54]
+    level:    [99, 99]
   17305649:
     template: Yagudo_Priest_past
     script:   Yagudo_Priest
+    at:       [-107.326, 4.442, 292.214, 39]
+    level:    [99, 99]
   17305650:
     template: Yagudo_Theologist
+    at:       [-104.858, 2.692, 288.694, 174]
+    level:    [99, 99]
   17305651:
     template: Yagudo_Theologist
+    at:       [-177.886, 19.110, 308.393, 146]
+    level:    [103, 103]
   17305652:
     template: Yagudo_Theologist
+    at:       [-172.748, 18.249, 305.857, 229]
+    level:    [95, 95]
   17305653:
     template: Yagudo_Interrogator_past
     script:   Yagudo_Interrogator
+    at:       [-101.432, -0.153, 275.274, 61]
+    level:    [95, 95]
   17305654:
     template: Yagudo_Interrogator_past
     script:   Yagudo_Interrogator
+    at:       [-183.627, 19.972, 296.972, 39]
+    level:    [95, 95]
   17305655:
     template: Yagudo_Interrogator_past
     script:   Yagudo_Interrogator
+    at:       [-105.894, 4.104, 290.780, 29]
+    level:    [103, 103]
   17305656:
     template: Yagudo_Herald_past
     script:   Yagudo_Herald
+    at:       [-185.183, 19.505, 299.218, 123]
+    level:    [99, 99]
   17305657:
     template: Yagudo_Herald_past
     script:   Yagudo_Herald
+    at:       [-179.470, 20.251, 295.937, 111]
+    level:    [95, 95]
   17305658:
     template: Yagudo_Herald_past
     script:   Yagudo_Herald
+    at:       [-99.631, -0.130, 275.404, 59]
+    level:    [95, 95]
   17305659:
     template: Yagudo_Votary_past
     script:   Yagudo_Votary
+    at:       [-178.643, 19.759, 304.338, 78]
+    level:    [95, 95]
   17305660:
     template: Yagudo_Votary_past
     script:   Yagudo_Votary
+    at:       [-180.849, 19.661, 289.183, 158]
+    level:    [95, 95]
   17305661:
     template: Yagudo_Votary_past
     script:   Yagudo_Votary
+    at:       [-172.728, 20.134, 299.076, 175]
+    level:    [99, 99]
   17305662:
     template: Laa_Yaku_the_Austere
+    at:       [-146.275, -0.173, 170.583, 162]
+    level:    [99, 99]
   17305663:
     template: Onyx_Mine
+    at:       [-141.261, -0.433, 211.335, 19]
+    level:    [99, 103]
   17305664:
     template: Onyx_Mine
+    at:       [-139.263, -0.508, 213.682, 38]
+    level:    [99, 99]
   17305665:
     template: Onyx_Mine
+    at:       [-137.242, 0.096, 205.546, 29]
+    level:    [95, 99]
   17305666:
     template: Serket
     at:       [-431.779, 0.243, -112.373, 35]
@@ -4229,127 +4102,225 @@ spawns:
     level:    [77, 78]
   17305713:
     template: Goblin_Poisoner
+    at:       [33.633, -0.386, -116.037, 140]
+    level:    [70, 70]
   17305714:
     template: Effluvial_Grenade
+    at:       [30.072, -0.137, -102.119, 7]
+    level:    [70, 70]
   17305715:
     template: Orcish_Hexspinner_past
     script:   Orcish_Hexspinner
+    at:       [31.563, -4.424, -139.185, 228]
+    level:    [70, 70]
   17305716:
     template: Goblin_Poisoner
+    at:       [30.283, -4.620, -143.407, 212]
+    level:    [70, 70]
   17305717:
     template: Effluvial_Grenade
   17305718:
     template: Orcish_Footsoldier_past
     script:   Orcish_Footsoldier
+    at:       [66.501, 0.169, -164.670, 101]
+    level:    [70, 70]
   17305719:
     template: Orcish_Hexspinner_past
     script:   Orcish_Hexspinner
+    at:       [31.258, -2.227, -167.500, 100]
+    level:    [70, 70]
   17305720:
     template: Goblin_Poisoner
+    at:       [28.845, -1.440, -173.871, 247]
+    level:    [70, 70]
   17305721:
     template: Effluvial_Grenade
+    at:       [23.709, -1.793, -174.925, 159]
+    level:    [70, 70]
   17305722:
     template: Orcish_Footsoldier_past
     script:   Orcish_Footsoldier
+    at:       [-3.398, -0.420, -157.017, 238]
+    level:    [70, 70]
   17305723:
     template: Orcish_Hexspinner_past
     script:   Orcish_Hexspinner
+    at:       [31.666, -2.450, -195.163, 228]
+    level:    [70, 70]
   17305724:
     template: Goblin_Poisoner
+    at:       [25.012, -0.817, -193.119, 177]
+    level:    [70, 70]
   17305725:
     template: Effluvial_Grenade
+    at:       [25.011, -1.044, -193.119, 177]
+    level:    [70, 70]
   17305726:
     template: Orcish_Footsoldier_past
     script:   Orcish_Footsoldier
+    at:       [-31.090, 0.037, -195.960, 129]
+    level:    [70, 70]
   17305727:
     template: Orcish_Hexspinner_past
     script:   Orcish_Hexspinner
+    at:       [3.352, -4.503, -208.484, 24]
+    level:    [70, 70]
   17305728:
     template: Goblin_Poisoner
+    at:       [-0.281, -3.719, -211.067, 35]
+    level:    [70, 70]
   17305729:
     template: Effluvial_Grenade
+    at:       [0.910, -3.531, -221.319, 154]
+    level:    [70, 70]
   17305730:
     template: Goblin_Poisoner
+    at:       [2.681, -0.052, -247.956, 164]
+    level:    [70, 70]
   17305731:
     template: Effluvial_Grenade
+    at:       [2.680, -0.272, -247.955, 164]
+    level:    [70, 70]
   17305732:
     template: Goblin_Poisoner
+    at:       [3.989, 0.363, -253.433, 133]
+    level:    [70, 70]
   17305733:
     template: Effluvial_Grenade
+    at:       [2.204, -0.296, -247.602, 169]
+    level:    [70, 70]
   17305734:
     template: Orcish_Hexspinner_past
     script:   Orcish_Hexspinner
+    at:       [-17.678, -0.564, -270.123, 60]
+    level:    [70, 70]
   17305735:
     template: Goblin_Poisoner
+    at:       [-7.111, -0.092, -266.323, 130]
+    level:    [70, 70]
   17305736:
     template: Effluvial_Grenade
+    at:       [6.438, -0.430, -273.766, 140]
+    level:    [70, 70]
   17305737:
     template: Orcish_Footsoldier_past
     script:   Orcish_Footsoldier
+    at:       [-36.458, -0.503, -278.453, 5]
+    level:    [70, 70]
   17305738:
     template: Orcish_Hexspinner_past
     script:   Orcish_Hexspinner
+    at:       [-53.168, -3.751, -311.897, 201]
+    level:    [70, 70]
   17305739:
     template: Goblin_Poisoner
+    at:       [-59.499, -4.548, -324.908, 151]
+    level:    [70, 70]
   17305740:
     template: Effluvial_Grenade
+    at:       [-62.664, -3.917, -318.000, 232]
+    level:    [70, 70]
   17305741:
     template: Orcish_Footsoldier_past
     script:   Orcish_Footsoldier
+    at:       [-80.101, -0.496, -321.242, 53]
+    level:    [70, 70]
   17305742:
     template: Orcish_Hexspinner_past
     script:   Orcish_Hexspinner
+    at:       [-33.353, -0.444, -314.693, 215]
+    level:    [75, 77]
   17305743:
     template: Virulent_Flask
+    at:       [3.976, -0.500, -100.010, 0]
+    level:    [70, 70]
   17305744:
     template: Orcish_Footsoldier_past
     script:   Orcish_Footsoldier
+    at:       [-35.643, -0.383, -319.338, 8]
+    level:    [75, 77]
   17305745:
     template: Virulent_Flask
+    at:       [-59.740, -2.529, -140.811, 64]
+    level:    [70, 70]
   17305746:
     template: Orcish_Hexspinner_past
     script:   Orcish_Hexspinner
+    at:       [-29.360, -0.414, -310.571, 91]
+    level:    [75, 77]
   17305747:
     template: Virulent_Flask
+    at:       [114.000, -0.630, -140.352, 128]
+    level:    [70, 70]
   17305748:
     template: Orcish_Footsoldier_past
     script:   Orcish_Footsoldier
+    at:       [-36.928, -0.420, -321.211, 118]
+    level:    [75, 77]
   17305749:
     template: Virulent_Flask
+    at:       [98.975, -0.069, -214.960, 64]
+    level:    [70, 70]
   17305750:
     template: Orcish_Hexspinner_past
     script:   Orcish_Hexspinner
+    at:       [-33.649, -0.232, -324.669, 38]
+    level:    [75, 77]
   17305751:
     template: Virulent_Flask
+    at:       [-100.025, -0.663, -286.002, 64]
+    level:    [70, 70]
   17305752:
     template: Orcish_Footsoldier_past
     script:   Orcish_Footsoldier
+    at:       [-40.331, -0.479, -362.052, 65]
+    level:    [75, 77]
   17305753:
     template: Virulent_Flask
+    at:       [-5.191, -0.567, -340.618, 128]
+    level:    [70, 70]
   17305754:
     template: Orcish_Hexspinner_past
     script:   Orcish_Hexspinner
+    at:       [-33.198, -0.395, -362.347, 194]
+    level:    [75, 77]
   17305755:
     template: Virulent_Flask
   17305756:
     template: Orcish_Footsoldier_past
     script:   Orcish_Footsoldier
+    at:       [-35.937, -0.424, -354.334, 163]
+    level:    [75, 77]
   17305757:
     template: Virulent_Flask
+    at:       [0.705, -4.660, -176.347, 64]
+    level:    [70, 70]
   17305758:
     template: Orcish_Hexspinner_past
     script:   Orcish_Hexspinner
+    at:       [-35.856, -0.357, -351.760, 145]
+    level:    [75, 77]
   17305759:
     template: Virulent_Flask
+    at:       [-22.996, -0.894, -223.429, 192]
+    level:    [70, 70]
   17305760:
     template: Orcish_Footsoldier_past
     script:   Orcish_Footsoldier
+    at:       [-35.136, -0.413, -352.723, 152]
+    level:    [75, 77]
   17305761:
     template: Virulent_Flask
+    at:       [-1.284, -0.662, -292.649, 192]
+    level:    [70, 70]
   17305762:
     template: Orcish_Turret
+    at:       [-38.752, -0.500, -365.410, 192]
+    level:    [70, 70]
   17305763:
     template: Effluvial_Grenade
+    at:       [-38.751, -0.500, -365.410, 192]
+    level:    [70, 70]
   17305764:
     template: Student_Salvemixer_I
   17305765:
@@ -4415,38 +4386,70 @@ spawns:
     level:    [75, 75]
   17305786:
     template: Goblin_Scrounger
+    at:       [21.486, -0.407, 387.138, 196]
+    level:    [72, 73]
   17305787:
     template: Goblin_Scrounger
+    at:       [11.356, -1.162, 322.044, 163]
+    level:    [72, 73]
   17305788:
     template: Goblin_Scrounger
+    at:       [52.759, -0.205, 323.812, 153]
+    level:    [72, 73]
   17305789:
     template: Goblin_Scrounger
+    at:       [-1.661, -0.082, 289.758, 109]
+    level:    [72, 73]
   17305790:
     template: Goblin_Scrounger
+    at:       [5.583, -0.261, 281.175, 246]
+    level:    [72, 73]
   17305791:
     template: Yagudo_Kamari
+    at:       [14.457, -2.692, 306.039, 172]
+    level:    [74, 75]
   17305792:
     template: Yagudo_Kamari
+    at:       [8.819, -2.232, 299.390, 129]
+    level:    [74, 75]
   17305793:
     template: Yagudo_Kamari
+    at:       [-142.037, 0.143, 205.585, 182]
+    level:    [74, 75]
   17305794:
     template: Yagudo_Kamari
+    at:       [-124.640, 0.140, 193.990, 148]
+    level:    [74, 75]
   17305795:
     template: Yagudo_Kamari
+    at:       [-119.237, -0.311, 210.799, 33]
+    level:    [74, 75]
   17305796:
     template: Yagudo_Kamari
+    at:       [-162.804, 0.226, 198.894, 105]
+    level:    [74, 75]
   17305797:
     template: Yagudo_Kamari
+    at:       [-169.137, -0.162, 192.360, 8]
+    level:    [74, 75]
   17305798:
     template: Aphotic_Crab
+    at:       [95.630, -0.139, 379.632, 106]
+    level:    [70, 71]
   17305799:
     template: Aphotic_Crab
   17305800:
     template: Aphotic_Crab
+    at:       [63.578, 0.606, 321.185, 155]
+    level:    [70, 71]
   17305801:
     template: Aphotic_Crab
+    at:       [139.894, 0.328, 253.341, 115]
+    level:    [70, 71]
   17305802:
     template: Aphotic_Crab
+    at:       [-97.664, -0.755, 252.402, 65]
+    level:    [70, 71]
   17305803:
     template: Aphotic_Crab
   17305804:
@@ -4456,138 +4459,154 @@ spawns:
   17305806:
     template: Orcish_Brawler_past
     script:   Orcish_Brawler
+    at:       [-156.923, 0.002, -118.481, 134]
+    level:    [65, 65]
   17305807:
     template: Orcish_Brawler_past
     script:   Orcish_Brawler
+    at:       [-206.106, -0.216, -100.671, 252]
+    level:    [65, 65]
   17305808:
     template: Orcish_Trooper_past
     script:   Orcish_Trooper
+    at:       [-157.615, -0.474, -122.192, 84]
+    level:    [65, 65]
   17305809:
     template: Orcish_Trooper_past
     script:   Orcish_Trooper
+    at:       [-170.649, 0.008, -115.937, 136]
+    level:    [65, 65]
   17305810:
     template: Orcish_Impaler
+    at:       [-158.406, -0.461, -125.009, 189]
+    level:    [65, 65]
   17305811:
     template: Orcish_Impaler
+    at:       [-168.073, -0.027, -119.557, 155]
+    level:    [65, 65]
   17305812:
     template: Old_Quadav_past
     script:   Old_Quadav
+    at:       [-172.856, -0.788, -123.306, 163]
+    level:    [65, 65]
   17305813:
     template: Old_Quadav_past
     script:   Old_Quadav
+    at:       [-213.283, -0.274, -103.473, 244]
+    level:    [65, 65]
   17305814:
     template: Sapphirine_Quadav
+    at:       [-241.973, -0.487, -130.746, 66]
+    level:    [65, 65]
   17305815:
     template: Sapphirine_Quadav
+    at:       [-172.500, -0.500, -109.572, 10]
+    level:    [65, 65]
   17305816:
     template: Emerald_Quadav
+    at:       [-250.755, -0.500, -124.613, 36]
+    level:    [65, 65]
   17305817:
     template: Emerald_Quadav
+    at:       [-158.872, -0.194, -132.735, 60]
+    level:    [65, 65]
   17305818:
     template: Yagudo_Theologist
+    at:       [-229.607, -0.034, -112.990, 224]
+    level:    [65, 65]
   17305819:
     template: Yagudo_Theologist
+    at:       [-197.120, -0.142, -101.741, 252]
+    level:    [65, 65]
   17305820:
     template: Yagudo_Drummer_past
     script:   Yagudo_Drummer
+    at:       [-235.429, -0.675, -132.091, 163]
+    level:    [65, 65]
   17305821:
     template: Yagudo_Drummer_past
     script:   Yagudo_Drummer
+    at:       [-220.125, -0.156, -106.088, 240]
+    level:    [65, 65]
   17305822:
     template: Yagudo_Herald_past
     script:   Yagudo_Herald
+    at:       [-229.191, -0.846, -123.894, 163]
+    level:    [65, 65]
   17305823:
     template: Yagudo_Herald_past
     script:   Yagudo_Herald
+    at:       [-158.633, 0.461, -129.074, 234]
+    level:    [65, 65]
   17305824:
     template: Arch_Demon
+    at:       [-203.286, -0.363, -193.662, 153]
+    level:    [75, 75]
   17305825:
     template: Arch_Demon
+    at:       [-205.416, -0.395, -191.726, 151]
+    level:    [75, 75]
   17305826:
     template: Arch_Demon
+    at:       [-207.493, -0.494, -188.643, 167]
+    level:    [75, 75]
   17305827:
     template: Count_Bifrons
+    at:       [490.000, 0.000, 120.000, 128]
+    level:    [80, 80]
   17305828:
     template: Orcish_Mangler
+    at:       [482.000, -0.089, 128.000, 96]
+    level:    [75, 75]
   17305829:
     template: Orcish_Mangler
+    at:       [482.000, -0.276, 112.000, 160]
+    level:    [75, 75]
   17305830:
     template: Orcish_Muscle
+    at:       [484.000, -0.077, 126.000, 96]
+    level:    [75, 75]
   17305831:
     template: Orcish_Muscle
+    at:       [484.000, -0.251, 114.000, 160]
+    level:    [75, 75]
   17305832:
     template: Falxfang_Tiger
+    at:       [-41.777, -2.620, -302.427, 128]
+    level:    [75, 75]
   17305833:
     template: Falxfang_Tiger
+    at:       [-152.200, 0.170, -229.199, 9]
+    level:    [75, 75]
   17305834:
     template: Falxfang_Tiger
+    at:       [10.664, 0.063, -196.737, 122]
+    level:    [75, 75]
   17305835:
     template: Falxfang_Tiger
+    at:       [48.356, 0.062, -101.659, 65]
+    level:    [75, 75]
   17305836:
     template: Falxfang_Tiger
+    at:       [-90.966, -1.462, -98.165, 249]
+    level:    [75, 75]
   17305837:
     template: Falxfang_Tiger
+    at:       [-222.996, 0.088, -45.364, 244]
+    level:    [75, 75]
   17305838:
     template: Falxfang_Tiger
+    at:       [-190.367, -0.122, 36.268, 67]
+    level:    [75, 75]
   17305839:
     template: Falxfang_Tiger
+    at:       [-108.087, 0.052, -3.333, 110]
+    level:    [75, 75]
   17305840:
     template: Falxfang_Tiger
+    at:       [-161.051, -0.345, 109.055, 67]
+    level:    [75, 75]
   17305841:
     template: Falxfang_Tiger
-  17305850:
-    template: Nhev_Befrathi
-  17305851:
-    template: Syu_Befrathi
-  17305855:
-    template: Pesoso
-  17305856:
-    template: Antje
-  17305863:
-    template: 2nd_Legion_Scout
-  17305864:
-    template: 7th_Cohors_Engineer
-  17305865:
-    template: 2nd_Legion_Scout
-  17305866:
-    template: 7th_Cohors_Engineer
-  17305867:
-    template: 7th_Cohors_Engineer
-  17305868:
-    template: 7th_Cohors_Engineer
-  17305869:
-    template: 7th_Cohors_Engineer
-  17305870:
-    template: 2nd_Legion_Scout
-  17305871:
-    template: 2nd_Legion_Scout
-  17305872:
-    template: 7th_Cohors_Engineer
-  17305873:
-    template: 2nd_Legion_Scout
-  17305874:
-    template: 7th_Cohors_Engineer
-  17305875:
-    template: 2nd_Legion_Scout
-  17305876:
-    template: 2nd_Legion_Scout
-  17305877:
-    template: 2nd_Legion_Scout
-  17305878:
-    template: 7th_Cohors_Engineer
-  17305879:
-    template: 2nd_Legion_Scout
-  17305880:
-    template: 7th_Cohors_Engineer
-  17305881:
-    template: 2nd_Legion_Scout
-  17305882:
-    template: 2nd_Legion_Scout
-  17305883:
-    template: 2nd_Legion_Scout
-  17305884:
-    template: 7th_Cohors_Engineer
-  17305885:
-    template: 2nd_Legion_Scout
-  17305886:
-    template: 2nd_Legion_Scout
+    at:       [-113.008, -0.049, 130.238, 251]
+    level:    [75, 75]

@@ -19,6 +19,9 @@ zones[xi.zone.EVERBLOOM_HOLLOW] =
         TIME_REMAINING_MINUTES        = 7171, -- Time remaining: <number> [minute/minutes] (Earth time).
         TIME_REMAINING_SECONDS        = 7172, -- Time remaining: <number> [second/seconds] (Earth time).
         PARTY_FALLEN                  = 7173, -- All party members have fallen in battle. Exiting in <number> [minute/minutes].
+        NOW_YOU_FIGHT_ME              = 7388, -- You fight well. You defeat my underlings. But now you fight me!
+        GO_FORTH_STONE_LEGION         = 7435, -- Go forth, Fangmonger Stone Legion, and lay waste to those who would defy my will!
+        BOSTILLETTE_REPORTING         = 7444, -- Engineer Bostillette reporting for duty!
     },
     mob =
     {

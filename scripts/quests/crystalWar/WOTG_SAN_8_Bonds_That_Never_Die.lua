@@ -122,17 +122,6 @@ quest.sections =
             },
         },
 
-        [xi.zone.EVERBLOOM_HOLLOW] =
-        {
-            onEventFinish =
-            {
-                [10000] = function(player, csid, option, npc)
-                    quest:setVar(player, 'Prog', 4)
-                    player:setPos(-285.717, 0.5, 88.107, 98, xi.zone.JUGNER_FOREST_S)
-                end,
-            },
-        },
-
         [xi.zone.SOUTHERN_SAN_DORIA_S] =
         {
             ['Rongelouts_N_Distaud'] =

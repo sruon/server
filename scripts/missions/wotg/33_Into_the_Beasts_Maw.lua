@@ -52,10 +52,6 @@ mission.sections =
             ['Peculiar_Glint'] =
             {
                 onTrigger = function(player, npc)
-                    -- TODO: Instance entry requires the Distress Signal Flare awarded after the
-                    -- cutscene (or replaced by the Ornate Block).  Entry Event 6, Options 0, 32.
-                    -- Upon entering, the player is sent to Ghoyu's Reverie (467.375, -0.173, 119.999, R=2)
-
                     local missionStatus = mission:getVar(player, 'Status')
 
                     if missionStatus == 1 then
@@ -116,21 +112,6 @@ mission.sections =
                 [15] = function(player, csid, option, npc)
                     npcUtil.giveKeyItem(player, xi.keyItem.DISTRESS_SIGNAL_FLARE)
                     mission:setVar(player, 'Status', 4)
-                end,
-            },
-        },
-
-        [xi.zone.GHOYUS_REVERIE] =
-        {
-            onEventFinish =
-            {
-                [10000] = function(player, csid, option, npc)
-                    -- TODO: The assumption for this mission script is to catch Event 10000 which is
-                    -- sent once the battlefield has been cleared.  This needs to be verified upon
-                    -- implementation of the instance.
-
-                    mission:setVar(player, 'Status', 5)
-                    player:setPos(179.987, -24.046, 94.225, 194, xi.zone.CASTLE_ZVAHL_BAILEYS_S)
                 end,
             },
         },

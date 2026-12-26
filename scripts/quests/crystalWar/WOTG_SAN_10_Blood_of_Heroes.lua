@@ -59,9 +59,6 @@ quest.sections =
                         questProgress == 3 and
                         not player:hasKeyItem(xi.keyItem.VIAL_OF_MILITARY_PRISM_POWDER)
                     then
-                        -- NOTE: Upon implementation of the instance for this quest, on instance failure will
-                        -- need to set the 'Timer' charVar to VanadielUniqueDay() + 1
-
                         if quest:getVar(player, 'Timer') <= VanadielUniqueDay() then
                             return quest:progressEvent(13)
                         else
@@ -74,9 +71,6 @@ quest.sections =
             ['Forbidding_Portal'] =
             {
                 onTrigger = function(player, npc)
-                    -- TODO: Instance entry should require questProgress of 3, along with a Vial of Military Prism
-                    -- Powder.  Instance is accessed from this NPC with Event 12, param (0, 0, 52)
-
                     if quest:getVar(player, 'Prog') == 2 then
                         return quest:progressEvent(4)
                     end
@@ -129,21 +123,6 @@ quest.sections =
 
                 [13] = function(player, csid, option, npc)
                     npcUtil.giveKeyItem(player, xi.keyItem.VIAL_OF_MILITARY_PRISM_POWDER)
-                end,
-            },
-        },
-
-        [xi.zone.GHOYUS_REVERIE] =
-        {
-            onEventFinish =
-            {
-                [10000] = function(player, csid, option, npc)
-                    -- TODO: The assumption for this mission script is to catch Event 10000 which is
-                    -- sent once the battlefield has been cleared.  This needs to be verified upon
-                    -- implementation of the instance.
-
-                    quest:setVar(player, 'Prog', 4)
-                    player:setPos(319.8, -7.887, 153.741, 65, xi.zone.XARCABARD_S)
                 end,
             },
         },

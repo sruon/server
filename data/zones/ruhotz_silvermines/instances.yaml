@@ -2,6 +2,12 @@
 
 entrances:
 
+  regal_pawprints_9:
+    zone:   beaucedine_glacier_s
+    npc:    Regal_Pawprints_9
+    event:  24
+    member: 22
+
   corroded_door:
     zone:   pashhow_marshlands_s
     npc:    Corroded_Door
@@ -71,3 +77,17 @@ instances:
     warps:
       expedition_1: [-20.000, -23.000, 170.000]
       expedition_2: [-214.000, -24.000, 115.000]
+
+  distorter_of_time:
+    entrance:   regal_pawprints_9
+    args:       [0, 23]
+    needs:      {key_item: umbra_bug, leader_only: true}
+    time_limit: 30
+    start:      [86.000, 0.660, 434.000, 160]
+    exit: {event: 10000, at: [51.641, -41.230, 98.680, 0]}
+    music: {day: 217, night: 217, battle_solo: 217, battle_party: 217}
+    mobs:
+      - Lilisette
+    groups:
+      cait_sith: [Cait_Sith_Ceithir]
+      atomos:    [Atomos]

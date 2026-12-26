@@ -47,6 +47,34 @@ npcs:
       moving:          1
     widescan: true
 
+  17305850:
+    script:       Nhev_Befrathi
+    display_name: Nhev Befrathi
+    at:           [131.000, -0.275, 431.000, 0]
+    render:
+      look:
+        type:  standard
+        model: 2304
+    status:       normal
+
+  17305851:
+    script:       Syu_Befrathi
+    display_name: Syu Befrathi
+    at:           [131.000, -0.493, 432.000, 0]
+    render:
+      look:
+        type:  equipped
+        race:  29
+        face:  3
+        head:  4096
+        body:  8196
+        hands: 12288
+        legs:  16384
+        feet:  20483
+        main:  24579
+        sub:   28675
+    status:       normal
+
   17305852:
     script: NPC[fc]
     render:
@@ -83,6 +111,42 @@ npcs:
       name_prefix:    32
       moving:          1
     widescan: true
+
+  17305855:
+    script:       Pesoso
+    display_name: Pesoso
+    at:           [-137.232, -0.480, -89.000, 128]
+    render:
+      look:
+        type:  equipped
+        race:  6
+        face:  14
+        head:  4096
+        body:  8293
+        hands: 12389
+        legs:  16485
+        feet:  20581
+        main:  24803
+        sub:   28711
+    status:       normal
+
+  17305856:
+    script:       Antje
+    display_name: Antje
+    at:           [-247.155, -0.263, -113.766, 31]
+    render:
+      look:
+        type:  equipped
+        race:  2
+        face:  2
+        head:  4122
+        body:  8410
+        hands: 12506
+        legs:  16413
+        feet:  20698
+        main:  24778
+        sub:   28672
+    status:       normal
 
   17305857:
     script:       Republic_Ensign_I
@@ -178,6 +242,452 @@ npcs:
       moving:          1
     status:   normal
     widescan: true
+
+  17305863:
+    script:       2nd_Legion_Scout
+    display_name: 2nd Legion Scout
+    at:           [-173.448, 0.000, -214.216, 207]
+    render:
+      look:
+        type:   equipped
+        race:   1
+        face:   5
+        head:   4101
+        body:   8197
+        hands:  12293
+        legs:   16389
+        feet:   20485
+        main:   24778
+        sub:    28672
+        ranged: 32820
+    status:       normal
+
+  17305864:
+    script:       7th_Cohors_Engineer
+    display_name: 7th Cohors Engineer
+    at:           [-120.252, -0.241, -231.209, 119]
+    render:
+      look:
+        type:  equipped
+        race:  8
+        face:  6
+        head:  4122
+        body:  8221
+        hands: 12317
+        legs:  16413
+        feet:  20509
+        main:  24654
+        sub:   28715
+    status:       normal
+
+  17305865:
+    script:       2nd_Legion_Scout
+    display_name: 2nd Legion Scout
+    at:           [-62.778, -4.066, -330.821, 185]
+    render:
+      look:
+        type:   equipped
+        race:   1
+        face:   5
+        head:   4101
+        body:   8197
+        hands:  12293
+        legs:   16389
+        feet:   20485
+        main:   24778
+        sub:    28672
+        ranged: 32820
+    status:       normal
+
+  17305866:
+    script:       7th_Cohors_Engineer
+    display_name: 7th Cohors Engineer
+    at:           [-39.916, -0.314, -269.767, 65]
+    render:
+      look:
+        type:  equipped
+        race:  8
+        face:  6
+        head:  4122
+        body:  8221
+        hands: 12317
+        legs:  16413
+        feet:  20509
+        main:  24654
+        sub:   28715
+    status:       normal
+
+  17305867:
+    script:       7th_Cohors_Engineer
+    display_name: 7th Cohors Engineer
+    at:           [-4.115, -4.026, -229.967, 27]
+    render:
+      look:
+        type:  equipped
+        race:  8
+        face:  6
+        head:  4122
+        body:  8221
+        hands: 12317
+        legs:  16413
+        feet:  20509
+        main:  24654
+        sub:   28715
+    status:       normal
+
+  17305868:
+    script:       7th_Cohors_Engineer
+    display_name: 7th Cohors Engineer
+    at:           [-67.361, 0.307, -136.836, 47]
+    render:
+      look:
+        type:  equipped
+        race:  8
+        face:  6
+        head:  4122
+        body:  8221
+        hands: 12317
+        legs:  16413
+        feet:  20509
+        main:  24654
+        sub:   28715
+    status:       normal
+
+  17305869:
+    script:       7th_Cohors_Engineer
+    display_name: 7th Cohors Engineer
+    at:           [-3.277, -2.486, -172.087, 231]
+    render:
+      look:
+        type:  equipped
+        race:  8
+        face:  6
+        head:  4122
+        body:  8221
+        hands: 12317
+        legs:  16413
+        feet:  20509
+        main:  24654
+        sub:   28715
+    status:       normal
+
+  17305870:
+    script:       2nd_Legion_Scout
+    display_name: 2nd Legion Scout
+    at:           [43.055, -4.260, -149.807, 191]
+    render:
+      look:
+        type:   equipped
+        race:   1
+        face:   5
+        head:   4101
+        body:   8197
+        hands:  12293
+        legs:   16389
+        feet:   20485
+        main:   24778
+        sub:    28672
+        ranged: 32820
+    status:       normal
+
+  17305871:
+    script:       2nd_Legion_Scout
+    display_name: 2nd Legion Scout
+    at:           [32.118, 0.000, -71.999, 27]
+    render:
+      look:
+        type:   equipped
+        race:   1
+        face:   5
+        head:   4101
+        body:   8197
+        hands:  12293
+        legs:   16389
+        feet:   20485
+        main:   24778
+        sub:    28672
+        ranged: 32820
+    status:       normal
+
+  17305872:
+    script:       7th_Cohors_Engineer
+    display_name: 7th Cohors Engineer
+    at:           [-24.275, -0.152, -109.635, 199]
+    render:
+      look:
+        type:  equipped
+        race:  8
+        face:  6
+        head:  4122
+        body:  8221
+        hands: 12317
+        legs:  16413
+        feet:  20509
+        main:  24654
+        sub:   28715
+    status:       normal
+
+  17305873:
+    script:       2nd_Legion_Scout
+    display_name: 2nd Legion Scout
+    at:           [3.559, -10.000, -1.054, 95]
+    render:
+      look:
+        type:   equipped
+        race:   1
+        face:   5
+        head:   4101
+        body:   8197
+        hands:  12293
+        legs:   16389
+        feet:   20485
+        main:   24778
+        sub:    28672
+        ranged: 32820
+    status:       normal
+
+  17305874:
+    script:       7th_Cohors_Engineer
+    display_name: 7th Cohors Engineer
+    at:           [23.512, -0.610, 89.227, 124]
+    render:
+      look:
+        type:  equipped
+        race:  8
+        face:  6
+        head:  4122
+        body:  8221
+        hands: 12317
+        legs:  16413
+        feet:  20509
+        main:  24654
+        sub:   28715
+    status:       normal
+
+  17305875:
+    script:       2nd_Legion_Scout
+    display_name: 2nd Legion Scout
+    at:           [-78.227, -0.237, 124.517, 237]
+    render:
+      look:
+        type:   equipped
+        race:   1
+        face:   5
+        head:   4101
+        body:   8197
+        hands:  12293
+        legs:   16389
+        feet:   20485
+        main:   24778
+        sub:    28672
+        ranged: 32820
+    status:       normal
+
+  17305876:
+    script:       2nd_Legion_Scout
+    display_name: 2nd Legion Scout
+    at:           [-138.558, -0.086, 153.925, 57]
+    render:
+      look:
+        type:   equipped
+        race:   1
+        face:   5
+        head:   4101
+        body:   8197
+        hands:  12293
+        legs:   16389
+        feet:   20485
+        main:   24778
+        sub:    28672
+        ranged: 32820
+    status:       normal
+
+  17305877:
+    script:       2nd_Legion_Scout
+    display_name: 2nd Legion Scout
+    at:           [-193.705, -0.282, 140.680, 1]
+    render:
+      look:
+        type:   equipped
+        race:   1
+        face:   5
+        head:   4101
+        body:   8197
+        hands:  12293
+        legs:   16389
+        feet:   20485
+        main:   24778
+        sub:    28672
+        ranged: 32820
+    status:       normal
+
+  17305878:
+    script:       7th_Cohors_Engineer
+    display_name: 7th Cohors Engineer
+    at:           [-120.207, -3.523, 106.475, 67]
+    render:
+      look:
+        type:  equipped
+        race:  8
+        face:  6
+        head:  4122
+        body:  8221
+        hands: 12317
+        legs:  16413
+        feet:  20509
+        main:  24654
+        sub:   28715
+    status:       normal
+
+  17305879:
+    script:       2nd_Legion_Scout
+    display_name: 2nd Legion Scout
+    at:           [-82.009, 0.636, -16.820, 240]
+    render:
+      look:
+        type:   equipped
+        race:   1
+        face:   5
+        head:   4101
+        body:   8197
+        hands:  12293
+        legs:   16389
+        feet:   20485
+        main:   24778
+        sub:    28672
+        ranged: 32820
+    status:       normal
+
+  17305880:
+    script:       7th_Cohors_Engineer
+    display_name: 7th Cohors Engineer
+    at:           [-63.870, -0.045, 20.016, 80]
+    render:
+      look:
+        type:  equipped
+        race:  8
+        face:  6
+        head:  4122
+        body:  8221
+        hands: 12317
+        legs:  16413
+        feet:  20509
+        main:  24654
+        sub:   28715
+    status:       normal
+
+  17305881:
+    script:       2nd_Legion_Scout
+    display_name: 2nd Legion Scout
+    at:           [-127.633, 0.000, -0.142, 6]
+    render:
+      look:
+        type:   equipped
+        race:   1
+        face:   5
+        head:   4101
+        body:   8197
+        hands:  12293
+        legs:   16389
+        feet:   20485
+        main:   24778
+        sub:    28672
+        ranged: 32820
+    status:       normal
+
+  17305882:
+    script:       2nd_Legion_Scout
+    display_name: 2nd Legion Scout
+    at:           [-177.023, -0.337, -23.066, 211]
+    render:
+      look:
+        type:   equipped
+        race:   1
+        face:   5
+        head:   4101
+        body:   8197
+        hands:  12293
+        legs:   16389
+        feet:   20485
+        main:   24778
+        sub:    28672
+        ranged: 32820
+    status:       normal
+
+  17305883:
+    script:       2nd_Legion_Scout
+    display_name: 2nd Legion Scout
+    at:           [-214.546, 0.219, 16.719, 12]
+    render:
+      look:
+        type:   equipped
+        race:   1
+        face:   5
+        head:   4101
+        body:   8197
+        hands:  12293
+        legs:   16389
+        feet:   20485
+        main:   24778
+        sub:    28672
+        ranged: 32820
+    status:       normal
+
+  17305884:
+    script:       7th_Cohors_Engineer
+    display_name: 7th Cohors Engineer
+    at:           [-238.825, 0.395, -32.285, 57]
+    render:
+      look:
+        type:  equipped
+        race:  8
+        face:  6
+        head:  4122
+        body:  8221
+        hands: 12317
+        legs:  16413
+        feet:  20509
+        main:  24654
+        sub:   28715
+    status:       normal
+
+  17305885:
+    script:       2nd_Legion_Scout
+    display_name: 2nd Legion Scout
+    at:           [-141.687, -2.283, -57.550, 94]
+    render:
+      look:
+        type:   equipped
+        race:   1
+        face:   5
+        head:   4101
+        body:   8197
+        hands:  12293
+        legs:   16389
+        feet:   20485
+        main:   24778
+        sub:    28672
+        ranged: 32820
+    status:       normal
+
+  17305886:
+    script:       2nd_Legion_Scout
+    display_name: 2nd Legion Scout
+    at:           [-160.993, -0.144, -132.453, 200]
+    render:
+      look:
+        type:   equipped
+        race:   1
+        face:   5
+        head:   4101
+        body:   8197
+        hands:  12293
+        legs:   16389
+        feet:   20485
+        main:   24778
+        sub:    28672
+        ranged: 32820
+    status:       normal
 
   17305887:
     script: blank

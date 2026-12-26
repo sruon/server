@@ -20,8 +20,7 @@ templates:
           feet:  20509
           main:  24660
           sub:   28716
-      spawn:
-        type: [scripted]
+    allegiance: player
 
   Antican_Curule_Aedilis:
     id:      7608
@@ -33,7 +32,7 @@ templates:
       render:
         look:
           type:  standard
-          model: 0
+          model: 1281
         entity_flags: 3
       behaviors:
         aggressive:     true
@@ -125,7 +124,6 @@ templates:
           type:  standard
           model: 428
       behaviors:
-        aggressive: true
         links:      true
       spawn:
         type: [scripted]
@@ -172,8 +170,7 @@ templates:
         entity_flags: 515
         model_size:     1
         hitbox:        12
-      spawn:
-        type: [scripted]
+    allegiance: player
 
   Cornucopieyes:
     id:      7611
@@ -448,7 +445,7 @@ templates:
       render:
         look:
           type:  standard
-          model: 0
+          model: 1710
         entity_flags: 3
       behaviors:
         aggressive:     true
@@ -473,8 +470,6 @@ templates:
           model: 280
       behaviors:
         aggressive: true
-      spawn:
-        type: [scripted]
 
   Goblin_Browbeater:
     id:      7621
@@ -510,8 +505,6 @@ templates:
           model: 1383
       behaviors:
         links: true
-      spawn:
-        type: [scripted]
 
   Grotto_Panopt:
     id:      7622
@@ -571,8 +564,7 @@ templates:
           feet:  20493
           main:  24769
           sub:   28699
-      spawn:
-        type: [scripted]
+    allegiance: player
 
   Izyx:
     id:      7624
@@ -792,9 +784,6 @@ templates:
         entity_flags: 153
         name_prefix:   32
       behaviors:
-        aggressive: true
-      spawn:
-        type: [scripted]
     allegiance: player
 
   Maze_Lurker:
@@ -1345,8 +1334,7 @@ templates:
         animation_sub:   8
         name_prefix:    32
         hitbox:         12
-      spawn:
-        type: [scripted]
+    allegiance: player
 
   Rongelouts_N_Distaud:
     id:         3389
@@ -1368,8 +1356,7 @@ templates:
           feet:  20492
           main:  24863
           sub:   28672
-      spawn:
-        type: [scripted]
+    allegiance: player
 
   Royal_Garrison:
     id:      3402
@@ -1597,7 +1584,7 @@ templates:
       render:
         look:
           type:  standard
-          model: 0
+          model: 3660
         entity_flags: 3
       behaviors:
         aggressive:     true
@@ -1635,7 +1622,7 @@ templates:
       render:
         look:
           type:  standard
-          model: 0
+          model: 3640
         entity_flags: 3
       behaviors:
         aggressive:     true
@@ -1817,8 +1804,43 @@ templates:
           sub:   28804
         model_size:  2
         hitbox:     20
+    allegiance: player
+
+  Tombstone:
+    id:      8496
+    species: orc_statue
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1056
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
       spawn:
-        type: [scripted]
+      stats:
+        hp: 1040
+
+  Excenmille:
+    id:      8497
+    species: elvaan
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2181
+        entity_flags: 3
+      behaviors:
+        true_detection: true
+      spawn:
+    allegiance: player
 
 spawns:
   17129473:
@@ -1865,12 +1887,16 @@ spawns:
     template: Royal_Garrison
   17129494:
     template: Royal_Infantry
+    at:       [409.756, -0.060, 398.123, 14]
+    level:    [50, 50]
   17129495:
     template: Royal_Infantry
   17129496:
     template: Royal_Infantry
   17129497:
     template: Trained_Crab
+    at:       [394.493, -0.185, 408.712, 19]
+    level:    [53, 53]
   17129498:
     template: Trained_Bat
   17129499:
@@ -1919,28 +1945,52 @@ spawns:
     level:    [82, 82]
   17129520:
     template: Knight_Crab
+    at:       [341.759, 0.485, -204.729, 0]
+    level:    [95, 95]
   17129521:
     template: Knight_Crab
+    at:       [339.260, 0.750, -200.947, 0]
+    level:    [95, 95]
   17129522:
     template: Knight_Crab
+    at:       [339.260, 0.750, -200.947, 0]
+    level:    [95, 95]
   17129523:
     template: Knight_Crab
+    at:       [337.665, 0.671, -202.718, 0]
+    level:    [70, 71]
   17129524:
     template: Knight_Crab
+    at:       [339.260, 1.029, -200.948, 119]
+    level:    [70, 71]
   17129525:
     template: Knight_Crab
+    at:       [337.665, 1.111, -202.718, 93]
+    level:    [72, 72]
   17129526:
     template: Knight_Crab
+    at:       [337.760, 0.728, -201.598, 0]
+    level:    [70, 72]
   17129527:
     template: Knight_Crab
+    at:       [341.103, 1.305, -201.137, 85]
+    level:    [70, 70]
   17129528:
     template: Knight_Crab
+    at:       [341.076, 1.070, -200.964, 206]
+    level:    [95, 95]
   17129529:
     template: Knight_Crab
+    at:       [341.514, 1.310, -199.610, 168]
+    level:    [95, 95]
   17129530:
     template: Knight_Crab
+    at:       [341.515, 1.310, -199.609, 69]
+    level:    [95, 95]
   17129531:
     template: Knight_Crab
+    at:       [341.514, 0.990, -199.610, 163]
+    level:    [95, 95]
   17129532:
     template: Lambton_Worm
     at:       [334.944, 0.328, -197.745, 162]
@@ -2010,40 +2060,70 @@ spawns:
     template: Norvallen_Knight
   17129561:
     template: Rongelouts_N_Distaud
+    at:       [-160.618, 20.500, -146.758, 0]
+    level:    [70, 70]
   17129562:
     template: Zazarg
+    at:       [-154.852, 19.588, -147.936, 0]
+    level:    [70, 70]
   17129563:
     template: Romaa_Mihgo
+    at:       [-161.256, 19.500, -153.973, 0]
+    level:    [70, 70]
   17129564:
     template: Iron_Ram_Knight
+    at:       [-159.223, 20.315, -147.855, 150]
+    level:    [66, 66]
   17129565:
     template: Iron_Ram_Knight
+    at:       [-159.482, 20.211, -149.326, 158]
+    level:    [66, 66]
   17129566:
     template: 7th_Cohors_Legionnaire
+    at:       [-160.905, 19.500, -154.840, 0]
+    level:    [66, 66]
   17129567:
     template: 7th_Cohors_Legionnaire
+    at:       [-155.643, 19.545, -150.782, 221]
+    level:    [66, 66]
   17129568:
     template: Cobra_Mercenary
+    at:       [-158.873, 19.525, -152.771, 91]
+    level:    [66, 66]
   17129569:
     template: Cobra_Mercenary
+    at:       [-157.849, 19.523, -151.431, 93]
+    level:    [66, 66]
   17129570:
     template: One-eyed_Gwajboj_S
     script:   One-eyed_Gwajboj
+    at:       [-152.161, 19.829, -78.447, 0]
+    level:    [78, 78]
   17129571:
     template: Orcish_Gladiator_past
     script:   Orcish_Gladiator
+    at:       [-47.025, 10.186, -136.150, 253]
+    level:    [66, 66]
   17129572:
     template: Orcish_Gladiator_past
     script:   Orcish_Gladiator
+    at:       [-53.690, 10.603, -140.003, 49]
+    level:    [66, 66]
   17129573:
     template: Orcish_Gladiator_past
     script:   Orcish_Gladiator
+    at:       [-54.932, 10.654, -137.154, 228]
+    level:    [66, 66]
   17129574:
     template: Orcish_Gladiator_past
     script:   Orcish_Gladiator
+    at:       [-51.825, 10.496, -140.813, 120]
+    level:    [66, 66]
   17129575:
     template: Orcish_Hexspinner_past
     script:   Orcish_Hexspinner
+    at:       [-40.628, 10.696, -136.818, 206]
+    level:    [68, 68]
   17129576:
     template: Nickel_Quadav
     at:       [-199.834, 19.500, -79.904]
@@ -2058,123 +2138,196 @@ spawns:
     level:    [75, 75]
   17129579:
     template: Nickel_Quadav
+    at:       [-197.020, 19.530, -83.231, 252]
+    level:    [66, 66]
   17129580:
     template: Ruby_Quadav
     at:       [-202.087, 19.500, -79.464]
     level:    [75, 75]
   17129581:
     template: Yagudo_Missionary
+    at:       [-205.446, 10.469, -223.260, 126]
+    level:    [66, 66]
   17129582:
     template: Yagudo_Missionary
+    at:       [-201.452, 10.549, -218.782, 201]
+    level:    [66, 66]
   17129583:
     template: Yagudo_Missionary
+    at:       [-212.496, 9.702, -214.728, 182]
+    level:    [66, 66]
   17129584:
     template: Yagudo_Missionary
+    at:       [-202.635, 10.172, -223.183, 24]
+    level:    [66, 66]
   17129585:
     template: Yagudo_Abbot_outdoor_S
     script:   Yagudo_Abbot
+    at:       [-199.179, 10.216, -223.997, 117]
+    level:    [68, 68]
   17129586:
     template: Orcish_Gladiator_past
     script:   Orcish_Gladiator
+    at:       [2.838, 10.259, -65.994, 252]
+    level:    [66, 66]
   17129587:
     template: Orcish_Gladiator_past
     script:   Orcish_Gladiator
+    at:       [-5.505, 11.729, -61.278, 98]
+    level:    [66, 66]
   17129588:
     template: Orcish_Gladiator_past
     script:   Orcish_Gladiator
+    at:       [-0.658, 10.812, -62.366, 63]
+    level:    [66, 66]
   17129589:
     template: Orcish_Hexspinner_past
     script:   Orcish_Hexspinner
+    at:       [-5.592, 11.658, -59.175, 182]
+    level:    [68, 68]
   17129590:
     template: Orcish_Hexspinner_past
     script:   Orcish_Hexspinner
+    at:       [4.001, 10.367, -65.417, 58]
+    level:    [68, 68]
   17129591:
     template: Nickel_Quadav
+    at:       [-139.422, 10.535, -38.298, 216]
+    level:    [66, 66]
   17129592:
     template: Nickel_Quadav
+    at:       [-139.291, 10.526, -38.455, 217]
+    level:    [66, 66]
   17129593:
     template: Nickel_Quadav
+    at:       [-139.061, 10.545, -38.743, 70]
+    level:    [66, 66]
   17129594:
     template: Ruby_Quadav
+    at:       [-145.307, 10.065, -40.401, 53]
+    level:    [68, 68]
   17129595:
     template: Ruby_Quadav
+    at:       [-141.757, 11.506, -45.461, 44]
+    level:    [68, 68]
   17129596:
     template: Yagudo_Missionary
+    at:       [-169.214, 10.012, -259.795, 185]
+    level:    [66, 66]
   17129597:
     template: Yagudo_Missionary
+    at:       [-169.051, 9.782, -257.015, 179]
+    level:    [66, 66]
   17129598:
     template: Yagudo_Missionary
+    at:       [-156.988, 10.584, -261.021, 83]
+    level:    [66, 66]
   17129599:
     template: Yagudo_Abbot_outdoor_S
     script:   Yagudo_Abbot
+    at:       [-166.477, 9.760, -257.375, 161]
+    level:    [68, 68]
   17129600:
     template: Yagudo_Abbot_outdoor_S
     script:   Yagudo_Abbot
+    at:       [-167.313, 10.274, -259.195, 118]
+    level:    [68, 68]
   17129601:
     template: Young_Behemoth
+    at:       [400.703, -0.500, 438.109, 44]
+    level:    [80, 80]
   17129602:
-    script: Arch_Ahriman
-    at:     [-145.617, 1.221, 182.235, 150]
+    template: Arch_Ahriman
+    at:       [-145.617, 1.221, 182.235, 150]
+    level:    [80, 80]
   17129603:
-    script: Volker
+    template: Volker
+    at:       [-146.262, 1.454, 182.164, 251]
+    level:    [80, 80]
   17129604:
-    script: Nicolaus
+    template: Nicolaus
+    at:       [-145.617, 1.221, 182.235, 150]
+    level:    [80, 80]
   17129605:
-    script: Five_Moons
+    template: Five_Moons
+    at:       [-145.617, 1.221, 182.235, 150]
+    level:    [80, 80]
   17129606:
     template: Giddy_Bomb
   17129607:
     template: Giddy_Bomb
+    at:       [85.146, 10.516, 60.265, 4]
+    level:    [75, 75]
   17129608:
     template: Giddy_Bomb
+    at:       [149.350, 10.477, 18.135, 115]
+    level:    [75, 75]
   17129609:
     template: Giddy_Bomb
+    at:       [278.983, 10.544, 20.888, 180]
+    level:    [75, 75]
   17129610:
     template: Goblin_Reaver
   17129611:
     template: Goblin_Reaver
+    at:       [98.416, 10.542, 10.862, 141]
+    level:    [75, 75]
   17129612:
     script: Klara
-    at:     [159.500, 0.750, -60.000, 128]
+    at: [159.500, 0.750, -60.000, 128]
   17129613:
-    script: Fangmonger_Colossus
-    at:     [388.500, -0.375, 399.299, 224]
+    template: Fangmonger_Colossus
+    at:       [388.500, -0.375, 399.299, 224]
+    level:    [80, 80]
   17129614:
-    script: Tombstone
-    at:     [400.000, 0.500, 425.000, 64]
+    template: Tombstone
+    at:       [400.000, 0.500, 425.000, 64]
+    level:    [72, 72]
   17129615:
-    script: Tombstone
-    at:     [417.864, -1.329, 393.000, 160]
+    template: Tombstone
+    at:       [417.864, -1.329, 393.000, 160]
+    level:    [72, 72]
   17129616:
-    script: Tombstone
-    at:     [402.390, -0.097, 390.000, 192]
+    template: Tombstone
+    at:       [402.390, -0.097, 390.000, 192]
+    level:    [72, 72]
   17129617:
-    script: Tombstone
-    at:     [390.000, -0.273, 415.000]
+    template: Tombstone
+    at:       [390.000, -0.273, 415.000, 0]
+    level:    [72, 72]
   17129618:
-    script: Tombstone
-    at:     [419.157, -0.500, 422.772, 96]
+    template: Tombstone
+    at:       [419.157, -0.500, 422.772, 96]
+    level:    [72, 72]
   17129619:
-    script: Tombstone
-    at:     [428.382, 0.175, 404.233, 128]
+    template: Tombstone
+    at:       [428.832, 0.175, 404.233, 128]
+    level:    [72, 72]
   17129620:
-    script: Excenmille
-    at:     [404.220, -0.962, 407.000, 64]
+    template: Excenmille
+    at:       [404.220, -0.962, 407.000, 64]
+    level:    [75, 75]
   17129621:
-    script: Maxcimille
-    at:     [404.540, -0.500, 410.000, 192]
+    template: Maxcimille
+    at:       [404.541, -0.500, 410.000, 192]
+    level:    [75, 75]
   17129622:
-    script: Bostillette
-    at:     [439.313, -0.513, 394.134, 135]
+    template: Bostillette
+    at:       [440.000, -0.500, 394.000, 0]
+    level:    [75, 75]
   17129623:
     template: Spikehelm_Argok
-    level:    [139, 139]
+    at:       [239.968, 19.500, -356.790, 187]
+    level:    [115, 115]
   17129624:
     template: Tethys
-    level:    [139, 139]
+    at:       [245.104, 19.594, -356.286, 187]
+    level:    [115, 115]
   17129625:
     template: Antican_Curule_Aedilis
-    level:    [139, 139]
+    at:       [248.184, 19.684, -351.506, 187]
+    level:    [115, 115]
   17129626:
     template: Garmatur_the_Merciless
-    level:    [139, 139]
+    at:       [235.574, 19.263, -354.790, 187]
+    level:    [115, 115]

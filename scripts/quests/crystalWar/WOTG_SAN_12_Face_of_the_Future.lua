@@ -82,10 +82,7 @@ quest.sections =
             ['Scrape_Mark'] =
             {
                 onTrigger = function(player, npc)
-                    -- NOTE: Progress of 4 is required for instance entry.  Followup event to
-                    -- register for the instance is Event 103, Params: 0, 0, 61
-
-                    if quest:getVar(player , 'Prog') == 3 then
+                    if quest:getVar(player, 'Prog') == 3 then
                         return quest:progressEvent(1)
                     end
                 end,
@@ -106,17 +103,6 @@ quest.sections =
                 [2] = function(player, csid, option, npc)
                     quest:setVar(player, 'Prog', 6)
                     player:setPos(13.29, -0.104, -59.417, 253, xi.zone.GHELSBA_OUTPOST)
-                end,
-            },
-        },
-
-        [xi.zone.EVERBLOOM_HOLLOW] =
-        {
-            onEventFinish =
-            {
-                [10000] = function(player, csid, option, npc)
-                    quest:setVar(player, 'Prog', 5)
-                    player:setPos(-184.678, -0.266, -112.093, 101, xi.zone.YUGHOTT_GROTTO)
                 end,
             },
         },

@@ -113,21 +113,6 @@ mission.sections =
                 end,
             },
         },
-
-        [xi.zone.EVERBLOOM_HOLLOW] =
-        {
-            onEventFinish =
-            {
-                [10000] = function(player, csid, option, npc)
-                    -- TODO: The assumption for this mission script is to catch Event 10000 which is
-                    -- sent once the battlefield has been cleared.  This needs to be verified upon
-                    -- implementation of the instance.
-
-                    player:setMissionStatus(mission.areaId, 2)
-                    player:setPos(302.747, -1, -174.367, 31, xi.zone.BATALLIA_DOWNS_S)
-                end,
-            },
-        },
     },
 
     {
