@@ -76,6 +76,7 @@
 #include "data/enums/claim_type.h"
 #include "data/enums/mob_mod.h"
 #include "data/enums/recast.h"
+#include "instance.h"
 #include "ipc_client.h"
 #include "item_container.h"
 #include "items/item_equipment.h"
@@ -3062,11 +3063,19 @@ void CCharEntity::endCurrentEvent()
         TradeContainer->Clean();
     }
 
+    const auto endedEvent = currentEvent->eventId;
+
     currentEvent->reset();
     eventPreparation->reset();
     setLocked(false);
     m_isPCHidden = false;
     m_Substate   = CHAR_SUBSTATE::SUBSTATE_NONE;
+
+    if (PInstance)
+    {
+        PInstance->onEventEnd(this, endedEvent);
+    }
+
     tryStartNextEvent();
 }
 

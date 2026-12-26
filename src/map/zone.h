@@ -256,7 +256,8 @@ public:
     auto areaByRunId(uint32 runId) const -> CZoneEntities*; // nullptr once that run has ended
     void forEachArea(FnRef<void(CZoneEntities&)> func);
 
-    auto createInstance(const InstanceRecord& record) -> CInstance*;
+    auto createInstance(const InstanceRecord& record, std::map<std::string, uint32> settings) -> CInstance*;
+    auto findOpenInstance(const InstanceRecord& record, const std::map<std::string, uint32>& settings, uint8 players) const -> CInstance*; // a run others can still join
 
     void createZoneTimers();
 

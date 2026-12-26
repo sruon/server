@@ -27,10 +27,12 @@
 #include "data/datasets/zones/mobs/dataset.h"
 #include "data/datasets/zones/npcs/dataset.h"
 #include "data/enums/assault_mission.h"
-#include "data/enums/instance_kind.h"
+#include "data/enums/instance_entrance_type.h"
+#include "data/enums/key_item.h"
 #include "data/enums/zone.h"
 #include "data/enums/zone_overlay.h"
 
+#include <map>
 #include <string>
 #include <string_view>
 #include <utility>
@@ -56,14 +58,28 @@ struct InstanceMusicData
 // An NPC in another zone that lets players in.
 struct InstanceEntranceData
 {
-    std::string   Name;
-    xi::ZoneId    Zone{};
-    std::string   Npc;
-    uint16        Event{};
-    uint32        Confirm{};
-    uint16        MemberEvent{};
-    uint8         Area{};
-    Maybe<uint32> ReadyStatus;
+    std::string              Name;
+    xi::ZoneId               Zone{};
+    std::string              Npc;
+    xi::InstanceEntranceType Type{};
+    uint16                   Event{};
+    uint32                   Confirm{};
+    uint16                   EnterEvent{}; // the leader's, once it is their turn
+    uint16                   MemberEvent{};
+    uint8                    Area{};
+    Maybe<uint32>            ReadyStatus;
+    uint8                    Options{}; // choices in the menu
+    std::vector<uint8>       Levels;    // shown in the menu
+    std::string              Closed;    // message for those who can enter nothing
+
+    auto operator==(const InstanceEntranceData&) const -> bool = default;
+};
+
+struct InstanceRequirementData
+{
+    xi::KeyItem KeyItem{};
+    bool        Consume{};
+    bool        LeaderOnly{};
 };
 
 struct InstanceOutcomeData
@@ -71,7 +87,6 @@ struct InstanceOutcomeData
     Maybe<uint16>     Event; // none sends players out at once
     bool              Cutscene{};
     bool              ManualRelease{};
-    Maybe<uint32>     Progress; // only for a win
     Maybe<position_t> At;
 };
 
@@ -96,12 +111,18 @@ struct InstanceAssaultData
 struct InstanceData
 {
     std::string                     Name;
-    xi::InstanceKind                Kind{};
-    std::string                     Entrance;    // empty when only a script starts it
-    uint8                           Slot{};      // the entrance's menu option, 0 when it has no menu
-    std::vector<uint32>             Args;        // entrance event parameters, when it has no menu
-    xi::ZoneOverlay                 Overlay{};   // None uses the zone's own entities
-    uint8                           TimeLimit{}; // minutes
+    std::string                     Entrance;   // empty when only a script starts it
+    uint8                           Slot{};     // the entrance's menu option, 0 when it has no menu
+    uint16                          ClientId{}; // what the client knows it by, 0 when it does not
+    std::vector<uint32>             Args;       // entrance event parameters, when it has no menu
+    Maybe<InstanceRequirementData>  Requires;
+    bool                            Traded{};   // only a trade opens it, the menu does not have it
+    bool                            Alliance{}; // the whole alliance goes in, not just the party
+    uint8                           MinLevel{};
+    uint8                           MinPlayers{}; // players who have to go in together
+    uint8                           Shared{};     // players one run holds when others can join it, 0 when they can not
+    xi::ZoneOverlay                 Overlay{};    // None uses the zone's own entities
+    uint8                           TimeLimit{};  // minutes
     position_t                      Start{};
     InstanceOutcomeData             Win{};
     InstanceOutcomeData             Fail{};
@@ -110,6 +131,9 @@ struct InstanceData
     InstanceMusicData               Music{};
     std::vector<InstanceEntityData> Mobs;
     std::vector<InstanceEntityData> Npcs;
+
+    std::map<std::string, std::vector<InstanceEntityData>> Groups; // mobs that stay down until the script brings up their group
+    std::map<std::string, position_t>                      Warps;
 };
 
 struct Instances
@@ -118,8 +142,9 @@ struct Instances
     std::vector<InstanceData>         Records;
 };
 
-// The entities an instance lists. Both throw when a name or an id matches nothing.
-auto pickMobs(const InstanceData& instance, const Mobs& mobs) -> std::vector<MobSpawnData>;
+// The entities an instance lists. These throw when a name or an id matches nothing.
+auto pickMobs(const InstanceData& instance, const Mobs& mobs) -> std::vector<MobSpawnData>; // those of its groups too
+auto pickGroups(const InstanceData& instance, const Mobs& mobs) -> std::map<std::string, std::vector<uint32>>;
 auto pickNpcs(const InstanceData& instance, const Npcs& npcs) -> Npcs;
 
 } // namespace xi::data

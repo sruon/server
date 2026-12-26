@@ -68,6 +68,7 @@
 #include "data/datasets/zones/npcs/dataset.h"
 
 class IPP;
+struct InstanceRecord;
 
 namespace xi
 {
@@ -95,6 +96,15 @@ class CPetEntity;
 class CCharEntity;
 class CBattlefield;
 class CItem;
+
+namespace xi::data
+{
+
+struct InstanceAssaultData;
+struct InstanceRequirementData;
+
+} // namespace xi::data
+
 class CInstance;
 class CMobSkill;
 class CPetSkill;
@@ -510,16 +520,27 @@ auto OnFishingCheck(CCharEntity* PChar, uint8 areaId) -> std::vector<uint32>;
 
 auto OnCanUseSpell(CBattleEntity* PChar, CSpell* Spell) -> bool; // triggers when CanUseSpell is invoked on spell.cpp for PCs only
 
-auto GetCachedInstanceScript(xi::ZoneId zoneId, const std::string& name) -> sol::table;
+auto GetInstanceEntrance(const CLuaBaseEntity* PLuaNpc) -> sol::object;
+auto AssaultToTable(const Maybe<xi::data::InstanceAssaultData>& assault) -> sol::object;
 
-void OnInstanceZoneIn(CCharEntity* PChar, CInstance* PInstance);
-void AfterInstanceRegister(CBaseEntity* PChar);                           // triggers after a character is registered and zoned into an instance (the first time)
-void OnInstanceTimeUpdate(CInstance* PInstance, uint32 seconds);          // triggers every second for an instance, with the elapsed seconds
-void OnInstanceFailure(CInstance* PInstance);                             // triggers when an instance is failed
-void OnInstanceCreatedCallback(CCharEntity* PChar, CInstance* PInstance); // triggers when an instance is created (per character - waiting outside for entry)
-void OnInstanceCreated(CInstance* PInstance);                             // triggers when an instance is created (instance setup)
-void OnInstanceProgressUpdate(CInstance* PInstance);
+// What is wrong with the steps of an instance, or of its kind. Empty when nothing is.
+
+// What is wrong with the steps in an instance's script. Empty when nothing is.
+auto FindInstanceMistake(xi::ZoneId zoneId, const InstanceRecord& record) -> std::string;
+
+void OnInstanceCreated(CInstance* PInstance, CCharEntity* PLeader); // its entities exist, but none of its mobs are up yet
+void OnInstanceReady(CCharEntity* PChar, CInstance* PInstance);     // answers whoever asked for it, with nullptr when it could not be created
+void OnInstanceFirstEnter(CBaseEntity* PChar);                      // once per player, shortly after they arrive
+void OnInstanceTick(CInstance* PInstance, uint32 seconds);          // every second until the run is decided, with the elapsed seconds
+void OnInstanceTimeWarning(CInstance* PInstance, uint32 seconds);   // the seconds left
+void OnInstanceWipe(CInstance* PInstance);
+void OnInstanceProgress(CInstance* PInstance);
+void OnInstanceGroupDefeated(CInstance* PInstance, const std::string& group);
+void OnInstanceLeave(CCharEntity* PChar, CInstance* PInstance);
+void OnInstanceGone(const CInstance* PInstance); // drops what scripts stored for the run
+auto GetInstanceData(const CInstance* PInstance) -> sol::table;
 void OnInstanceComplete(CInstance* PInstance);
+void OnInstanceFail(CInstance* PInstance);
 
 auto GetMobRespawnTime(uint32 mobid) -> uint32;
 void DisallowRespawn(uint32 mobid, bool allowRespawn);

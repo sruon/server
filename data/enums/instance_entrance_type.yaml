@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../schemas/enums/_enum.schema.json
+
+meta:
+  cpp:
+    underlying: uint8_t
+
+# How an entrance takes a party in.
+values:
+  menu:    0 # The leader's event waits for the run, then takes everyone in.
+  queue:   1 # The leader applies, and the party goes in when it is their turn.
+  instant: 2 # Nothing to wait for. The leader's event is also what takes them in.

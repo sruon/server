@@ -21,6 +21,7 @@
 
 #include "instanceutils.h"
 
+#include "ai/ai_container.h"
 #include "common/database.h"
 #include "common/logging.h"
 #include "common/types/hash_map.h"
@@ -29,6 +30,7 @@
 #include "entities/mob_entity.h"
 #include "entities/npc_entity.h"
 #include "instance.h"
+#include "itemutils.h"
 #include "lua/luautils.h"
 #include "mobutils.h"
 #include "zone.h"
@@ -67,6 +69,50 @@ auto zoneName(const xi::ZoneId zoneId) -> std::string
     return {};
 }
 
+void checkItems(const xi::ZoneId zoneId, const std::string& instance, const std::vector<xi::data::LootRollData>& rolls)
+{
+    const auto check = [&](const std::string& item)
+    {
+        if (item != "nothing" && !xi::items::lookupIdByName(item))
+        {
+            ShowCriticalFmt("{} is not valid: instance '{}' names unknown or ambiguous item '{}'", xi::data::zoneFilePath(zoneId, "instances"), instance, item);
+            std::exit(-1);
+        }
+    };
+
+    for (const auto& roll : rolls)
+    {
+        if (roll.OneOf.empty())
+        {
+            check(roll.Item);
+        }
+
+        for (const auto& [item, weight] : roll.OneOf)
+        {
+            check(item);
+        }
+    }
+}
+
+// A script nothing uses would go unnoticed.
+void checkScripts(const xi::ZoneId zoneId, const xi::data::Instances& instances)
+{
+    const auto directory = fmt::format("./scripts/instances/{}", zoneName(zoneId));
+    if (!std::filesystem::is_directory(directory))
+    {
+        return;
+    }
+
+    for (const auto& entry : std::filesystem::directory_iterator(directory))
+    {
+        if (!std::ranges::contains(instances.Records, entry.path().stem().string(), &xi::data::InstanceData::Name))
+        {
+            ShowCriticalFmt("{} is not valid: it has no instance for {}", xi::data::zoneFilePath(zoneId, "instances"), entry.path().generic_string());
+            std::exit(-1);
+        }
+    }
+}
+
 auto findRecord(const xi::ZoneId zoneId, const std::string& name) -> const InstanceRecord*
 {
     const auto zoneRecords = records.find(zoneId);
@@ -88,16 +134,31 @@ auto makeRecord(const xi::ZoneId zoneId, const xi::data::InstanceData& instance,
 {
     try
     {
+        const auto entrance = [&]() -> Maybe<xi::data::InstanceEntranceData>
+        {
+            const auto& entrances = GetCatalog(zoneId)->Entrances;
+            const auto  found     = std::ranges::find(entrances, instance.Entrance, &xi::data::InstanceEntranceData::Name);
+            if (found == entrances.end())
+            {
+                return std::nullopt;
+            }
+
+            return *found;
+        }();
+
         InstanceRecord record{
             .Data       = instance,
             .ScriptPath = GetScriptPath(zoneId, instance.Name),
+            .Entrance   = entrance,
             .Mobs       = xi::data::pickMobs(instance, mobs),
             .Npcs       = xi::data::pickNpcs(instance, npcs),
+            .Groups     = xi::data::pickGroups(instance, mobs),
         };
 
-        if (!std::filesystem::exists(record.ScriptPath))
+        if (const auto mistake = luautils::FindInstanceMistake(zoneId, record); !mistake.empty())
         {
-            throw std::runtime_error(fmt::format("instance '{}' has no script at {}", instance.Name, record.ScriptPath));
+            ShowCriticalFmt("{} is not valid: {}", record.ScriptPath, mistake);
+            std::exit(-1);
         }
 
         const auto& templates = mobutils::GetTemplates(zoneId);
@@ -135,11 +196,11 @@ auto makeRecord(const xi::ZoneId zoneId, const xi::data::InstanceData& instance,
     }
 }
 
-void createInstance(CZone* PZone, const InstanceRecord& record, CCharEntity* PRequester)
+void createInstance(CZone* PZone, const InstanceRecord& record, std::map<std::string, uint32> settings, CCharEntity* PRequester)
 {
     TracyZoneScoped;
 
-    auto* PInstance = PZone->createInstance(record);
+    auto* PInstance = PZone->createInstance(record, std::move(settings));
 
     zoneutils::InsertInstanceEntities(PInstance, record);
 
@@ -169,8 +230,18 @@ void createInstance(CZone* PZone, const InstanceRecord& record, CCharEntity* PRe
             luautils::OnNpcSpawn(PNpc);
         });
 
-    luautils::OnInstanceCreatedCallback(PRequester, PInstance);
-    luautils::OnInstanceCreated(PInstance);
+    luautils::OnInstanceCreated(PInstance, PRequester);
+
+    PInstance->ForEachMob(
+        [&](CMobEntity* PMob)
+        {
+            if (PMob->m_SpawnType == xi::SpawnType::Normal && !PMob->PAI->IsSpawned() && !PInstance->inGroup(PMob->id))
+            {
+                PMob->Spawn();
+            }
+        });
+
+    luautils::OnInstanceReady(PRequester, PInstance);
 }
 
 } // namespace
@@ -197,7 +268,34 @@ void LoadCatalog()
             }
         }
 
+        for (const auto& instance : instances->Records)
+        {
+            if (instance.Assault)
+            {
+                checkItems(zoneId, instance.Name, instance.Assault->Appraisal);
+                checkItems(zoneId, instance.Name, instance.Assault->Bonus);
+            }
+        }
+
         catalog.emplace(zoneId, std::move(*instances));
+    }
+
+    // An NPC that leads to several zones is listed in each of them.
+    for (const auto& [zoneId, instances] : catalog)
+    {
+        for (const auto& entrance : instances.Entrances)
+        {
+            const auto differs = [&](const InstanceEntrance& other)
+            {
+                return !(other.Data == entrance);
+            };
+
+            if (std::ranges::any_of(GetEntrances(entrance.Zone, entrance.Npc), differs))
+            {
+                ShowCriticalFmt("{} is not valid: entrance '{}' differs from the one another zone has for NPC '{}'", xi::data::zoneFilePath(zoneId, "instances"), entrance.Name, entrance.Npc);
+                std::exit(-1);
+            }
+        }
     }
 }
 
@@ -210,6 +308,23 @@ auto GetCatalog(const xi::ZoneId zoneId) -> const xi::data::Instances*
     }
 
     return &instances->second;
+}
+
+auto GetEntrances(const xi::ZoneId zoneId, const std::string& npc) -> std::vector<InstanceEntrance>
+{
+    std::vector<InstanceEntrance> entrances;
+    for (const auto& [destination, instances] : catalog)
+    {
+        for (const auto& entrance : instances.Entrances)
+        {
+            if (entrance.Zone == zoneId && entrance.Npc == npc)
+            {
+                entrances.push_back({ .Destination = destination, .Data = entrance, .Instances = instances.Records });
+            }
+        }
+    }
+
+    return entrances;
 }
 
 auto GetExit(const xi::ZoneId zoneId, const xi::ZoneId previousZone) -> xi::data::InstanceExitData
@@ -241,6 +356,8 @@ void LoadZone(const xi::ZoneId zoneId, const xi::data::Mobs& mobs, const xi::dat
         return;
     }
 
+    checkScripts(zoneId, *instances);
+
     for (const auto& instance : instances->Records)
     {
         if (instance.Overlay == xi::ZoneOverlay::None)
@@ -269,25 +386,17 @@ auto GetScriptPath(const xi::ZoneId zoneId, const std::string& name) -> std::str
         return found->second;
     }
 
-    const auto zone        = zoneName(zoneId);
-    const auto assaultPath = fmt::format("./scripts/assaults/{}/{}.lua", zone, name);
-    const auto isAssault   = std::filesystem::exists(assaultPath);
-    const auto path        = [&]
+    const auto path = fmt::format("./scripts/instances/{}/{}.lua", zoneName(zoneId), name);
+
+    if (std::filesystem::exists(path))
     {
-        if (isAssault)
-        {
-            return assaultPath;
-        }
-
-        return fmt::format("./scripts/zones/{}/instances/{}.lua", zone, name);
-    }();
-
-    luautils::LoadLuaObjectFromFile(path, isAssault);
+        luautils::LoadLuaObjectFromFile(path);
+    }
 
     return zonePaths.emplace(name, path).first->second;
 }
 
-void RequestInstance(const xi::ZoneId zoneId, const std::string& name, CCharEntity* PRequester)
+void RequestInstance(const xi::ZoneId zoneId, const std::string& name, std::map<std::string, uint32> settings, const uint8 players, CCharEntity* PRequester)
 {
     // Asking again before the first request is served would start a second run.
     if (std::ranges::contains(requests, PRequester->id, &InstanceRequest::CharId))
@@ -295,7 +404,7 @@ void RequestInstance(const xi::ZoneId zoneId, const std::string& name, CCharEnti
         return;
     }
 
-    requests.push_back({ .CharId = PRequester->id, .ZoneId = zoneId, .Name = name });
+    requests.push_back({ .CharId = PRequester->id, .ZoneId = zoneId, .Name = name, .Settings = std::move(settings), .Players = players });
 }
 
 // NOTE: This used to be multithreaded, but was starting to cause problems with repeated loading
@@ -333,10 +442,17 @@ auto CheckInstance(Scheduler& scheduler, MapConfig config) -> Task<void>
     if (!PZone || !record)
     {
         ShowErrorFmt("CheckInstance: zone {} is not loaded or has no instance '{}'", static_cast<uint16>(request.ZoneId), request.Name);
+        luautils::OnInstanceReady(PRequester, nullptr);
         co_return;
     }
 
-    createInstance(PZone, *record, PRequester);
+    if (auto* PInstance = PZone->findOpenInstance(*record, request.Settings, request.Players))
+    {
+        luautils::OnInstanceReady(PRequester, PInstance);
+        co_return;
+    }
+
+    createInstance(PZone, *record, request.Settings, PRequester);
 }
 
 }; // namespace instanceutils

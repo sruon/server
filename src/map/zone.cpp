@@ -415,7 +415,8 @@ void CZone::LoadZoneSettings(const std::optional<xi::data::ZoneSettings>& settin
             m_BattlefieldHandler = new CBattlefieldHandler(this);
         }
 
-        if ((m_miscMask & xi::ZoneMisc::Treasure) != xi::ZoneMisc::None)
+        // Everyone in the zone shares this one. Runs of an instance have nothing to share.
+        if ((m_miscMask & xi::ZoneMisc::Treasure) != xi::ZoneMisc::None && (m_zoneType & xi::ZoneType::Instanced) == xi::ZoneType::Unknown)
         {
             m_TreasurePool = new CTreasurePool(TreasurePoolType::Zone);
         }
@@ -831,11 +832,6 @@ void CZone::DecreaseZoneCounter(CCharEntity* PChar)
     {
         PChar->StatusEffectContainer->DelStatusEffectSilent(xi::StatusEffect::LevelRestriction);
         PChar->PInstance = nullptr;
-
-        if (PInstance->CharListEmpty() && !PInstance->Failed() && !PInstance->Completed())
-        {
-            PInstance->SetWipeTime(PInstance->GetElapsedTime(timer::now()));
-        }
     }
 }
 
@@ -879,6 +875,14 @@ void CZone::IncreaseZoneCounter(CCharEntity* PChar)
         return;
     }
 
+    auto* PInstance = PChar->PInstance;
+
+    const auto firstEntry = PInstance && PInstance->CheckFirstEntry(PChar->id);
+    if (const auto& spot = PChar->loc.p; PInstance && (firstEntry || (spot.x == 0.f && spot.y == 0.f && spot.z == 0.f)))
+    {
+        PChar->loc.p = PInstance->GetEntryLoc();
+    }
+
     area.InsertPC(PChar);
 
     if (!instanced)
@@ -888,8 +892,6 @@ void CZone::IncreaseZoneCounter(CCharEntity* PChar)
         return;
     }
 
-    auto* PInstance = PChar->PInstance;
-    luautils::OnInstanceZoneIn(PChar, PInstance);
     CharZoneIn(PChar);
 
     if (PInstance->GetLevelCap() > 0)
@@ -897,10 +899,9 @@ void CZone::IncreaseZoneCounter(CCharEntity* PChar)
         PChar->StatusEffectContainer->AddStatusEffect(xi::StatusEffect::LevelRestriction, static_cast<uint16>(xi::StatusEffect::LevelRestriction), PInstance->GetLevelCap(), 0s, 0s);
     }
 
-    if (PInstance->CheckFirstEntry(PChar->id))
+    if (firstEntry)
     {
-        PChar->loc.p = PInstance->GetEntryLoc();
-        PChar->PAI->QueueAction(queueAction_t(400ms, false, luautils::AfterInstanceRegister));
+        PChar->PAI->QueueAction(queueAction_t(400ms, false, luautils::OnInstanceFirstEnter));
     }
 }
 
@@ -909,7 +910,7 @@ auto CZone::rejoinInstance(CCharEntity* PChar) const -> bool
 {
     const auto isEntering = [&](const std::unique_ptr<CInstance>& PInstance)
     {
-        return PInstance.get() == PChar->PInstance;
+        return PInstance.get() == PChar->PInstance && !PInstance->released();
     };
 
     if (std::ranges::any_of(instances_, isEntering))
@@ -920,7 +921,7 @@ auto CZone::rejoinInstance(CCharEntity* PChar) const -> bool
     PChar->PInstance = nullptr;
     for (const auto& PInstance : instances_)
     {
-        if (PInstance->CharRegistered(PChar))
+        if (PInstance->CharRegistered(PChar) && !PInstance->released())
         {
             PChar->PInstance = PInstance.get();
         }
@@ -1122,13 +1123,14 @@ auto CZone::ZoneServer(timer::time_point tick) -> Task<void>
 
     const auto isOver = [](const std::unique_ptr<CInstance>& PInstance)
     {
-        return (PInstance->Failed() || PInstance->Completed()) && PInstance->CharListEmpty();
+        return PInstance->released() && PInstance->CharListEmpty();
     };
 
     // Finding the players goes through every instance, so none may be gone from the list yet.
     for (const auto& PInstance : instances_ | std::views::filter(isOver))
     {
         PInstance->unregisterChars();
+        luautils::OnInstanceGone(PInstance.get());
     }
 
     std::erase_if(instances_, isOver);
@@ -1507,11 +1509,28 @@ void CZone::forEachArea(FnRef<void(CZoneEntities&)> func)
     }
 }
 
-auto CZone::createInstance(const InstanceRecord& record) -> CInstance*
+auto CZone::createInstance(const InstanceRecord& record, std::map<std::string, uint32> settings) -> CInstance*
 {
     TracyZoneScoped;
 
-    return instances_.emplace_back(std::make_unique<CInstance>(scheduler_, config_, this, record)).get();
+    return instances_.emplace_back(std::make_unique<CInstance>(scheduler_, config_, this, record, std::move(settings))).get();
+}
+
+auto CZone::findOpenInstance(const InstanceRecord& record, const std::map<std::string, uint32>& settings, const uint8 players) const -> CInstance*
+{
+    const auto found = std::ranges::find_if(
+        instances_,
+        [&](const std::unique_ptr<CInstance>& PInstance)
+        {
+            return PInstance->isOpenTo(record, settings, players);
+        });
+
+    if (found == instances_.end())
+    {
+        return nullptr;
+    }
+
+    return found->get();
 }
 
 auto CZone::CheckTriggerAreas() -> Task<void>

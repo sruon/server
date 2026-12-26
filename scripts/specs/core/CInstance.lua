@@ -15,11 +15,6 @@ function CInstance:getZone()
 end
 
 ---@nodiscard
----@return integer
-function CInstance:getEntranceZoneID()
-end
-
----@nodiscard
 ---@return table
 function CInstance:getChars()
 end
@@ -35,13 +30,14 @@ function CInstance:getNpcs()
 end
 
 ---@nodiscard
----@return table
-function CInstance:getPets()
-end
-
----@nodiscard
 ---@return integer seconds
 function CInstance:getTimeLimit()
+end
+
+-- The assault block of instances.yaml. Appraisal and bonus are loot groups for utils.selectFromLootGroups.
+---@nodiscard
+---@return table
+function CInstance:getAssault()
 end
 
 ---@nodiscard
@@ -55,18 +51,8 @@ function CInstance:getLevelCap()
 end
 
 ---@nodiscard
----@return integer seconds
-function CInstance:getLastTimeUpdate()
-end
-
----@nodiscard
 ---@return integer
 function CInstance:getProgress()
-end
-
----@nodiscard
----@return integer seconds
-function CInstance:getWipeTime()
 end
 
 ---@nodiscard
@@ -94,22 +80,56 @@ end
 
 ---@param seconds integer
 ---@return nil
-function CInstance:setLastTimeUpdate(seconds)
+function CInstance:setTimeLimit(seconds)
 end
 
 ---@param seconds integer
 ---@return nil
-function CInstance:setTimeLimit(seconds)
+function CInstance:setTimeLeft(seconds)
+end
+
+---@nodiscard
+---@return integer seconds
+function CInstance:getTimeLeft()
+end
+
+-- What was picked at the entrance, as given to createInstance.
+---@nodiscard
+---@return table<string, integer>
+function CInstance:getSettings()
+end
+
+-- A warp from instances.yaml. Goes into setPos as it is.
+---@nodiscard
+---@param name string
+---@return table
+function CInstance:getWarp(name)
+end
+
+---@param at table
+---@return nil
+function CInstance:setEntryPos(at)
+end
+
+---@param name string
+---@return integer[] ids of its mobs
+function CInstance:spawnGroup(name)
+end
+
+-- Takes down every group that is up.
+---@return nil
+function CInstance:despawnGroups()
+end
+
+-- A table of the run's own, for anything a local variable can not hold.
+---@nodiscard
+---@return table
+function CInstance:getData()
 end
 
 ---@param progress integer
 ---@return nil
 function CInstance:setProgress(progress)
-end
-
----@param seconds integer
----@return nil
-function CInstance:setWipeTime(seconds)
 end
 
 ---@param stage integer
@@ -137,6 +157,11 @@ end
 
 ---@return boolean
 function CInstance:completed()
+end
+
+-- Plays the event of the exit and sends everyone there. Only needed when the exit has manual_release.
+---@return nil
+function CInstance:release()
 end
 
 ---@param name string

@@ -31,6 +31,29 @@
 #include "luautils.h"
 #include "utils/mobutils.h"
 
+namespace
+{
+
+template <typename Value>
+auto toTable(const std::vector<Value>& values) -> sol::table
+{
+    auto table = lua.create_table();
+    for (const auto& value : values)
+    {
+        table.add(value);
+    }
+
+    return table;
+}
+
+// What setPos takes.
+auto positionToTable(const position_t& at) -> sol::table
+{
+    return lua.create_table_with("x", at.x, "y", at.y, "z", at.z, "rotation", at.rotation);
+}
+
+} // namespace
+
 CLuaInstance::CLuaInstance(CInstance* PInstance)
 : m_PLuaInstance(PInstance)
 {
@@ -48,11 +71,6 @@ auto CLuaInstance::getName() -> const std::string&
 auto CLuaInstance::getZone() -> CLuaZone
 {
     return CLuaZone(m_PLuaInstance->GetZone());
-}
-
-auto CLuaInstance::getEntranceZoneID() -> xi::ZoneId
-{
-    return m_PLuaInstance->entranceZone();
 }
 
 auto CLuaInstance::getChars() -> sol::table
@@ -91,18 +109,6 @@ auto CLuaInstance::getNpcs() -> sol::table
     // clang-format on
 }
 
-auto CLuaInstance::getPets() -> sol::table
-{
-    // clang-format off
-    auto table = lua.create_table();
-    m_PLuaInstance->ForEachPet([&](CPetEntity* PPet)
-    {
-        table.add(CLuaBaseEntity(PPet));
-    });
-    return table;
-    // clang-format on
-}
-
 auto CLuaInstance::getTimeLimit() -> uint32
 {
     return static_cast<uint32>(timer::count_seconds(m_PLuaInstance->GetTimeLimit()));
@@ -126,19 +132,20 @@ auto CLuaInstance::getLevelCap() -> uint8
     return m_PLuaInstance->GetLevelCap();
 }
 
-auto CLuaInstance::getLastTimeUpdate() -> uint32
+/************************************************************************
+ *  Function: getAssault()
+ *  Purpose : Returns the assault settings from instances.yaml, or nil
+ *  Example : local grid = instance:getAssault().releaseGrid
+ ************************************************************************/
+
+auto CLuaInstance::getAssault() -> sol::object
 {
-    return static_cast<uint32>(timer::count_seconds(m_PLuaInstance->GetLastTimeUpdate()));
+    return luautils::AssaultToTable(m_PLuaInstance->assault());
 }
 
 auto CLuaInstance::getProgress() -> uint32
 {
     return m_PLuaInstance->GetProgress();
-}
-
-auto CLuaInstance::getWipeTime() -> uint32
-{
-    return static_cast<uint32>(timer::count_seconds(m_PLuaInstance->GetWipeTime()));
 }
 
 auto CLuaInstance::getEntity(uint16 targid, const sol::object& filterObj) -> CBaseEntity*
@@ -167,24 +174,105 @@ void CLuaInstance::setLevelCap(uint8 cap)
     m_PLuaInstance->SetLevelCap(cap);
 }
 
-void CLuaInstance::setLastTimeUpdate(uint32 seconds)
-{
-    m_PLuaInstance->SetLastTimeUpdate(std::chrono::seconds(seconds));
-}
-
 void CLuaInstance::setTimeLimit(uint32 seconds)
 {
     m_PLuaInstance->SetTimeLimit(std::chrono::seconds(seconds));
 }
 
+void CLuaInstance::setTimeLeft(uint32 seconds)
+{
+    m_PLuaInstance->setTimeLeft(std::chrono::seconds(seconds));
+}
+
+auto CLuaInstance::getTimeLeft() -> uint32
+{
+    return static_cast<uint32>(timer::count_seconds(m_PLuaInstance->timeLeft()));
+}
+
+/************************************************************************
+ *  Function: getSettings()
+ *  Purpose : Returns what was picked at the entrance
+ *  Example : local difficulty = instance:getSettings().difficulty
+ ************************************************************************/
+
+auto CLuaInstance::getSettings() -> sol::table
+{
+    auto table = lua.create_table();
+    for (const auto& [name, value] : m_PLuaInstance->settings())
+    {
+        table[name] = value;
+    }
+
+    return table;
+}
+
+/************************************************************************
+ *  Function: getWarp()
+ *  Purpose : Returns a warp from instances.yaml, or nil
+ *  Example : player:setPos(instance:getWarp('second_floor'))
+ ************************************************************************/
+
+auto CLuaInstance::getWarp(const std::string& name) -> sol::table
+{
+    const auto at = m_PLuaInstance->warp(name);
+    if (!at)
+    {
+        ShowErrorFmt("CLuaInstance::getWarp: instance '{}' has no warp '{}'", m_PLuaInstance->GetName(), name);
+        return sol::lua_nil;
+    }
+
+    return positionToTable(*at);
+}
+
+/************************************************************************
+ *  Function: setEntryPos()
+ *  Purpose : Changes where players arrive, when that depends on what was picked
+ *  Example : instance:setEntryPos(instance:getWarp('expedition_2'))
+ ************************************************************************/
+
+void CLuaInstance::setEntryPos(const sol::table& at)
+{
+    position_t entry{};
+    entry.x        = at.get_or("x", 0.0f);
+    entry.y        = at.get_or("y", 0.0f);
+    entry.z        = at.get_or("z", 0.0f);
+    entry.rotation = at.get_or<uint8>("rotation", 0);
+
+    m_PLuaInstance->setEntryLoc(entry);
+}
+
+/************************************************************************
+ *  Function: spawnGroup()
+ *  Purpose : Spawns the mobs of a group from instances.yaml
+ *  Example : instance:spawnGroup('second_floor')
+ *  Notes   : Returns their ids. onGroupDefeated runs once all of them are down
+ ************************************************************************/
+
+auto CLuaInstance::spawnGroup(const std::string& name) -> sol::table
+{
+    return toTable(m_PLuaInstance->spawnGroup(name));
+}
+
+void CLuaInstance::despawnGroups()
+{
+    m_PLuaInstance->despawnGroups();
+}
+
+/************************************************************************
+ *  Function: getData()
+ *  Purpose : Returns a table of the run's own, for anything a local variable can not hold
+ *  Example : instance:getData().opened = {}
+ *  Notes   : Gone with the run
+ ************************************************************************/
+
+auto CLuaInstance::getData() -> sol::table
+{
+    return luautils::GetInstanceData(m_PLuaInstance);
+}
+
 void CLuaInstance::setProgress(uint32 progress)
 {
     m_PLuaInstance->SetProgress(progress);
-}
-
-void CLuaInstance::setWipeTime(uint32 seconds)
-{
-    m_PLuaInstance->SetWipeTime(std::chrono::seconds(seconds));
 }
 
 void CLuaInstance::setStage(uint32 stage)
@@ -217,6 +305,18 @@ auto CLuaInstance::completed() -> bool
     return m_PLuaInstance->Completed();
 }
 
+/************************************************************************
+ *  Function: release()
+ *  Purpose : Lets players out of a run that is won or lost
+ *  Example : instance:release()
+ *  Notes   : Only needed when the exit has manual_release
+ ************************************************************************/
+
+void CLuaInstance::release()
+{
+    m_PLuaInstance->release();
+}
+
 auto CLuaInstance::insertAlly(const std::string& name) -> CBaseEntity*
 {
     return mobutils::InstantiateAlly(m_PLuaInstance->GetZone()->GetID(), name, m_PLuaInstance);
@@ -234,29 +334,33 @@ void CLuaInstance::Register()
     SOL_USERTYPE("CInstance", CLuaInstance);
     SOL_REGISTER("getName", CLuaInstance::getName);
     SOL_REGISTER("getZone", CLuaInstance::getZone);
-    SOL_REGISTER("getEntranceZoneID", CLuaInstance::getEntranceZoneID);
     SOL_REGISTER("setLevelCap", CLuaInstance::setLevelCap);
     SOL_REGISTER("getChars", CLuaInstance::getChars);
     SOL_REGISTER("getMobs", CLuaInstance::getMobs);
     SOL_REGISTER("getNpcs", CLuaInstance::getNpcs);
-    SOL_REGISTER("getPets", CLuaInstance::getPets);
     SOL_REGISTER("getTimeLimit", CLuaInstance::getTimeLimit);
     SOL_REGISTER("setTimeLimit", CLuaInstance::setTimeLimit);
+    SOL_REGISTER("setTimeLeft", CLuaInstance::setTimeLeft);
+    SOL_REGISTER("getTimeLeft", CLuaInstance::getTimeLeft);
+    SOL_REGISTER("getSettings", CLuaInstance::getSettings);
+    SOL_REGISTER("getWarp", CLuaInstance::getWarp);
+    SOL_REGISTER("setEntryPos", CLuaInstance::setEntryPos);
+    SOL_REGISTER("spawnGroup", CLuaInstance::spawnGroup);
+    SOL_REGISTER("despawnGroups", CLuaInstance::despawnGroups);
+    SOL_REGISTER("getData", CLuaInstance::getData);
     SOL_REGISTER("getEntryPos", CLuaInstance::getEntryPos);
     SOL_REGISTER("getLevelCap", CLuaInstance::getLevelCap);
-    SOL_REGISTER("getLastTimeUpdate", CLuaInstance::getLastTimeUpdate);
-    SOL_REGISTER("setLastTimeUpdate", CLuaInstance::setLastTimeUpdate);
+    SOL_REGISTER("getAssault", CLuaInstance::getAssault);
     SOL_REGISTER("getProgress", CLuaInstance::getProgress);
     SOL_REGISTER("getEntity", CLuaInstance::getEntity);
     SOL_REGISTER("setProgress", CLuaInstance::setProgress);
-    SOL_REGISTER("getWipeTime", CLuaInstance::getWipeTime);
-    SOL_REGISTER("setWipeTime", CLuaInstance::setWipeTime);
     SOL_REGISTER("getStage", CLuaInstance::getStage);
     SOL_REGISTER("setStage", CLuaInstance::setStage);
     SOL_REGISTER("fail", CLuaInstance::fail);
     SOL_REGISTER("failed", CLuaInstance::failed);
     SOL_REGISTER("complete", CLuaInstance::complete);
     SOL_REGISTER("completed", CLuaInstance::completed);
+    SOL_REGISTER("release", CLuaInstance::release);
     SOL_REGISTER("insertAlly", CLuaInstance::insertAlly);
     SOL_REGISTER("insertDynamicEntity", CLuaInstance::insertDynamicEntity);
     SOL_REGISTER("getLocalVar", CLuaInstance::getLocalVar);

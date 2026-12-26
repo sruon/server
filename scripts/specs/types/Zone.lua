@@ -16,7 +16,4 @@
 ---@field onGameHour? fun(zone: CZone)
 ---@field onZoneWeatherChange? fun(weather: integer)
 ---@field onTOTDChange? fun(TOTD: integer)
----@field onInstanceZoneIn? fun(player: CBaseEntity, instance: CInstance)
----@field afterInstanceRegister? fun(player: CBaseEntity)
----@field onInstanceLoadFailed? fun(): xi.zone? Return value is zone ID to exit the player to.
 ---@field onZoneTick? fun(zone: CZone)

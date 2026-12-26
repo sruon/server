@@ -407,7 +407,7 @@ void init(IPP mapIPP, bool isRunningInCI)
     lua.set_function("GetSpell", &luautils::GetSpell);
     lua.set_function("SelectDailyItem", &luautils::SelectDailyItem);
     lua.set_function("GetContainerFilenamesList", &luautils::GetContainerFilenamesList);
-    lua.set_function("GetCachedInstanceScript", &luautils::GetCachedInstanceScript);
+    lua.set_function("GetInstanceEntrance", &luautils::GetInstanceEntrance);
     lua.set_function("GetItemIDByName", &luautils::GetItemIDByName);
     lua.set_function("SendItemToDeliveryBox", &luautils::SendItemToDeliveryBox);
     lua.set_function("SendLuaFuncStringToZone", &luautils::SendLuaFuncStringToZone);
@@ -2761,6 +2761,30 @@ void OnZoneOut(CCharEntity* PChar)
 namespace
 {
 
+// An instance has hooks of its class too.
+auto getEventFunction(const std::string& filename, const std::string& name) -> sol::function
+{
+    if (!filename.contains("/instances/"))
+    {
+        return getCachedFileFunction(filename, name);
+    }
+
+    const auto definition = GetLuaObjectFromFilename(filename);
+    const auto getHandler = definition.get<sol::optional<sol::function>>("getHandler");
+    if (!getHandler)
+    {
+        return sol::lua_nil;
+    }
+
+    const sol::optional<sol::function> handler = (*getHandler)(definition, name);
+    if (!handler)
+    {
+        return sol::lua_nil;
+    }
+
+    return *handler;
+}
+
 // The script of the instance a player is in, or else of their zone.
 auto areaScriptPath(const CCharEntity* PChar) -> std::string
 {
@@ -2787,7 +2811,7 @@ void OnTriggerAreaEnter(CCharEntity* PChar, const std::unique_ptr<ITriggerArea>&
         PChar->eventPreparation->scriptFile = filename;
     }
 
-    auto onTriggerAreaEnter          = getCachedFileFunction(filename, "onTriggerAreaEnter");
+    auto onTriggerAreaEnter          = getEventFunction(filename, "onTriggerAreaEnter");
     auto onTriggerAreaEnterFramework = lua["InteractionGlobal"]["onTriggerAreaEnter"];
     auto result                      = onTriggerAreaEnterFramework(PChar, PTriggerArea.get(), PChar->PInstance, onTriggerAreaEnter);
     if (!result.valid())
@@ -2810,7 +2834,7 @@ void OnTriggerAreaLeave(CCharEntity* PChar, const std::unique_ptr<ITriggerArea>&
         PChar->eventPreparation->scriptFile = filename;
     }
 
-    auto onTriggerAreaLeave          = getCachedFileFunction(filename, "onTriggerAreaLeave");
+    auto onTriggerAreaLeave          = getEventFunction(filename, "onTriggerAreaLeave");
     auto onTriggerAreaLeaveFramework = lua["InteractionGlobal"]["onTriggerAreaLeave"];
     auto result                      = onTriggerAreaLeaveFramework(PChar, PTriggerArea.get(), PChar->PInstance, onTriggerAreaLeave);
     if (!result.valid())
@@ -2820,6 +2844,27 @@ void OnTriggerAreaLeave(CCharEntity* PChar, const std::unique_ptr<ITriggerArea>&
         ReportErrorToPlayer(PChar, err.what());
     }
 }
+
+namespace
+{
+
+// The entrance of an instance needs no script of its own.
+auto getNpcFunction(CBaseEntity* PNpc, const std::string& filename, const std::string& name) -> sol::function
+{
+    if (auto function = getEventFunction(filename, name); function.valid())
+    {
+        return function;
+    }
+
+    if (PNpc && PNpc->objtype == TYPE_NPC && !instanceutils::GetEntrances(PNpc->getZone(), PNpc->getName()).empty())
+    {
+        return lua["xi"]["instance"][name];
+    }
+
+    return sol::lua_nil;
+}
+
+} // namespace
 
 auto OnTrigger(CCharEntity* PChar, CBaseEntity* PNpc) -> int32
 {
@@ -2857,7 +2902,7 @@ auto OnTrigger(CCharEntity* PChar, CBaseEntity* PNpc) -> int32
     PChar->eventPreparation->scriptFile   = filename;
 
     auto onTriggerFramework = lua["InteractionGlobal"]["onTrigger"];
-    auto onTrigger          = getCachedFileFunction(filename, "onTrigger");
+    auto onTrigger          = getNpcFunction(PNpc, filename, "onTrigger");
 
     auto result = onTriggerFramework(PChar, PNpc, onTrigger);
     if (!result.valid())
@@ -3007,7 +3052,7 @@ void OnTrade(CCharEntity* PChar, CBaseEntity* PNpc)
     PChar->eventPreparation->scriptFile   = filename;
 
     auto onTradeFramework = lua["InteractionGlobal"]["onTrade"];
-    auto onTrade          = getCachedFileFunction(filename, "onTrade");
+    auto onTrade          = getNpcFunction(PNpc, filename, "onTrade");
 
     auto result = onTradeFramework(PChar, PNpc, CLuaTradeContainer(PChar->TradeContainer, PChar), onTrade);
     if (!result.valid())
@@ -5187,114 +5232,327 @@ void Terminate()
 namespace
 {
 
-template <typename... Args>
-void callInstanceHook(const CInstance* PInstance, const std::string& name, Args&&... args)
+auto requirementToTable(const Maybe<xi::data::InstanceRequirementData>& requirement) -> sol::object
 {
-    const auto hook = getCachedFileFunction(PInstance->scriptPath(), name);
-    if (!hook.valid())
+    if (!requirement)
     {
-        return;
+        return sol::lua_nil;
     }
 
-    const auto result = hook(std::forward<Args>(args)...);
+    return lua.create_table_with("keyItem", requirement->KeyItem, "consume", requirement->Consume, "leaderOnly", requirement->LeaderOnly);
+}
+
+// What the script of an instance returned, with what its YAML says. The same for every run.
+auto getInstanceDefinition(const xi::ZoneId zoneId, const xi::data::InstanceData& instance) -> sol::table
+{
+    auto definition = GetLuaObjectFromFilename(instanceutils::GetScriptPath(zoneId, instance.Name));
+    if (definition.raw_get<sol::optional<std::string>>("name"))
+    {
+        return definition;
+    }
+
+    definition.raw_set("zone", zoneId);
+    definition.raw_set("name", instance.Name);
+    definition.raw_set("slot", instance.Slot);
+    definition.raw_set("clientId", instance.ClientId);
+    definition.raw_set("args", sol::as_table(instance.Args));
+    definition.raw_set("traded", instance.Traded);
+    definition.raw_set("alliance", instance.Alliance);
+    definition.raw_set("minLevel", instance.MinLevel);
+    definition.raw_set("minPlayers", instance.MinPlayers);
+    definition.raw_set("shared", instance.Shared);
+    definition.raw_set("assault", AssaultToTable(instance.Assault));
+    definition.raw_set("needs", requirementToTable(instance.Requires));
+
+    return definition;
+}
+
+template <typename... Args>
+void callInstance(const CInstance* PInstance, const std::string& method, const Args&... args)
+{
+    const auto definition = getInstanceDefinition(PInstance->GetZone()->GetID(), PInstance->data());
+
+    const sol::protected_function function = definition[method];
+
+    const auto result = function(definition, args...);
     if (!result.valid())
     {
         const sol::error error = result;
-        ShowErrorFmt("luautils::{} {}: {}", name, PInstance->scriptPath(), error.what());
+        ShowErrorFmt("{}: {}", PInstance->scriptPath(), error.what());
     }
+}
+
+// Runs a hook of Instance, of the class, and of the script (scripts/globals/instance/base.lua).
+template <typename... Args>
+void runInstanceHook(const CInstance* PInstance, const std::string& hook, const Args&... args)
+{
+    callInstance(PInstance, "run", hook, args...);
+}
+
+// The groups utils.selectFromLootGroups() takes. Item 0 is nothing.
+auto lootToTable(const std::vector<xi::data::LootRollData>& rolls) -> sol::table
+{
+    constexpr uint32 kAlways = 1000;
+
+    auto groups = lua.create_table();
+    for (const auto& roll : rolls)
+    {
+        auto       group = lua.create_table();
+        const auto add   = [&](const std::string& item, const uint32 weight)
+        {
+            group.add(lua.create_table_with("itemId", xi::items::lookupIdByName(item).value_or(0), "weight", weight));
+        };
+
+        uint32 total = 0;
+        if (roll.OneOf.empty())
+        {
+            add(roll.Item, roll.Chance);
+            total = 1;
+        }
+
+        for (const auto& [item, weight] : roll.OneOf)
+        {
+            add(item, weight * roll.Chance);
+            total += weight;
+        }
+
+        if (roll.Chance < kAlways)
+        {
+            add("nothing", total * (kAlways - roll.Chance));
+        }
+
+        groups.add(group);
+    }
+
+    return groups;
 }
 
 } // namespace
 
-auto GetCachedInstanceScript(const xi::ZoneId zoneId, const std::string& name) -> sol::table
+// What an NPC lets players into, from the instances.yaml that names it. Nil when it is no entrance.
+auto GetInstanceEntrance(const CLuaBaseEntity* PLuaNpc) -> sol::object
 {
     TracyZoneScoped;
 
-    auto instanceScript = GetLuaObjectFromFilename(instanceutils::GetScriptPath(zoneId, name));
-    if (!instanceScript.valid())
+    if (!PLuaNpc)
     {
-        ShowErrorFmt("GetCachedInstanceScript: Could not retrieve Lua object for instance '{}' in zone {}", name, static_cast<uint16>(zoneId));
         return sol::lua_nil;
     }
 
-    return instanceScript;
-}
-
-void OnInstanceZoneIn(CCharEntity* PChar, CInstance* PInstance)
-{
-    TracyZoneScoped;
-
-    CZone* PZone = PInstance->GetZone();
-
-    auto name = PZone->getName();
-
-    auto onInstanceZoneIn = lua["xi"]["zones"][name]["Zone"]["onInstanceZoneIn"];
-    if (!onInstanceZoneIn.valid())
+    const auto* PNpc      = PLuaNpc->GetBaseEntity();
+    const auto  entrances = instanceutils::GetEntrances(PNpc->getZone(), PNpc->getName());
+    if (entrances.empty())
     {
-        return;
+        return sol::lua_nil;
     }
 
-    auto result = onInstanceZoneIn(PChar, PInstance);
+    auto instances = lua.create_table();
+    for (const auto& entrance : entrances)
+    {
+        for (const auto& instance : entrance.Instances)
+        {
+            if (instance.Entrance != entrance.Data.Name)
+            {
+                continue;
+            }
+
+            instances.add(getInstanceDefinition(entrance.Destination, instance));
+        }
+    }
+
+    // Every zone it leads to has the same settings for it.
+    const auto& data = entrances.front().Data;
+
+    auto table         = lua.create_table();
+    table["name"]      = data.Name;
+    table["type"]      = xi::data::EnumTraits<xi::InstanceEntranceType>::toName(data.Type);
+    table["event"]     = data.Event;
+    table["confirm"]   = data.Confirm;
+    table["enter"]     = data.EnterEvent;
+    table["member"]    = data.MemberEvent;
+    table["area"]      = data.Area;
+    table["options"]   = data.Options;
+    table["levels"]    = sol::as_table(data.Levels);
+    table["closed"]    = data.Closed;
+    table["instances"] = instances;
+
+    if (const auto readyStatus = data.ReadyStatus)
+    {
+        table["readyStatus"] = *readyStatus;
+    }
+
+    return table;
+}
+
+auto FindInstanceMistake(const xi::ZoneId zoneId, const InstanceRecord& record) -> std::string
+{
+    if (!std::filesystem::exists(record.ScriptPath))
+    {
+        return "the file does not exist";
+    }
+
+    auto groups = lua.create_table();
+    for (const auto& [name, mobs] : record.Groups)
+    {
+        groups[name] = true;
+    }
+
+    auto warps = lua.create_table();
+    for (const auto& [name, at] : record.Data.Warps)
+    {
+        warps[name] = true;
+    }
+
+    const auto definition  = getInstanceDefinition(zoneId, record.Data);
+    const auto findMistake = definition.get<sol::optional<sol::protected_function>>("findMistake");
+    if (!findMistake)
+    {
+        return "it does not return an Instance";
+    }
+
+    const auto result = (*findMistake)(definition, groups, warps);
     if (!result.valid())
     {
-        sol::error err = result;
-        ShowError("luautils::onInstanceZoneIn %s", err.what());
+        const sol::error error = result;
+        return error.what();
     }
+
+    return result.get<sol::optional<std::string>>().value_or(std::string{});
 }
 
-void AfterInstanceRegister(CBaseEntity* PChar)
+auto AssaultToTable(const Maybe<xi::data::InstanceAssaultData>& assault) -> sol::object
 {
-    TracyZoneScoped;
-
-    if (!PChar->PInstance)
+    if (!assault)
     {
-        ShowWarning("PInstance is null.");
-        return;
+        return sol::lua_nil;
     }
 
-    callInstanceHook(PChar->PInstance, "afterInstanceRegister", PChar);
+    const auto toTable = [](const Maybe<position_t>& at) -> sol::object
+    {
+        if (!at)
+        {
+            return sol::lua_nil;
+        }
+
+        return lua.create_table_with("x", at->x, "y", at->y, "z", at->z, "rot", at->rotation);
+    };
+
+    auto table              = lua.create_table();
+    table["mission"]        = assault->Mission;
+    table["suggestedLevel"] = assault->SuggestedLevel;
+    table["points"]         = assault->Points;
+    table["releaseGrid"]    = lua.create_table_with("x", assault->ReleaseGrid.first, "z", assault->ReleaseGrid.second);
+    table["runeOfRelease"]  = toTable(assault->RuneOfRelease);
+    table["ancientLockbox"] = toTable(assault->AncientLockbox);
+    table["appraisal"]      = lootToTable(assault->Appraisal);
+    table["bonus"]          = lootToTable(assault->Bonus);
+
+    return table;
 }
 
-void OnInstanceTimeUpdate(CInstance* PInstance, uint32 seconds)
+void OnInstanceCreated(CInstance* PInstance, CCharEntity* PLeader)
 {
     TracyZoneScoped;
 
-    callInstanceHook(PInstance, "onInstanceTimeUpdate", PInstance, seconds);
+    runInstanceHook(PInstance, "onCreated", PInstance, PLeader);
+    callInstance(PInstance, "startSteps", PInstance);
 }
 
-void OnInstanceFailure(CInstance* PInstance)
+void OnInstanceReady(CCharEntity* PChar, CInstance* PInstance)
 {
     TracyZoneScoped;
 
-    callInstanceHook(PInstance, "onInstanceFailure", PInstance);
+    const sol::protected_function onInstanceReady = lua["xi"]["instance"]["onInstanceReady"];
+
+    const auto result = onInstanceReady(PChar, PInstance);
+    if (!result.valid())
+    {
+        const sol::error error = result;
+        ShowErrorFmt("luautils::OnInstanceReady: {}", error.what());
+    }
 }
 
-void OnInstanceCreatedCallback(CCharEntity* PChar, CInstance* PInstance)
+void OnInstanceFirstEnter(CBaseEntity* PChar)
 {
     TracyZoneScoped;
 
-    callInstanceHook(PInstance, "onInstanceCreatedCallback", PChar, PInstance);
+    if (PChar->PInstance)
+    {
+        runInstanceHook(PChar->PInstance, "onFirstEnter", PChar, PChar->PInstance);
+    }
 }
 
-void OnInstanceCreated(CInstance* PInstance)
+void OnInstanceTick(CInstance* PInstance, const uint32 seconds)
 {
     TracyZoneScoped;
 
-    callInstanceHook(PInstance, "onInstanceCreated", PInstance);
+    runInstanceHook(PInstance, "onTick", PInstance, seconds);
+    callInstance(PInstance, "checkStep", PInstance);
 }
 
-void OnInstanceProgressUpdate(CInstance* PInstance)
+void OnInstanceTimeWarning(CInstance* PInstance, const uint32 seconds)
 {
     TracyZoneScoped;
 
-    callInstanceHook(PInstance, "onInstanceProgressUpdate", PInstance, PInstance->GetProgress());
+    runInstanceHook(PInstance, "onTimeWarning", PInstance, seconds);
+}
+
+void OnInstanceWipe(CInstance* PInstance)
+{
+    TracyZoneScoped;
+
+    runInstanceHook(PInstance, "onWipe", PInstance);
+}
+
+void OnInstanceProgress(CInstance* PInstance)
+{
+    TracyZoneScoped;
+
+    runInstanceHook(PInstance, "onProgress", PInstance, PInstance->GetProgress());
+}
+
+void OnInstanceGroupDefeated(CInstance* PInstance, const std::string& group)
+{
+    TracyZoneScoped;
+
+    runInstanceHook(PInstance, "onGroupDefeated", PInstance, group);
+}
+
+auto GetInstanceData(const CInstance* PInstance) -> sol::table
+{
+    auto instanceTable = lua["xi"]["instance"].get_or_create<sol::table>();
+    auto root          = instanceTable["data"].get_or_create<sol::table>();
+
+    return root[PInstance->runId()].get_or_create<sol::table>();
+}
+
+void OnInstanceGone(const CInstance* PInstance)
+{
+    if (sol::optional<sol::table> root = lua["xi"]["instance"]["data"]; root)
+    {
+        (*root)[PInstance->runId()] = sol::lua_nil;
+    }
+}
+
+void OnInstanceLeave(CCharEntity* PChar, CInstance* PInstance)
+{
+    TracyZoneScoped;
+
+    runInstanceHook(PInstance, "onLeave", PChar, PInstance);
 }
 
 void OnInstanceComplete(CInstance* PInstance)
 {
     TracyZoneScoped;
 
-    callInstanceHook(PInstance, "onInstanceComplete", PInstance);
+    runInstanceHook(PInstance, "onComplete", PInstance);
+}
+
+void OnInstanceFail(CInstance* PInstance)
+{
+    TracyZoneScoped;
+
+    runInstanceHook(PInstance, "onFail", PInstance);
 }
 
 void StartElevator(const xi::Elevator elevatorID)
@@ -5870,14 +6128,14 @@ auto LoadEventScript(CCharEntity* PChar, const char* functionName) -> sol::funct
 {
     TracyZoneScoped;
 
-    if (auto funcFromChar = getCachedFileFunction(PChar->currentEvent->scriptFile, functionName); funcFromChar.valid())
+    if (auto funcFromChar = getNpcFunction(PChar->currentEvent->targetEntity, PChar->currentEvent->scriptFile, functionName); funcFromChar.valid())
     {
         return funcFromChar;
     }
 
     if (PChar->PInstance)
     {
-        if (auto funcFromInstance = getCachedFileFunction(PChar->PInstance->scriptPath(), functionName); funcFromInstance.valid())
+        if (auto funcFromInstance = getEventFunction(PChar->PInstance->scriptPath(), functionName); funcFromInstance.valid())
         {
             return funcFromInstance;
         }

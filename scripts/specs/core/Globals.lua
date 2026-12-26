@@ -38,6 +38,13 @@ end
 function GetItemLevelRequirementsByID(itemId)
 end
 
+-- The instance entrance behind an NPC, from the instances.yaml of the zone it leads to.
+---@nodiscard
+---@param npc CBaseEntity?
+---@return table?
+function GetInstanceEntrance(npc)
+end
+
 ---@nodiscard
 ---@param npcid integer
 ---@param instanceObj CInstance?

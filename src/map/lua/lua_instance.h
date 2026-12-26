@@ -49,26 +49,29 @@ public:
 
     auto getName() -> const std::string&;
     auto getZone() -> CLuaZone;
-    auto getEntranceZoneID() -> xi::ZoneId;
     auto getChars() -> sol::table;
     auto getMobs() -> sol::table;
     auto getNpcs() -> sol::table;
-    auto getPets() -> sol::table;
     auto getTimeLimit() -> uint32;
     auto getEntryPos() -> sol::table;
     auto getLevelCap() -> uint8;
-    auto getLastTimeUpdate() -> uint32;
+    auto getAssault() -> sol::object;
     auto getProgress() -> uint32;
-    auto getWipeTime() -> uint32;
     auto getEntity(uint16 targid, const sol::object& filterObj) -> CBaseEntity*;
     auto getStage() -> uint32;
     auto getLocalVar(const std::string& name) -> uint64_t;
 
     void setLevelCap(uint8 cap);
-    void setLastTimeUpdate(uint32 seconds);
     void setTimeLimit(uint32 seconds);
+    void setTimeLeft(uint32 seconds);
+    auto getTimeLeft() -> uint32;
+    auto getSettings() -> sol::table;
+    auto getWarp(const std::string& name) -> sol::table;
+    void setEntryPos(const sol::table& at);
+    auto spawnGroup(const std::string& name) -> sol::table;
+    void despawnGroups();
+    auto getData() -> sol::table;
     void setProgress(uint32 progress);
-    void setWipeTime(uint32 seconds);
     void setStage(uint32 stage);
     void setLocalVar(const std::string& name, uint64_t value);
 
@@ -76,6 +79,7 @@ public:
     auto failed() -> bool;
     void complete();
     auto completed() -> bool;
+    void release();
 
     auto insertAlly(const std::string& name) -> CBaseEntity*;
     auto insertDynamicEntity(sol::table table) -> CBaseEntity*;

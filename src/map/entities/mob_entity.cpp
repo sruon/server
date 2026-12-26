@@ -39,6 +39,7 @@
 #include "entities/char_entity.h"
 #include "entities/pet_entity.h"
 #include "enums/loot_recast.h"
+#include "instance.h"
 #include "items.h"
 #include "lua/lua_base_entity.h"
 #include "lua/luautils.h"
@@ -749,6 +750,10 @@ void CMobEntity::Spawn()
     // The underlying function in GetRandomNumber doesn't accept uint8 as <T> so use uint32
     // https://stackoverflow.com/questions/31460733/why-arent-stduniform-int-distributionuint8-t-and-stduniform-int-distri
     uint8 level = static_cast<uint8>(xirand::GetRandomNumber<uint32>(m_minLevel, m_maxLevel + 1));
+    if (PInstance && objtype == TYPE_MOB)
+    {
+        level = PInstance->cappedMobLevel(level);
+    }
 
     TraitList.clear(); // Clear traits just in case from random levels. Traits are recalculated in mobutils::CalculateMobStat().
                        // Note: Traits are NOT stored on DB load as of writing, so mobs won't gradually get stronger on respawn from restoreModifiers()

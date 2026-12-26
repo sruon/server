@@ -81,8 +81,15 @@ global_objects=(
     BattlefieldMission
     BattlefieldQuest
     Limbus
-    SeasonalEvent
+    Instance
+    InstanceAmbuscade
     InstanceAssault
+    InstanceDoomvoid
+    InstanceHighTier
+    InstanceNyzul
+    InstanceOmen
+    InstanceSalvage
+    SeasonalEvent
 
     onBattlefieldHandlerInitialize
     applyResistanceAddEffect

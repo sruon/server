@@ -2616,15 +2616,17 @@ end
 function CBaseEntity:getInstance()
 end
 
----@param PLuaInstance CInstance
+---@param PLuaInstance CInstance?
 ---@return nil
 function CBaseEntity:setInstance(PLuaInstance)
 end
 
 ---@param zoneId xi.zone
 ---@param name string
+---@param settings table<string, integer>? What was picked, for instance:getSettings()
+---@param players integer? How many go in, for an instance with shared runs
 ---@return nil
-function CBaseEntity:createInstance(zoneId, name)
+function CBaseEntity:createInstance(zoneId, name, settings, players)
 end
 
 ---@param PLuaBaseEntity CBaseEntity

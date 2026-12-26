@@ -35,6 +35,7 @@
 #include <stdexcept>
 #include <string>
 #include <string_view>
+#include <tuple>
 #include <utility>
 #include <variant>
 #include <vector>
@@ -72,18 +73,58 @@ auto pick(const InstanceData& instance, const std::vector<InstanceEntityData>& l
     return picked;
 }
 
-} // namespace
-
-auto pickMobs(const InstanceData& instance, const Mobs& mobs) -> std::vector<MobSpawnData>
+auto pickPlaced(const InstanceData& instance, const std::vector<InstanceEntityData>& listed, const Mobs& mobs) -> std::vector<MobSpawnData>
 {
     return pick(
         instance,
-        instance.Mobs,
+        listed,
         mobs.Spawns,
         [](const MobSpawnData& spawn)
         {
             return spawn.Placed && !spawn.TemplateName.empty();
         });
+}
+
+} // namespace
+
+auto pickMobs(const InstanceData& instance, const Mobs& mobs) -> std::vector<MobSpawnData>
+{
+    auto picked = pickPlaced(instance, instance.Mobs, mobs);
+
+    const auto alone = picked.size();
+    for (const auto& [group, listed] : instance.Groups)
+    {
+        for (auto& spawn : pickPlaced(instance, listed, mobs))
+        {
+            const auto found = std::ranges::find(picked, spawn.Id, &MobSpawnData::Id);
+            if (std::distance(picked.begin(), found) < static_cast<std::ptrdiff_t>(alone))
+            {
+                throw std::runtime_error(fmt::format("instance '{}' lists mob {} in mobs and in group '{}'", instance.Name, spawn.Id, group));
+            }
+
+            // Groups can share mobs.
+            if (found == picked.end())
+            {
+                picked.emplace_back(std::move(spawn));
+            }
+        }
+    }
+
+    return picked;
+}
+
+auto pickGroups(const InstanceData& instance, const Mobs& mobs) -> std::map<std::string, std::vector<uint32>>
+{
+    std::map<std::string, std::vector<uint32>> groups;
+    for (const auto& [group, listed] : instance.Groups)
+    {
+        for (const auto& spawn : pickPlaced(instance, listed, mobs))
+        {
+            groups[group].emplace_back(spawn.Id);
+        }
+    }
+
+    return groups;
 }
 
 auto pickNpcs(const InstanceData& instance, const Npcs& npcs) -> Npcs
@@ -142,7 +183,8 @@ auto convertEntities(const wire::Entities& source, const std::string_view instan
     return entities;
 }
 
-constexpr uint32 kDefaultConfirm = 4;
+constexpr uint32           kDefaultConfirm = 4;
+constexpr std::string_view kDefaultClosed  = "nothing_out_of_ordinary";
 
 auto toMaybePosition(const std::optional<std::vector<float>>& source, const std::string_view context) -> Maybe<position_t>
 {
@@ -156,27 +198,85 @@ auto toMaybePosition(const std::optional<std::vector<float>>& source, const std:
 
 auto convertEntrance(const std::string& name, const wire::Entrance& source) -> InstanceEntranceData
 {
+    const auto type   = yaml::resolveEnum(source.type);
+    const auto levels = source.levels.value_or(std::vector<uint8>{});
+
+    const auto isQueue = type == xi::InstanceEntranceType::Queue;
+    if (isQueue && (!source.options || levels.size() > 2))
+    {
+        throw std::runtime_error(fmt::format("entrance '{}' is a queue, which needs options and at most two levels", name));
+    }
+
+    if (!isQueue && (source.enter || source.options || source.levels))
+    {
+        throw std::runtime_error(fmt::format("entrance '{}' sets enter, options or levels, which only a queue has", name));
+    }
+
+    if (!isQueue && !source.member)
+    {
+        throw std::runtime_error(fmt::format("entrance '{}' has no event for the other members", name));
+    }
+
+    // Every queue has its events in the same order.
+    const auto queueEvent = [&](const uint16 offset) -> uint16
+    {
+        if (!isQueue)
+        {
+            return 0;
+        }
+
+        return static_cast<uint16>(source.event + offset);
+    };
+
     return {
         .Name        = name,
         .Zone        = yaml::resolveEnum(source.zone),
         .Npc         = source.npc,
+        .Type        = type,
         .Event       = source.event,
         .Confirm     = source.confirm.value_or(kDefaultConfirm),
-        .MemberEvent = source.member,
-        .Area        = source.area,
+        .EnterEvent  = source.enter.value_or(queueEvent(4)),
+        .MemberEvent = source.member.value_or(queueEvent(1)),
+        .Area        = source.area.value_or(0),
         .ReadyStatus = source.ready_status,
+        .Options     = source.options.value_or(uint8{ 0 }),
+        .Levels      = levels,
+        .Closed      = source.closed.value_or(std::string{ kDefaultClosed }),
     };
 }
 
-auto convertOutcome(const std::optional<wire::Outcome>& source, const std::string_view context) -> InstanceOutcomeData
+// What the exit of an instance leaves out is as in the exit of the file.
+auto mergeExit(const wire::Exit& file, const wire::Exit& own) -> wire::Exit
 {
-    const auto outcome = source.value_or(wire::Outcome{});
+    const auto pick = [](const auto& first, const auto& second)
+    {
+        if (first)
+        {
+            return first;
+        }
+
+        return second;
+    };
+
+    return {
+        .zone           = pick(own.zone, file.zone),
+        .event          = pick(own.event, file.event),
+        .cutscene       = pick(own.cutscene, file.cutscene),
+        .manual_release = pick(own.manual_release, file.manual_release),
+        .at             = pick(own.at, file.at),
+        .win            = pick(own.win, file.win),
+        .fail           = pick(own.fail, file.fail),
+    };
+}
+
+auto convertOutcome(const wire::Exit& exit, const std::optional<wire::Outcome>& source, const std::string_view context) -> InstanceOutcomeData
+{
+    const auto outcome = source.value_or(wire::Outcome{ .event = exit.event });
 
     return {
         .Event         = outcome.event,
-        .Cutscene      = outcome.cutscene.value_or(false),
-        .ManualRelease = outcome.manual_release.value_or(false),
-        .Progress      = outcome.progress,
+        .Cutscene      = exit.cutscene.value_or(false),
+        .ManualRelease = exit.manual_release.value_or(false),
         .At            = toMaybePosition(outcome.at, context),
     };
 }
@@ -219,19 +319,13 @@ auto convertAssault(const std::optional<wire::Assault>& source, const std::strin
     };
 }
 
-auto convertInstance(const std::string& name, const wire::Instance& source, const std::vector<InstanceEntranceData>& entrances) -> InstanceData
+auto convertInstance(const std::string& name, const wire::Instance& source, const wire::Exit& fileExit, const std::vector<InstanceEntranceData>& entrances) -> InstanceData
 {
     const auto context = fmt::format("instance '{}'", name);
 
     if (source.time_limit == 0)
     {
         throw std::runtime_error(fmt::format("{} has no time limit", context));
-    }
-
-    const auto kind = yaml::resolveEnum(source.kind);
-    if (kind == xi::InstanceKind::Assault && !source.assault)
-    {
-        throw std::runtime_error(fmt::format("{} is an assault without an assault block", context));
     }
 
     if (source.slot && source.args)
@@ -244,7 +338,22 @@ auto convertInstance(const std::string& name, const wire::Instance& source, cons
         throw std::runtime_error(fmt::format("{} has slot {}, outside 1-15", context, *source.slot));
     }
 
-    const auto exit     = source.exit.value_or(wire::Exit{});
+    if (source.alliance && !source.entrance)
+    {
+        throw std::runtime_error(fmt::format("{} sets alliance without an entrance", context));
+    }
+
+    if (source.traded && !source.entrance)
+    {
+        throw std::runtime_error(fmt::format("{} sets traded without an entrance", context));
+    }
+
+    if (source.min_players && !source.entrance)
+    {
+        throw std::runtime_error(fmt::format("{} sets min_players without an entrance", context));
+    }
+
+    const auto exit     = mergeExit(fileExit, source.exit.value_or(wire::Exit{}));
     const auto exitZone = [&]() -> xi::ZoneId
     {
         const auto entrance = std::ranges::find(entrances, source.entrance.value_or(std::string{}), &InstanceEntranceData::Name);
@@ -266,47 +375,75 @@ auto convertInstance(const std::string& name, const wire::Instance& source, cons
         return entrance->Zone;
     }();
 
-    const auto outcome = source.outcome.value_or(wire::Outcomes{});
-    if (outcome.fail && outcome.fail->progress)
-    {
-        throw std::runtime_error(fmt::format("{} fails on progress, only a win can", context));
-    }
-
     const auto music = source.music.value_or(wire::Music{});
 
+    std::map<std::string, std::vector<InstanceEntityData>> groups;
+    for (const auto& [group, entities] : source.groups.value_or(std::map<std::string, std::vector<wire::Entity>>{}))
+    {
+        groups.emplace(group, convertEntities(entities, name));
+    }
+
+    const auto requirement = [&]() -> Maybe<InstanceRequirementData>
+    {
+        if (!source.needs)
+        {
+            return std::nullopt;
+        }
+
+        return InstanceRequirementData{
+            .KeyItem    = yaml::resolveEnum(source.needs->key_item),
+            .Consume    = source.needs->consume.value_or(true),
+            .LeaderOnly = source.needs->leader_only.value_or(false),
+        };
+    }();
+
+    std::map<std::string, position_t> warps;
+    for (const auto& [warp, at] : source.warps.value_or(std::map<std::string, std::vector<float>>{}))
+    {
+        warps.emplace(warp, shared::toPosition(at, fmt::format("{} warp '{}'", context, warp)));
+    }
+
     return {
-        .Name      = name,
-        .Kind      = kind,
-        .Entrance  = source.entrance.value_or(std::string{}),
-        .Slot      = source.slot.value_or(uint8{ 0 }),
-        .Args      = source.args.value_or(std::vector<uint32>{}),
-        .Overlay   = yaml::resolveEnum(source.overlay),
-        .TimeLimit = source.time_limit,
-        .Start     = shared::toPosition(source.start, context),
-        .Win       = convertOutcome(outcome.win, context),
-        .Fail      = convertOutcome(outcome.fail, context),
-        .Exit      = { .Zone = exitZone, .At = shared::toPosition(exit.at, context) },
-        .Assault   = convertAssault(source.assault, context),
-        .Music     = {
+        .Name       = name,
+        .Entrance   = source.entrance.value_or(std::string{}),
+        .Slot       = source.slot.value_or(uint8{ 0 }),
+        .ClientId   = source.client_id.value_or(uint16{ 0 }),
+        .Args       = source.args.value_or(std::vector<uint32>{}),
+        .Requires   = requirement,
+        .Traded     = source.traded.value_or(false),
+        .Alliance   = source.alliance.value_or(false),
+        .MinLevel   = source.min_level.value_or(uint8{ 0 }),
+        .MinPlayers = source.min_players.value_or(uint8{ 1 }),
+        .Shared     = source.shared.value_or(uint8{ 0 }),
+        .Overlay    = yaml::resolveEnum(source.overlay),
+        .TimeLimit  = source.time_limit,
+        .Start      = shared::toPosition(source.start, context),
+        .Win        = convertOutcome(exit, exit.win, context),
+        .Fail       = convertOutcome(exit, exit.fail, context),
+        .Exit       = { .Zone = exitZone, .At = shared::toPosition(exit.at, context) },
+        .Assault    = convertAssault(source.assault, context),
+        .Music      = {
             .Day         = music.day,
             .Night       = music.night,
             .BattleSolo  = music.battle_solo,
             .BattleParty = music.battle_party,
         },
-        .Mobs = convertEntities(source.mobs, name),
-        .Npcs = convertEntities(source.npcs, name),
+        .Mobs   = convertEntities(source.mobs, name),
+        .Npcs   = convertEntities(source.npcs, name),
+        .Groups = std::move(groups),
+        .Warps  = std::move(warps),
     };
 }
 
-// The menu can only tell instances apart by their slot.
+// The menu can only tell instances apart by their slot, or by the number the client has for them.
 void verifySlots(const Instances& instances)
 {
-    std::set<std::pair<std::string, uint8>> slots;
+    std::set<std::tuple<std::string, uint8, uint16>> slots;
     for (const auto& instance : instances.Records)
     {
         // every assault uses the same slot, the orders tell them apart
-        const auto exempt = instance.Kind == xi::InstanceKind::Assault || instance.Entrance.empty();
-        if (!exempt && !slots.emplace(instance.Entrance, instance.Slot).second)
+        const auto exempt = instance.Assault.has_value() || instance.Entrance.empty();
+        if (!exempt && !slots.emplace(instance.Entrance, instance.Slot, instance.ClientId).second)
         {
             throw std::runtime_error(fmt::format("instance '{}' shares slot {} of entrance '{}' with another", instance.Name, instance.Slot, instance.Entrance));
         }
@@ -329,7 +466,7 @@ auto Dataset::decode(const std::string_view text) -> Records
     records.Records.reserve(document.instances.size());
     for (const auto& [name, source] : document.instances)
     {
-        records.Records.emplace_back(convertInstance(name, source, records.Entrances));
+        records.Records.emplace_back(convertInstance(name, source, document.exit.value_or(wire::Exit{}), records.Entrances));
     }
 
     verifySlots(records);
@@ -351,7 +488,13 @@ void Dataset::verifyZone(const Records& records, const xi::ZoneId zoneId)
             return static_cast<uint32>(zoneId);
         }();
 
-        for (const auto* entities : { &instance.Mobs, &instance.Npcs })
+        std::vector<const std::vector<InstanceEntityData>*> lists{ &instance.Mobs, &instance.Npcs };
+        for (const auto& [group, entities] : instance.Groups)
+        {
+            lists.emplace_back(&entities);
+        }
+
+        for (const auto* entities : lists)
         {
             for (const auto& entity : *entities)
             {

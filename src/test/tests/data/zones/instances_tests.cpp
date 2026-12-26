@@ -54,9 +54,11 @@ TEST_CASE("instances: settings", "[data][instance]")
     REQUIRE(instances.has_value());
 
     const auto& darkness = findInstance(*instances, "path_of_darkness");
-    CHECK(darkness.Kind == xi::InstanceKind::Mission);
     CHECK(darkness.Entrance == "runic_seal");
     CHECK(darkness.Slot == 2);
+    CHECK_FALSE(darkness.Alliance);
+    CHECK_FALSE(darkness.Traded);
+    CHECK(darkness.MinPlayers == 1);
     CHECK(darkness.Exit.Zone == xi::ZoneId::AlzadaalUnderseaRuins);
     CHECK(darkness.Fail.Event == 1);
     CHECK_FALSE(darkness.Win.Event.has_value());
@@ -66,6 +68,17 @@ TEST_CASE("instances: settings", "[data][instance]")
     CHECK(darkness.Music.Day == 143);
 
     CHECK_FALSE(findInstance(*instances, "nyzul_isle_investigation").Music.Day.has_value());
+
+    const auto remnants = xi::data::loadZoneFile<InstancesDataset>(xi::ZoneId::ZhayolmRemnants);
+    REQUIRE(remnants.has_value());
+    CHECK(findInstance(*remnants, "zhayolm_remnants").Alliance);
+
+    // its entrance has no area of its own
+    const auto echoes = xi::data::loadZoneFile<InstancesDataset>(xi::ZoneId::WalkOfEchoesP1);
+    REQUIRE(echoes.has_value());
+    CHECK(echoes->Entrances.front().Area == 0);
+    CHECK(echoes->Entrances.front().Type == xi::InstanceEntranceType::Queue);
+    CHECK(findInstance(*echoes, "maiden_of_the_dusk").Win.ManualRelease);
 }
 
 TEST_CASE("instances: names take every placed entity, ids take some", "[data][instance]")
@@ -132,7 +145,6 @@ TEST_CASE("instances: assault settings", "[data][instance]")
     CHECK_FALSE(entrance.ReadyStatus.has_value());
 
     const auto& requiem = findInstance(*instances, "requiem");
-    CHECK(requiem.Win.Progress == 18);
     CHECK(requiem.Win.ManualRelease);
     REQUIRE(requiem.Assault.has_value());
     CHECK(requiem.Assault->Mission == xi::AssaultMission::Requiem);
@@ -145,14 +157,16 @@ TEST_CASE("instances: rejects bad entrances and outcomes", "[data][instance]")
 {
     // instance fields that make an otherwise valid instance invalid
     const auto [reason, fields] = GENERATE(table<std::string, std::string>({
-        { "unknown entrance", "kind: mission, entrance: nowhere, slot: 1" },
-        { "no exit", "kind: mission" },
-        { "slot and args", "kind: mission, entrance: door, slot: 1, args: [1]" },
-        { "slot too high", "kind: mission, entrance: door, slot: 16" },
-        { "slot taken", "kind: mission, entrance: door, slot: 2" },
-        { "assault without its block", "kind: assault, entrance: door, slot: 1" },
-        { "bad grid", "kind: assault, entrance: door, slot: 1, assault: { mission: requiem, release_grid: F9 }" },
-        { "failing on progress", "kind: mission, entrance: door, slot: 1, outcome: { fail: { progress: 1 } }" },
+        { "unknown entrance", "entrance: nowhere, slot: 1" },
+        { "no exit", "min_level: 1" },
+        { "alliance without an entrance", "alliance: true, exit: { zone: caedarva_mire }" },
+        { "traded without an entrance", "traded: true, exit: { zone: caedarva_mire }" },
+        { "min_players without an entrance", "min_players: 3, exit: { zone: caedarva_mire }" },
+        { "slot and args", "entrance: door, slot: 1, args: [1]" },
+        { "slot too high", "entrance: door, slot: 16" },
+        { "slot taken", "entrance: door, slot: 2" },
+        { "bad warp", "entrance: door, slot: 1, warps: { up: [1, 2] }" },
+        { "bad grid", "entrance: door, slot: 1, assault: { mission: requiem, release_grid: F9 }" },
     }));
 
     INFO(reason);
@@ -160,7 +174,7 @@ TEST_CASE("instances: rejects bad entrances and outcomes", "[data][instance]")
 entrances:
   door: {{ zone: caedarva_mire, npc: _273, event: 143, member: 147, area: 3 }}
 instances:
-  taken: {{ kind: mission, entrance: door, slot: 2, time_limit: 30, start: [1, 2, 3] }}
+  taken: {{ entrance: door, slot: 2, time_limit: 30, start: [1, 2, 3] }}
   tested: {{ {}, time_limit: 30, start: [1, 2, 3] }}
 )",
                                                       fields)));
@@ -171,7 +185,6 @@ TEST_CASE("instances: rejects bad entries", "[data][instance]")
     CHECK_THROWS(InstancesDataset::decode(R"(
 instances:
   twice:
-    kind: mission
     exit: { zone: caedarva_mire }
     time_limit: 30
     start: [1, 2, 3]
@@ -181,7 +194,6 @@ instances:
     CHECK_THROWS(InstancesDataset::decode(R"(
 instances:
   no_ids:
-    kind: mission
     exit: { zone: caedarva_mire }
     time_limit: 30
     start: [1, 2, 3]
@@ -192,7 +204,6 @@ instances:
     const auto unknown = InstancesDataset::decode(R"(
 instances:
   unknown_name:
-    kind: mission
     exit: { zone: caedarva_mire }
     time_limit: 30
     start: [1, 2, 3]
@@ -203,7 +214,6 @@ instances:
     CHECK_THROWS(InstancesDataset::decode(R"(
 instances:
   no_time_limit:
-    kind: mission
     exit: { zone: caedarva_mire }
     start: [1, 2, 3]
 )"));
@@ -211,7 +221,6 @@ instances:
     CHECK_THROWS(InstancesDataset::decode(R"(
 instances:
   zero_time_limit:
-    kind: mission
     exit: { zone: caedarva_mire }
     time_limit: 0
     start: [1, 2, 3]
@@ -242,7 +251,6 @@ TEST_CASE("overlays: an instance reads the entities of its overlay", "[data][ins
     const auto  instances = InstancesDataset::decode(R"(
 instances:
   sanitization_alpha:
-    kind: mission
     exit: { zone: rolanberry_fields }
     overlay: sanitization_alpha
     time_limit: 30
@@ -266,4 +274,93 @@ spawns:
   20873217: { template: Bomb, at: [1, 2, 3], level: [75, 75] }
 )");
     CHECK(xi::data::pickMobs(instance, mobs).size() == 1);
+}
+
+TEST_CASE("instances: groups", "[data][instance]")
+{
+    const auto spawn = [](const uint32 id, const std::string& name)
+    {
+        return xi::data::MobSpawnData{ .Id = id, .TemplateName = name, .Script = name, .Placed = true };
+    };
+
+    const xi::data::Mobs mobs{ .Spawns = { spawn(1, "Bat"), spawn(2, "Bat"), spawn(3, "Bee"), spawn(4, "Crab") } };
+
+    xi::data::InstanceData instance{ .Name = "tested" };
+    instance.Mobs   = { { .Name = "Crab" } };
+    instance.Groups = { { "first", { { .Name = "Bat" } } }, { "second", { { .Name = "Bat", .Ids = { 2 } }, { .Name = "Bee" } } } };
+
+    // the bat both groups have is there once
+    CHECK(xi::data::pickMobs(instance, mobs).size() == 4);
+
+    const auto groups = xi::data::pickGroups(instance, mobs);
+    CHECK(groups.at("first") == std::vector<uint32>{ 1, 2 });
+    CHECK(groups.at("second") == std::vector<uint32>{ 2, 3 });
+
+    instance.Groups["third"] = { { .Name = "Crab" } };
+    CHECK_THROWS(xi::data::pickMobs(instance, mobs));
+}
+
+TEST_CASE("instances: exits", "[data][instance]")
+{
+    const auto instances = InstancesDataset::decode(R"(
+exit: { zone: caedarva_mire, event: 102, manual_release: true, at: [1, 2, 3] }
+instances:
+  same:
+    time_limit: 30
+    start: [1, 2, 3]
+  other:
+    exit: { manual_release: false, at: [4, 5, 6], fail: { event: 103, at: [7, 8, 9] } }
+    time_limit: 30
+    start: [1, 2, 3]
+)");
+
+    const auto& same = findInstance(instances, "same");
+    CHECK(same.Exit.Zone == xi::ZoneId::CaedarvaMire);
+    CHECK(same.Exit.At.x == 1.0f);
+    CHECK(same.Win.Event == 102);
+    CHECK(same.Win.ManualRelease);
+    CHECK(same.Fail.Event == 102);
+
+    const auto& other = findInstance(instances, "other");
+    CHECK(other.Exit.Zone == xi::ZoneId::CaedarvaMire);
+    CHECK(other.Exit.At.x == 4.0f);
+    CHECK(other.Win.Event == 102);
+    CHECK_FALSE(other.Win.ManualRelease);
+    CHECK(other.Fail.Event == 103);
+    REQUIRE(other.Fail.At.has_value());
+    CHECK(other.Fail.At->x == 7.0f);
+}
+
+TEST_CASE("instances: a queue has its events in order", "[data][instance]")
+{
+    const auto instances = InstancesDataset::decode(R"(
+entrances:
+  door: { zone: caedarva_mire, npc: _273, type: queue, event: 143, options: 4 }
+instances:
+  tested: { entrance: door, slot: 1, time_limit: 30, start: [1, 2, 3], needs: { key_item: moglophone } }
+)");
+
+    CHECK(instances.Entrances.front().MemberEvent == 144);
+    CHECK(instances.Entrances.front().EnterEvent == 147);
+    CHECK(instances.Records.front().Requires->Consume);
+}
+
+TEST_CASE("instances: rejects bad queues", "[data][instance]")
+{
+    const auto fields = GENERATE(
+        as<std::string>{},
+        "type: queue",
+        "type: queue, enter: 1",
+        "type: queue, enter: 1, options: 4, levels: [1, 2, 3]",
+        "enter: 1",
+        "options: 4");
+
+    INFO(fields);
+    CHECK_THROWS(InstancesDataset::decode(fmt::format(R"(
+entrances:
+  door: {{ zone: caedarva_mire, npc: _273, event: 143, member: 147, {} }}
+instances:
+  tested: {{ entrance: door, slot: 1, time_limit: 30, start: [1, 2, 3] }}
+)",
+                                                      fields)));
 }

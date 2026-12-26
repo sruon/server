@@ -12482,10 +12482,11 @@ void CLuaBaseEntity::setInstance(CLuaInstance* PLuaInstance)
  *  Function: createInstance()
  *  Purpose : Creates a new instance for a PC
  *  Example : player:createInstance(xi.zone.PERIQIA, 'requiem')
- *  Notes   :
+ *  Notes   : Optional numbers by name, such as { difficulty = 5 }, which scripts get back from instance:getSettings().
+ *            Then how many players go in, for a run that others can join.
  ************************************************************************/
 
-void CLuaBaseEntity::createInstance(const xi::ZoneId zoneId, const std::string& name)
+void CLuaBaseEntity::createInstance(const xi::ZoneId zoneId, const std::string& name, const sol::optional<sol::table>& settings, const sol::optional<uint8>& players)
 {
     if (m_PBaseEntity->objtype != TYPE_PC)
     {
@@ -12493,7 +12494,16 @@ void CLuaBaseEntity::createInstance(const xi::ZoneId zoneId, const std::string& 
         return;
     }
 
-    instanceutils::RequestInstance(zoneId, name, static_cast<CCharEntity*>(m_PBaseEntity));
+    std::map<std::string, uint32> values;
+    if (settings)
+    {
+        for (const auto& [key, value] : *settings)
+        {
+            values.emplace(key.as<std::string>(), value.as<uint32>());
+        }
+    }
+
+    instanceutils::RequestInstance(zoneId, name, std::move(values), players.value_or(1), static_cast<CCharEntity*>(m_PBaseEntity));
 }
 
 /************************************************************************

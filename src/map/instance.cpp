@@ -20,11 +20,13 @@
 */
 
 #include <algorithm>
+#include <array>
 
 #include "instance.h"
 
 #include "ai/ai_container.h"
 #include "entities/char_entity.h"
+#include "event_info.h"
 #include "lua/luautils.h"
 #include "utils/instanceutils.h"
 #include "utils/zoneutils.h"
@@ -35,6 +37,11 @@
 namespace
 {
 
+constexpr auto kWipeTimeout = 180s;
+
+// How much time is left when players are told.
+constexpr std::array kTimeWarnings{ 600s, 300s, 60s, 30s, 10s };
+
 auto nextRunId() -> uint32
 {
     static uint32 lastRunId = 0;
@@ -44,13 +51,14 @@ auto nextRunId() -> uint32
 
 } // namespace
 
-CInstance::CInstance(Scheduler& scheduler, MapConfig config, CZone* zone, const InstanceRecord& record)
+CInstance::CInstance(Scheduler& scheduler, MapConfig config, CZone* zone, const InstanceRecord& record, std::map<std::string, uint32> settings)
 : CZoneEntities(scheduler, config, zone, nextRunId())
 , record_(record)
+, settings_(std::move(settings))
 , m_timeLimit(std::chrono::minutes(record.Data.TimeLimit))
 , m_startTime(timer::now())
 , m_lastTimeCheck(m_startTime)
-, m_wipeTimer(m_startTime)
+, lastStanding_(m_startTime)
 , m_entryloc(record.Data.Start)
 {
     TracyZoneScoped;
@@ -61,14 +69,39 @@ CInstance::~CInstance()
     TracyZoneScoped;
 }
 
+auto CInstance::data() const -> const xi::data::InstanceData&
+{
+    return record_.Data;
+}
+
 auto CInstance::scriptPath() const -> const std::string&
 {
     return record_.ScriptPath;
 }
 
-auto CInstance::entranceZone() const -> xi::ZoneId
+auto CInstance::assault() const -> const Maybe<xi::data::InstanceAssaultData>&
 {
-    return record_.Data.Exit.Zone;
+    return record_.Data.Assault;
+}
+
+auto CInstance::settings() const -> const std::map<std::string, uint32>&
+{
+    return settings_;
+}
+
+auto CInstance::isOpenTo(const InstanceRecord& record, const std::map<std::string, uint32>& settings, const uint8 players) const -> bool
+{
+    return &record == &record_ && m_status == INSTANCE_NORMAL && m_registeredChars.size() + players <= record.Data.Shared && settings == settings_;
+}
+
+auto CInstance::warp(const std::string& name) const -> Maybe<position_t>
+{
+    if (const auto found = record_.Data.Warps.find(name); found != record_.Data.Warps.end())
+    {
+        return found->second;
+    }
+
+    return std::nullopt;
 }
 
 auto CInstance::GetProgress() const -> uint32
@@ -119,6 +152,19 @@ auto CInstance::GetLevelCap() const -> uint8
     return m_levelcap;
 }
 
+// Mob levels are written for level 75 players. A cap lowers both by the same amount.
+auto CInstance::cappedMobLevel(const uint8 level) const -> uint8
+{
+    constexpr uint8 uncappedLevel = 75;
+
+    if (m_levelcap == 0 || m_levelcap >= uncappedLevel)
+    {
+        return level;
+    }
+
+    return static_cast<uint8>(std::max(level - (uncappedLevel - m_levelcap), 1));
+}
+
 auto CInstance::GetName() const -> const std::string&
 {
     return record_.Data.Name;
@@ -127,6 +173,11 @@ auto CInstance::GetName() const -> const std::string&
 auto CInstance::GetEntryLoc() -> position_t
 {
     return m_entryloc;
+}
+
+void CInstance::setEntryLoc(const position_t& at)
+{
+    m_entryloc = at;
 }
 
 auto CInstance::GetTimeLimit() -> timer::duration
@@ -139,14 +190,14 @@ void CInstance::SetTimeLimit(timer::duration time)
     m_timeLimit = time;
 }
 
-auto CInstance::GetLastTimeUpdate() -> timer::duration
+void CInstance::setTimeLeft(timer::duration time)
 {
-    return m_lastTimeUpdate;
+    m_timeLimit = GetElapsedTime(timer::now()) + time;
 }
 
-auto CInstance::GetWipeTime() -> timer::duration
+auto CInstance::timeLeft() -> timer::duration
 {
-    return m_wipeTimer - m_startTime;
+    return std::max(m_timeLimit - GetElapsedTime(timer::now()), timer::duration::zero());
 }
 
 auto CInstance::GetElapsedTime(timer::time_point tick) -> timer::duration
@@ -166,23 +217,10 @@ void CInstance::SetLevelCap(uint8 cap)
     m_levelcap = cap;
 }
 
-void CInstance::SetEntryLoc(float x, float y, float z, float rot)
-{
-    m_entryloc.x        = x;
-    m_entryloc.y        = y;
-    m_entryloc.z        = z;
-    m_entryloc.rotation = (uint8)rot;
-}
-
-void CInstance::SetLastTimeUpdate(timer::duration lastTime)
-{
-    m_lastTimeUpdate = lastTime;
-}
-
 void CInstance::SetProgress(uint32 progress)
 {
     m_progress = progress;
-    luautils::OnInstanceProgressUpdate(this);
+    luautils::OnInstanceProgress(this);
 }
 
 void CInstance::SetStage(uint32 stage)
@@ -190,36 +228,158 @@ void CInstance::SetStage(uint32 stage)
     m_stage = stage;
 }
 
-void CInstance::SetWipeTime(timer::duration time)
-{
-    m_wipeTimer = time + m_startTime;
-}
-
 void CInstance::SetLocalVar(const std::string& name, uint64_t value)
 {
     localVars_[name] = value;
 }
 
-/************************************************************************
- *                                                                       *
- *  Checks if the instance has expired.  If not, runs instance timer     *
- *                                                                       *
- ************************************************************************/
-
 void CInstance::CheckTime(timer::time_point tick)
 {
-    auto checkFrequency = 1s;
-    // Once someone zones in, m_lastTimeCheck will change and checkFrequency will be pinned at 1s for the remainder of the instance
-    if (CharListEmpty() && m_startTime == m_lastTimeCheck)
+    if (released_ || tick < m_lastTimeCheck + 1s)
     {
-        // give grace period before first instance check to allow time to register instance and zone in
-        // instance.lua lets the client run through the event for a maximum of 35s before forcing zone change with `setPos`
-        checkFrequency = 40s;
+        return;
     }
-    if (m_lastTimeCheck + checkFrequency <= tick && !Failed())
+
+    m_lastTimeCheck = tick;
+
+    bool standing = false;
+    ForEachChar(
+        [&](CCharEntity* PChar)
+        {
+            standing = standing || PChar->isAlive();
+        });
+
+    if (standing)
     {
-        luautils::OnInstanceTimeUpdate(this, static_cast<uint32>(timer::count_seconds(GetElapsedTime(tick))));
-        m_lastTimeCheck = tick;
+        lastStanding_  = tick;
+        wipeAnnounced_ = false;
+    }
+
+    const auto elapsed  = GetElapsedTime(tick);
+    const auto timeLeft = m_timeLimit - elapsed;
+    if (timeLeft <= 0s || tick - lastStanding_ >= kWipeTimeout)
+    {
+        // A run that is already won ends as one.
+        Fail();
+        release();
+        return;
+    }
+
+    if (m_status != INSTANCE_NORMAL || m_enteredChars.empty())
+    {
+        return;
+    }
+
+    if (!standing && !wipeAnnounced_ && !CharListEmpty())
+    {
+        wipeAnnounced_ = true;
+        luautils::OnInstanceWipe(this);
+    }
+
+    // Time can jump past several of these, only the last one still holds.
+    const auto due = static_cast<size_t>(
+        std::ranges::count_if(
+            kTimeWarnings,
+            [&](const auto warning)
+            {
+                return timeLeft <= warning;
+            }));
+    if (due > warningsGiven_)
+    {
+        warningsGiven_ = due;
+        luautils::OnInstanceTimeWarning(this, static_cast<uint32>(kTimeWarnings[due - 1].count()));
+    }
+
+    checkGroups();
+    if (m_status != INSTANCE_NORMAL)
+    {
+        return;
+    }
+
+    luautils::OnInstanceTick(this, static_cast<uint32>(timer::count_seconds(elapsed)));
+}
+
+auto CInstance::inGroup(const uint32 mobId) const -> bool
+{
+    return std::ranges::any_of(
+        record_.Groups,
+        [&](const auto& group)
+        {
+            return std::ranges::contains(group.second, mobId);
+        });
+}
+
+auto CInstance::groupMobs(const std::string& name) -> std::vector<CMobEntity*>
+{
+    const auto group = record_.Groups.find(name);
+    if (group == record_.Groups.end())
+    {
+        ShowErrorFmt("CInstance::groupMobs: instance '{}' has no group '{}'", GetName(), name);
+        return {};
+    }
+
+    std::vector<CMobEntity*> mobs;
+    for (const auto mobId : group->second)
+    {
+        if (auto* PMob = dynamic_cast<CMobEntity*>(GetEntity(mobId & 0xFFF, TYPE_MOB)))
+        {
+            mobs.emplace_back(PMob);
+        }
+    }
+
+    return mobs;
+}
+
+auto CInstance::spawnGroup(const std::string& name) -> std::vector<uint32>
+{
+    TracyZoneScoped;
+
+    std::vector<uint32> mobIds;
+    for (auto* PMob : groupMobs(name))
+    {
+        if (!PMob->PAI->IsSpawned())
+        {
+            PMob->Spawn();
+        }
+
+        groupsUp_.insert(name);
+        mobIds.emplace_back(PMob->id);
+    }
+
+    return mobIds;
+}
+
+void CInstance::despawnGroups()
+{
+    TracyZoneScoped;
+
+    for (const auto& name : std::exchange(groupsUp_, {}))
+    {
+        for (auto* PMob : groupMobs(name))
+        {
+            if (PMob->PAI->IsSpawned())
+            {
+                PMob->PAI->Despawn();
+            }
+        }
+    }
+}
+
+void CInstance::checkGroups()
+{
+    // A script can spawn other groups when it hears about one.
+    for (const auto& name : std::set<std::string>{ groupsUp_ })
+    {
+        const auto isAlive = [](const CMobEntity* PMob)
+        {
+            return PMob->isAlive();
+        };
+
+        if (std::ranges::none_of(groupMobs(name), isAlive))
+        {
+            groupsUp_.erase(name);
+            luautils::OnInstanceGroupDefeated(this, name);
+        }
     }
 }
 
@@ -265,11 +425,18 @@ void CInstance::ClearEntities()
 
 void CInstance::Fail()
 {
-    Cancel();
+    if (m_status != INSTANCE_NORMAL)
+    {
+        return;
+    }
+
+    m_status = INSTANCE_FAILED;
 
     ClearEntities();
 
-    luautils::OnInstanceFailure(this);
+    luautils::OnInstanceFail(this);
+
+    release();
 }
 
 auto CInstance::Failed() -> bool
@@ -279,11 +446,21 @@ auto CInstance::Failed() -> bool
 
 void CInstance::Complete()
 {
+    if (m_status != INSTANCE_NORMAL)
+    {
+        return;
+    }
+
     m_status = INSTANCE_COMPLETE;
 
     ClearEntities();
 
     luautils::OnInstanceComplete(this);
+
+    if (!record_.Data.Win.ManualRelease)
+    {
+        release();
+    }
 }
 
 auto CInstance::Completed() -> bool
@@ -291,9 +468,111 @@ auto CInstance::Completed() -> bool
     return m_status == INSTANCE_COMPLETE;
 }
 
-void CInstance::Cancel()
+void CInstance::release()
 {
-    m_status = INSTANCE_FAILED;
+    if (released_ || m_status == INSTANCE_NORMAL)
+    {
+        return;
+    }
+
+    released_ = true;
+
+    const auto& ending = outcome();
+    ForEachChar(
+        [&](CCharEntity* PChar)
+        {
+            if (!ending.Event)
+            {
+                sendOut(PChar);
+                return;
+            }
+
+            // Freed when the next event starts.
+            auto* PEvent    = new EventInfo();
+            PEvent->eventId = *ending.Event;
+            if (ending.Cutscene)
+            {
+                PEvent->type = CUTSCENE;
+            }
+
+            PChar->queueEvent(PEvent);
+        });
+}
+
+auto CInstance::released() const -> bool
+{
+    return released_;
+}
+
+// The exit event takes its player out. A script can start it for one player while the others stay.
+// Except for assaults, where the leader's event takes everyone in, each player goes in when theirs ends.
+void CInstance::onEventEnd(CCharEntity* PChar, const int32 eventId)
+{
+    if (PChar->loc.zone == GetZone())
+    {
+        if (outcome().Event == eventId)
+        {
+            sendOut(PChar);
+        }
+
+        return;
+    }
+
+    const auto& entrance = record_.Entrance;
+    if (!entrance || entrance->Type == xi::InstanceEntranceType::Menu || entrance->Zone != PChar->getZone())
+    {
+        return;
+    }
+
+    const auto leaderEvent = [&]
+    {
+        if (entrance->Type == xi::InstanceEntranceType::Queue)
+        {
+            return entrance->EnterEvent;
+        }
+
+        return entrance->Event;
+    }();
+
+    if (eventId == leaderEvent || eventId == entrance->MemberEvent)
+    {
+        sendTo(PChar, GetZone()->GetID(), {});
+    }
+}
+
+auto CInstance::outcome() const -> const xi::data::InstanceOutcomeData&
+{
+    if (m_status == INSTANCE_COMPLETE)
+    {
+        return record_.Data.Win;
+    }
+
+    return record_.Data.Fail;
+}
+
+void CInstance::sendOut(CCharEntity* PChar)
+{
+    if (PChar->status != xi::Status::Disappear)
+    {
+        luautils::OnInstanceLeave(PChar, this);
+        sendTo(PChar, record_.Data.Exit.Zone, outcome().At.value_or(record_.Data.Exit.At));
+    }
+}
+
+void CInstance::sendTo(CCharEntity* PChar, const xi::ZoneId zoneId, const position_t& at) const
+{
+    // Already on their way.
+    if (PChar->status == xi::Status::Disappear)
+    {
+        return;
+    }
+
+    PChar->loc.p               = at;
+    PChar->loc.destination     = zoneId;
+    PChar->loc.boundary        = 0;
+    PChar->m_moghouseID        = 0;
+    PChar->status              = xi::Status::Disappear;
+    PChar->requestedZoneChange = true;
 }
 
 auto CInstance::CheckFirstEntry(uint32 id) -> bool
