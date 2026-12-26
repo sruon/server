@@ -25,8 +25,10 @@ describe('Instances with floors or settings', function()
         member.actions:acceptPartyInvite()
     end
 
+    -- A tick takes time too.
     local function wait(seconds)
-        for _ = 1, seconds do
+        local finish = xi.test.world:getSteadyTime() + seconds
+        while xi.test.world:getSteadyTime() < finish do
             xi.test.world:skipTime(1)
         end
     end
@@ -515,7 +517,7 @@ describe('Instances with floors or settings', function()
             leader.events:updateWithPosition(1000, 1, { x = 1, y = 2, z = 3, rot = 0 })
             leader.events:finish(1000, 1)
             assert(isAt(leader, -86, -660), 'Not on the second floor')
-            assert(isAt(member, 166, 220), 'The other one moved too')
+            assert(isAt(member, 140, 138), 'The other one moved too')
 
             use(instance, 'Veridical_Conflux_#2')
             leader.events:updateWithPosition(1001, 2, { x = 1, y = 2, z = 3, rot = 0 })
@@ -537,6 +539,51 @@ describe('Instances with floors or settings', function()
             leader.events:updateWithPosition(1020, 2, { x = 1, y = 2, z = 3, rot = 0 })
             leader.events:finish(1020, 2)
             assert(isAt(leader, 332, -600), 'Not at the translocator')
+        end)
+
+        it('gives izzat for what falls, and spends it on chests', function()
+            local instance = enter()
+            local killed   = 0
+            for _, mob in pairs(instance:getMobs()) do
+                if string.find(mob:getName(), '^Nostos_') and killed < 5 then
+                    mob:setHP(0)
+                    killed = killed + 1
+                end
+            end
+
+            wait(1)
+            assert(instance:getData().izzat == 1, 'Not one for five')
+
+            local camp = instance:getData().camps[1]
+            for _, mobId in ipairs({ camp.halo, unpack(camp.foes) }) do
+                GetMobByID(mobId, instance):setHP(0)
+            end
+
+            wait(1)
+            assert(instance:getData().izzat == 11, string.format('%d izzat, not ten for a camp', instance:getData().izzat))
+            assert(find(instance, 'Ethereal_Junction'):getStatus() == xi.status.NORMAL, 'No junction')
+
+            use(instance, 'Chest')
+            leader.events:finish(1040, 0)
+            wait(1)
+            assert(instance:getData().izzat == 1, 'The chest was free')
+            assert(find(instance, 'Chest'):getStatus() ~= xi.status.NORMAL, 'The chest is still there')
+        end)
+
+        it('ends in the vortex, with gil for what fell', function()
+            local instance = enter()
+            local gil      = member:getGil()
+            for _, mob in pairs(instance:getMobs()) do
+                if mob:getName() == 'Nostos_Worm' then
+                    mob:setHP(0)
+                    break
+                end
+            end
+
+            wait(1)
+            use(instance, 'Otherworldly_Vortex')
+            assert(instance:completed(), 'Not over')
+            assert(member:getGil() == gil + 5000, 'Wrong gil')
         end)
 
         it('lets one player leave with the moglophone', function()

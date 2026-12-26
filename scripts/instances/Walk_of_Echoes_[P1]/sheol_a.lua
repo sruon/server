@@ -1,8 +1,6 @@
 -----------------------------------
 -- Odyssey: Sheol A
 -- !addkeyitem moglophone
---
--- Bare: players can enter, go between the floors and leave. Nothing to win yet.
 -----------------------------------
 local content = InstanceOdyssey:new()
 
@@ -29,10 +27,6 @@ end
 local function onTranslocatorTrigger(player, number)
     player:setCharVar(unlockVar, bit.bor(player:getCharVar(unlockVar), bit.lshift(1, number - 1)))
     player:startEvent(translocatorEvent + number - 1, number * 2 - 1, getHidden(player, number))
-end
-
-function content:onCreated(instance, leader)
-    instance:spawnGroup('nostos')
 end
 
 function content:onTrigger(player, npc)

@@ -75,8 +75,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Agon_Archon:
     id:      7839
@@ -151,8 +149,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Agon_Champion:
     id:      7843
@@ -284,8 +280,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Agon_Crusader:
     id:      7850
@@ -303,8 +297,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Agon_Culler:
     id:      7851
@@ -436,8 +428,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Agon_Fighter:
     id:      7858
@@ -455,8 +445,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Agon_Footsoldier:
     id:      7859
@@ -493,8 +481,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Agon_Healer:
     id:      7861
@@ -664,8 +650,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Agon_Magister:
     id:      7870
@@ -702,8 +686,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Agon_Man-at-Arms:
     id:      7872
@@ -721,8 +703,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Agon_Marauder:
     id:      7873
@@ -740,8 +720,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Agon_Marksman:
     id:      7874
@@ -911,8 +889,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Agon_Praetor:
     id:      7883
@@ -949,8 +925,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Agon_Rabblerouser:
     id:      7885
@@ -987,8 +961,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Agon_Renegade:
     id:      7887
@@ -1063,8 +1035,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Agon_Scallywag:
     id:      7891
@@ -1139,8 +1109,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Agon_Soldier:
     id:      7895
@@ -1177,8 +1145,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Agon_Spy:
     id:      7897
@@ -1215,8 +1181,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Agon_Stoicist:
     id:      7899
@@ -1291,8 +1255,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Agon_Villifier:
     id:      7903
@@ -1310,8 +1272,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Agon_Viscount:
     id:      7904
@@ -3318,8 +3278,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Nostos_Buffalo:
     id:      8001
@@ -3337,8 +3295,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Nostos_Bugard:
     id:      8002
@@ -3356,8 +3312,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Nostos_Chigoe:
     id:      8003
@@ -3432,8 +3386,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Nostos_Coeurl:
     id:      8007
@@ -3451,8 +3403,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Nostos_Colibri:
     id:      8008
@@ -3508,8 +3458,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Nostos_Crawler:
     id:      8011
@@ -3603,8 +3551,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Nostos_Diremite:
     id:      8016
@@ -3641,8 +3587,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Nostos_Drake:
     id:      8018
@@ -3755,8 +3699,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Nostos_Flytrap:
     id:      8024
@@ -3793,8 +3735,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Nostos_Gaganbo:
     id:      8026
@@ -3831,8 +3771,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Nostos_Ghoul:
     id:      8028
@@ -3850,8 +3788,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Nostos_Giant:
     id:      8029
@@ -3869,8 +3805,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Nostos_Goobbue:
     id:      8030
@@ -3888,8 +3822,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Nostos_Hecteyes:
     id:      8031
@@ -3926,8 +3858,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Nostos_Imp:
     id:      8033
@@ -4021,8 +3951,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Nostos_Leech:
     id:      8038
@@ -4040,8 +3968,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Nostos_Leopard:
     id:      8039
@@ -4116,8 +4042,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Nostos_Manticore:
     id:      8043
@@ -4135,8 +4059,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Nostos_Marid:
     id:      8044
@@ -4268,8 +4190,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Nostos_Rarab:
     id:      8051
@@ -4287,8 +4207,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Nostos_Roc:
     id:      8052
@@ -4306,8 +4224,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Nostos_Sabotender:
     id:      8053
@@ -4344,8 +4260,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Nostos_Scorpion:
     id:      8055
@@ -4401,8 +4315,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Nostos_Slime:
     id:      8058
@@ -4420,8 +4332,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Nostos_Soulflayer:
     id:      8059
@@ -4458,8 +4368,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Nostos_Spinner:
     id:      8061
@@ -4515,8 +4423,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Nostos_Treant:
     id:      8064
@@ -4534,8 +4440,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Nostos_Uragnite:
     id:      8065
@@ -4553,8 +4457,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Nostos_Vulture:
     id:      8066
@@ -4629,8 +4531,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Nostos_Worm:
     id:      8070
@@ -4648,8 +4548,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Nostos_Wyvern:
     id:      8071

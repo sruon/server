@@ -330,74 +330,92 @@ npcs:
   20951628:
     script:       Chest
     display_name: Chest
+    at:           [229.003, 24.021, 260.909, 202]
     render:
       look:
         type:  standard
-        model: 50
+        model: 967
+    status:   normal
 
   20951629:
     script:       Chest
     display_name: Chest
+    at:           [252.891, 34.061, 220.862, 190]
     render:
       look:
         type:  standard
-        model: 50
+        model: 967
+    status:   normal
 
   20951630:
     script:       Chest
     display_name: Chest
+    at:           [270.092, 29.500, 237.972, 249]
     render:
       look:
         type:  standard
-        model: 50
+        model: 967
+    status:   normal
 
   20951631:
     script:       Chest
     display_name: Chest
+    at:           [-114.364, -0.500, -634.365, 135]
     render:
       look:
         type:  standard
-        model: 50
+        model: 967
+    status:   normal
 
   20951632:
     script:       Chest
     display_name: Chest
+    at:           [-124.367, -0.500, -636.382, 31]
     render:
       look:
         type:  standard
-        model: 50
+        model: 967
+    status:   normal
 
   20951633:
     script:       Chest
     display_name: Chest
+    at:           [267.610, -0.500, -621.665, 72]
     render:
       look:
         type:  standard
-        model: 50
+        model: 967
+    status:   normal
 
   20951634:
     script:       Chest
     display_name: Chest
+    at:           [150.319, 17.500, -566.307, 56]
     render:
       look:
         type:  standard
-        model: 50
+        model: 967
+    status:   normal
 
   20951635:
     script:       Chest
     display_name: Chest
+    at:           [290.426, -0.500, -582.986, 101]
     render:
       look:
         type:  standard
-        model: 50
+        model: 967
+    status:   normal
 
   20951636:
     script:       Chest
     display_name: Chest
+    at:           [289.394, -0.500, -633.380, 210]
     render:
       look:
         type:  standard
-        model: 50
+        model: 967
+    status:   normal
 
   20951637:
     script:       Chest
@@ -834,7 +852,10 @@ npcs:
   20951691:
     script:       Otherworldly_Vortex
     display_name: Otherworldly Vortex
+    # Capture needed
+    at:           [-520.000, 18.000, 700.000]
     render:
       look:
         type:  standard
         model: 50
+    status:   normal

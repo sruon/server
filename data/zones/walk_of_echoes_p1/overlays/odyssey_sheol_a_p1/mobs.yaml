@@ -2,32 +2,1507 @@
 
 spawns:
 
-  20951141:
-    template: Nostos_Giant
-    at:       [242.420, 13.500, 286.890]
-    level:    [119, 119]
-
-  20951142:
-    template: Nostos_Giant
-    at:       [238.200, 13.500, 275.380]
-    level:    [119, 119]
-
   20951071:
     template: Nostos_Roc
-    at:       [231.840, 23.500, 201.460]
+    at:       [231.835, 23.500, 269.845, 88]
     level:    [119, 119]
 
   20951072:
     template: Nostos_Roc
-    at:       [242.430, 23.500, 188.600]
+    at:       [242.426, 23.500, 269.358, 114]
+    level:    [119, 119]
+
+  20951073:
+    template: Nostos_Roc
+    at:       [230.506, 23.500, 271.203, 67]
+    level:    [119, 119]
+
+  20951078:
+    template: Nostos_Roc
+    at:       [229.916, 23.500, 275.481, 177]
+    level:    [119, 119]
+
+  20951079:
+    template: Nostos_Roc
+    at:       [236.060, 23.500, 273.933, 59]
+    level:    [119, 119]
+
+  20951080:
+    template: Nostos_Roc
+    at:       [228.447, 23.500, 283.175, 67]
+    level:    [119, 119]
+
+  20951081:
+    template: Nostos_Bomb
+    at:       [316.489, -0.500, 315.605, 176]
+    level:    [119, 119]
+
+  20951082:
+    template: Nostos_Bomb
+    at:       [308.636, -0.500, 312.487, 86]
+    level:    [119, 119]
+
+  20951083:
+    template: Nostos_Bomb
+    at:       [315.544, -0.500, 320.683, 76]
+    level:    [119, 119]
+
+  20951084:
+    template: Nostos_Bomb
+    at:       [317.118, -0.500, 310.388, 116]
+    level:    [119, 119]
+
+  20951085:
+    template: Nostos_Bomb
+    at:       [323.868, -0.500, 322.377, 27]
+    level:    [119, 119]
+
+  20951087:
+    template: Nostos_Bomb
+    at:       [308.318, -0.500, 317.392, 113]
+    level:    [119, 119]
+
+  20951088:
+    template: Nostos_Bomb
+    at:       [311.247, -0.500, 314.380, 232]
+    level:    [119, 119]
+
+  20951089:
+    template: Nostos_Bomb
+    at:       [313.006, -0.500, 320.803, 202]
+    level:    [119, 119]
+
+  20951090:
+    template: Nostos_Bomb
+    at:       [319.539, -0.500, 324.770, 24]
+    level:    [119, 119]
+
+  20951091:
+    template: Nostos_Buffalo
+    at:       [289.627, 41.500, 152.117, 60]
+    level:    [119, 119]
+
+  20951092:
+    template: Nostos_Buffalo
+    at:       [267.010, 41.500, 167.757, 182]
+    level:    [119, 119]
+
+  20951093:
+    template: Nostos_Buffalo
+    at:       [284.433, 41.500, 153.730, 155]
+    level:    [119, 119]
+
+  20951094:
+    template: Nostos_Buffalo
+    at:       [277.236, 41.500, 167.937, 159]
     level:    [119, 119]
 
   20951095:
     template: Nostos_Buffalo
-    at:       [279.310, 17.500, -627.230]
+    at:       [279.308, 41.500, 155.329, 119]
     level:    [119, 119]
 
   20951096:
     template: Nostos_Buffalo
-    at:       [274.480, 17.500, -632.690]
+    at:       [274.476, 41.500, 148.175, 40]
     level:    [119, 119]
+
+  20951097:
+    template: Nostos_Buffalo
+    at:       [274.041, 41.500, 166.347, 217]
+    level:    [119, 119]
+
+  20951098:
+    template: Nostos_Buffalo
+    at:       [282.204, 41.500, 146.950, 15]
+    level:    [119, 119]
+
+  20951099:
+    template: Nostos_Buffalo
+    at:       [282.664, 41.500, 169.532, 247]
+    level:    [119, 119]
+
+  20951100:
+    template: Nostos_Buffalo
+    at:       [286.065, 41.500, 153.498, 165]
+    level:    [119, 119]
+
+  20951111:
+    template: Nostos_Cockatrice
+    at:       [211.516, 29.500, 248.971, 49]
+    level:    [119, 119]
+
+  20951112:
+    template: Nostos_Cockatrice
+    at:       [204.925, 29.500, 238.772, 87]
+    level:    [119, 119]
+
+  20951113:
+    template: Nostos_Cockatrice
+    at:       [190.601, 29.500, 246.266, 127]
+    level:    [119, 119]
+
+  20951114:
+    template: Nostos_Cockatrice
+    at:       [201.278, 29.500, 232.309, 35]
+    level:    [119, 119]
+
+  20951115:
+    template: Nostos_Cockatrice
+    at:       [201.467, 29.500, 237.250, 2]
+    level:    [119, 119]
+
+  20951116:
+    template: Nostos_Cockatrice
+    at:       [193.532, 29.500, 244.676, 248]
+    level:    [119, 119]
+
+  20951117:
+    template: Nostos_Cockatrice
+    at:       [207.775, 29.500, 249.490, 215]
+    level:    [119, 119]
+
+  20951118:
+    template: Nostos_Cockatrice
+    at:       [201.497, 29.500, 245.440, 24]
+    level:    [119, 119]
+
+  20951119:
+    template: Nostos_Cockatrice
+    at:       [209.578, 29.500, 241.463, 195]
+    level:    [119, 119]
+
+  20951120:
+    template: Nostos_Cockatrice
+    at:       [193.798, 29.500, 242.679, 216]
+    level:    [119, 119]
+
+  20951121:
+    template: Nostos_Crab
+    at:       [288.731, -0.500, -565.941, 217]
+    level:    [123, 123]
+
+  20951122:
+    template: Nostos_Crab
+    at:       [266.765, -0.500, -570.240, 76]
+    level:    [123, 123]
+
+  20951123:
+    template: Nostos_Crab
+    at:       [283.899, -0.497, -563.413, 91]
+    level:    [123, 123]
+
+  20951124:
+    template: Nostos_Crab
+    at:       [272.274, -0.499, -572.356, 231]
+    level:    [123, 123]
+
+  20951125:
+    template: Nostos_Crab
+    at:       [284.677, -0.530, -552.062, 163]
+    level:    [123, 123]
+
+  20951126:
+    template: Nostos_Crab
+    at:       [275.835, -0.500, -559.284, 183]
+    level:    [123, 123]
+
+  20951127:
+    template: Nostos_Crab
+    at:       [274.056, -0.500, -564.968, 11]
+    level:    [123, 123]
+
+  20951128:
+    template: Nostos_Crab
+    at:       [282.273, -0.499, -557.243, 6]
+    level:    [123, 123]
+
+  20951129:
+    template: Nostos_Crab
+    at:       [269.520, -0.500, -555.514, 79]
+    level:    [123, 123]
+
+  20951130:
+    template: Nostos_Crab
+    at:       [275.062, -0.500, -556.323, 25]
+    level:    [123, 123]
+
+  20951141:
+    template: Nostos_Giant
+    at:       [242.547, -0.500, -609.835, 4]
+    level:    [121, 123]
+
+  20951142:
+    template: Nostos_Giant
+    at:       [250.971, -0.500, -599.893, 32]
+    level:    [121, 123]
+
+  20951143:
+    template: Nostos_Giant
+    at:       [251.545, -0.500, -604.480, 205]
+    level:    [121, 123]
+
+  20951144:
+    template: Nostos_Giant
+    at:       [250.285, -0.500, -607.407, 36]
+    level:    [121, 123]
+
+  20951145:
+    template: Nostos_Giant
+    at:       [243.279, -0.500, -603.952, 220]
+    level:    [121, 123]
+
+  20951146:
+    template: Nostos_Giant
+    at:       [241.563, -0.500, -602.790, 252]
+    level:    [121, 123]
+
+  20951147:
+    template: Nostos_Giant
+    at:       [237.911, -0.500, -605.486, 236]
+    level:    [121, 123]
+
+  20951148:
+    template: Nostos_Giant
+    at:       [247.586, -0.500, -606.321, 38]
+    level:    [121, 123]
+
+  20951149:
+    template: Nostos_Giant
+    at:       [241.626, -0.500, -604.527, 221]
+    level:    [121, 123]
+
+  20951150:
+    template: Nostos_Giant
+    at:       [241.675, -0.500, -608.343, 58]
+    level:    [121, 123]
+
+  20951151:
+    template: Nostos_Bugard
+    at:       [284.553, 41.500, 171.547, 141]
+    level:    [119, 119]
+
+  20951152:
+    template: Nostos_Bugard
+    at:       [288.080, 41.500, 153.845, 218]
+    level:    [119, 119]
+
+  20951153:
+    template: Nostos_Bugard
+    at:       [267.678, 41.500, 161.521, 161]
+    level:    [119, 119]
+
+  20951154:
+    template: Nostos_Bugard
+    at:       [280.901, 41.500, 155.852, 9]
+    level:    [119, 119]
+
+  20951155:
+    template: Nostos_Bugard
+    at:       [273.611, 41.500, 164.521, 35]
+    level:    [119, 119]
+
+  20951156:
+    template: Nostos_Bugard
+    at:       [289.636, 41.500, 167.852, 204]
+    level:    [119, 119]
+
+  20951157:
+    template: Nostos_Bugard
+    at:       [275.685, 41.499, 164.583, 76]
+    level:    [119, 119]
+
+  20951158:
+    template: Nostos_Bugard
+    at:       [277.042, 41.500, 167.822, 162]
+    level:    [119, 119]
+
+  20951159:
+    template: Nostos_Bugard
+    at:       [273.317, 41.500, 147.417, 24]
+    level:    [119, 119]
+
+  20951160:
+    template: Nostos_Bugard
+    at:       [270.855, 41.500, 169.288, 134]
+    level:    [119, 119]
+
+  20951191:
+    template: Nostos_Fish
+    at:       [156.017, 17.500, -559.484, 185]
+    level:    [123, 123]
+
+  20951192:
+    template: Nostos_Fish
+    at:       [164.885, 17.500, -568.056, 178]
+    level:    [123, 123]
+
+  20951193:
+    template: Nostos_Fish
+    at:       [155.595, 17.500, -552.854, 203]
+    level:    [123, 123]
+
+  20951194:
+    template: Nostos_Fish
+    at:       [150.510, 17.500, -571.579, 86]
+    level:    [123, 123]
+
+  20951195:
+    template: Nostos_Fish
+    at:       [150.020, 17.500, -555.202, 75]
+    level:    [123, 123]
+
+  20951196:
+    template: Nostos_Fish
+    at:       [167.865, 17.500, -571.839, 101]
+    level:    [123, 123]
+
+  20951197:
+    template: Nostos_Fish
+    at:       [158.316, 17.500, -552.106, 184]
+    level:    [123, 123]
+
+  20951198:
+    template: Nostos_Fish
+    at:       [152.690, 17.500, -549.283, 134]
+    level:    [123, 123]
+
+  20951199:
+    template: Nostos_Fish
+    at:       [163.994, 17.500, -565.325, 232]
+    level:    [123, 123]
+
+  20951200:
+    template: Nostos_Fish
+    at:       [151.738, 17.500, -550.535, 169]
+    level:    [123, 123]
+
+  20951221:
+    template: Nostos_Ghost
+    at:       [202.380, 29.500, 247.260, 198]
+    level:    [119, 123]
+
+  20951222:
+    template: Nostos_Ghost
+    at:       [190.125, 29.500, 242.262, 123]
+    level:    [119, 123]
+
+  20951223:
+    template: Nostos_Ghost
+    at:       [201.237, 29.500, 245.576, 154]
+    level:    [119, 123]
+
+  20951224:
+    template: Nostos_Ghost
+    at:       [189.100, 29.500, 228.994, 107]
+    level:    [119, 123]
+
+  20951225:
+    template: Nostos_Ghost
+    at:       [202.733, 29.500, 233.831, 235]
+    level:    [119, 123]
+
+  20951226:
+    template: Nostos_Ghost
+    at:       [212.010, 29.500, 236.748, 51]
+    level:    [119, 123]
+
+  20951227:
+    template: Nostos_Ghost
+    at:       [205.197, 29.500, 228.956, 63]
+    level:    [119, 123]
+
+  20951228:
+    template: Nostos_Ghost
+    at:       [208.274, 29.500, 249.416, 142]
+    level:    [119, 123]
+
+  20951229:
+    template: Nostos_Ghost
+    at:       [203.133, 29.500, 243.104, 253]
+    level:    [119, 123]
+
+  20951230:
+    template: Nostos_Ghost
+    at:       [208.914, 29.500, 249.047, 154]
+    level:    [119, 123]
+
+  20951231:
+    template: Nostos_Goobbue
+    at:       [273.061, 29.498, 235.765, 125]
+    level:    [119, 119]
+
+  20951232:
+    template: Nostos_Goobbue
+    at:       [272.878, 29.499, 234.511, 150]
+    level:    [119, 119]
+
+  20951237:
+    template: Nostos_Goobbue
+    at:       [282.322, 29.499, 236.568, 243]
+    level:    [119, 119]
+
+  20951239:
+    template: Nostos_Goobbue
+    at:       [282.713, 29.499, 230.257, 12]
+    level:    [119, 119]
+
+  20951240:
+    template: Nostos_Goobbue
+    at:       [279.033, 29.425, 237.645, 136]
+    level:    [119, 119]
+
+  20951241:
+    template: Nostos_Doom_Toad
+    at:       [-123.693, -0.500, -632.664, 76]
+    level:    [121, 121]
+
+  20951242:
+    template: Nostos_Doom_Toad
+    at:       [-125.827, -0.500, -636.041, 221]
+    level:    [121, 121]
+
+  20951243:
+    template: Nostos_Doom_Toad
+    at:       [-116.439, -0.500, -641.000, 73]
+    level:    [121, 121]
+
+  20951244:
+    template: Nostos_Doom_Toad
+    at:       [-128.292, -0.500, -651.428, 241]
+    level:    [121, 121]
+
+  20951245:
+    template: Nostos_Doom_Toad
+    at:       [-127.327, -0.500, -629.223, 214]
+    level:    [121, 121]
+
+  20951246:
+    template: Nostos_Doom_Toad
+    at:       [-129.887, -0.500, -629.807, 36]
+    level:    [121, 121]
+
+  20951247:
+    template: Nostos_Doom_Toad
+    at:       [-123.344, -0.500, -628.344, 138]
+    level:    [121, 121]
+
+  20951248:
+    template: Nostos_Doom_Toad
+    at:       [-133.333, -0.500, -638.730, 178]
+    level:    [121, 121]
+
+  20951249:
+    template: Nostos_Doom_Toad
+    at:       [-108.924, -0.500, -647.107, 173]
+    level:    [121, 121]
+
+  20951250:
+    template: Nostos_Doom_Toad
+    at:       [-126.524, -0.500, -635.161, 37]
+    level:    [121, 121]
+
+  20951251:
+    template: Nostos_Wasp
+    at:       [202.245, 29.500, 244.647, 45]
+    level:    [119, 119]
+
+  20951252:
+    template: Nostos_Wasp
+    at:       [203.256, 29.500, 236.732, 69]
+    level:    [119, 119]
+
+  20951253:
+    template: Nostos_Wasp
+    at:       [201.897, 29.500, 243.545, 17]
+    level:    [119, 119]
+
+  20951254:
+    template: Nostos_Wasp
+    at:       [205.789, 29.500, 248.941, 142]
+    level:    [119, 119]
+
+  20951255:
+    template: Nostos_Wasp
+    at:       [194.559, 29.500, 241.671, 227]
+    level:    [119, 119]
+
+  20951257:
+    template: Nostos_Wasp
+    at:       [196.534, 29.500, 241.120, 185]
+    level:    [119, 119]
+
+  20951258:
+    template: Nostos_Wasp
+    at:       [198.235, 29.500, 235.137, 119]
+    level:    [119, 119]
+
+  20951259:
+    template: Nostos_Wasp
+    at:       [210.541, 29.500, 227.129, 14]
+    level:    [119, 119]
+
+  20951260:
+    template: Nostos_Wasp
+    at:       [195.545, 29.500, 229.086, 5]
+    level:    [119, 119]
+
+  20951267:
+    template: Nostos_Funguar
+    at:       [285.322, 29.291, 231.099, 96]
+    level:    [119, 119]
+
+  20951271:
+    template: Nostos_Dhalmel
+    at:       [-116.925, -0.500, -467.095, 225]
+    level:    [121, 121]
+
+  20951272:
+    template: Nostos_Dhalmel
+    at:       [-129.653, -0.500, -472.033, 101]
+    level:    [121, 121]
+
+  20951273:
+    template: Nostos_Dhalmel
+    at:       [-115.172, -0.500, -476.415, 27]
+    level:    [121, 121]
+
+  20951274:
+    template: Nostos_Dhalmel
+    at:       [-112.445, -0.500, -479.085, 27]
+    level:    [121, 121]
+
+  20951275:
+    template: Nostos_Dhalmel
+    at:       [-111.489, -0.500, -472.572, 24]
+    level:    [121, 121]
+
+  20951276:
+    template: Nostos_Dhalmel
+    at:       [-126.873, -0.500, -475.283, 247]
+    level:    [121, 121]
+
+  20951277:
+    template: Nostos_Dhalmel
+    at:       [-115.736, -0.500, -483.473, 36]
+    level:    [121, 121]
+
+  20951278:
+    template: Nostos_Dhalmel
+    at:       [-131.683, -0.500, -484.525, 149]
+    level:    [121, 121]
+
+  20951279:
+    template: Nostos_Dhalmel
+    at:       [-116.088, -0.500, -474.425, 97]
+    level:    [121, 121]
+
+  20951280:
+    template: Nostos_Dhalmel
+    at:       [-112.774, -0.500, -468.977, 241]
+    level:    [121, 121]
+
+  20951281:
+    template: Nostos_Kraken
+    at:       [274.661, 29.499, 236.006, 29]
+    level:    [119, 119]
+
+  20951282:
+    template: Nostos_Kraken
+    at:       [282.616, 29.478, 229.803, 66]
+    level:    [119, 119]
+
+  20951283:
+    template: Nostos_Kraken
+    at:       [282.684, 29.369, 241.603, 173]
+    level:    [119, 119]
+
+  20951284:
+    template: Nostos_Kraken
+    at:       [269.288, 29.497, 235.403, 114]
+    level:    [119, 119]
+
+  20951285:
+    template: Nostos_Kraken
+    at:       [275.831, 29.499, 231.459, 177]
+    level:    [119, 119]
+
+  20951286:
+    template: Nostos_Kraken
+    at:       [276.270, 29.499, 231.112, 177]
+    level:    [119, 119]
+
+  20951287:
+    template: Nostos_Kraken
+    at:       [269.820, 29.498, 234.492, 39]
+    level:    [119, 119]
+
+  20951288:
+    template: Nostos_Kraken
+    at:       [276.570, 29.498, 228.644, 70]
+    level:    [119, 119]
+
+  20951289:
+    template: Nostos_Kraken
+    at:       [283.617, 29.469, 229.297, 73]
+    level:    [119, 119]
+
+  20951290:
+    template: Nostos_Kraken
+    at:       [275.808, 29.499, 233.044, 57]
+    level:    [119, 119]
+
+  20951301:
+    template: Nostos_Mandragora
+    at:       [251.245, 35.500, 207.897, 30]
+    level:    [119, 119]
+
+  20951302:
+    template: Nostos_Mandragora
+    at:       [251.845, 35.500, 211.349, 206]
+    level:    [119, 119]
+
+  20951303:
+    template: Nostos_Mandragora
+    at:       [236.384, 35.500, 212.049, 72]
+    level:    [119, 119]
+
+  20951304:
+    template: Nostos_Mandragora
+    at:       [238.966, 35.500, 190.564, 105]
+    level:    [119, 119]
+
+  20951305:
+    template: Nostos_Mandragora
+    at:       [237.593, 35.500, 200.104, 97]
+    level:    [119, 119]
+
+  20951306:
+    template: Nostos_Mandragora
+    at:       [250.523, 35.500, 203.411, 203]
+    level:    [119, 119]
+
+  20951307:
+    template: Nostos_Mandragora
+    at:       [242.982, 35.500, 192.593, 67]
+    level:    [119, 119]
+
+  20951308:
+    template: Nostos_Mandragora
+    at:       [243.925, 35.500, 209.866, 165]
+    level:    [119, 119]
+
+  20951309:
+    template: Nostos_Mandragora
+    at:       [241.680, 35.500, 192.175, 57]
+    level:    [119, 119]
+
+  20951310:
+    template: Nostos_Mandragora
+    at:       [243.568, 35.500, 214.199, 175]
+    level:    [119, 119]
+
+  20951311:
+    template: Nostos_Manticore
+    at:       [-211.977, -0.500, -473.785, 100]
+    level:    [121, 121]
+
+  20951312:
+    template: Nostos_Manticore
+    at:       [-213.740, -0.500, -470.504, 182]
+    level:    [121, 121]
+
+  20951313:
+    template: Nostos_Manticore
+    at:       [-203.650, -0.500, -485.374, 142]
+    level:    [121, 121]
+
+  20951314:
+    template: Nostos_Manticore
+    at:       [-212.384, -0.500, -474.396, 88]
+    level:    [121, 121]
+
+  20951315:
+    template: Nostos_Manticore
+    at:       [-203.134, -0.500, -492.632, 119]
+    level:    [121, 121]
+
+  20951316:
+    template: Nostos_Manticore
+    at:       [-208.155, -0.500, -484.753, 12]
+    level:    [121, 121]
+
+  20951317:
+    template: Nostos_Manticore
+    at:       [-206.312, -0.500, -491.089, 49]
+    level:    [121, 121]
+
+  20951318:
+    template: Nostos_Manticore
+    at:       [-195.312, -0.500, -491.829, 90]
+    level:    [121, 121]
+
+  20951319:
+    template: Nostos_Manticore
+    at:       [-210.220, -0.500, -479.679, 152]
+    level:    [121, 121]
+
+  20951320:
+    template: Nostos_Manticore
+    at:       [-201.587, -0.500, -476.547, 103]
+    level:    [121, 121]
+
+  20951321:
+    template: Nostos_Worm
+    at:       [284.959, -0.542, -567.275, 177]
+    level:    [123, 123]
+
+  20951322:
+    template: Nostos_Worm
+    at:       [286.541, -0.500, -571.687, 88]
+    level:    [123, 123]
+
+  20951323:
+    template: Nostos_Worm
+    at:       [276.240, -0.500, -572.209, 0]
+    level:    [123, 123]
+
+  20951324:
+    template: Nostos_Worm
+    at:       [284.058, -0.500, -566.747, 213]
+    level:    [123, 123]
+
+  20951325:
+    template: Nostos_Worm
+    at:       [278.466, -0.500, -569.561, 0]
+    level:    [123, 123]
+
+  20951327:
+    template: Nostos_Worm
+    at:       [289.541, -0.697, -565.968, 0]
+    level:    [123, 123]
+
+  20951328:
+    template: Nostos_Worm
+    at:       [283.455, -0.499, -571.717, 3]
+    level:    [123, 123]
+
+  20951330:
+    template: Nostos_Worm
+    at:       [285.846, -0.500, -570.216, 0]
+    level:    [123, 123]
+
+  20951361:
+    template: Nostos_Leech
+    at:       [-124.390, -0.437, -556.558, 241]
+    level:    [121, 121]
+
+  20951362:
+    template: Nostos_Leech
+    at:       [-124.553, -0.499, -570.196, 14]
+    level:    [121, 121]
+
+  20951363:
+    template: Nostos_Leech
+    at:       [-111.384, -0.500, -555.615, 141]
+    level:    [121, 121]
+
+  20951364:
+    template: Nostos_Leech
+    at:       [-117.622, -0.499, -555.343, 244]
+    level:    [121, 121]
+
+  20951365:
+    template: Nostos_Leech
+    at:       [-124.243, -0.499, -567.738, 42]
+    level:    [121, 121]
+
+  20951366:
+    template: Nostos_Leech
+    at:       [-121.539, -0.479, -551.658, 89]
+    level:    [121, 121]
+
+  20951367:
+    template: Nostos_Leech
+    at:       [-125.814, -0.499, -568.119, 26]
+    level:    [121, 121]
+
+  20951368:
+    template: Nostos_Leech
+    at:       [-122.843, -0.499, -562.204, 70]
+    level:    [121, 121]
+
+  20951369:
+    template: Nostos_Leech
+    at:       [-118.896, -0.477, -560.448, 86]
+    level:    [121, 121]
+
+  20951370:
+    template: Nostos_Leech
+    at:       [-126.312, -0.481, -556.110, 22]
+    level:    [121, 121]
+
+  20951371:
+    template: Nostos_Coeurl
+    at:       [-115.778, -0.499, -548.578, 168]
+    level:    [119, 121]
+
+  20951372:
+    template: Nostos_Coeurl
+    at:       [-114.905, -0.499, -547.468, 142]
+    level:    [119, 121]
+
+  20951373:
+    template: Nostos_Coeurl
+    at:       [-127.503, -0.499, -565.025, 217]
+    level:    [119, 121]
+
+  20951374:
+    template: Nostos_Coeurl
+    at:       [-119.381, -0.499, -557.430, 214]
+    level:    [119, 121]
+
+  20951375:
+    template: Nostos_Coeurl
+    at:       [-118.978, -0.494, -558.064, 205]
+    level:    [119, 121]
+
+  20951376:
+    template: Nostos_Coeurl
+    at:       [-111.835, -0.499, -566.280, 218]
+    level:    [119, 121]
+
+  20951377:
+    template: Nostos_Coeurl
+    at:       [-119.484, -0.499, -562.257, 40]
+    level:    [119, 121]
+
+  20951378:
+    template: Nostos_Coeurl
+    at:       [-119.045, -0.499, -570.312, 49]
+    level:    [119, 121]
+
+  20951379:
+    template: Nostos_Coeurl
+    at:       [-126.792, -0.416, -554.594, 50]
+    level:    [119, 121]
+
+  20951380:
+    template: Nostos_Coeurl
+    at:       [-118.912, -0.499, -559.848, 215]
+    level:    [119, 121]
+
+  20951381:
+    template: Nostos_Raptor
+    at:       [408.272, 17.500, -645.412, 7]
+    level:    [123, 123]
+
+  20951382:
+    template: Nostos_Raptor
+    at:       [396.961, 17.500, -632.111, 161]
+    level:    [123, 123]
+
+  20951383:
+    template: Nostos_Raptor
+    at:       [411.503, 17.500, -643.409, 60]
+    level:    [123, 123]
+
+  20951384:
+    template: Nostos_Raptor
+    at:       [388.963, 17.500, -651.481, 75]
+    level:    [123, 123]
+
+  20951385:
+    template: Nostos_Raptor
+    at:       [400.819, 17.500, -631.519, 139]
+    level:    [123, 123]
+
+  20951386:
+    template: Nostos_Raptor
+    at:       [394.821, 17.500, -646.345, 237]
+    level:    [123, 123]
+
+  20951387:
+    template: Nostos_Raptor
+    at:       [394.228, 17.500, -652.101, 113]
+    level:    [123, 123]
+
+  20951388:
+    template: Nostos_Raptor
+    at:       [406.441, 17.500, -646.472, 163]
+    level:    [123, 123]
+
+  20951389:
+    template: Nostos_Raptor
+    at:       [396.483, 17.500, -646.350, 212]
+    level:    [123, 123]
+
+  20951390:
+    template: Nostos_Raptor
+    at:       [412.093, 17.500, -631.053, 222]
+    level:    [123, 123]
+
+  20951391:
+    template: Nostos_Sapling
+    at:       [239.237, 35.500, 189.925, 75]
+    level:    [119, 123]
+
+  20951392:
+    template: Nostos_Sapling
+    at:       [244.098, 35.500, 190.013, 30]
+    level:    [119, 123]
+
+  20951393:
+    template: Nostos_Sapling
+    at:       [243.838, 35.500, 190.277, 26]
+    level:    [119, 123]
+
+  20951394:
+    template: Nostos_Sapling
+    at:       [243.403, 35.499, 189.368, 7]
+    level:    [119, 123]
+
+  20951395:
+    template: Nostos_Sapling
+    at:       [240.571, 35.499, 196.411, 140]
+    level:    [119, 123]
+
+  20951396:
+    template: Nostos_Sapling
+    at:       [239.238, 35.500, 192.194, 72]
+    level:    [119, 123]
+
+  20951397:
+    template: Nostos_Sapling
+    at:       [239.025, 35.500, 190.812, 81]
+    level:    [119, 123]
+
+  20951398:
+    template: Nostos_Sapling
+    at:       [239.265, 35.499, 207.828, 102]
+    level:    [119, 123]
+
+  20951399:
+    template: Nostos_Sapling
+    at:       [241.216, 35.500, 190.618, 5]
+    level:    [119, 123]
+
+  20951400:
+    template: Nostos_Sapling
+    at:       [241.132, 35.500, 206.442, 2]
+    level:    [119, 123]
+
+  20951413:
+    template: Nostos_Uragnite
+    at:       [237.245, 23.500, 269.236, 91]
+    level:    [119, 119]
+
+  20951414:
+    template: Nostos_Uragnite
+    at:       [231.403, 23.500, 270.960, 92]
+    level:    [119, 119]
+
+  20951416:
+    template: Nostos_Uragnite
+    at:       [246.748, 23.500, 266.756, 113]
+    level:    [119, 119]
+
+  20951420:
+    template: Nostos_Uragnite
+    at:       [241.022, 23.500, 267.559, 114]
+    level:    [119, 119]
+
+  20951422:
+    template: Nostos_Skeleton
+    at:       [288.883, 41.500, 148.113, 114]
+    level:    [119, 119]
+
+  20951423:
+    template: Nostos_Skeleton
+    at:       [286.887, 41.500, 154.677, 152]
+    level:    [119, 119]
+
+  20951424:
+    template: Nostos_Skeleton
+    at:       [280.180, 41.500, 150.150, 93]
+    level:    [119, 119]
+
+  20951425:
+    template: Nostos_Skeleton
+    at:       [255.250, 41.710, 139.772, 98]
+    level:    [119, 119]
+
+  20951426:
+    template: Nostos_Skeleton
+    at:       [270.403, 41.500, 151.783, 67]
+    level:    [119, 119]
+
+  20951427:
+    template: Nostos_Skeleton
+    at:       [251.305, 41.644, 140.287, 130]
+    level:    [119, 119]
+
+  20951428:
+    template: Nostos_Skeleton
+    at:       [285.231, 41.500, 158.750, 70]
+    level:    [119, 119]
+
+  20951429:
+    template: Nostos_Skeleton
+    at:       [287.379, 41.500, 153.434, 86]
+    level:    [119, 119]
+
+  20951430:
+    template: Nostos_Skeleton
+    at:       [274.324, 41.500, 173.104, 241]
+    level:    [119, 119]
+
+  20951431:
+    template: Nostos_Ghoul
+    at:       [-129.817, -0.500, -639.435, 89]
+    level:    [121, 121]
+
+  20951432:
+    template: Nostos_Ghoul
+    at:       [-108.905, -0.500, -646.931, 50]
+    level:    [121, 121]
+
+  20951433:
+    template: Nostos_Ghoul
+    at:       [-131.924, -0.500, -628.635, 185]
+    level:    [121, 121]
+
+  20951434:
+    template: Nostos_Ghoul
+    at:       [-124.798, -0.500, -646.924, 64]
+    level:    [121, 121]
+
+  20951435:
+    template: Nostos_Ghoul
+    at:       [-124.933, -0.500, -632.814, 62]
+    level:    [121, 121]
+
+  20951436:
+    template: Nostos_Ghoul
+    at:       [-115.558, -0.500, -633.692, 100]
+    level:    [121, 121]
+
+  20951437:
+    template: Nostos_Ghoul
+    at:       [-133.661, -0.500, -639.984, 67]
+    level:    [121, 121]
+
+  20951438:
+    template: Nostos_Ghoul
+    at:       [-132.370, -0.500, -632.697, 88]
+    level:    [121, 121]
+
+  20951439:
+    template: Nostos_Ghoul
+    at:       [-115.998, -0.500, -636.989, 157]
+    level:    [121, 121]
+
+  20951440:
+    template: Nostos_Ghoul
+    at:       [-128.769, -0.500, -653.380, 235]
+    level:    [121, 121]
+
+  20951441:
+    template: Nostos_Slime
+    at:       [188.216, 17.500, 307.870, 122]
+    level:    [119, 119]
+
+  20951442:
+    template: Nostos_Slime
+    at:       [194.721, 17.500, 316.795, 66]
+    level:    [119, 119]
+
+  20951443:
+    template: Nostos_Slime
+    at:       [203.880, 17.500, 308.997, 90]
+    level:    [119, 119]
+
+  20951444:
+    template: Nostos_Slime
+    at:       [197.079, 17.500, 330.058, 161]
+    level:    [119, 119]
+
+  20951445:
+    template: Nostos_Slime
+    at:       [202.015, 17.500, 324.287, 38]
+    level:    [119, 119]
+
+  20951446:
+    template: Nostos_Slime
+    at:       [202.055, 17.500, 324.069, 33]
+    level:    [119, 119]
+
+  20951447:
+    template: Nostos_Slime
+    at:       [204.701, 17.500, 320.918, 169]
+    level:    [119, 119]
+
+  20951448:
+    template: Nostos_Slime
+    at:       [188.946, 17.500, 308.433, 77]
+    level:    [119, 119]
+
+  20951449:
+    template: Nostos_Slime
+    at:       [207.578, 17.500, 324.546, 170]
+    level:    [119, 119]
+
+  20951450:
+    template: Nostos_Slime
+    at:       [206.214, 17.500, 323.501, 106]
+    level:    [119, 119]
+
+  20951451:
+    template: Nostos_Spider
+    at:       [292.032, -0.500, -632.467, 211]
+    level:    [119, 123]
+
+  20951452:
+    template: Nostos_Spider
+    at:       [271.459, -0.500, -647.559, 160]
+    level:    [119, 123]
+
+  20951453:
+    template: Nostos_Spider
+    at:       [283.570, -0.500, -644.704, 2]
+    level:    [119, 123]
+
+  20951454:
+    template: Nostos_Spider
+    at:       [276.922, -0.500, -634.947, 55]
+    level:    [119, 123]
+
+  20951455:
+    template: Nostos_Spider
+    at:       [287.096, -0.500, -635.381, 106]
+    level:    [119, 123]
+
+  20951456:
+    template: Nostos_Spider
+    at:       [292.423, -0.500, -649.992, 32]
+    level:    [119, 123]
+
+  20951457:
+    template: Nostos_Spider
+    at:       [276.347, -0.500, -649.249, 37]
+    level:    [119, 123]
+
+  20951458:
+    template: Nostos_Spider
+    at:       [272.806, -0.500, -634.752, 121]
+    level:    [119, 123]
+
+  20951459:
+    template: Nostos_Spider
+    at:       [285.576, -0.500, -633.571, 72]
+    level:    [119, 123]
+
+  20951460:
+    template: Nostos_Spider
+    at:       [272.178, -0.500, -649.967, 121]
+    level:    [119, 123]
+
+  20951461:
+    template: Nostos_Tiger
+    at:       [247.878, -0.500, -609.231, 113]
+    level:    [123, 123]
+
+  20951462:
+    template: Nostos_Tiger
+    at:       [250.537, -0.500, -603.539, 231]
+    level:    [123, 123]
+
+  20951463:
+    template: Nostos_Tiger
+    at:       [249.689, -0.500, -602.629, 243]
+    level:    [123, 123]
+
+  20951464:
+    template: Nostos_Tiger
+    at:       [241.790, -0.500, -608.288, 22]
+    level:    [123, 123]
+
+  20951466:
+    template: Nostos_Tiger
+    at:       [245.832, -0.500, -608.904, 112]
+    level:    [123, 123]
+
+  20951468:
+    template: Nostos_Tiger
+    at:       [243.993, -0.500, -608.282, 88]
+    level:    [123, 123]
+
+  20951470:
+    template: Nostos_Tiger
+    at:       [233.920, -0.500, -604.952, 211]
+    level:    [123, 123]
+
+  20951471:
+    template: Nostos_Treant
+    at:       [268.061, -0.500, -637.395, 154]
+    level:    [123, 123]
+
+  20951472:
+    template: Nostos_Treant
+    at:       [279.898, -0.500, -649.934, 32]
+    level:    [123, 123]
+
+  20951473:
+    template: Nostos_Treant
+    at:       [290.353, -0.500, -649.666, 69]
+    level:    [123, 123]
+
+  20951474:
+    template: Nostos_Treant
+    at:       [287.908, -0.500, -646.561, 229]
+    level:    [123, 123]
+
+  20951475:
+    template: Nostos_Treant
+    at:       [283.793, -0.500, -638.308, 169]
+    level:    [123, 123]
+
+  20951476:
+    template: Nostos_Treant
+    at:       [268.442, -0.500, -639.654, 159]
+    level:    [123, 123]
+
+  20951477:
+    template: Nostos_Treant
+    at:       [281.700, -0.500, -645.124, 1]
+    level:    [123, 123]
+
+  20951478:
+    template: Nostos_Treant
+    at:       [286.176, -0.500, -653.392, 118]
+    level:    [123, 123]
+
+  20951479:
+    template: Nostos_Treant
+    at:       [282.235, -0.500, -645.269, 3]
+    level:    [123, 123]
+
+  20951480:
+    template: Nostos_Treant
+    at:       [285.462, -0.500, -646.519, 156]
+    level:    [123, 123]
+
+  20951481:
+    template: Nostos_Rarab
+    at:       [234.967, 23.500, 268.311, 42]
+    level:    [119, 119]
+
+  20951482:
+    template: Nostos_Rarab
+    at:       [250.347, 23.500, 285.767, 154]
+    level:    [119, 119]
+
+  20951483:
+    template: Nostos_Rarab
+    at:       [252.257, 23.500, 287.378, 205]
+    level:    [119, 119]
+
+  20951484:
+    template: Nostos_Rarab
+    at:       [241.157, 23.500, 285.039, 108]
+    level:    [119, 119]
+
+  20951485:
+    template: Nostos_Rarab
+    at:       [235.728, 23.500, 268.438, 27]
+    level:    [119, 119]
+
+  20951486:
+    template: Nostos_Rarab
+    at:       [237.374, 23.500, 288.322, 202]
+    level:    [119, 119]
+
+  20951487:
+    template: Nostos_Rarab
+    at:       [231.084, 23.500, 278.363, 75]
+    level:    [119, 119]
+
+  20951488:
+    template: Nostos_Rarab
+    at:       [233.472, 23.500, 272.265, 89]
+    level:    [119, 119]
+
+  20951489:
+    template: Nostos_Rarab
+    at:       [235.614, 23.500, 291.555, 242]
+    level:    [119, 119]
+
+  20951490:
+    template: Nostos_Rarab
+    at:       [251.626, 23.500, 278.546, 24]
+    level:    [119, 119]
+
+  20951501:
+    template: Nostos_Hound
+    at:       [237.223, 35.500, 190.792, 55]
+    level:    [119, 119]
+
+  20951502:
+    template: Nostos_Hound
+    at:       [233.050, 35.500, 193.447, 29]
+    level:    [119, 119]
+
+  20951503:
+    template: Nostos_Hound
+    at:       [243.189, 35.500, 190.776, 85]
+    level:    [119, 119]
+
+  20951504:
+    template: Nostos_Hound
+    at:       [239.294, 35.499, 197.615, 23]
+    level:    [119, 119]
+
+  20951505:
+    template: Nostos_Hound
+    at:       [236.157, 35.499, 214.477, 131]
+    level:    [119, 119]
+
+  20951506:
+    template: Nostos_Hound
+    at:       [234.337, 35.499, 206.060, 69]
+    level:    [119, 119]
+
+  20951507:
+    template: Nostos_Hound
+    at:       [248.287, 35.499, 204.884, 33]
+    level:    [119, 119]
+
+  20951508:
+    template: Nostos_Hound
+    at:       [237.754, 35.499, 188.806, 19]
+    level:    [119, 119]
+
+  20951509:
+    template: Nostos_Hound
+    at:       [239.237, 35.500, 187.974, 19]
+    level:    [119, 119]
+
+  20951510:
+    template: Nostos_Hound
+    at:       [239.695, 35.499, 187.922, 21]
+    level:    [119, 119]
+
+  20951511:
+    template: Agon_Halo
+    at:       [291.755, 41.500, 163.817, 0]
+    level:    [119, 123]
+
+  20951512:
+    template: Agon_Fighter
+    at:       [270.865, 41.500, 161.582, 130]
+    level:    [119, 123]
+
+  20951513:
+    template: Agon_Pugilist
+    at:       [287.045, 41.500, 146.802, 113]
+    level:    [119, 123]
+
+  20951514:
+    template: Agon_Thaumaturge
+    at:       [291.878, 41.500, 167.223, 207]
+    level:    [119, 123]
+
+  20951515:
+    template: Agon_Crusader
+    at:       [275.845, 41.500, 161.267, 213]
+    level:    [119, 123]
+
+  20951516:
+    template: Agon_Villifier
+    at:       [276.053, 41.500, 156.470, 41]
+    level:    [119, 123]
+
+  20951517:
+    template: Agon_Archer
+    at:       [272.547, 41.500, 162.229, 135]
+    level:    [119, 123]
+
+  20951518:
+    template: Agon_Halo
+    at:       [278.453, -0.500, -569.574, 0]
+    level:    [119, 123]
+
+  20951519:
+    template: Agon_Marauder
+    at:       [243.492, 35.500, 188.462, 13]
+    level:    [119, 123]
+
+  20951520:
+    template: Agon_Cleric
+    at:       [248.753, 35.500, 208.039, 86]
+    level:    [119, 123]
+
+  20951521:
+    template: Agon_Evoker
+    at:       [247.875, 35.499, 190.931, 88]
+    level:    [119, 123]
+
+  20951522:
+    template: Agon_Pillager
+    at:       [244.492, 35.499, 191.284, 40]
+    level:    [119, 123]
+
+  20951523:
+    template: Agon_Squire
+    at:       [239.841, 35.500, 190.083, 112]
+    level:    [119, 123]
+
+  20951524:
+    template: Agon_Ravager
+    at:       [237.530, 35.499, 215.172, 132]
+    level:    [119, 123]
+
+  20951525:
+    template: Agon_Halo
+    at:       [278.914, -0.500, -630.954, 0]
+    level:    [123, 123]
+
+  20951526:
+    template: Agon_Bruiser
+    at:       [285.574, -0.500, -641.252, 85]
+    level:    [123, 123]
+
+  20951527:
+    template: Agon_Spiritualist
+    at:       [285.537, -0.500, -631.784, 227]
+    level:    [123, 123]
+
+  20951528:
+    template: Agon_Magus
+    at:       [277.849, -0.500, -647.871, 96]
+    level:    [123, 123]
+
+  20951529:
+    template: Agon_Lyricist
+    at:       [276.807, -0.500, -633.185, 91]
+    level:    [123, 123]
+
+  20951530:
+    template: Agon_Samurai
+    at:       [277.934, -0.362, -626.617, 137]
+    level:    [123, 123]
+
+  20951531:
+    template: Agon_Shinobi
+    at:       [280.250, -0.500, -649.483, 10]
+    level:    [123, 123]
+
+  20951540:
+    template: Brachys
+    at:       [-125.915, -0.500, -647.412, 61]
+    level:    [124, 124]
+
+  20951543:
+    template: Damysus
+    at:       [196.126, 17.500, 332.533, 215]
+    level:    [122, 122]

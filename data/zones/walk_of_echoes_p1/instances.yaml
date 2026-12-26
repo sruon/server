@@ -41,8 +41,9 @@ instances:
     overlay:    odyssey_sheol_a_p1
     needs:      {key_item: moglophone}
     time_limit: 30
-    start:      [166.000, 30.000, 220.000, 0]
-    exit: {event: 10000, at: [0.600, 8.000, 117.000, 64]}
+    start:      [140.000, 60.000, 138.000, 192]
+    exit: {event: 10001, at: [-33.110, 8.000, 120.220, 0], win: {event: 10000}}
+    music: {day: 217, night: 217, battle_solo: 217, battle_party: 217}
     npcs:
       - Veridical_Conflux_#1
       - Veridical_Conflux_#2
@@ -59,9 +60,63 @@ instances:
       - Translocator_#1
       - Translocator_#2
       - Translocator_#3
-    # Bare: a few of the first and third floor.
+      - Ethereal_Junction
+      - Otherworldly_Vortex
+      - Chest: [20951628, 20951629, 20951630, 20951631, 20951632, 20951633, 20951634, 20951635, 20951636]
+    mobs:
+      - Nostos_Roc
+      - Nostos_Bomb
+      - Nostos_Buffalo
+      - Nostos_Cockatrice
+      - Nostos_Crab
+      - Nostos_Giant
+      - Nostos_Bugard
+      - Nostos_Fish
+      - Nostos_Ghost
+      - Nostos_Goobbue
+      - Nostos_Doom_Toad
+      - Nostos_Wasp
+      - Nostos_Funguar
+      - Nostos_Dhalmel
+      - Nostos_Kraken
+      - Nostos_Mandragora
+      - Nostos_Manticore
+      - Nostos_Worm
+      - Nostos_Leech
+      - Nostos_Coeurl
+      - Nostos_Raptor
+      - Nostos_Sapling
+      - Nostos_Uragnite
+      - Nostos_Skeleton
+      - Nostos_Ghoul
+      - Nostos_Slime
+      - Nostos_Spider
+      - Nostos_Tiger
+      - Nostos_Treant
+      - Nostos_Rarab
+      - Nostos_Hound
+      - Agon_Halo
+      - Agon_Fighter
+      - Agon_Pugilist
+      - Agon_Thaumaturge
+      - Agon_Crusader
+      - Agon_Villifier
+      - Agon_Archer
+      - Agon_Marauder
+      - Agon_Cleric
+      - Agon_Evoker
+      - Agon_Pillager
+      - Agon_Squire
+      - Agon_Ravager
+      - Agon_Bruiser
+      - Agon_Spiritualist
+      - Agon_Magus
+      - Agon_Lyricist
+      - Agon_Samurai
+      - Agon_Shinobi
+    # TODO: The other fourteen
     groups:
-      nostos: [Nostos_Giant, Nostos_Roc, Nostos_Buffalo]
+      summoned: [Brachys, Damysus]
     # From the client's events 1000 to 1011 and 1020 to 1022. Where each conflux and translocator leads.
     warps:
       conflux_1:      [-86.000, 0.000, -660.000, 128]
