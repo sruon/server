@@ -1428,6 +1428,16 @@ auto CZoneEntities::GetCharByName(const std::string& name) -> CCharEntity*
     return nullptr;
 }
 
+auto CZoneEntities::GetEntityByID(const uint32 id) -> CBaseEntity*
+{
+    if (auto* PChar = GetCharByID(id))
+    {
+        return PChar;
+    }
+
+    return GetEntity(zoneutils::TargIdOf(id), static_cast<uint8>(~TYPE_PC));
+}
+
 auto CZoneEntities::GetCharByID(uint32 id) -> CCharEntity*
 {
     FOR_EACH_PAIR_CAST_SECOND(CCharEntity*, PCurrentChar, m_charList)
@@ -1569,14 +1579,7 @@ void CZoneEntities::PushPacket(CBaseEntity* PEntity, GLOBAL_MESSAGE_TYPE message
                                 else if (packetType == 0x028) // Action packet
                                 {
                                     id     = packet->ref<uint32>(0x05);
-                                    // Try char
-                                    entity = GetCharByID(id);
-
-                                    // Try everything else
-                                    if (!entity)
-                                    {
-                                        entity = zoneutils::GetEntity(id);
-                                    }
+                                    entity = GetEntityByID(id);
                                 }
 
                                 // If everything else failed
@@ -2248,7 +2251,7 @@ auto CZoneEntities::ZoneServer(timer::time_point tick) -> Task<void>
     co_return;
 }
 
-auto CZoneEntities::GetZone() -> CZone*
+auto CZoneEntities::GetZone() const -> CZone*
 {
     return m_zone;
 }

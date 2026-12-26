@@ -361,13 +361,23 @@ auto GetNpcByName(CZone* PZone, const std::string& name) -> CNpcEntity*
     return PFound;
 }
 
+auto TargIdOf(const uint32 id) -> uint16
+{
+    constexpr uint16 kDynamicEntityStart = 0x700;
+    if (id & 0x800)
+    {
+        return static_cast<uint16>((id & 0x7FF) + kDynamicEntityStart);
+    }
+
+    return static_cast<uint16>(id & 0xFFF);
+}
+
 auto GetEntity(const uint32 id, const uint8 filter) -> CBaseEntity*
 {
-    const uint16 DynamicEntityStart = 0x700;
-    const auto   zoneID             = static_cast<xi::ZoneId>((id >> 12) & 0x0FFF);
+    const auto zoneID = static_cast<xi::ZoneId>((id >> 12) & 0x0FFF);
     if (CZone* PZone = GetZone(zoneID))
     {
-        return PZone->GetEntity(static_cast<uint16>(id & 0x00000800 ? (id & 0x7FF) + DynamicEntityStart : id & 0xFFF), filter);
+        return PZone->GetEntity(TargIdOf(id), filter);
     }
 
     return nullptr;

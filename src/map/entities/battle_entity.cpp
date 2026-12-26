@@ -69,6 +69,7 @@
 #include "utils/puppetutils.h"
 #include "utils/zoneutils.h"
 #include "weapon_skill.h"
+#include "zone_entities.h"
 
 CBattleEntity::CBattleEntity()
 {
@@ -2327,15 +2328,16 @@ void CBattleEntity::Die()
 
 void CBattleEntity::processActionEffectFlags(const action_t& action) const
 {
+    if (!loc.zone)
+    {
+        return;
+    }
+
     bool emittedHostile = false;
     bool isMainTarget   = true;
     for (auto& target : action.targets)
     {
-        auto* PTarget = dynamic_cast<CBattleEntity*>(zoneutils::GetEntity(target.actorId));
-        if (!PTarget && loc.zone)
-        {
-            PTarget = loc.zone->GetCharByID(target.actorId);
-        }
+        auto* PTarget = dynamic_cast<CBattleEntity*>(loc.zone->areaOf(this).GetEntityByID(target.actorId));
 
         // Event action can cancel a skippable event on PC targets
         if (auto* PChar = dynamic_cast<CCharEntity*>(PTarget); PChar && PChar->isInEvent())

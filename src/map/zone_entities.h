@@ -63,6 +63,7 @@ public:
     auto GetCharByName(const std::string& name) -> CCharEntity*; // finds the player if exists in zone
     auto GetCharByID(uint32 id) -> CCharEntity*;
     auto GetEntity(uint16 targid, uint8 filter = -1) -> CBaseEntity*; // get a pointer to any entity in the zone
+    auto GetEntityByID(uint32 id) -> CBaseEntity*;                    // also finds players
 
     void UpdateEntityPacket(CBaseEntity* PEntity, ENTITYUPDATE type, uint8 updatemask, bool alwaysInclude = false);
 
@@ -98,7 +99,7 @@ public:
 
     auto ZoneServer(timer::time_point tick) -> Task<void>;
 
-    auto GetZone() -> CZone*;
+    auto GetZone() const -> CZone*;
     auto runId() const -> uint32; // which run of an instance this is, 0 for the zone itself
 
     auto GetEffectCheckTime() const -> timer::time_point;

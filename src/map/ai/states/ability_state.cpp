@@ -39,6 +39,7 @@
 #include "utils/battleutils.h"
 #include "utils/charutils.h"
 #include "utils/zoneutils.h"
+#include "zone_entities.h"
 
 namespace
 {
@@ -222,7 +223,7 @@ auto CAbilityState::Update(const timer::time_point tick) -> bool
         const auto targetCount = action.targets.size();
         for (size_t i = 0; i < targetCount; ++i)
         {
-            auto* PActionTarget = dynamic_cast<CBattleEntity*>(zoneutils::GetEntity(action.targets[i].actorId));
+            auto* PActionTarget = dynamic_cast<CBattleEntity*>(m_PEntity->loc.zone->areaOf(m_PEntity).GetEntityByID(action.targets[i].actorId));
             if (PActionTarget)
             {
                 PActionTarget->PAI->EventHandler.triggerListener("ABILITY_TAKE", m_PEntity, PActionTarget, m_PAbility.get(), &action);

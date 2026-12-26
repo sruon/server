@@ -77,7 +77,8 @@ auto GetCurrentContinent(xi::ZoneId zoneId) -> xi::Continent;
 auto GetWeatherElement(xi::Weather weather) -> int;
 
 auto GetZone(xi::ZoneId zoneId) -> CZone*;
-auto GetEntity(uint32 id, uint8 filter = -1) -> CBaseEntity*;
+auto TargIdOf(uint32 id) -> uint16;                                      // of anything but a player
+auto GetEntity(uint32 id, uint8 filter = -1) -> CBaseEntity*;            // ignores instances and players, CZoneEntities::GetEntityByID does not
 auto GetNpcByName(CZone* PZone, const std::string& name) -> CNpcEntity*; // the zone's first NPC with that script name, or nullptr
 auto GetCharByName(const std::string& name) -> CCharEntity*;
 auto GetCharFromWorld(uint32 charId, uint16 targId) -> CCharEntity*;  // returns pointer to character by id and target id
