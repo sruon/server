@@ -68,8 +68,12 @@ function InstanceAssault:onCreated(instance, leader)
     if lockbox then
         GetNPCByID(ID.npc.ANCIENT_LOCKBOX, instance):setPos(lockbox.x, lockbox.y, lockbox.z, lockbox.rot)
     end
+end
 
-    GetNPCByID(ID.npc.ANCIENT_LOCKBOX, instance):addListener('ON_TRIGGER', 'LOCKBOX_TRIGGER', xi.assault.onLockboxTrigger)
+function InstanceAssault:onTrigger(player, npc)
+    if npc:getName() == 'Ancient_Lockbox' then
+        xi.assault.onLockboxTrigger(player, npc)
+    end
 end
 
 function InstanceAssault:onFirstEnter(player, instance)

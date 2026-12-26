@@ -109,10 +109,10 @@ local function announceObjective(player, instance)
     player:messageSpecial(objective.message, objective.number)
 end
 
-function InstanceOmen:onCreated(instance, leader)
-    getLight(instance):addListener('ON_TRIGGER', 'LIGHT_TRIGGER', function(player)
-        player:startEvent(event.LIGHT, instance:getStage())
-    end)
+function InstanceOmen:onTrigger(player, npc)
+    if npc:getID() == ID.npc.ETHEREAL_INGRESS then
+        player:startEvent(event.LIGHT, npc:getInstance():getStage())
+    end
 end
 
 function InstanceOmen:onFirstEnter(player, instance)

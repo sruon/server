@@ -85,11 +85,12 @@ function content:onCreated(instance, leader)
     if brujeel then
         brujeel:setPos(agentRoom.x, agentRoom.y, agentRoom.z, agentRoom.rot)
     end
+end
 
+function content:onTrigger(player, npc)
     for _, room in ipairs(agentRooms) do
-        local hatch = GetNPCByID(room.hatch, instance)
-        if hatch then
-            hatch:addListener('ON_TRIGGER', 'AGENT_HATCH', openHatch)
+        if npc:getID() == room.hatch then
+            openHatch(player, npc)
         end
     end
 end

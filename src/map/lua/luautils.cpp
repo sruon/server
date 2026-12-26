@@ -2901,6 +2901,11 @@ auto OnTrigger(CCharEntity* PChar, CBaseEntity* PNpc) -> int32
     PChar->eventPreparation->targetEntity = PNpc;
     PChar->eventPreparation->scriptFile   = filename;
 
+    if (const auto answer = OnInstanceTrigger(PChar, PNpc))
+    {
+        return *answer;
+    }
+
     auto onTriggerFramework = lua["InteractionGlobal"]["onTrigger"];
     auto onTrigger          = getNpcFunction(PNpc, filename, "onTrigger");
 
@@ -5268,7 +5273,7 @@ auto getInstanceDefinition(const xi::ZoneId zoneId, const xi::data::InstanceData
 }
 
 template <typename... Args>
-void callInstance(const CInstance* PInstance, const std::string& method, const Args&... args)
+auto callInstance(const CInstance* PInstance, const std::string& method, const Args&... args) -> sol::object
 {
     const auto definition = getInstanceDefinition(PInstance->GetZone()->GetID(), PInstance->data());
 
@@ -5279,14 +5284,17 @@ void callInstance(const CInstance* PInstance, const std::string& method, const A
     {
         const sol::error error = result;
         ShowErrorFmt("{}: {}", PInstance->scriptPath(), error.what());
+        return sol::lua_nil;
     }
+
+    return result;
 }
 
 // Runs a hook of Instance, of the class, and of the script (scripts/globals/instance/base.lua).
 template <typename... Args>
-void runInstanceHook(const CInstance* PInstance, const std::string& hook, const Args&... args)
+auto runInstanceHook(const CInstance* PInstance, const std::string& hook, const Args&... args) -> sol::object
 {
-    callInstance(PInstance, "run", hook, args...);
+    return callInstance(PInstance, "run", hook, args...);
 }
 
 // The groups utils.selectFromLootGroups() takes. Item 0 is nothing.
@@ -5522,6 +5530,24 @@ void OnInstanceGroupDefeated(CInstance* PInstance, const std::string& group)
     TracyZoneScoped;
 
     runInstanceHook(PInstance, "onGroupDefeated", PInstance, group);
+}
+
+auto OnInstanceTrigger(CCharEntity* PChar, CBaseEntity* PNpc) -> Maybe<int32>
+{
+    TracyZoneScoped;
+
+    if (!PNpc->PInstance)
+    {
+        return std::nullopt;
+    }
+
+    const auto answer = runInstanceHook(PNpc->PInstance, "onTrigger", PChar, PNpc);
+    if (!answer.is<int32>())
+    {
+        return std::nullopt;
+    }
+
+    return answer.as<int32>();
 }
 
 void OnInstanceMobSpawn(CMobEntity* PMob)

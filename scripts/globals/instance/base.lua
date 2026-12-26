@@ -34,6 +34,7 @@
 -- onProgress(instance, progress)     After instance:setProgress(). What it counts is up to the script.
 -- onComplete(instance)               The run is won.
 -- onFail(instance)                   The run is lost.
+-- onTrigger(player, npc)             Someone used an NPC. Returning 0 keeps a door shut.
 -- onEventUpdate, onEventFinish, onTriggerAreaEnter and onTriggerAreaLeave are as in Zone.lua.
 --
 -- Questions. The class and the script both have to say yes.

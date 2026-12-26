@@ -32,16 +32,16 @@ local function onTranslocatorTrigger(player, number)
 end
 
 function content:onCreated(instance, leader)
-    for _, npc in pairs(instance:getNpcs()) do
-        local name, number = npc:getName():match('^(%a+_?%a*)_#(%d+)$')
-        local onTrigger    = name == 'Translocator' and onTranslocatorTrigger or onConfluxTrigger
-
-        npc:addListener('ON_TRIGGER', 'SHEOL_TRIGGER', function(player)
-            onTrigger(player, tonumber(number))
-        end)
-    end
-
     instance:spawnGroup('nostos')
+end
+
+function content:onTrigger(player, npc)
+    local name, number = npc:getName():match('^(%a+_?%a*)_#(%d+)$')
+    if name == 'Translocator' then
+        onTranslocatorTrigger(player, tonumber(number))
+    elseif name == 'Veridical_Conflux' then
+        onConfluxTrigger(player, tonumber(number))
+    end
 end
 
 function content:onEventUpdate(player, csid, option, npc)

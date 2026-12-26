@@ -148,20 +148,27 @@ function InstanceSkirmish:onComplete(instance)
 
     for index, player in ipairs(instance:getChars()) do
         local coffer = GetNPCByID(offset + index - 1, instance)
-        local owner  = player:getID()
 
-        data.taken[owner] = {}
-
+        coffer:setLocalVar('owner', player:getID())
         coffer:setPos(player:getPos())
         coffer:setStatus(xi.status.NORMAL)
-        coffer:addListener('ON_TRIGGER', 'SKIRMISH_COFFER', function(playerArg)
-            if playerArg:getID() == owner then
-                playerArg:startEvent(firstCoffer + index - 1, unpack(getCofferParams(data.rewards, data.taken[owner])))
-            end
-        end)
+
+        data.taken[player:getID()] = {}
     end
 
     instance:setTimeLeft(timeForCoffers)
+end
+
+function InstanceSkirmish:onTrigger(player, npc)
+    local data = npc:getInstance():getData()
+    if
+        npc:getName() == 'Treasure_Coffer' and
+        npc:getLocalVar('owner') == player:getID()
+    then
+        local index = npc:getID() - zones[player:getZoneID()].npc.TREASURE_COFFER_OFFSET
+
+        player:startEvent(firstCoffer + index, unpack(getCofferParams(data.rewards, data.taken[player:getID()])))
+    end
 end
 
 function InstanceSkirmish:onEventUpdate(player, csid, option, npc)

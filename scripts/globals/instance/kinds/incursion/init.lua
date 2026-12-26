@@ -69,21 +69,6 @@ function InstanceIncursion:prepare(player, entry)
 end
 
 function InstanceIncursion:onCreated(instance, leader)
-    for index = 0, #rooms do
-        local transmitter = GetNPCByID(ID.npc.RUSTED_TRANSMITTER_OFFSET + index, instance)
-
-        transmitter:addListener('ON_TRIGGER', 'INCURSION_TRANSMITTER', function(player)
-            local open = getOpenRooms(instance)
-            if open == 0 then
-                player:messageSpecial(ID.text.DEVICE_FAILS_TO_RESPOND)
-                return
-            end
-
-            -- The upper bits hide the room it stands in.
-            player:startEvent(firstEvent + index, open + bit.lshift(1, #rooms + index))
-        end)
-    end
-
     -- Each boss has two of its adherents with it.
     for _, room in ipairs(rooms) do
         instance:spawnGroup(string.format('%s_adherents', room.warp), 2)
@@ -94,6 +79,21 @@ function InstanceIncursion:onCreated(instance, leader)
             instance:spawnGroup(lastBoss.group)
             break
         end
+    end
+end
+
+function InstanceIncursion:onTrigger(player, npc)
+    if npc:getName() ~= 'Rusted_Transmitter' then
+        return
+    end
+
+    local index = npc:getID() - ID.npc.RUSTED_TRANSMITTER_OFFSET
+    local open  = getOpenRooms(npc:getInstance())
+    if open == 0 then
+        player:messageSpecial(ID.text.DEVICE_FAILS_TO_RESPOND)
+    else
+        -- The upper bits hide the room it stands in.
+        player:startEvent(firstEvent + index, open + bit.lshift(1, #rooms + index))
     end
 end
 
