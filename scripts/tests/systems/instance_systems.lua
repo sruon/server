@@ -483,11 +483,122 @@ describe('Instance entrances', function()
         end)
     end)
 
-    it('Sortie: everything is up at once', function()
-        spawnParty(2, xi.zone.KAMIHR_DRIFTS, 'Diaphanous_Transposer', xi.keyItem.SHINY_RAKAZNARIAN_PLATE)
+    describe('Sortie', function()
+        local temporary = xi.inv.TEMP_ITEMS
 
-        local names = up(queueIn('Diaphanous_Transposer', 68, 1, xi.zone.OUTER_RAKAZNAR_U1))
-        assert(names['Abject_Acuex'] and names['Cachaemic_Ghost'] and names['Abject_Leech'], 'A sector is empty')
+        local function sortieIn()
+            spawnParty(2, xi.zone.KAMIHR_DRIFTS, 'Diaphanous_Transposer', xi.keyItem.SHINY_RAKAZNARIAN_PLATE)
+
+            local instance = queueIn('Diaphanous_Transposer', 68, 1, xi.zone.OUTER_RAKAZNAR_U1)
+            for _, player in ipairs(party) do
+                player:setUnkillable(true)
+            end
+
+            return instance
+        end
+
+        local function find(entities, name)
+            for _, entity in pairs(entities) do
+                -- Some gates were never captured, so they are nowhere.
+                local isPlaced = entity:getXPos() ~= 0 or not string.find(name, 'Gate')
+                if entity:getName() == name and isPlaced then
+                    return entity
+                end
+            end
+
+            error(string.format('No %s', name))
+        end
+
+        local function use(instance, name)
+            local npc = find(instance:getNpcs(), name)
+            party[1].entities:gotoAndTrigger(npc)
+            wait(1)
+
+            return npc
+        end
+
+        local function isUp(instance, name)
+            return find(instance:getNpcs(), name):getStatus() == xi.status.NORMAL
+        end
+
+        it('keeps a gate shut without its key, and has the key in a chest', function()
+            local instance = sortieIn()
+            local locked   = use(instance, 'Locked_Gate_#A')
+            assert(locked:getAnimation() == xi.animation.CLOSE_DOOR, 'It opens without a key')
+            assert(not isUp(instance, 'Chest_#A1'), 'A chest for nothing')
+
+            use(instance, 'Gate_#A1')
+            assert(isUp(instance, 'Chest_#A1'), 'No chest')
+            use(instance, 'Chest_#A1')
+            assert(party[2]:hasItem(xi.item.RAKAZNAR_KEY_A, temporary), 'No key')
+            assert(party[2]:getCurrency('gallimaufry') == 100, 'Wrong gallimaufry')
+
+            locked = use(instance, 'Locked_Gate_#A')
+            assert(locked:getAnimation() == xi.animation.OPEN_DOOR, 'The key does nothing')
+        end)
+
+        it('counts what falls to magic, and pays by level', function()
+            local instance = sortieIn()
+            local paid     = 0
+            local killed   = 0
+            for _, mob in pairs(instance:getMobs()) do
+                if mob:getName() == 'Abject_Acuex' and killed < 3 then
+                    paid   = paid + 3 * mob:getMainLvl() - 327
+                    killed = killed + 1
+
+                    mob:setLocalVar('lastAttackType', xi.attackType.MAGICAL)
+                    mob:setHP(0)
+                end
+            end
+
+            wait(1)
+            assert(party[1]:getCurrency('gallimaufry') == paid, 'Wrong gallimaufry')
+            assert(isUp(instance, 'Chest_#A3') and not isUp(instance, 'Chest_#A4'), 'Wrong chests')
+        end)
+
+        it('wants the six gates of the second sector in order', function()
+            local instance = sortieIn()
+            for _, number in ipairs({ 1, 2, 4, 1, 2, 3, 4, 5 }) do
+                use(instance, string.format('Gate_#B%d', number))
+                assert(not isUp(instance, 'Chest_#B1'), 'Too early')
+                wait(8)
+            end
+
+            use(instance, 'Gate_#B6')
+            assert(isUp(instance, 'Chest_#B1'), 'No chest')
+        end)
+
+        it('leads to a boss and back with its shard, and nowhere without it', function()
+            local instance = sortieIn()
+            party[1].entities:gotoAndTrigger(find(instance:getNpcs(), 'Diaphanous_Gadget_#A'))
+            party[1].events:expectNotInEvent()
+
+            party[1]:addTempItem(xi.item.RAKAZNAR_SHARD_A)
+            party[1].entities:gotoAndTrigger(find(instance:getNpcs(), 'Diaphanous_Gadget_#A'))
+            party[1].events:updateWithPosition(1005, 1, { x = 1, y = 2, z = 3, rot = 0 })
+            party[1].events:finish(1005, 1)
+            wait(1)
+            assert(party[1]:getXPos() > 600 and up(instance)['Ghatjot'], 'No boss')
+
+            find(instance:getMobs(), 'Ghatjot'):setHP(0)
+            wait(1)
+            assert(not party[1]:hasItem(xi.item.RAKAZNAR_SHARD_A, temporary), 'Still has the shard')
+            assert(party[2]:hasItem(xi.item.RAKAZNAR_SHARD_E, temporary), 'No shard for the basement')
+
+            party[1].entities:gotoAndTrigger(find(instance:getNpcs(), 'Diaphanous_Gadget'))
+            party[1].events:updateWithPosition(1009, 1, { x = 1, y = 2, z = 3, rot = 0 })
+            party[1].events:finish(1009, 1)
+            assert(party[1]:getXPos() < -890, 'Not back')
+        end)
+
+        it('does not take a player to a device whose plate they lack', function()
+            local instance = sortieIn()
+            party[1].entities:gotoAndTrigger(find(instance:getNpcs(), 'Diaphanous_Device'))
+            local x = party[1]:getXPos()
+            party[1].events:updateWithPosition(1000, 3, { x = -344, y = -150, z = -20, rot = 0 })
+            assert(math.abs(party[1]:getXPos() - x) < 1, 'Moved')
+            party[1].events:finish(1000, 0)
+        end)
     end)
 
     it('Legion: a second pass for the same hall joins the first', function()

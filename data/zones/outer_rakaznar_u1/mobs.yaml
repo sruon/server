@@ -2,82 +2,6 @@
 
 templates:
 
-  Abject_Acuex:
-    id:      8106
-    species: unclassified
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
-  Abject_Hecteyes:
-    id:      8107
-    species: unclassified
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
-  Abject_Leech:
-    id:      8108
-    species: unclassified
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
-  Abject_Obdella:
-    id:      8109
-    species: obdella
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
   Aita:
     id:      8110
     species: unclassified
@@ -116,426 +40,8 @@ templates:
       spawn:
         type: [scripted]
 
-  Biune_Air_Elemental:
-    id:      8112
-    species: unclassified
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
-  Biune_Dark_Elemental:
-    id:      8113
-    species: unclassified
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
-  Biune_Earth_Elemental:
-    id:      8114
-    species: unclassified
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
-  Biune_Fire_Elemental:
-    id:      8115
-    species: unclassified
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
-  Biune_Ice_Elemental:
-    id:      8116
-    species: unclassified
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
   Biune_Light_Elemental:
     id:      8117
-    species: unclassified
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
-  Biune_Porxie:
-    id:      8118
-    species: porxie
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
-  Biune_Thunder_Elemental:
-    id:      8119
-    species: unclassified
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
-  Biune_Umbril:
-    id:      8120
-    species: unclassified
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
-  Biune_Water_Elemental:
-    id:      8121
-    species: unclassified
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
-  Cachaemic_Bhoot:
-    id:      8122
-    species: bhoot
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
-  Cachaemic_Corse:
-    id:      8123
-    species: unclassified
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
-  Cachaemic_Ghost:
-    id:      8124
-    species: unclassified
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
-  Cachaemic_Ghoul:
-    id:      8125
-    species: unclassified
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
-  Cachaemic_Skeleton:
-    id:      8126
-    species: unclassified
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
-  Degei:
-    id:      8127
-    species: unclassified
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
-  Demisang_Black_Mage:
-    id:      8128
-    species: unclassified
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
-  Demisang_Deleterious:
-    id:      8129
-    species: fomor
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
-  Demisang_Monk:
-    id:      8130
-    species: unclassified
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
-  Demisang_Red_Mage:
-    id:      8131
-    species: unclassified
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
-  Demisang_Thief:
-    id:      8132
-    species: unclassified
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
-  Demisang_Warrior:
-    id:      8133
-    species: unclassified
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
-  Demisang_White_Mage:
-    id:      8134
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -762,218 +268,9 @@ templates:
       spawn:
         type: [scripted]
 
-  Fetid_Baelfyr:
-    id:      8140
-    species: unclassified
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
-  Fetid_Byrgen:
-    id:      8141
-    species: unclassified
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
-  Fetid_Gefyrst:
-    id:      8142
-    species: unclassified
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
-  Fetid_Ixion:
-    id:      8143
-    species: monoceros
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
-  Fetid_Ungeweder:
-    id:      8144
-    species: unclassified
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
-  Fetid_Veela:
-    id:      8145
-    species: veela
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
   Gartell:
     id:      8146
     species: macuil
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
-  Ghatjot:
-    id:      8147
-    species: plovid
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
-  Gyvewrapped_Dullahan:
-    id:      8148
-    species: unclassified
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
-  Gyvewrapped_Hound:
-    id:      8149
-    species: unclassified
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
-  Gyvewrapped_Naraka:
-    id:      8150
-    species: naraka
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
-  Gyvewrapped_Vampyr:
-    id:      8151
-    species: unclassified
     type:    [battlefield]
     attributes:
       combat:
@@ -1161,25 +458,6 @@ templates:
       spawn:
         type: [scripted]
 
-  Leshonn:
-    id:      8161
-    species: macuil
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
   Malicious_Spire:
     id:      8162
     species: unclassified
@@ -1202,25 +480,6 @@ templates:
   Poison_Mist:
     id:      8163
     species: unclassified
-    type:    [battlefield]
-    attributes:
-      combat:
-        skill: hand_to_hand
-      render:
-        look:
-          type:  standard
-          model: 0
-        entity_flags: 3
-      behaviors:
-        aggressive:     true
-        links:          true
-        true_detection: true
-      spawn:
-        type: [scripted]
-
-  Skomora:
-    id:      8164
-    species: defiant
     type:    [battlefield]
     attributes:
       combat:
@@ -2208,6 +1467,644 @@ templates:
         look:
           type:  standard
           model: 2862
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Abject_Acuex:
+    id:      8106
+    species: acuex
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2570
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 139150
+
+  Abject_Leech:
+    id:      8108
+    species: leech
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 276
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 139066
+
+  Abject_Hecteyes:
+    id:      8107
+    species: hecteye
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 384
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Abject_Obdella:
+    id:      8109
+    species: leech
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1934
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Biune_Umbril:
+    id:      8120
+    species: umbril
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2565
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Biune_Fire_Elemental:
+    id:      8115
+    species: fire_elemental
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 436
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Biune_Ice_Elemental:
+    id:      8116
+    species: ice_elemental
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 437
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Biune_Water_Elemental:
+    id:      8121
+    species: water_elemental
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 440
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Biune_Earth_Elemental:
+    id:      8114
+    species: earth_elemental
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 439
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Biune_Dark_Elemental:
+    id:      8113
+    species: dark_elemental
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 443
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Biune_Air_Elemental:
+    id:      8112
+    species: air_elemental
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 438
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Biune_Thunder_Elemental:
+    id:      8119
+    species: thunder_elemental
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 441
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Biune_Porxie:
+    id:      8118
+    species: porxie
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2928
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Cachaemic_Ghost:
+    id:      8124
+    species: ghost
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 368
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Cachaemic_Corse:
+    id:      8123
+    species: corse
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1363
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Cachaemic_Skeleton:
+    id:      8126
+    species: skeleton
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 572
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 181443
+
+  Cachaemic_Ghoul:
+    id:      8125
+    species: skeleton
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 564
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Cachaemic_Bhoot:
+    id:      8122
+    species: bhoot
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 369
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Demisang_Warrior:
+    id:      8133
+    species: warrior
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 285
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 215442
+
+  Demisang_White_Mage:
+    id:      8134
+    species: unclassified
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 285
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Demisang_Thief:
+    id:      8132
+    species: unclassified
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 285
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 196974
+
+  Demisang_Monk:
+    id:      8130
+    species: humes
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1309
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 212566
+
+  Demisang_Black_Mage:
+    id:      8128
+    species: unclassified
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 285
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Demisang_Red_Mage:
+    id:      8131
+    species: humes
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1309
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Demisang_Deleterious:
+    id:      8129
+    species: yagudo_s
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2077
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Ghatjot:
+    id:      8147
+    species: unclassified
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2625
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+      stats:
+        hp: 851428
+
+  Skomora:
+    id:      8164
+    species: defiant
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2630
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Fetid_Baelfyr:
+    id:      8140
+    species: baelfyr
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2149
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Fetid_Gefyrst:
+    id:      8142
+    species: gefyrst
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2151
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Fetid_Ungeweder:
+    id:      8144
+    species: ungeweder
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2150
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Fetid_Byrgen:
+    id:      8141
+    species: byrgen
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2148
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Fetid_Veela:
+    id:      8145
+    species: pixie
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2031
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Fetid_Ixion:
+    id:      8143
+    species: monoceros
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2226
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Gyvewrapped_Hound:
+    id:      8149
+    species: hound
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 364
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Gyvewrapped_Dullahan:
+    id:      8148
+    species: dullahan
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2605
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Gyvewrapped_Vampyr:
+    id:      8151
+    species: vampyr
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1845
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Gyvewrapped_Naraka:
+    id:      8150
+    species: naraka
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 2111
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Leshonn:
+    id:      8161
+    species: meeble
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 0
+        entity_flags: 3
+      behaviors:
+        aggressive:     true
+        true_detection: true
+
+  Degei:
+    id:      8127
+    species: meeble
+    type:    [notorious, battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 0
         entity_flags: 3
       behaviors:
         aggressive:     true

@@ -9,7 +9,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 966
 
   20996098:
     script:       Chest_#B1
@@ -17,7 +17,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 966
 
   20996099:
     script:       Chest_#C1
@@ -25,7 +25,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 966
 
   20996100:
     script:       Chest_#D1
@@ -33,7 +33,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 966
 
   20996101:
     script:       Chest_#A2
@@ -41,7 +41,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 966
 
   20996102:
     script:       Chest_#B2
@@ -49,7 +49,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 966
 
   20996103:
     script:       Chest_#C2
@@ -57,7 +57,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 966
 
   20996104:
     script:       Chest_#D2
@@ -65,7 +65,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 966
 
   20996105:
     script:       Chest_#A5
@@ -73,7 +73,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 966
 
   20996106:
     script:       Chest_#B5
@@ -81,7 +81,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 966
 
   20996107:
     script:       Chest_#C5
@@ -89,7 +89,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 966
 
   20996108:
     script:       Chest_#D5
@@ -97,7 +97,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 966
 
   20996109:
     script:       Chest_#A3
@@ -105,7 +105,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 966
 
   20996110:
     script:       Chest_#B3
@@ -113,7 +113,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 966
 
   20996111:
     script:       Chest_#C3
@@ -121,7 +121,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 966
 
   20996112:
     script:       Chest_#D3
@@ -129,7 +129,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 966
 
   20996113:
     script:       Chest_#A4
@@ -137,7 +137,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 966
 
   20996114:
     script:       Chest_#B4
@@ -145,7 +145,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 966
 
   20996115:
     script:       Chest_#C4
@@ -153,7 +153,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 966
 
   20996116:
     script:       Chest_#D4
@@ -161,7 +161,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 966
 
   20996117:
     script:       Chest_#E
@@ -169,7 +169,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 966
 
   20996118:
     script:       Chest_#F
@@ -177,7 +177,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 966
 
   20996119:
     script:       Chest_#G
@@ -185,7 +185,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 966
 
   20996120:
     script:       Chest_#H
@@ -193,7 +193,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 966
 
   20996121:
     script:       Chest
@@ -201,7 +201,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 966
 
   20996122:
     script:       Casket_#A1
@@ -209,7 +209,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 962
 
   20996123:
     script:       Casket_#A2
@@ -217,7 +217,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 962
 
   20996124:
     script:       Coffer_#A
@@ -225,7 +225,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 968
 
   20996125:
     script:       Casket_#B1
@@ -233,7 +233,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 962
 
   20996126:
     script:       Casket_#B2
@@ -241,7 +241,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 962
 
   20996127:
     script:       Coffer_#B
@@ -249,7 +249,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 968
 
   20996128:
     script:       Casket_#C1
@@ -257,7 +257,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 962
 
   20996129:
     script:       Casket_#C2
@@ -265,7 +265,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 962
 
   20996130:
     script:       Coffer_#C
@@ -273,7 +273,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 968
 
   20996131:
     script:       Casket_#D1
@@ -281,7 +281,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 962
 
   20996132:
     script:       Casket_#D2
@@ -289,7 +289,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 962
 
   20996133:
     script:       Coffer_#D
@@ -297,7 +297,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 968
 
   20996134:
     script:       Aurum_Coffer
@@ -305,7 +305,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 969
 
   20996135:
     script:       Casket_#E1
@@ -313,7 +313,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 962
 
   20996136:
     script:       Casket_#E2
@@ -321,7 +321,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 962
 
   20996137:
     script:       Coffer_#E
@@ -329,7 +329,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 968
 
   20996138:
     script:       Casket_#F1
@@ -337,7 +337,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 962
 
   20996139:
     script:       Casket_#F2
@@ -345,7 +345,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 962
 
   20996140:
     script:       Coffer_#F
@@ -353,7 +353,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 968
 
   20996141:
     script:       Casket_#G1
@@ -361,7 +361,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 962
 
   20996142:
     script:       Casket_#G2
@@ -369,7 +369,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 962
 
   20996143:
     script:       Coffer_#G
@@ -377,7 +377,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 968
 
   20996144:
     script:       Casket_#H1
@@ -385,7 +385,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 962
 
   20996145:
     script:       Casket_#H2
@@ -393,7 +393,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 962
 
   20996146:
     script:       Coffer_#H
@@ -401,7 +401,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 968
 
   20996147:
     script:       Aurum_Coffer
@@ -409,7 +409,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 969
 
   20996897:
     script:       Achieve_Master
@@ -493,50 +493,62 @@ npcs:
   20996913:
     script:       Diaphanous_Device
     display_name: Diaphanous Device
+    at:           [-840.000, -178.000, -20.000]
     render:
       look:
         type:  standard
-        model: 50
+        model: 2826
+    status:   normal
 
   20996914:
     script:       Diaphanous_Device_#A
     display_name: 'Diaphanous Device #A'
+    at:           [-460.000, -150.000, 100.000]
     render:
       look:
         type:  standard
-        model: 50
+        model: 2826
+    status:   normal
 
   20996915:
     script:       Diaphanous_Device_#B
     display_name: 'Diaphanous Device #B'
+    at:           [-340.000, -150.000, -20.000]
     render:
       look:
         type:  standard
-        model: 50
+        model: 2826
+    status:   normal
 
   20996916:
     script:       Diaphanous_Device_#C
     display_name: 'Diaphanous Device #C'
+    at:           [-460.000, -150.000, -140.000]
     render:
       look:
         type:  standard
-        model: 50
+        model: 2826
+    status:   normal
 
   20996917:
     script:       Diaphanous_Device_#D
     display_name: 'Diaphanous Device #D'
+    at:           [-580.000, -150.000, -20.000]
     render:
       look:
         type:  standard
-        model: 50
+        model: 2826
+    status:   normal
 
   20996918:
     script:       Diaphanous_Gadget_#A
     display_name: 'Diaphanous Gadget #A'
+    at:           [-900.000, -200.000, 420.000]
     render:
       look:
         type:  standard
-        model: 50
+        model: 2826
+    status:   normal
 
   20996919:
     script:       Diaphanous_Gadget_#B
@@ -544,15 +556,17 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 2826
 
   20996920:
     script:       Diaphanous_Gadget_#C
     display_name: 'Diaphanous Gadget #C'
+    at:           [-20.000, -200.000, -460.000]
     render:
       look:
         type:  standard
-        model: 50
+        model: 2826
+    status:   normal
 
   20996921:
     script:       Diaphanous_Gadget_#D
@@ -560,15 +574,17 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 2826
 
   20996922:
     script:       Diaphanous_Gadget
     display_name: Diaphanous Gadget
+    at:           [620.000, 100.000, -620.000]
     render:
       look:
         type:  standard
-        model: 50
+        model: 2826
+    status:   normal
 
   20996923:
     script:       Diaphanous_Gadget_#E
@@ -576,7 +592,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 2826
 
   20996924:
     script:       Diaphanous_Gadget_#F
@@ -584,7 +600,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 2826
 
   20996925:
     script:       Diaphanous_Gadget_#G
@@ -592,7 +608,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 2826
 
   20996926:
     script:       Diaphanous_Gadget_#H
@@ -600,7 +616,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 2826
 
   20996927:
     script:       Diaphanous_Gadget_#?
@@ -608,7 +624,7 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 2826
 
   20996928:
     script:       Diaphanous_Gadget
@@ -616,39 +632,47 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 2826
 
   20996929:
     script:       Diaphanous_Bitzer_#A
     display_name: 'Diaphanous Bitzer #A'
+    at:           [-460.000, -140.000, 31.500]
     render:
       look:
         type:  standard
-        model: 50
+        model: 2826
+    status:   normal
 
   20996930:
     script:       Diaphanous_Bitzer_#B
     display_name: 'Diaphanous Bitzer #B'
+    at:           [-408.500, -140.000, -20.000]
     render:
       look:
         type:  standard
-        model: 50
+        model: 2826
+    status:   normal
 
   20996931:
     script:       Diaphanous_Bitzer_#C
     display_name: 'Diaphanous Bitzer #C'
+    at:           [-460.000, -140.000, -71.500]
     render:
       look:
         type:  standard
-        model: 50
+        model: 2826
+    status:   normal
 
   20996932:
     script:       Diaphanous_Bitzer_#D
     display_name: 'Diaphanous Bitzer #D'
+    at:           [-511.500, -140.000, -20.000]
     render:
       look:
         type:  standard
-        model: 50
+        model: 2826
+    status:   normal
 
   20996933:
     script:       Diaphanous_Bitzer
@@ -656,23 +680,27 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 2826
 
   20996934:
     script:       Diaphanous_Bitzer
     display_name: Diaphanous Bitzer
+    at:           [458.895, 88.984, 281.933]
     render:
       look:
         type:  standard
-        model: 50
+        model: 2826
+    status:   normal
 
   20996935:
     script:       Diaphanous_Bitzer
     display_name: Diaphanous Bitzer
+    at:           [900.748, 79.599, -180.616]
     render:
       look:
         type:  standard
-        model: 50
+        model: 2826
+    status:   normal
 
   20996936:
     script:       Diaphanous_Bitzer
@@ -680,47 +708,72 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
+        model: 2826
 
   20996942:
     script:       Gate_#B1
     display_name: 'Gate #B1'
+    at:           [-60.000, -182.000, 35.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      879572831
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
 
   20996943:
     script:       Gate_#B2
     display_name: 'Gate #B2'
+    at:           [-155.000, -172.000, -60.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      896350047
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
 
   20996944:
     script:       Gate_#C1
     display_name: 'Gate #C1'
+    at:           [-60.000, -192.000, -325.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      913127263
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
 
   20996945:
     script:       Gate_#C2
     display_name: 'Gate #C2'
+    at:           [-220.000, -182.000, -403.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      929904479
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
 
   20996946:
     script:       Gate_#B3
     display_name: 'Gate #B3'
+    at:           [-100.000, -172.000, 197.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      946681695
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
 
   20996947:
     script:       Locked_Gate_#A
@@ -733,66 +786,106 @@ npcs:
   20996948:
     script:       Locked_Gate_#D
     display_name: 'Locked Gate #D'
+    at:           [-460.000, -172.000, 285.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1634547551
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
 
   20996949:
     script:       Locked_Gate_#A
     display_name: 'Locked Gate #A'
+    at:           [-380.000, -162.000, 125.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1651324767
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
 
   20996950:
     script:       Gate_#B4
     display_name: 'Gate #B4'
+    at:           [-315.000, -162.000, 20.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1668101983
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
 
   20996951:
     script:       Gate_#B5
     display_name: 'Gate #B5'
+    at:           [-315.000, -162.000, -60.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1684879199
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
 
   20996952:
     script:       Locked_Gate_#B
     display_name: 'Locked Gate #B'
+    at:           [-363.000, -152.000, -100.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1701656415
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
 
   20996953:
     script:       Locked_Gate_#C
     display_name: 'Locked Gate #C'
+    at:           [-500.000, -162.000, -165.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1718433631
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
 
   20996954:
     script:       Locked_Gate_#C
     display_name: 'Locked Gate #C'
+    at:           [-460.000, -172.000, -325.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1735210847
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
 
   20996955:
     script:       Gate_#D1
     display_name: 'Gate #D1'
+    at:           [-683.000, -172.000, -380.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1751988063
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
 
   20996956:
     script:       Locked_Gate_#D
@@ -805,106 +898,171 @@ npcs:
   20996957:
     script:       Gate_#D2
     display_name: 'Gate #D2'
+    at:           [-605.000, -162.000, -60.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1785542495
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
 
   20996959:
     script:       Locked_Gate_#D
     display_name: 'Locked Gate #D'
+    at:           [-675.000, -162.000, 20.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1819096927
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
 
   20996960:
     script:       Locked_Gate_#D
     display_name: 'Locked Gate #D'
+    at:           [-660.000, -162.000, 75.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1835874143
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
 
   20996961:
     script:       Gate_#A1
     display_name: 'Gate #A1'
+    at:           [-820.000, -172.000, 203.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1852651359
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
 
   20996962:
     script:       Gate_#A2
     display_name: 'Gate #A2'
+    at:           [-700.000, -182.000, 363.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      1869428575
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
 
   20996973:
     script:       Gate_#B6
     display_name: 'Gate #B6'
+    at:           [-220.000, -172.000, 5.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      2020423519
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
 
   20996974:
     script:       Locked_Gate_#B
     display_name: 'Locked Gate #B'
+    at:           [-123.000, -162.000, -140.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      2037200735
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
 
   20996975:
     script:       Locked_Gate_#B
     display_name: 'Locked Gate #B'
+    at:           [-237.000, -152.000, -140.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      2053977951
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
 
   20996976:
     script:       Gate_#C3
     display_name: 'Gate #C3'
+    at:           [-340.000, -162.000, -283.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      812478559
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
 
   20996977:
     script:       Locked_Gate_#C
     display_name: 'Locked Gate #C'
+    at:           [-405.000, -182.000, -420.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      829255775
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
 
   20996978:
     script:       Gate_#A3
     display_name: 'Gate #A3'
+    at:           [-515.000, -182.000, 380.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      846032991
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
 
   20996979:
     script:       Locked_Gate_#D
     display_name: 'Locked Gate #D'
+    at:           [-580.000, -162.000, 243.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      862810207
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
 
   20996980:
     script:       Locked_Gate_#D
     display_name: 'Locked Gate #D'
+    at:           [-500.000, -162.000, 125.000]
     render:
       look:
-        type:  standard
-        model: 50
+        type: door
+      door_id:      879587423
+      entity_flags: 6147
+      animation:    close_door
+      moving:       1
+    status:   normal
 
   20996981:
     script:       Locked_Gate_#D

@@ -41,24 +41,167 @@ instances:
     groups:
       perfidien: [Perfidien]
 
-  # Bare: two sectors and the basement under the first. The whole map stays up.
+  # TODO: The basement has its monsters, but nothing to do yet. Retail also runs this in [U2] and [U3]
   sortie:
     entrance:   diaphanous_transposer
     slot:       1
     overlay:    sortie_u1
     needs:      {key_item: shiny_rakaznarian_plate}
     time_limit: 60
-    # Capture needed
-    start:      [-770.000, -160.500, 160.000]
-    exit: {event: 10000, at: [-250.000, 3.000, 356.000]}
+    start:      [-940.000, -191.500, -20.000, 0]
+    exit: {event: 10001, at: [-250.000, 3.000, 356.000]}
+    music: {day: 35, night: 35, battle_solo: 35, battle_party: 35}
+    npcs:
+      - 'Chest_#A1'
+      - 'Chest_#B1'
+      - 'Chest_#C1'
+      - 'Chest_#D1'
+      - 'Chest_#A2'
+      - 'Chest_#B2'
+      - 'Chest_#C2'
+      - 'Chest_#D2'
+      - 'Chest_#A5'
+      - 'Chest_#B5'
+      - 'Chest_#C5'
+      - 'Chest_#D5'
+      - 'Chest_#A3'
+      - 'Chest_#B3'
+      - 'Chest_#C3'
+      - 'Chest_#D3'
+      - 'Chest_#A4'
+      - 'Chest_#B4'
+      - 'Chest_#C4'
+      - 'Chest_#D4'
+      - 'Chest_#E'
+      - 'Chest_#F'
+      - 'Chest_#G'
+      - 'Chest_#H'
+      - 'Chest'
+      - 'Casket_#A1'
+      - 'Casket_#A2'
+      - 'Coffer_#A'
+      - 'Casket_#B1'
+      - 'Casket_#B2'
+      - 'Coffer_#B'
+      - 'Casket_#C1'
+      - 'Casket_#C2'
+      - 'Coffer_#C'
+      - 'Casket_#D1'
+      - 'Casket_#D2'
+      - 'Coffer_#D'
+      - 'Aurum_Coffer'
+      - 'Casket_#E1'
+      - 'Casket_#E2'
+      - 'Coffer_#E'
+      - 'Casket_#F1'
+      - 'Casket_#F2'
+      - 'Coffer_#F'
+      - 'Casket_#G1'
+      - 'Casket_#G2'
+      - 'Coffer_#G'
+      - 'Casket_#H1'
+      - 'Casket_#H2'
+      - 'Coffer_#H'
+      - 'Achieve_Master'
+      - 'Diaphanous_Device'
+      - 'Diaphanous_Device_#A'
+      - 'Diaphanous_Device_#B'
+      - 'Diaphanous_Device_#C'
+      - 'Diaphanous_Device_#D'
+      - 'Diaphanous_Gadget_#A'
+      - 'Diaphanous_Gadget_#B'
+      - 'Diaphanous_Gadget_#C'
+      - 'Diaphanous_Gadget_#D'
+      - 'Diaphanous_Gadget'
+      - 'Diaphanous_Gadget_#E'
+      - 'Diaphanous_Gadget_#F'
+      - 'Diaphanous_Gadget_#G'
+      - 'Diaphanous_Gadget_#H'
+      - 'Diaphanous_Gadget_#?'
+      - 'Diaphanous_Bitzer_#A'
+      - 'Diaphanous_Bitzer_#B'
+      - 'Diaphanous_Bitzer_#C'
+      - 'Diaphanous_Bitzer_#D'
+      - 'Diaphanous_Bitzer'
+      - 'Gate_#B1'
+      - 'Gate_#B2'
+      - 'Gate_#C1'
+      - 'Gate_#C2'
+      - 'Gate_#B3'
+      - 'Locked_Gate_#A'
+      - 'Locked_Gate_#D'
+      - 'Gate_#B4'
+      - 'Gate_#B5'
+      - 'Locked_Gate_#B'
+      - 'Locked_Gate_#C'
+      - 'Gate_#D1'
+      - 'Gate_#D2'
+      - 'Gate_#A1'
+      - 'Gate_#A2'
+      - 'Gate_#B6'
+      - 'Gate_#C3'
+      - 'Gate_#A3'
+    mobs:
+      - Abject_Acuex
+      - Abject_Leech
+      - Abject_Hecteyes
+      - Abject_Obdella
+      - Biune_Umbril
+      - Biune_Fire_Elemental
+      - Biune_Ice_Elemental
+      - Biune_Water_Elemental
+      - Biune_Earth_Elemental
+      - Biune_Dark_Elemental
+      - Biune_Air_Elemental
+      - Biune_Thunder_Elemental
+      - Biune_Porxie
+      - Cachaemic_Ghost
+      - Cachaemic_Corse
+      - Cachaemic_Skeleton
+      - Cachaemic_Ghoul
+      - Cachaemic_Bhoot
+      - Demisang_Warrior
+      - Demisang_White_Mage
+      - Demisang_Thief
+      - Demisang_Monk
+      - Demisang_Black_Mage
+      - Demisang_Red_Mage
+      - Demisang_Deleterious
+      - Fetid_Baelfyr
+      - Fetid_Gefyrst
+      - Fetid_Ungeweder
+      - Fetid_Byrgen
+      - Fetid_Veela
+      - Fetid_Ixion
+      - Gyvewrapped_Hound
+      - Gyvewrapped_Dullahan
+      - Gyvewrapped_Vampyr
+      - Gyvewrapped_Naraka
     groups:
-      sector_a: [Abject_Acuex]
-      sector_b: [Cachaemic_Ghost]
-      sector_e: [Abject_Leech]
-    # Capture needed
+      boss_a: [Ghatjot]
+      boss_b: [Leshonn]
+      boss_c: [Skomora]
+      boss_d: [Degei]
+    # Where the client's events move players to.
     warps:
-      sector_b: [-330.000, -160.500, -290.000]
-      sector_e: [-840.000, -190.500, 338.000]
+      start:      [-836.000, -178.000, -20.000, 0]
+      device_a:   [-460.000, -150.000, 96.000, 64]
+      device_b:   [-344.000, -150.000, -20.000, 128]
+      device_c:   [-460.000, -150.000, -136.000, 192]
+      device_d:   [-576.000, -150.000, -20.000, 0]
+      boss:       [624.000, 100.000, -620.000, 0]
+      gadget_a:   [-900.000, -200.000, 416.000, 64]
+      gadget_b:   [-24.000, -200.000, 420.000, 128]
+      gadget_c:   [-20.000, -200.000, -456.000, 192]
+      gadget_d:   [-896.000, -200.000, -460.000, 0]
+      basement_a: [580.000, 100.000, 31.500, 192]
+      basement_b: [631.500, 100.000, -20.000, 0]
+      basement_c: [580.000, 100.000, -71.500, 64]
+      basement_d: [528.500, 100.000, -20.000, 128]
+      bitzer_a:   [-460.000, -140.000, 35.500, 192]
+      bitzer_b:   [-404.500, -140.000, -20.000, 0]
+      bitzer_c:   [-460.000, -140.000, -75.500, 64]
+      bitzer_d:   [-515.500, -140.000, -20.000, 128]
 
   skirmish_rakaznar:
     entrance:    augural_conveyor
