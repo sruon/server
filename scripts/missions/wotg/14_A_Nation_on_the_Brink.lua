@@ -51,8 +51,10 @@ mission.sections =
             ['Underpass_Hatch'] =
             {
                 onTrigger = function(player, npc)
-                    -- Alternate Args Observed: 24, 23, 1756, -1397785, -821297285, 3, 4095
-                    return mission:progressEvent(3, 24, 5, 0, 120, 0, 0, 0, 0)
+                    if player:getMissionStatus(mission.areaId) == 0 then
+                        -- Alternate Args Observed: 24, 23, 1756, -1397785, -821297285, 3, 4095
+                        return mission:progressEvent(3, 24, 5, 0, 120, 0, 0, 0, 0)
+                    end
                 end,
             },
 
