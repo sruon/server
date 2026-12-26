@@ -117,6 +117,10 @@ describe('Wings of the Goddess battles', function()
             from = xi.zone.NORTH_GUSTABERG_S, npc = 'Stonehoused_Adit', event = 203, zone = ruhotz, keyItem = xi.keyItem.SILVERMINE_KEY,
             quest = xi.quest.id.crystalWar.FIRE_IN_THE_HOLE, before = 1, after = 3,
         },
+        ['Sins of the Mothers'] =
+        {
+            from = xi.zone.FORT_KARUGO_NARUGO_S, npc = 'Sunken_Hollow', event = 236, zone = ghoyu, keyItem = xi.keyItem.SUCCULENT_DRAGON_FRUIT,
+        },
         ['Prelude to a Storm'] =
         {
             from = xi.zone.XARCABARD_S, npc = 'Spell-worked_Snow', event = 27, zone = ghoyu, keyItem = xi.keyItem.MAGELIGHT_SIGNAL_FLARE,
@@ -435,5 +439,60 @@ describe('Wings of the Goddess battles', function()
         fell(instance, 'Adelheid')
         assert(instance:failed(), 'Not lost')
         assert(getProgress(battles['Fire in the Hole']) == 2, 'No new key for them')
+    end)
+
+    it('Sins of the Mothers: they follow, wait, flee and get there', function()
+        local instance = enter('Sins of the Mothers')
+        local nhev     = find(instance, 'Nhev_Befrathi')
+        local syu      = find(instance, 'Syu_Befrathi')
+        local goblin   = find(instance, 'Goblin_Scrounger')
+        local states   = instance:getData().states
+
+        local function walk(x, y, z, ticks)
+            player:setPos(x, y, z)
+            for _ = 1, ticks do
+                xi.test.world:tick()
+            end
+        end
+
+        player.entities:gotoAndTrigger(nhev)
+        walk(110, -0.5, 418, 40)
+        assert(nhev:checkDistance(player) < 6, string.format('Nhev is %d away', nhev:checkDistance(player)))
+        assert(syu:getXPos() > 130, 'Syu was not asked')
+
+        player.entities:gotoAndTrigger(nhev)
+        walk(90, -0.4, 417, 40)
+        assert(nhev:getXPos() > 100, 'Nhev did not wait')
+
+        -- A goblin holds her up until it is gone.
+        player.entities:gotoAndTrigger(nhev)
+        goblin:setPos(nhev:getXPos() + 5, nhev:getYPos(), nhev:getZPos())
+        walk(90, -0.4, 417, 40)
+        assert(nhev:getXPos() > 100, 'She passed the goblin')
+        fell(instance, 'Goblin_Scrounger')
+        walk(90, -0.4, 417, 40)
+        assert(nhev:checkDistance(player) < 6, 'She does not go on')
+
+        local yagudo = find(instance, 'Yagudo_Kamari')
+        yagudo:setPos(nhev:getXPos() + 5, nhev:getYPos(), nhev:getZPos())
+        wait(2)
+        assert(instance:getData().flights == 1 and not states['Nhev_Befrathi'].follows, 'She did not flee')
+        fell(instance, 'Yagudo_Kamari')
+        fell(instance, 'Aphotic_Crab')
+
+        -- The way itself takes half an hour.
+        nhev:setPos(-210, 0, 180)
+        wait(2)
+        assert(not instance:completed(), 'Without the daughter')
+        syu:setPos(-210, 0, 180)
+        wait(2)
+        assertWon('Sins of the Mothers', instance)
+    end)
+
+    it('Sins of the Mothers: is lost after too many flights', function()
+        local instance = enter('Sins of the Mothers')
+        instance:getData().flights = 11
+        wait(2)
+        assert(instance:failed(), 'It goes on')
     end)
 end)

@@ -246,3 +246,21 @@ instances:
       - 7th_Cohors_Engineer
     warps:
       antje: [-245.000, -0.260, -115.000]
+
+  sins_of_the_mothers:
+    entrance:   sunken_hollow
+    args:       [0, 0, 53]
+    needs:      {key_item: succulent_dragon_fruit, leader_only: true}
+    time_limit: 30
+    start:      [135.570, 0.180, 429.800, 110]
+    exit: {event: 10000, zone: west_sarutabaruta_s, at: [332.600, -4.820, -16.180]}
+    music: {day: 249, night: 249, battle_solo: 249, battle_party: 249}
+    mobs:
+      - Goblin_Scrounger
+      - Yagudo_Kamari
+      - Aphotic_Crab: [17305798, 17305800, 17305801, 17305802]
+    npcs:
+      - Nhev_Befrathi
+      - Syu_Befrathi
+    warps:
+      way_out: [-216.500, 0.000, 180.200]
