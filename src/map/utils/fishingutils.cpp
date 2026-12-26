@@ -58,6 +58,7 @@
 #include "enums/chat_message_type.h"
 #include "enums/four_cc.h"
 #include "enums/msg_std.h"
+#include "instance.h"
 #include "item_container.h"
 #include "items.h"
 #include "items/exdata/fish.h"
@@ -145,6 +146,17 @@ auto rollMobRespawnDuration(const fishmob_t& mob) -> std::chrono::seconds
     }
 
     return std::chrono::seconds{ mob.maxRespawn };
+}
+
+// Someone in an instance hooks the mobs of their run.
+auto getFishMobEntity(const CCharEntity* PChar, const uint32 mobId) -> CMobEntity*
+{
+    if (PChar->PInstance)
+    {
+        return dynamic_cast<CMobEntity*>(PChar->PInstance->GetEntity(mobId & 0xFFF, TYPE_MOB));
+    }
+
+    return dynamic_cast<CMobEntity*>(zoneutils::GetEntity(mobId, TYPE_MOB));
 }
 
 auto isFishMobAvailable(const CMobEntity* PMob, const timer::time_point now) -> bool
@@ -1786,7 +1798,7 @@ auto CatchItem(CCharEntity* PChar, uint16 ItemID, uint8 Count = 1) -> int32
 auto CatchMonster(CCharEntity* PChar, uint32 MobID) -> int32
 {
     uint16      MessageOffset = GetMessageOffset(PChar->getZone());
-    CMobEntity* PMob          = dynamic_cast<CMobEntity*>(zoneutils::GetEntity(MobID, TYPE_MOB));
+    CMobEntity* PMob          = getFishMobEntity(PChar, MobID);
     fishmob_t*  mob           = findFishMob(PChar->getZone(), MobID);
 
     if (!PMob || !mob)
@@ -1930,7 +1942,7 @@ auto SendHookResponse(CCharEntity* PChar, fishresponse_t* response, CancelOnMobL
             break;
         case FISHINGCATCHTYPE_MOB:
         {
-            CMobEntity* PMob = dynamic_cast<CMobEntity*>(zoneutils::GetEntity(response->catchid, TYPE_MOB));
+            CMobEntity* PMob = getFishMobEntity(PChar, response->catchid);
 
             if (isFishMobAvailable(PMob, timer::now()) && hasFishMobHook(PMob, PChar))
             {
@@ -2259,7 +2271,7 @@ auto UnhookMob(CCharEntity* PChar, Lost lost) -> uint8
 {
     if (PChar->hookedFish != nullptr && PChar->hookedFish->catchtype == FISHINGCATCHTYPE_MOB)
     {
-        CMobEntity* PMob = dynamic_cast<CMobEntity*>(zoneutils::GetEntity(PChar->hookedFish->catchid, TYPE_MOB));
+        CMobEntity* PMob = getFishMobEntity(PChar, PChar->hookedFish->catchid);
 
         // Only the angler who hooked the mob may clear it, or a stale cleanup could free someone else's hook
         if (hasFishMobHook(PMob, PChar))
@@ -2423,7 +2435,7 @@ auto FishingCheck(CCharEntity* PChar, uint8 fishingSkill, rod_t* rod, bait_t* ba
                 continue;
             }
 
-            CMobEntity* PMob = dynamic_cast<CMobEntity*>(zoneutils::GetEntity(mob->mobId, TYPE_MOB));
+            CMobEntity* PMob = getFishMobEntity(PChar, mob->mobId);
             if (canHookFishMob(PMob, now))
             {
                 if (mob->nm && (mob->areaId == 0 || mob->areaId == area->areaId) && ((mob->reqBaitId == 0 || mob->reqBaitId == bait->baitID) || (mob->altBaitId > 0 && mob->altBaitId == bait->baitID)))
@@ -2468,7 +2480,7 @@ auto FishingCheck(CCharEntity* PChar, uint8 fishingSkill, rod_t* rod, bait_t* ba
         if (auto* mob = findFishMob(PChar->getZone(), catchId))
         {
             // The quest decides when it bites, the fishing_mob row still decides the area and bait
-            auto*      PMob   = dynamic_cast<CMobEntity*>(zoneutils::GetEntity(mob->mobId, TYPE_MOB));
+            auto*      PMob   = getFishMobEntity(PChar, mob->mobId);
             const bool inArea = mob->areaId == 0 || mob->areaId == area->areaId;
             const bool onBait = mob->reqBaitId == 0 || mob->reqBaitId == bait->baitID || (mob->altBaitId > 0 && mob->altBaitId == bait->baitID);
 
@@ -2623,7 +2635,7 @@ auto FishingCheck(CCharEntity* PChar, uint8 fishingSkill, rod_t* rod, bait_t* ba
         {
             if (fishmob.second->mobName == "Puffer_Pugil_Brigand")
             {
-                CMobEntity* PMob = dynamic_cast<CMobEntity*>(zoneutils::GetEntity(fishmob.second->mobId, TYPE_MOB));
+                CMobEntity* PMob = getFishMobEntity(PChar, fishmob.second->mobId);
                 if (canHookFishMob(PMob, now))
                 {
                     auto* mob = fishmob.second;
@@ -2782,7 +2794,7 @@ auto FishingCheck(CCharEntity* PChar, uint8 fishingSkill, rod_t* rod, bait_t* ba
     }
     else if (MobSelection != nullptr && selector < ItemPoolWeight + FishPoolWeight + MobPoolWeight)
     { // Hooked mob
-        CMobEntity* PMob = dynamic_cast<CMobEntity*>(zoneutils::GetEntity(MobSelection->mobId, TYPE_MOB));
+        CMobEntity* PMob = getFishMobEntity(PChar, MobSelection->mobId);
 
         if (canHookFishMob(PMob, now))
         {
