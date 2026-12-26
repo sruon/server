@@ -167,7 +167,7 @@ A `queue` entrance has three events. The other members get the one after `event`
 
 In a `menu` entrance, some clients ask for the result through event updates. Those entrances need `ready_status`, which is 8 for all of them except the Runic Seal to Nyzul Isle, where it is 11.
 
-`closed` is the message for a player who can enter nothing there. Without it, that is `nothing_out_of_ordinary`.
+`closed` is the message for a player who can enter nothing there. Without it, that is `nothing_out_of_ordinary`. Do not give the NPC a line in `DefaultActions.lua` as well. That one plays instead of the entrance.
 
 The entrance's zone needs the messages of its type in `IDs.lua`. Copy the names from `Reisenjima` for `queue`, and from `Mount_Zhayolm` for `menu`. The numbers differ in every zone.
 
@@ -199,7 +199,7 @@ An instance without `needs`, `min_level` or a `canJoin` stays closed.
 ### Bring up mobs
 
 - `mobs`: there from the start, like in any other zone. Those with `type: [scripted]` wait for a script.
-- `groups`: down until the script brings them up, with a step or with `instance:spawnGroup(name)`. `onGroupDefeated(instance, group)` runs when all of a group is down.
+- `groups`: down until the script brings them up, with a step or with `instance:spawnGroup(name)`. `instance:spawnGroup(name, count)` brings up that many of those that are down, at random. `onGroupDefeated(instance, group)` runs when all of a group is down.
 
 Both list script names. A name takes every placed mob with that name. List ids to take only some:
 
@@ -207,6 +207,35 @@ Both list script names. A name takes every placed mob with that name. List ids t
       north_east_boss:
         - Mamool_Ja_Savant: [17076315]
 ```
+
+A mob with a `respawn` in `mobs.yaml` comes back in an instance too. For what happens to a single mob, there are `onMobSpawn(instance, mob)` and `onMobDefeated(instance, mob)`. They run for every mob, so check which one it is.
+
+Someone who fights on the side of the players needs `allegiance: player` in their template. `self:letAlliesFight(instance, elapsed, seconds)`, called from `onTick`, lets them wait until a player draws, or until that many seconds went by.
+
+### Shut and open doors
+
+List the doors in the YAML. They have to be doors in `npcs.yaml`.
+
+```yaml
+    doors:
+      shut: [_pi5, _pi6]
+```
+
+A step can open them with `opens`, and any hook with `self:openDoor(instance, name)`.
+
+### React when a player uses something
+
+`onTrigger(player, npc)` runs when someone uses an NPC, a door or a mob inside. The NPC's own script runs after it, unless the hook returns a number. Return 0 to keep a door shut.
+
+```lua
+function content:onTrigger(player, npc)
+    if npc:getName() == 'Pesoso' then
+        player:startEvent(7)
+    end
+end
+```
+
+What the players pick there arrives in `onEventUpdate` and `onEventFinish`.
 
 ### Go from wave to wave, or floor to floor
 
@@ -227,6 +256,10 @@ content.steps =
 | `groups` | The groups that come up instead, when it is not the one with the step's name |
 | `count` | How many have to fall. Without it, all of them |
 | `warp` | The warp in the YAML that everyone is moved to |
+| `opens` | A door that opens when it begins, or a list of them |
+| `keep` | What the steps before brought up stays, and has to fall too |
+| `timeLimit` | Seconds until the next step begins, whatever is still up |
+| `delay` | Seconds between the end of the step before and this one |
 | `addedTime` | Seconds it adds |
 | `exits` | Where players can go next, by what they pick |
 | `stage`, `progress` | What `instance:getStage()` and `instance:getProgress()` return, for mobs and doors that ask |
@@ -246,6 +279,7 @@ Mobs that do not count go in the instance's own `mobs`.
 - `pickSteps(instance, steps)` gets the steps of the script and returns those of this run. Use it when they depend on what the leader picked, or on luck.
 - `onStep(instance, step)` runs when a step begins, for doors, NPCs and anything else.
 - `onStepDone(instance, step)` runs when it is done.
+- `self:stopSteps(instance)` takes everything down and ends the steps, while the run itself goes on.
 
 A step is done when its mobs are down. For any other goal, set one in `onStep`. It is a function that is asked every second:
 
@@ -259,7 +293,7 @@ A step is done when its mobs are down. For any other goal, set one in `onStep`. 
 
 ### Win or lose for another reason
 
-Call `instance:complete()` or `instance:fail()` from any hook. `onTick(instance, elapsed)` runs every second. `onProgress(instance, progress)` runs after a mob or NPC script calls `instance:setProgress()`.
+Call `instance:complete()` or `instance:fail()` from any hook. `onTick(instance, elapsed)` runs once for every second, so `elapsed == 90` and `elapsed % 30 == 0` never miss. `onProgress(instance, progress)` runs after a mob or NPC script calls `instance:setProgress()`.
 
 The server fails a run by itself when the time is up, or three minutes after everyone fell.
 
@@ -336,7 +370,7 @@ Its floors do not use steps. The Rune of Transfer picks the next floor, its layo
 
 ### Missions and quests
 
-**Copy** `path_of_darkness` for a mission, `light_in_the_darkness` for a quest.
+**Copy** `path_of_darkness`. Battles of Wings of the Goddess have a class, see below.
 
 **You write** who may enter, and what a win changes:
 
@@ -363,11 +397,37 @@ content.steps =
 }
 ```
 
+### Wings of the Goddess
+
+**Copy** `into_the_beasts_maw` for a mission, `blood_of_heroes` for a quest.
+
+**You write** which one it is, how far players are before and after, and the steps:
+
+```lua
+content.quest         = xi.quest.id.crystalWar.BLOOD_OF_HEROES
+content.var           = 'Prog'
+content.before        = 3
+content.after         = 4
+content.isKeyTomorrow = true
+content.mustLive      = { 'Excenmille' }
+content.alliesWait    = 150
+```
+
+The YAML has the key item of the leader:
+
+```yaml
+    needs: {key_item: vial_of_military_prism_powder, leader_only: true}
+```
+
+**The class does** who may enter, takes the key item, moves the story on after a win, and loses the run with those who must live. The script of the mission or quest does not handle event 10000.
+
+For more than a fight, look at `prelude_to_a_storm` (rooms, and someone to report to), `dungeons_and_dancers` (a maze), `fire_in_the_hole` (someone to walk with) and `sins_of_the_mothers` (people who follow).
+
 ### The Voracious Resurgence
 
-**Copy** `niis_last_stand`. It has its own overlay, on the same entrance as Omen. Only the slot tells the two apart.
+**Copy** `moglesse_oblige` for a plain fight. `niis_last_stand` has its own overlay, on the same entrance as Omen, and only the slot tells the two apart. `voracious_beast_chaos` is a fight with phases and people who join one after the other.
 
-**You write** the steps, and the mission check in `canJoin`.
+**You write** the steps. The missions do not exist yet, so for now `min_level: 99` decides who may enter. Without any condition, an instance stays closed.
 
 ### Doomvoid
 
@@ -420,11 +480,11 @@ The items are only taken when the whole party can go.
 
 ### Ambuscade
 
-There is one instance, `ambuscade`, and its fight changes every month.
+There are two instances for each month, one for each volume of the primer. Slot 1 is expert, slot 2 normal.
 
-**You write** the fight for the month. Slot 1 is intense, slot 2 regular, slot 3 light.
+**You write** the foes of the month in an overlay, such as `ambuscade_2026_12`, and a script for each of the two. The client only knows the ids of its own month. Take out last month's when you update.
 
-**The class does** the numbers of the menu, the check that a difficulty exists, and hallmarks and gallantry.
+**The class does** the numbers of the menu, the level for the difficulty, hallmarks, badges and the primer. `self:addBonus(instance, amount)` adds hallmarks, and `self:getDifficulty(instance)` is 1 for the hardest.
 
 ### Omen
 
@@ -455,67 +515,57 @@ There is one instance, `ambuscade`, and its fight changes every month.
 
 **Copy** `sheol_a`, with a slot and an overlay of its own.
 
-**You write** the groups, and a warp for each conflux and translocator. Every floor is up at once, so there are no steps. The script spawns the groups in `onCreated`:
+**You write** the mobs, and a warp for each conflux and translocator. Every floor is up at once, so there are no steps.
 
-```lua
-    instance:spawnGroup('nostos')
-```
-
-**The class does** the moglophone to leave with and the timer. The confluxes and translocators are in the script of Sheol A. Move them to the class when Sheol B is added.
+**The class does** izzat, the camps of beastmen, chests, junctions, the vortex and the moglophone. The confluxes and translocators are in the script of Sheol A. Move them to the class when Sheol B is added.
 
 ### Dynamis - Divergence
 
 **Copy** `divergence` for a party's own run, `divergence_shared` for the one strangers share.
 
-**You write** a group and a step for each of the three waves, with 30 minutes more for the second and the third.
+**You write** a step for each wave with its boss:
 
-```yaml
-    alliance:    true
-    min_players: 3
-    needs:       {key_item: empty_hourglass}
+```lua
+    { name = 'wave_1', boss = 'Overseers_Tombstone' },
 ```
 
-The shared run has `shared: 64` instead, and no key item.
+The statues are in the group of the wave. The mobs of a statue have `type: [scripted]`.
+
+**The class does** the squads and the time. The shared run has `shared: 64` in the YAML and no key item.
 
 ### Sortie
 
-**Copy** `sortie`.
+There is one instance, `sortie`, and its script only creates the class. The upper half is there. The basements are not.
 
-**You write** a group for each sector and a warp for each basement. The whole map is up at once, so there are no steps:
-
-```lua
-function content:onCreated(instance, leader)
-    for _, group in ipairs(groups) do
-        instance:spawnGroup(group)
-    end
-end
-```
-
-What opens the way down goes in `onGroupDefeated`, or in a listener on an NPC.
+**To add a sector**, add it to `sectors` in the class. What players have to do for its chests is in `goals.lua`, next to it.
 
 ### Delve
 
 **Copy** `delve_ceizak`.
 
-**You write** two steps. The first has a group for each notorious monster, in the order of their beads:
+**You write** a step for each part of the fracture. `opens` has the door to it, and `keep` leaves up what is left from before:
 
 ```lua
-content.steps =
-{
-    { name = 'notorious', groups = { 'leafkin', 'umbril' } },
-    { name = 'boss' },
-}
+    {
+        name       = 'second',
+        groups     = { 'mastop', 'taxet' },
+        opens      = '_pi6',
+        keep       = true,
+        keyItem    = xi.keyItem.SEMI_PURE_CELADON_YGGZI,
+        plasm      = 750,
+        trashPlasm = 50,
+    },
 ```
 
-**The class does** the beads. Each takes one of the notorious monsters out.
+**The class does** plasm, the key items, the energy that pulses every three minutes, and the end.
 
 ### Skirmish
 
-**Copy** `skirmish_yorcia`.
+**Copy** `skirmish_cirdas` when players clear an area, `skirmish_yorcia` when they defend one.
 
-**You write** a group, a warp and a step for each floor.
+**You write** the map and rank as the client numbers them, the goals, the rewards, and what counts, with `self:addProgress(instance, amount)`.
 
-**The class does** the time limit, which depends on the simulacrum's tier.
+**The class does** the objectives on screen and the reward for each part of them.
 
 ### Vagary
 
@@ -523,28 +573,17 @@ content.steps =
 
 ### Incursion
 
-**Copy** `incursion`.
+There is one instance, `incursion`, and it has no end besides its time limit.
 
-**You write** the YAML and the steps. More Velkk are more steps.
-
-**The class does** the level of the mobs, which goes up with the leader's setting.
+**To change a boss**, change its group in the YAML. The class picks two adherents for each, and the last boss by the level.
 
 ### Sinister Reign
 
 There is one instance, `sinister_reign`.
 
-**To add a foe**, add a group and a step with its name, and its number to the class:
+**To add a foe**, add a group and a step with its name, and a line to `foes` in the class. The order there is the one of the client's menu.
 
-```lua
-local foes   =
-{
-    [864] = 'arciela',
-    [865] = 'darrcuiln',
-    [866] = 'morimar',
-}
-```
-
-The class picks the step of that foe, or all of them in a random order when it is left to chance.
+**The class does** three foes in a row or a single one, and which are open to the leader.
 
 ### Meeble Burrows
 
@@ -576,7 +615,7 @@ The second number of `args` is the course. Courses are in different zones, so li
 
 **Copy** `legion`.
 
-**You write** a group and a step for each wave. `shared: 36` lets a second pass for the same hall join the run:
+**You write** a group for each wave of a hall. The script has a step for each, with a `delay` of a minute between them. `shared: 36` lets a second pass for the same hall join the run:
 
 ```yaml
     slot:       1
@@ -590,9 +629,9 @@ Runs are only shared when their settings are the same, so the hall is a setting.
 
 ### Campaign Ops
 
-**Copy** `beastmen_campground`.
+**Copy** `brave_dawn_i`.
 
-**You write** the YAML and the steps. The third number of `args` is the op. Whether the player has the op goes in `canJoin`. Today it only checks the level.
+**You write** the YAML and the steps. The first number of `args` is the op. Whether the player has the op goes in `canJoin`. Today it only checks the level, and there is no reward.
 
 ## Testing
 

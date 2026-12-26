@@ -84,7 +84,9 @@ global_objects=(
     Instance
     InstanceAmbuscade
     InstanceAssault
+    InstanceCrystalWar
     InstanceDelve
+    InstanceDivergence
     InstanceDoomvoid
     InstanceHighTier
     InstanceIncursion
@@ -97,6 +99,8 @@ global_objects=(
     InstanceSalvage
     InstanceSinisterReign
     InstanceSkirmish
+    InstanceSortie
+    InstanceVoraciousBeast
     SeasonalEvent
 
     onBattlefieldHandlerInitialize
