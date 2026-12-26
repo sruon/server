@@ -227,6 +227,11 @@ end
 -- Not every zone has a line for the messages.
 -----------------------------------
 
+-- An overlay can have other messages than its zone, and then its class has them.
+function Instance:getText(zoneId)
+    return zones[zoneId].text
+end
+
 function Instance:onCreated(instance, leader)
     instance:setLocalVar('leader', leader:getID())
 end
@@ -243,14 +248,14 @@ function Instance:onFirstEnter(player, instance)
 
     player:delKeyItem(needs.keyItem)
 
-    local text = zones[player:getZoneID()].text
+    local text = self:getText(player:getZoneID())
     if text.KEYITEM_LOST then
         player:messageSpecial(text.KEYITEM_LOST, needs.keyItem)
     end
 end
 
 function Instance:onTimeWarning(instance, seconds)
-    local text = zones[instance:getZone():getID()].text
+    local text = self:getText(instance:getZone():getID())
     if not text.TIME_REMAINING_MINUTES then
         return
     end
@@ -265,7 +270,7 @@ function Instance:onTimeWarning(instance, seconds)
 end
 
 function Instance:onWipe(instance)
-    local text = zones[instance:getZone():getID()].text
+    local text = self:getText(instance:getZone():getID())
     if not text.PARTY_FALLEN then
         return
     end
@@ -276,7 +281,7 @@ function Instance:onWipe(instance)
 end
 
 function Instance:onFail(instance)
-    local text = zones[instance:getZone():getID()].text
+    local text = self:getText(instance:getZone():getID())
     if not text.MISSION_FAILED then
         return
     end
