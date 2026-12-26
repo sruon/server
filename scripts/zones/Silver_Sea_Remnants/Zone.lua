@@ -18,18 +18,13 @@ zoneObject.onInitialize = function(zone)
     zone:registerCylindricalTriggerArea(11, -380, 620, 4)
 end
 
-zoneObject.onInstanceZoneIn = function(player, instance)
-    if player:getInstance() == nil then
-        player:setPos(580, 0, 500, 192, 72)
-        return
+-- The permit is taken a moment after arrival. A player who logs back in has none and skips the introduction.
+zoneObject.onZoneIn = function(player, prevZone)
+    if player:hasKeyItem(xi.keyItem.REMNANTS_PERMIT) then
+        return 101
     end
 
-    local pos = player:getPos()
-    if pos.x == 0 and pos.y == 0 and pos.z == 0 then
-        local entrypos = instance:getEntryPos()
-        player:setPos(entrypos.x, entrypos.y, entrypos.z, entrypos.rot)
-        player:startEvent(101)
-    end
+    return -1
 end
 
 zoneObject.onTriggerAreaEnter = function(player, triggerArea)

@@ -40,7 +40,7 @@ entity.onMobDeath = function(mob, player, optParams)
     end
 
     if optParams.isKiller or optParams.noKiller then
-        mob:getInstance():complete()
+        mob:getInstance():setLocalVar('stageComplete', 5)
     end
 end
 

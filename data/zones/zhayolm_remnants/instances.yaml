@@ -8,53 +8,33 @@ entrances:
     event:  407
     member: 411
     area:   7
+    closed: nothing_happens
 
 instances:
 
   zhayolm_remnants:
-    kind:       salvage
     entrance:   runic_seal
     slot:       2
+    alliance:   true
     time_limit: 100
     start:      [340.000, 0.000, -592.000, 192]
-    outcome:
-      win:  {event: 1}
-      fail: {event: 1}
-    exit: {at: [-580.000, 0.000, -433.000, 64]}
+    exit: {event: 1, cutscene: true, at: [-580.000, 0.000, -433.000, 64]}
     mobs:
-      - Puk
-      - Mamool_Ja_Zenist
-      - Poroggo_Gent
-      - Ziz
-      - Vagrant_Lindwurm
-      - Bull_Bugard
+      - Poroggo_Gent: [17076242, 17076260, 17076278, 17076296]
       - Poroggo_Madame
-      - Draco_Lizard
-      - Mamool_Ja_Savant
-      - Wyvern
-      - Mamool_Ja_Bounder
-      - Mamool_Ja_Spearman
       - Mamool_Jas_Wyvern
       - Jakko
-      - Mamool_Ja_Strapper
       - Mamool_Ja_s_Lizard
-      - Archaic_Rampart
       - Wajaom_Tiger
-      - Mamool_Ja_Sophist
-      - Mamool_Ja_Mimicker
-      - First_Rampart
-      - Second_Rampart
-      - Third_Rampart
-      - Fourth_Rampart
+      - Mamool_Ja_Sophist: [17076443]
       - Rogue_Marid
-      - Archaic_Gear
+      - Archaic_Gear: [17076571, 17076572]
       - Slime_Mold
-      - Archaic_Chariot
-      - Archaic_Gears
+      - Archaic_Chariot: [17076502]
+      - Archaic_Gears: [17076561, 17076562, 17076563, 17076564, 17076565, 17076566, 17076567, 17076568, 17076569, 17076570]
       - Mindgazer
       - Torama
       - Greater_Manticore
-      - Battleclad_Chariot
     npcs:
       - Armoury_Crate
       - Socket
@@ -79,3 +59,77 @@ instances:
       - _21h
       - _21i
       - _21j
+    groups:
+      puks: [Puk]
+      zizs: [Ziz]
+      lindwurms: [Vagrant_Lindwurm]
+      bugards: [Bull_Bugard]
+      first_floor_zenists:
+        - Mamool_Ja_Zenist: [17076241, 17076259, 17076277, 17076295]
+      north_east:
+        - Draco_Lizard: [17076307, 17076308, 17076309, 17076310, 17076311, 17076312, 17076313, 17076314]
+      south_east:
+        - Draco_Lizard: [17076298, 17076299, 17076300, 17076301, 17076302, 17076303, 17076304, 17076305]
+      south_west:
+        - Wyvern: [17076325, 17076326, 17076327, 17076328, 17076329, 17076330, 17076331, 17076332]
+      north_west:
+        - Wyvern: [17076316, 17076317, 17076318, 17076319, 17076320, 17076321, 17076322, 17076323]
+      north_east_boss:
+        - Mamool_Ja_Savant: [17076315]
+      south_east_boss:
+        - Mamool_Ja_Zenist: [17076306]
+      south_west_boss:
+        - Mamool_Ja_Spearman: [17076333]
+      north_west_boss:
+        - Mamool_Ja_Bounder: [17076324]
+      third_floor_south:
+        - Mamool_Ja_Zenist: [17076337, 17076338, 17076339, 17076340, 17076357, 17076363, 17076369]
+        - Mamool_Ja_Spearman: [17076341, 17076343, 17076345, 17076347, 17076358, 17076364, 17076370]
+        - Mamool_Ja_Strapper: [17076349, 17076350, 17076351, 17076352, 17076360, 17076366, 17076372]
+        - Mamool_Ja_Bounder: [17076359, 17076365, 17076371]
+        - Archaic_Rampart: [17076375]
+      third_floor_north:
+        - Mamool_Ja_Savant: [17076377, 17076378, 17076379, 17076380, 17076389, 17076390, 17076397, 17076398, 17076403, 17076404]
+        - Mamool_Ja_Sophist: [17076381, 17076382, 17076383, 17076384, 17076391, 17076392, 17076399, 17076400, 17076405, 17076406]
+        - Mamool_Ja_Mimicker: [17076385, 17076386, 17076387, 17076388, 17076393, 17076394, 17076395, 17076396, 17076401, 17076402, 17076407, 17076408]
+        - Archaic_Rampart: [17076409]
+      fourth_floor_south:
+        - Mamool_Ja_Zenist: [17076412]
+        - Mamool_Ja_Spearman: [17076413]
+        - Mamool_Ja_Strapper: [17076415]
+        - Mamool_Ja_Bounder: [17076414]
+        - First_Rampart: [17076418]
+        - Second_Rampart: [17076419]
+        - Third_Rampart: [17076420]
+        - Fourth_Rampart: [17076421]
+        - Poroggo_Gent: [17076426, 17076427, 17076428, 17076429, 17076430, 17076431, 17076432, 17076433]
+      fourth_floor_north_1:
+        - Mamool_Ja_Savant: [17076434, 17076435]
+        - Mamool_Ja_Sophist: [17076406, 17076436]
+        - Mamool_Ja_Mimicker: [17076438, 17076439]
+        - First_Rampart: [17076446]
+        - Second_Rampart: [17076447]
+        - Third_Rampart: [17076448]
+        - Fourth_Rampart: [17076449]
+        - Poroggo_Gent: [17076462, 17076463, 17076464, 17076465, 17076466, 17076467, 17076468, 17076469, 17076470, 17076471, 17076472, 17076473]
+      fourth_floor_north_2:
+        - Mamool_Ja_Savant: [17076440, 17076441]
+        - Mamool_Ja_Sophist: [17076437, 17076442]
+        - Mamool_Ja_Mimicker: [17076444, 17076445]
+        - First_Rampart: [17076454]
+        - Second_Rampart: [17076455]
+        - Third_Rampart: [17076456]
+        - Fourth_Rampart: [17076457]
+        - Poroggo_Gent: [17076474, 17076475, 17076476, 17076477, 17076478, 17076479, 17076480, 17076481, 17076482, 17076483, 17076484, 17076485]
+      fifth_floor_north:
+        - Archaic_Gears: [17076517, 17076518, 17076519, 17076520, 17076521, 17076522, 17076523, 17076524, 17076525, 17076526, 17076527, 17076528, 17076536, 17076537, 17076538, 17076539, 17076540, 17076541, 17076542, 17076543, 17076544, 17076545, 17076546, 17076547, 17076548, 17076549, 17076550, 17076551, 17076552, 17076553, 17076554, 17076555]
+        - Archaic_Rampart: [17076529, 17076530, 17076531, 17076556]
+        - Archaic_Chariot: [17076535]
+      fifth_floor_south:
+        - Archaic_Gear: [17076488, 17076489, 17076490, 17076491, 17076492, 17076493, 17076494, 17076495, 17076503, 17076504, 17076505, 17076506, 17076507, 17076508, 17076509, 17076510, 17076511, 17076512, 17076513, 17076514]
+        - Archaic_Rampart: [17076496, 17076497, 17076498, 17076515]
+        - Archaic_Chariot: [17076535]
+      sixth_floor:
+        - Archaic_Chariot: [17076560]
+        - Archaic_Rampart: [17076573, 17076575]
+      seventh_floor: [Battleclad_Chariot]

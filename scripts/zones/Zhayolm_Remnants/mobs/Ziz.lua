@@ -8,8 +8,6 @@ mixins =
     require('scripts/mixins/families/cockatrice_ziz')
 }
 -----------------------------------
-local ID = zones[xi.zone.ZHAYOLM_REMNANTS]
------------------------------------
 ---@type TMobEntity
 local entity = {}
 
@@ -25,18 +23,6 @@ end
 
 entity.onMobWeaponSkill = function(mob, target, skill)
     return xi.mix.cockatrice_ziz.onMobWeaponSkill(mob, target, skill)
-end
-
-entity.onMobDeath = function(mob, player, optParams)
-    if optParams.isKiller or optParams.noKiller then
-        local instance = mob:getInstance()
-
-        if instance then
-            if xi.salvage.groupKilled(instance, ID.mob.ZIZ) then
-                SpawnMob(ID.mob.POROGGO_GENT[2], instance)
-            end
-        end
-    end
 end
 
 return entity

@@ -8,18 +8,17 @@ entrances:
     event:  409
     member: 411
     area:   9
+    closed: nothing_happens
 
 instances:
 
   bhaflau_remnants:
-    kind:       salvage
     entrance:   runic_seal
     slot:       2
+    alliance:   true
     time_limit: 100
     start:      [340.000, 19.000, -552.000, 191]
-    outcome:
-      win:  {event: 1}
-      fail: {event: 1}
+    exit: {event: 1, cutscene: true}
     mobs:
       - Carmine_Eruca
       - Bifrons

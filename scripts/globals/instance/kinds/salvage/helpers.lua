@@ -98,21 +98,12 @@ xi.salvage.instanceRegister = function(player, fireFlies)
     player:delKeyItem(xi.keyItem.REMNANTS_PERMIT)
 end
 
-xi.salvage.onFailure = function(instance)
-    local chars = instance:getChars()
-    local mobs  = instance:getMobs()
+-- Once the arrival event (101) is over.
+xi.salvage.introduce = function(player)
+    local text = zones[player:getZoneID()].text
 
-    for _, mob in pairs(mobs) do
-        DespawnMob(mob:getID(), instance)
-    end
-
-    if #chars > 0 then
-        for _, player in ipairs(chars) do
-            local ID  = zones[player:getZoneID()]
-            player:messageSpecial(ID.text.MISSION_FAILED, 10, 10)
-            player:startCutscene(1)
-        end
-    end
+    player:messageSpecial(text.TIME_TO_COMPLETE, player:getInstance():getTimeLimit() / 60)
+    player:messageSpecial(text.SALVAGE_START, 1)
 end
 
 xi.salvage.onTransportUpdate = function(player, instance)
@@ -381,6 +372,9 @@ xi.salvage.groupKilled = function(instance, indexID)
 end
 
 xi.salvage.deSpawnStage = function(instance)
+    -- First, or the groups would count as defeated.
+    instance:despawnGroups()
+
     local mobs = instance:getMobs()
 
     for _, enemy in pairs(mobs) do

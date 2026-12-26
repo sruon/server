@@ -26,55 +26,18 @@ entity.onMobSpawn = function(mob)
 end
 
 entity.onMobDeath = function(mob, player, optParams)
-    if optParams.isKiller or optParams.noKiller then
-        local instance = mob:getInstance()
+    if not optParams.isKiller and not optParams.noKiller then
+        return
+    end
 
-        if instance then
-            local stage    = instance:getStage()
-            local mobID    = mob:getID()
+    local stage = mob:getInstance():getStage()
+    local mobID = mob:getID()
 
-            if stage == 3 then
-                local poroggo    = ID.mob.POROGGO_MADAME[3]
-                local stageBoss  = GetMobByID(poroggo, instance)
-                local southGroup =
-                {
-                    utils.slice(ID.mob.MAMOOL_JA_ZENIST, 6, 12),
-                    utils.slice(ID.mob.MAMOOL_JA_SPEARMAN, 2, 8),
-                    utils.slice(ID.mob.MAMOOL_JA_STRAPER, 1, 7),
-                    utils.slice(ID.mob.MAMOOL_JA_BOUNDER, 2, 4)
-                }
-                local northGroup =
-                {
-                    utils.slice(ID.mob.MAMOOL_JA_SAVANT, 2, 11),
-                    utils.slice(ID.mob.MAMOOL_JA_SOPHIST, 1, 10),
-                    utils.slice(ID.mob.MAMOOL_JA_MIMICKER, 1, 12),
-                }
-
-                xi.salvage.spawnTempChest(mob, { rate = 1000 })
-
-                if xi.salvage.groupKilled(instance, southGroup) then
-                    if stageBoss and stageBoss:getLocalVar('spawned') == 0 then
-                        SpawnMob(poroggo, instance):setPos(380, -4, 389)
-                        xi.salvage.addBossLoot(stageBoss, xi.salvage.bossLoot.CELLS)
-                        stageBoss:setLocalVar('spawned', 1)
-                    end
-                elseif xi.salvage.groupKilled(instance, northGroup) then
-                    if stageBoss and stageBoss:getLocalVar('spawned') == 0 then
-                        SpawnMob(poroggo, instance):setPos(300, -4, 526)
-                        xi.salvage.addBossLoot(stageBoss, xi.salvage.bossLoot.ARMOR)
-                        stageBoss:setMaxHP(10150)
-                        stageBoss:updateHealth()
-                        stageBoss:setLocalVar('spawned', 1)
-                    end
-                end
-            elseif
-                instance:getStage() == 5 and
-                mobID ~= ID.mob.ARCHAIC_RAMPART[6] and
-                mobID ~= ID.mob.ARCHAIC_RAMPART[10]
-            then
-                xi.salvage.spawnTempChest(mob, { rate = 1000 })
-            end
-        end
+    if
+        stage == 3 or
+        stage == 5 and mobID ~= ID.mob.ARCHAIC_RAMPART[6] and mobID ~= ID.mob.ARCHAIC_RAMPART[10]
+    then
+        xi.salvage.spawnTempChest(mob, { rate = 1000 })
     end
 end
 

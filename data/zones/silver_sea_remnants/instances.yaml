@@ -8,19 +8,17 @@ entrances:
     event:  410
     member: 411
     area:   10
+    closed: nothing_happens
 
 instances:
 
   silver_sea_remnants:
-    kind:       salvage
     entrance:   runic_seal
     slot:       2
+    alliance:   true
     time_limit: 100
     start:      [340.000, 12.000, -165.500, 63]
-    outcome:
-      win:  {event: 1}
-      fail: {event: 1}
-    exit: {at: [580.000, 0.000, 500.000, 192]}
+    exit: {event: 1, cutscene: true, at: [580.000, 0.000, 500.000, 192]}
     mobs:
       - Ashu_Talif_Crew
       - Hammerblow_Majanun

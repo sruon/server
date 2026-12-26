@@ -57,31 +57,4 @@ entity.onMobSpawn = function(mob)
     end)
 end
 
-entity.onMobDeath = function(mob, player, optParams)
-    if optParams.isKiller or optParams.noKiller then
-        local instance = mob:getInstance()
-
-        if instance then
-            if xi.salvage.groupKilled(instance, utils.slice(ID.mob.DRACO_LIZARD, 9, 16)) then
-                local id = ID.mob.MAMOOL_JA_SAVANT[1]
-                local stageBoss = GetMobByID(id, instance)
-
-                if stageBoss and stageBoss:getLocalVar('spawned') == 0 then
-                    SpawnMob(id, instance)
-                    stageBoss:setLocalVar('spawned', 1)
-                end
-            end
-
-            if xi.salvage.groupKilled(instance, utils.slice(ID.mob.DRACO_LIZARD, 1, 8)) then
-                local id = ID.mob.MAMOOL_JA_ZENIST[5]
-                local stageBoss = GetMobByID(id, instance)
-                if stageBoss and stageBoss:getLocalVar('spawned') == 0 then
-                    SpawnMob(id, instance)
-                    stageBoss:setLocalVar('spawned', 1)
-                end
-            end
-        end
-    end
-end
-
 return entity

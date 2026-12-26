@@ -8,19 +8,17 @@ entrances:
     event:  408
     member: 411
     area:   8
+    closed: nothing_happens
 
 instances:
 
   arrapago_remnants:
-    kind:       salvage
     entrance:   runic_seal
     slot:       2
+    alliance:   true
     time_limit: 100
     start:      [340.000, 0.000, -246.000, 63]
-    outcome:
-      win:  {event: 1}
-      fail: {event: 1}
-    exit: {at: [-579.000, -0.050, -100.000, 192]}
+    exit: {event: 1, cutscene: true, at: [-579.000, -0.050, -100.000, 192]}
     mobs:
       - Archaic_Rampart
       - Sabotender_Maestro

@@ -1,67 +1,31 @@
 -----------------------------------
 -- Salvage: Arrapago Remnants
+-- TODO: Killing the Armored Chariot does not end the run.
 -----------------------------------
 local ID = zones[xi.zone.ARRAPAGO_REMNANTS]
 -----------------------------------
-local instanceObject = {}
+local content = InstanceSalvage:new()
 
-instanceObject.afterInstanceRegister = function(player)
-    local instance = player:getInstance()
-    player:messageSpecial(ID.text.TIME_TO_COMPLETE, instance:getTimeLimit() / 60)
-    player:messageSpecial(ID.text.SALVAGE_START, 1)
-    player:addStatusEffect(xi.effect.ENCUMBRANCE_I, { power = 0xFFFF, duration = 6000, origin = player })
-    player:addStatusEffect(xi.effect.OBLIVISCENCE, { duration = 6000, origin = player })
-    player:addStatusEffect(xi.effect.OMERTA, { power = 0x3F, duration = 6000, origin = player })
-    player:addStatusEffect(xi.effect.IMPAIRMENT, { power = 3, duration = 6000, origin = player })
-    player:addStatusEffect(xi.effect.DEBILITATION, { power = 0x1FF, duration = 6000, origin = player })
-    for i = 0, 15 do
-        player:unequipItem(i)
-    end
-end
-
-instanceObject.onInstanceCreated = function(instance)
-    for _, v in pairs(ID.npc[1][1]) do
-        local npc = GetNPCByID(v, instance)
-
-        if npc then
-            npc:setStatus(xi.status.NORMAL)
-        end
+function content:onCreated(instance, leader)
+    for _, doorId in pairs(ID.npc[1][1]) do
+        GetNPCByID(doorId, instance):setStatus(xi.status.NORMAL)
     end
 
     instance:setStage(1)
     instance:setProgress(0)
 end
 
-instanceObject.onInstanceCreatedCallback = function(player, instance)
-    if instance then
-        player:setInstance(instance)
-        player:setPos(0, 0, 0, 0, instance:getZone():getID())
-    end
+function content:onFirstEnter(player, instance)
+    xi.salvage.instanceRegister(player, xi.item.CAGE_OF_A_REMNANTS_FIREFLIES)
 end
 
-instanceObject.onInstanceTimeUpdate = function(instance, elapsed)
-    xi.instance.updateInstanceTime(instance, elapsed, ID.text)
-end
-
-instanceObject.onInstanceFailure = function(instance)
-    local chars = instance:getChars()
-
-    for i, v in pairs(chars) do
-        v:messageSpecial(ID.text.MISSION_FAILED, 10, 10)
-        v:startEvent(1)
-    end
-end
-
-instanceObject.onInstanceComplete = function(instance)
-end
-
-instanceObject.onTriggerAreaEnter = function(player, triggerArea, instance)
+function content:onTriggerAreaEnter(player, triggerArea)
     if triggerArea:getTriggerAreaID() <= 11 then
         player:startEvent(199 + triggerArea:getTriggerAreaID())
     end
 end
 
-instanceObject.onInstanceProgressUpdate = function(instance, progress, elapsed)
+function content:onProgress(instance, progress)
     if instance:getStage() == 1 and progress == 10 then
         SpawnMob(ID.mob[1][2].rampart, instance)
     elseif instance:getStage() == 2 and progress == 2 then -- attempt to spawn slot
@@ -86,13 +50,18 @@ instanceObject.onInstanceProgressUpdate = function(instance, progress, elapsed)
     end
 end
 
-instanceObject.onEventUpdate = function(player, csid, option, npc)
-end
+function content:onEventFinish(player, csid, option, npc)
+    if csid == 101 then
+        xi.salvage.introduce(player)
+    end
 
-instanceObject.onEventFinish = function(player, csid, option, npc)
+    if option ~= 1 then
+        return
+    end
+
     local instance = player:getInstance()
 
-    if csid >= 200 and csid <= 203 and option == 1 then
+    if csid >= 200 and csid <= 203 then
         for id = ID.mob[2][csid - 199].mobs_start, ID.mob[2][csid - 199].mobs_end do
             SpawnMob(id, instance)
         end
@@ -101,7 +70,7 @@ instanceObject.onEventFinish = function(player, csid, option, npc)
         for id = ID.mob[1][2].rampart, ID.mob[1][2].mobs_end do
             DespawnMob(id, instance)
         end
-    elseif csid == 204 and option == 1 then
+    elseif csid == 204 then
         for i = 1, 2 do
             for id = ID.mob[3][i].mobs_start, ID.mob[3][i].mobs_end do
                 SpawnMob(id, instance)
@@ -109,12 +78,13 @@ instanceObject.onEventFinish = function(player, csid, option, npc)
         end
 
         instance:setProgress(csid - 203)
-            for id = ID.mob[2][4].mobs_start, ID.mob[2][0].astrologer do
-                DespawnMob(id, instance)
-            end
+        for id = ID.mob[2][4].mobs_start, ID.mob[2][0].astrologer do
+            DespawnMob(id, instance)
+        end
+
         DespawnMob(ID.mob[2][2].princess, instance)
         DespawnMob(ID.mob[2][3].wahzil, instance)
-    elseif csid == 205 or csid == 206 and option == 1 then
+    elseif csid == 205 or csid == 206 then
         for id = ID.mob[4][csid - 204].mobs_start, ID.mob[4][csid - 204].mobs_end do
             SpawnMob(id, instance)
             SpawnMob(ID.mob[4][csid - 204].rampart2, instance)
@@ -124,7 +94,7 @@ instanceObject.onEventFinish = function(player, csid, option, npc)
         for id = ID.mob[3][1].mobs_start, ID.mob[3].qiqirn_mine_2 do
             DespawnMob(id, instance)
         end
-    elseif csid == 207 or csid == 208 and option == 1 then
+    elseif csid == 207 or csid == 208 then
         for i = 1, 3 do
             for id = ID.mob[5][csid - 206][i].mobs_start, ID.mob[5][csid - 206][i].mobs_end do
                 SpawnMob(id, instance)
@@ -132,13 +102,17 @@ instanceObject.onEventFinish = function(player, csid, option, npc)
         end
 
         SpawnMob(ID.mob[5][csid - 206].rampart1, instance)
-        SpawnMob(ID.mob[5][csid - 206].rampart2, instance)
-        SpawnMob(ID.mob[5][csid - 206].rampart3, instance)
+
+        -- Only the first path has a second one.
+        if ID.mob[5][csid - 206].rampart2 then
+            SpawnMob(ID.mob[5][csid - 206].rampart2, instance)
+        end
+
         instance:setProgress(csid - 206)
         for id = ID.mob[4][1].mobs_start, ID.mob[4].qiqirn_mine_1 do
             DespawnMob(id, instance)
         end
-    elseif csid == 209 and option == 1 then
+    elseif csid == 209 then
         for id = ID.mob[6][1].mobs_start, ID.mob[6][1].mobs_end do
             SpawnMob(id, instance)
         end
@@ -149,7 +123,7 @@ instanceObject.onEventFinish = function(player, csid, option, npc)
         for id = ID.mob[5][1][1].mobs_start, ID.mob[5][2].chariot do
             DespawnMob(id, instance)
         end
-    elseif csid == 210 and option == 1 then
+    elseif csid == 210 then
         SpawnMob(ID.mob[7][1].chariot, instance)
         instance:setProgress(csid - 209)
         for id = ID.mob[6].rampart1, ID.mob[6].rampart4 do
@@ -158,4 +132,4 @@ instanceObject.onEventFinish = function(player, csid, option, npc)
     end
 end
 
-return instanceObject
+return content

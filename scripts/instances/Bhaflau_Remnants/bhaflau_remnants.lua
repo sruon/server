@@ -88,85 +88,38 @@ local mobTable =
     }
 }
 
-local instanceObject = {}
+local content = InstanceSalvage:new()
 
--- Requirements for the first player registering the instance
-instanceObject.registryRequirements = function(player)
-    return player:getMainLvl() >= 65 and player:hasKeyItem(xi.keyItem.REMNANTS_PERMIT)
-end
-
--- Requirements for further players entering an already-registered instance
-instanceObject.entryRequirements = function(player)
-    return player:getMainLvl() >= 65 and player:hasKeyItem(xi.keyItem.REMNANTS_PERMIT)
-end
-
--- Called on the instance once it is created and ready
-instanceObject.onInstanceCreated = function(instance)
+function content:onCreated(instance, leader)
     instance:setStage(1)
     instance:setProgress(1)
     xi.salvage.unsealDoors(instance, ID.npc.DOOR_1_0)
 end
 
--- Once the instance is ready inform the requester that it's ready
-instanceObject.onInstanceCreatedCallback = function(player, instance)
-    xi.instance.onInstanceCreatedCallback(player, instance)
+function content:onFirstEnter(player, instance)
+    xi.salvage.instanceRegister(player, xi.item.CAGE_OF_B_REMNANTS_FIREFLIES)
 end
 
--- When the player zones into the instance
-instanceObject.afterInstanceRegister = function(player)
-    for i = xi.slot.MAIN, xi.slot.BACK do
-        player:unequipItem(i)
-    end
+-- The exit works once the chariot is down.
+function content:onTriggerAreaEnter(player, triggerArea)
+    local instance      = player:getInstance()
+    local areaID        = triggerArea:getTriggerAreaID()
+    local stageComplete = instance:getLocalVar('stageComplete') == instance:getStage()
 
-    player:addStatusEffect(xi.effect.ENCUMBRANCE_I, { power = 0xFFFF, duration = 6000, origin = player })
-    player:addStatusEffect(xi.effect.OBLIVISCENCE, { power = 1, duration = 6000, origin = player })
-    player:addStatusEffect(xi.effect.OMERTA, { power = 0x3F, duration = 6000, origin = player })
-    player:addStatusEffect(xi.effect.IMPAIRMENT, { power = 3, duration = 6000, origin = player })
-    player:addStatusEffect(xi.effect.DEBILITATION, { power = 0x1FF, duration = 6000, origin = player })
-    player:addTempItem(xi.item.CAGE_OF_B_REMNANTS_FIREFLIES)
-    player:delKeyItem(xi.keyItem.REMNANTS_PERMIT)
-end
-
--- Instance 'tick'
-instanceObject.onInstanceTimeUpdate = function(instance, elapsed)
-    xi.instance.updateInstanceTime(instance, elapsed, ID.text)
-end
-
--- On fail
-instanceObject.onInstanceFailure = function(instance)
-    xi.salvage.onFailure(instance)
-end
-
-instanceObject.onTriggerAreaEnter = function(player, triggerArea)
-    local instance = player:getInstance()
-    local areaID   = triggerArea:getTriggerAreaID()
-
-    if instance then
-        if areaID <= 8 and instance:getLocalVar('stageComplete') == instance:getStage() then
+    if areaID <= 8 then
+        if stageComplete then
             player:startOptionalCutscene(199 + areaID, { cs_option = 1 })
-        elseif areaID >= 9 then
-            if instance:getLocalVar('exitPoint') == areaID then
-                if instance:completed() then
-                    player:startOptionalCutscene(208, { cs_option = 1 })
-                else
-                    player:messageSpecial(ID.text.NOTHING_HAPPENS)
-                end
-            end
+        end
+    elseif instance:getLocalVar('exitPoint') == areaID then
+        if stageComplete then
+            player:startOptionalCutscene(208, { cs_option = 1 })
+        else
+            player:messageSpecial(ID.text.NOTHING_HAPPENS)
         end
     end
 end
 
--- When something in the instance calls: instance:setProgress(...)
-instanceObject.onInstanceProgressUpdate = function(instance, progress)
-end
-
--- On win
-instanceObject.onInstanceComplete = function(instance)
-end
-
--- Standard event hooks, these will take priority over everything apart from m_event.Script
--- Omitting this will fallthrough to the same calls in the Zone.lua
-instanceObject.onEventUpdate = function(player, csid, option, npc)
+function content:onEventUpdate(player, csid, option, npc)
     local instance = player:getInstance()
 
     if instance then
@@ -190,7 +143,7 @@ instanceObject.onEventUpdate = function(player, csid, option, npc)
                 return
             end
 
-            if csid ~= 4 then
+            if csid ~= 4 and csid ~= 208 then
                 xi.salvage.onTransportUpdate(player, instance)
             end
 
@@ -224,20 +177,14 @@ instanceObject.onEventUpdate = function(player, csid, option, npc)
     end
 end
 
-instanceObject.onEventFinish = function(player, csid, option, npc)
+function content:onEventFinish(player, csid, option, npc)
     local instance = player:getInstance()
 
     if instance then
-        if csid == 1 then
-            player:setPos(0, 0, 0, 0, xi.zone.ALZADAAL_UNDERSEA_RUINS)
-        elseif csid == 101 then
-            player:messageSpecial(ID.text.TIME_TO_COMPLETE, 100)
-            player:messageSpecial(ID.text.SALVAGE_START, 1)
+        if csid == 101 then
+            xi.salvage.introduce(player)
         elseif csid == 208 and option == 1 then
-            local chars = instance:getChars()
-            for _, entity in pairs(chars) do
-                entity:startCutscene(1)
-            end
+            instance:complete()
         end
 
         if option == 1 and instance:getLocalVar('transportUser') == player:getID() then
@@ -253,4 +200,4 @@ instanceObject.onEventFinish = function(player, csid, option, npc)
     end
 end
 
-return instanceObject
+return content

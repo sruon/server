@@ -169,13 +169,6 @@ zoneObject.onEventUpdate = function(player, csid, option, npc)
 end
 
 zoneObject.onEventFinish = function(player, csid, option, npc)
-    if csid == 116 and player:getLocalVar('SalvageArrapago') == 1 then -- enter Salvage Silver Sea zone
-        player:setPos(0, 0, 0, 0, 74)
-    elseif csid == 116 and player:getLocalVar('SalvageSilverSea') == 1 then -- enter Salvage Arrapago zone
-        player:setPos(0, 0, 0, 0, 76)
-    elseif csid == 116 and player:getLocalVar('Nyzul') == 1 then -- enter instanced nyzul isle zone
-        player:setPos(0, 0, 0, 0, 77)
-    end
 end
 
 return zoneObject
