@@ -45,6 +45,12 @@ protected:
         spdlog::memory_buf_t formatted;
         formatter_->format(msg, formatted);
         logs_.emplace_back(fmt::to_string(formatted));
+
+        // The process may be about to stop, and nobody would get to see it.
+        if (msg.level == spdlog::level::critical)
+        {
+            fmt::print(stderr, "{}", logs_.back());
+        }
     }
 
     void flush_() override
