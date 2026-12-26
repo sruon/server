@@ -42,8 +42,6 @@ templates:
         hitbox:        12
       behaviors:
         aggressive: true
-      spawn:
-        type: [scripted]
 
   Chigoe:
     id:      714
@@ -119,8 +117,6 @@ templates:
         hitbox:        13
       behaviors:
         links: true
-      spawn:
-        type: [scripted]
 
   Leech:
     id:         2385
@@ -134,8 +130,6 @@ templates:
           type:  standard
           model: 276
         entity_flags: 3
-      spawn:
-        type: [scripted]
 
   Mamool_Ja_Breeder:
     id:         2509
@@ -155,8 +149,6 @@ templates:
       behaviors:
         aggressive: true
         links:      true
-      spawn:
-        type: [scripted]
 
   Mamool_Ja_Executioner_bu:
     id:         5467
@@ -243,8 +235,6 @@ templates:
       behaviors:
         aggressive: true
         links:      true
-      spawn:
-        type: [scripted]
 
   Mamool_Ja_Mahout:
     id:         2524
@@ -264,8 +254,6 @@ templates:
       behaviors:
         aggressive: true
         links:      true
-      spawn:
-        type: [scripted]
 
   Mamool_Ja_Recruit:
     id:         2531
@@ -284,8 +272,6 @@ templates:
       behaviors:
         aggressive: true
         links:      true
-      spawn:
-        type: [scripted]
 
   Mamool_Ja_Trainee_blu:
     id:         6676
@@ -307,8 +293,6 @@ templates:
       behaviors:
         aggressive: true
         links:      true
-      spawn:
-        type: [scripted]
 
   Mamool_Ja_Trainee_bst:
     id:         6675
@@ -329,8 +313,6 @@ templates:
       behaviors:
         aggressive: true
         links:      true
-      spawn:
-        type: [scripted]
 
   Mamool_Ja_Trainee_nin:
     id:         2542
@@ -352,8 +334,6 @@ templates:
       behaviors:
         aggressive: true
         links:      true
-      spawn:
-        type: [scripted]
 
   Mamool_Ja_Trainer:
     id:         4815
@@ -374,8 +354,6 @@ templates:
       behaviors:
         aggressive: true
         links:      true
-      spawn:
-        type: [scripted]
 
   Mamool_Ja_Warder_bst:
     display_name: Mamool_Ja_Warder
@@ -461,8 +439,6 @@ templates:
       behaviors:
         aggressive: true
         links:      true
-      spawn:
-        type: [scripted]
 
   Marid_MJTG:
     id:           5742
@@ -698,8 +674,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Puk_Executioner:
     id:         3225
@@ -737,8 +711,6 @@ templates:
         hitbox:        12
       behaviors:
         aggressive: true
-      spawn:
-        type: [scripted]
 
   Qiqirn_Huckster:
     id:         3255
@@ -754,8 +726,6 @@ templates:
           type:  standard
           model: 1735
         entity_flags: 3
-      spawn:
-        type: [scripted]
 
   Sagelord_Molaal_Ja_WW:
     id:           3437
@@ -781,8 +751,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Slavering_Lizard:
     id:         3666
@@ -799,8 +767,27 @@ templates:
       behaviors:
         aggressive: true
         links:      true
-      spawn:
-        type: [scripted]
+
+  Lumaayu:
+    id:      8501
+    species: mithra
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  equipped
+          race:  4
+          face:  4
+          head:  4096
+          body:  8192
+          hands: 12464
+          legs:  16560
+          feet:  20656
+          main:  24576
+          sub:   28672
+        entity_flags: 155
+    allegiance: player
 
 spawns:
   17047553:
@@ -1061,94 +1048,117 @@ spawns:
     level:    [70, 70]
   17047610:
     template: Mamool_Ja_Recruit
-    level:    [77, 78]
+    at:       [34.881, 2.550, -236.980, 147]
+    level:    [70, 71]
   17047611:
     template: Mamool_Ja_Recruit
-    level:    [77, 78]
+    at:       [38.042, 2.588, -215.933, 57]
+    level:    [70, 71]
   17047612:
     template: Mamool_Ja_Trainer
+    at:       [32.347, 2.338, -249.942, 132]
     level:    [77, 78]
   17047613:
     template: Mamool_Ja_Recruit
-    level:    [77, 78]
+    at:       [-7.127, 2.414, -203.518, 216]
+    level:    [70, 71]
   17047614:
     template: Mamool_Ja_Recruit
-    level:    [77, 78]
+    at:       [-31.285, 2.345, -223.524, 228]
+    level:    [70, 71]
   17047615:
     template: Mamool_Ja_Trainer
+    at:       [1.456, 2.347, -183.876, 0]
     level:    [77, 78]
   17047616:
     template: Mamool_Ja_Trainer
+    at:       [-23.002, 2.437, -197.298, 101]
     level:    [77, 78]
   17047617:
     template: Mamool_Ja_Trainer
+    at:       [-18.059, 2.384, -198.018, 202]
     level:    [77, 78]
   17047618:
     template: Mamool_Ja_Recruit
-    level:    [77, 78]
+    at:       [0.431, 2.338, -275.084, 215]
+    level:    [70, 71]
   17047619:
     template: Mamool_Ja_Recruit
-    level:    [77, 78]
+    at:       [-6.239, 2.384, -289.692, 117]
+    level:    [70, 71]
   17047620:
     template: Mamool_Ja_Trainer
+    at:       [-12.028, 2.378, -289.109, 88]
     level:    [77, 78]
   17047621:
     template: Mamool_Ja_Recruit
-    level:    [77, 78]
+    at:       [-51.702, 2.501, -239.098, 150]
+    level:    [70, 71]
   17047622:
     template: Mamool_Ja_Trainer
+    at:       [-69.637, 2.339, -241.555, 247]
     level:    [77, 78]
   17047623:
     template: Mamool_Ja_Trainer
+    at:       [26.732, -5.547, -264.729, 172]
     level:    [77, 78]
   17047624:
     template: Mamool_Ja_Trainer
+    at:       [11.992, -5.546, -214.494, 195]
     level:    [77, 78]
   17047625:
     template: Mamool_Ja_Trainer
+    at:       [-29.563, -5.438, -255.287, 81]
     level:    [77, 78]
   17047626:
     template: Mamool_Ja_Trainer
+    at:       [-65.367, -5.494, -266.156, 25]
     level:    [77, 78]
   17047627:
     template: Mamool_Ja_Trainer
+    at:       [-70.353, -5.478, -215.144, 135]
     level:    [77, 78]
   17047654:
     template: Puk_WW
     script:   Puk
-    level:    [62, 67]
+    level:    [66, 70]
   17047655:
     template: Puk_WW
     script:   Puk
-    level:    [62, 67]
+    level:    [66, 70]
   17047656:
     template: Puk_WW
     script:   Puk
-    level:    [62, 67]
+    at:       [-320.551, 2.389, -412.322, 53]
+    level:    [66, 70]
   17047657:
     template: Puk_WW
     script:   Puk
-    level:    [62, 67]
+    at:       [-337.748, 2.281, -399.457, 131]
+    level:    [66, 70]
   17047658:
     template: Puk_WW
     script:   Puk
-    level:    [62, 67]
+    at:       [-262.729, 2.135, -421.468, 253]
+    level:    [66, 70]
   17047659:
     template: Puk_WW
     script:   Puk
-    level:    [62, 67]
+    at:       [-305.732, 2.758, -441.156, 214]
+    level:    [66, 70]
   17047660:
     template: Puk_WW
     script:   Puk
-    level:    [62, 67]
+    at:       [-245.985, 2.293, -449.650, 236]
+    level:    [66, 70]
   17047661:
     template: Puk_WW
     script:   Puk
-    level:    [62, 67]
+    level:    [66, 70]
   17047662:
     template: Puk_WW
     script:   Puk
-    level:    [62, 67]
+    level:    [66, 70]
   17047663:
     template: Pit_Bugard
     level:    [75, 75]
@@ -1211,84 +1221,115 @@ spawns:
     level:    [74, 74]
   17047690:
     template: Molted_Puk
-    level:    [75, 75]
+    at:       [-179.872, 3.912, 125.708, 65]
+    level:    [70, 70]
   17047691:
     template: Molted_Puk
-    level:    [75, 75]
+    at:       [-149.846, -9.230, 136.035, 132]
+    level:    [70, 70]
   17047692:
     template: Molted_Puk
-    level:    [75, 75]
+    at:       [-180.293, 1.057, 130.740, 59]
+    level:    [70, 70]
   17047693:
     template: Molted_Puk
-    level:    [75, 75]
+    at:       [-180.201, 2.434, 128.713, 59]
+    level:    [70, 70]
   17047694:
     template: Molted_Puk
-    level:    [75, 75]
+    at:       [-180.358, 1.605, 129.604, 59]
+    level:    [70, 70]
   17047695:
     template: Molted_Lindwurm
-    level:    [75, 75]
+    at:       [-180.310, 3.724, 125.590, 65]
+    level:    [70, 70]
   17047696:
     template: Molted_Lindwurm
-    level:    [75, 75]
+    at:       [-180.457, 4.994, 122.268, 65]
+    level:    [70, 70]
   17047697:
     template: Molted_Lindwurm
-    level:    [75, 75]
+    at:       [-180.443, 5.053, 121.978, 65]
+    level:    [70, 70]
   17047698:
     template: Molted_Lindwurm
-    level:    [75, 75]
+    at:       [-180.402, 5.097, 121.737, 65]
+    level:    [70, 70]
   17047699:
     template: Molted_Lindwurm
-    level:    [75, 75]
+    at:       [-180.311, 1.495, 129.320, 60]
+    level:    [70, 70]
   17047700:
     template: Molted_Bugard
-    level:    [75, 75]
+    at:       [-150.257, -5.114, 136.675, 190]
+    level:    [70, 70]
   17047701:
     template: Molted_Bugard
-    level:    [75, 75]
+    at:       [-180.457, -1.075, 133.224, 62]
+    level:    [70, 70]
   17047702:
     template: Molted_Bugard
-    level:    [75, 75]
+    at:       [-180.023, 1.032, 129.796, 60]
+    level:    [70, 70]
   17047703:
     template: Molted_Bugard
-    level:    [75, 75]
+    at:       [-179.890, 5.384, 120.552, 65]
+    level:    [70, 70]
   17047704:
     template: Molted_Bugard
-    level:    [75, 75]
+    at:       [-180.092, -1.083, 132.798, 58]
+    level:    [70, 70]
   17047705:
     template: Molted_Ziz
-    level:    [75, 75]
+    at:       [-179.352, 2.675, 127.134, 60]
+    level:    [70, 70]
   17047706:
     template: Molted_Ziz
-    level:    [75, 75]
+    at:       [-179.394, 1.533, 128.816, 59]
+    level:    [70, 70]
   17047707:
     template: Molted_Ziz
-    level:    [75, 75]
+    at:       [-179.329, 1.076, 129.807, 60]
+    level:    [70, 70]
   17047708:
     template: Molted_Ziz
-    level:    [75, 75]
+    at:       [-179.160, 4.911, 121.977, 65]
+    level:    [70, 70]
   17047709:
     template: Molted_Ziz
-    level:    [75, 75]
+    at:       [-179.344, -0.748, 132.460, 60]
+    level:    [70, 70]
   17047710:
     template: Molted_Mamool_Ja
+    at:       [-179.174, -0.342, 131.902, 60]
     level:    [75, 75]
   17047711:
     template: Molted_Mamool_Ja
+    at:       [-178.752, 2.885, 127.468, 60]
     level:    [75, 75]
   17047712:
     template: Molted_Mamool_Ja
+    at:       [-148.281, -9.325, 135.435, 138]
     level:    [75, 75]
   17047713:
     template: Molted_Mamool_Ja
+    at:       [-179.024, -0.312, 132.574, 61]
     level:    [75, 75]
   17047714:
     template: Molted_Mamool_Ja
+    at:       [-179.009, 0.343, 131.750, 61]
     level:    [75, 75]
   17047715:
     template: Bluethunder_Kaqool_Ja
-    level:    [75, 75]
+    at:       [-212.570, -0.859, 194.409, 39]
+    level:    [78, 78]
   17047716:
     template: Festive_Firedrake
+    at:       [-182.829, -1.531, 249.640, 167]
+    level:    [80, 80]
+  17047717:
+    template: Lumaayu
+    at:       [-97.847, -2.852, 309.161, 44]
     level:    [75, 75]
   17047718:
     template: Marid_MJTG
@@ -1333,15 +1374,15 @@ spawns:
   17047726:
     template: Chigoe
     at:       [1.000, 1.000, 1.000, 1]
-    level:    [74, 74]
+    level:    [70, 70]
   17047727:
     template: Chigoe
     at:       [1.000, 1.000, 1.000, 1]
-    level:    [74, 74]
+    level:    [70, 70]
   17047728:
     template: Chigoe
     at:       [1.000, 1.000, 1.000, 1]
-    level:    [74, 74]
+    level:    [70, 70]
   17047729:
     template: Mamool_Ja_Breeder
     at:       [379.572, 5.614, 175.449, 43]
@@ -1405,50 +1446,62 @@ spawns:
   17047744:
     template: Mamool_Ja_Warder_whm
     script:   Mamool_Ja_Warder
-    level:    [77, 78]
+    at:       [-276.435, 5.615, 156.999, 6]
+    level:    [75, 75]
   17047745:
     template: Mamool_Ja_Warder_whm
     script:   Mamool_Ja_Warder
-    level:    [77, 78]
+    at:       [-279.040, 5.791, 186.480, 201]
+    level:    [75, 75]
   17047746:
     template: Mamool_Ja_Warder_whm
     script:   Mamool_Ja_Warder
-    level:    [77, 78]
+    level:    [75, 75]
   17047747:
     template: Mamool_Ja_Warder_whm
     script:   Mamool_Ja_Warder
-    level:    [77, 78]
+    level:    [75, 75]
   17047748:
     template: Mamool_Ja_Warder_whm
     script:   Mamool_Ja_Warder
-    level:    [77, 78]
+    at:       [-180.821, 6.004, 86.822, 26]
+    level:    [75, 75]
   17047749:
     template: Mamool_Ja_Warder_whm
     script:   Mamool_Ja_Warder
-    level:    [77, 78]
+    at:       [-171.028, 5.910, 89.233, 190]
+    level:    [75, 75]
   17047750:
     template: Bugard
+    at:       [-281.644, 5.502, 164.186, 190]
     level:    [75, 75]
   17047751:
     template: Bugard
+    at:       [-284.237, 5.592, 171.708, 205]
     level:    [75, 75]
   17047752:
     template: Bugard
+    at:       [-277.274, 5.803, 170.464, 223]
     level:    [75, 75]
   17047753:
     template: Bugard
+    at:       [-278.237, 5.815, 171.612, 0]
     level:    [75, 75]
   17047754:
     template: Bugard
+    at:       [-282.451, 5.773, 191.174, 31]
     level:    [75, 75]
   17047755:
     template: Bugard
+    at:       [-280.367, 5.949, 193.540, 21]
     level:    [75, 75]
   17047756:
     template: Bugard
+    at:       [-276.584, 5.969, 196.959, 255]
     level:    [75, 75]
   17047757:
     template: Bugard
+    at:       [-284.690, 5.952, 182.319, 76]
     level:    [75, 75]
   17047758:
     template: Pit_Lindwurm
@@ -1476,15 +1529,19 @@ spawns:
     level:    [75, 75]
   17047766:
     template: Poroggo
+    at:       [-260.370, -1.231, 294.528, 113]
     level:    [75, 75]
   17047767:
     template: Poroggo
+    at:       [-261.040, -1.238, 293.197, 191]
     level:    [75, 75]
   17047768:
     template: Poroggo
+    at:       [-99.140, -1.187, 294.330, 196]
     level:    [75, 75]
   17047769:
     template: Poroggo
+    at:       [-97.301, -1.289, 295.939, 124]
     level:    [75, 75]
   17047770:
     template: Poroggo
@@ -1500,18 +1557,23 @@ spawns:
     level:    [75, 75]
   17047774:
     template: Huge_Spider
+    at:       [-194.131, 5.599, 65.307, 74]
     level:    [75, 75]
   17047775:
     template: Huge_Spider
+    at:       [-186.977, 5.564, 71.981, 203]
     level:    [75, 75]
   17047776:
     template: Huge_Spider
+    at:       [-192.574, 5.780, 72.376, 120]
     level:    [75, 75]
   17047777:
     template: Huge_Spider
+    at:       [-281.942, 5.910, 194.909, 223]
     level:    [75, 75]
   17047778:
     template: Huge_Spider
+    at:       [-282.568, 5.901, 196.166, 247]
     level:    [75, 75]
   17047779:
     template: Huge_Spider
@@ -1524,51 +1586,67 @@ spawns:
     level:    [75, 75]
   17047782:
     template: Leech
+    at:       [-257.044, -4.283, 101.053, 162]
     level:    [75, 75]
   17047783:
     template: Leech
+    at:       [-256.913, -4.283, 101.640, 133]
     level:    [75, 75]
   17047784:
     template: Leech
+    at:       [-179.860, -4.068, 267.100, 217]
     level:    [75, 75]
   17047785:
     template: Leech
+    at:       [-179.198, -3.521, 261.519, 61]
     level:    [75, 75]
   17047786:
     template: Leech
+    at:       [-179.324, -3.519, 261.473, 61]
     level:    [75, 75]
   17047787:
     template: Leech
+    at:       [-184.959, -3.802, 292.491, 80]
     level:    [75, 75]
   17047788:
     template: Leech
+    at:       [-184.822, -4.057, 293.612, 212]
     level:    [75, 75]
   17047789:
     template: Leech
+    at:       [-186.141, -4.332, 295.234, 57]
     level:    [75, 75]
   17047790:
     template: Slavering_Lizard
+    at:       [-187.744, 5.908, 89.882, 145]
     level:    [75, 75]
   17047791:
     template: Slavering_Lizard
+    at:       [-187.600, 5.912, 89.511, 145]
     level:    [75, 75]
   17047792:
     template: Slavering_Lizard
+    at:       [-188.644, 5.823, 83.150, 61]
     level:    [75, 75]
   17047793:
     template: Slavering_Lizard
+    at:       [-181.675, 5.897, 89.968, 198]
     level:    [75, 75]
   17047794:
     template: Slavering_Lizard
+    at:       [-157.759, 5.571, 81.114, 54]
     level:    [75, 75]
   17047795:
     template: Slavering_Lizard
+    at:       [-171.591, 5.865, 87.977, 153]
     level:    [75, 75]
   17047796:
     template: Slavering_Lizard
+    at:       [-157.398, 5.702, 85.169, 201]
     level:    [75, 75]
   17047797:
     template: Slavering_Lizard
+    at:       [-171.522, 5.870, 87.193, 164]
     level:    [75, 75]
   17047798:
     template: Qiqirn_Huckster
@@ -1581,18 +1659,23 @@ spawns:
     level:    [75, 75]
   17047801:
     template: Qiqirn_Huckster
+    at:       [-186.052, -1.845, 54.783, 153]
     level:    [75, 75]
   17047802:
     template: Qiqirn_Huckster
+    at:       [-177.884, -1.721, 56.313, 150]
     level:    [75, 75]
   17047803:
     template: Qiqirn_Huckster
+    at:       [-301.382, -2.860, 143.319, 37]
     level:    [75, 75]
   17047804:
     template: Qiqirn_Huckster
+    at:       [-292.282, -2.751, 136.389, 118]
     level:    [75, 75]
   17047805:
     template: Qiqirn_Huckster
+    at:       [-302.849, -3.085, 146.031, 154]
     level:    [75, 75]
   17047806:
     template: Orochi

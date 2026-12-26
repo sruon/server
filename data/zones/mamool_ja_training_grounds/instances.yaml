@@ -100,3 +100,290 @@ instances:
       - _1ub
       - _1uf
       - _1ug
+
+  sagelord_elimination:
+    entrance:   runic_seal
+    slot:       1
+    time_limit: 30
+    # Capture needed for the exact places of the start, the rune and the lockbox
+    start:      [-303.000, -5.000, 120.000, 128]
+    assault:
+      mission:         sagelord_elimination
+      suggested_level: 70
+      points:          1200
+      release_grid:    I-7
+      rune_of_release: [-362.000, -3.500, 290.000, 192]
+      ancient_lockbox: [-364.000, -3.500, 290.000, 192]
+      loot:
+        appraisal:
+          - chance: 100
+            one_of:
+              '???_box':       43
+              '???_headpiece': 29
+              '???_polearm':   14
+              '???_sword':     14
+        bonus:
+          - {item: hi-potion_+3, chance: 100}
+          - {item: hi-ether_tank, chance: 14}
+          - {item: hi-reraiser, chance: 1}
+    mobs:
+      - Sagelord_Molaal_Ja
+      - Mamool_Ja_Trainee
+    npcs:
+      - Ancient_Lockbox
+      - Rune_of_Release
+
+  breaking_morale:
+    entrance:   runic_seal
+    slot:       1
+    time_limit: 15
+    start:      [19.000, 2.024, -136.000, 64]
+    assault:
+      mission:         breaking_morale
+      suggested_level: 60
+      release_grid:    H-6
+      rune_of_release: [18.000, 2.017, -136.000, 65]
+      ancient_lockbox: [20.000, 2.030, -136.000, 65]
+      loot:
+        appraisal:
+          - chance: 100
+            one_of:
+              '???_sword':   44
+              '???_box':     30
+              '???_polearm': 26
+        bonus:
+          - {item: hi-potion_+2, chance: 83}
+          - {item: hi-potion_tank, chance: 30}
+          - {item: reraiser, chance: 26}
+    mobs:
+      - Mamool_Ja_Recruit
+      - Mamool_Ja_Trainer
+    npcs:
+      - Ancient_Lockbox
+      - Rune_of_Release
+      - Viscous_Liquid
+      - Supplies_Crate
+      - Quhaaja
+    doors:
+      open: [_jud, _jue, _jug]
+      shut: [_1u4, _1uc]
+    warps:
+      pit: [51.830, 1.780, -293.910]
+
+  the_double_agent:
+    entrance:   runic_seal
+    slot:       1
+    time_limit: 30
+    start:      [-327.199, -4.747, -406.599, 96]
+    assault:
+      mission:         the_double_agent
+      suggested_level: 70
+      points:          1200
+      release_grid:    I-8
+      rune_of_release: [-222.000, 1.973, -384.999, 192]
+      ancient_lockbox: [-220.000, 2.002, -385.000, 192]
+      loot:
+        appraisal:
+          - chance: 100
+            one_of:
+              '???_sword':   40
+              '???_box':     38
+              '???_polearm': 22
+        bonus:
+          - {item: hi-potion_+3, chance: 100}
+          - {item: hi-reraiser, chance: 30}
+          - {item: hi-potion_tank, chance: 28}
+          - {item: hi-ether_tank, chance: 30}
+    mobs:
+      - Puk: [17047656, 17047657, 17047658, 17047659, 17047660]
+    npcs:
+      - Ancient_Lockbox
+      - Rune_of_Release
+      - Qiqirn_Spy: [17047632, 17047633, 17047634, 17047635, 17047636, 17047637, 17047638, 17047639, 17047640, 17047641, 17047642, 17047649, 17047650]
+    doors:
+      open: [_1uy]
+
+  imperial_treasure_retrieval:
+    entrance:   runic_seal
+    slot:       1
+    time_limit: 15
+    start:      [289.705, 2.304, -419.980, 129]
+    assault:
+      mission:         imperial_treasure_retrieval
+      suggested_level: 60
+      release_grid:    H-10
+      rune_of_release: [299.302, 2.149, -420.255, 254]
+      ancient_lockbox: [301.669, 2.078, -417.856, 247]
+      loot:
+        appraisal:
+          - chance: 100
+            one_of:
+              '???_cape': 43
+              '???_ring': 43
+              '???_box':  14
+        bonus:
+          - {item: hi-potion_+3, chance: 29}
+          - {item: remedy, chance: 100}
+    npcs:
+      - Ancient_Lockbox
+      - Rune_of_Release
+      - Red_Badge_Mamool_Ja
+      - Blue_Badge_Mamool_Ja
+      - Yellow_Badge_Mamool_Ja
+      - Green_Badge_Mamool_Ja
+      - White_Badge_Mamool_Ja
+      - Black_Badge_Mamool_Ja
+      - Coffer
+      - Zahakahm
+    doors:
+      open: [_1u8, _ju8, _ju9, _jua, _jub, _juc]
+      shut: [_1u7, _1ue, _ju4]
+    warps:
+      caught:     [335.570, -1.170, -382.910]
+      their_camp: [181.000, 5.300, -142.000]
+
+  blitzkrieg:
+    entrance:   runic_seal
+    slot:       1
+    time_limit: 30
+    start:      [-99.688, -3.852, 59.220, 188]
+    assault:
+      mission:         blitzkrieg
+      suggested_level: 70
+      release_grid:    K-10
+      rune_of_release: [-99.688, -3.852, 59.221, 188]
+      ancient_lockbox: [-102.619, -3.940, 64.452, 189]
+      loot:
+        appraisal:
+          - chance: 100
+            one_of:
+              '???_headpiece': 50
+              '???_sword':     13
+              '???_polearm':   13
+              '???_shield':    12
+              '???_box':       12
+        bonus:
+          - {item: hi-potion_+3, chance: 88}
+          - {item: hi-ether_tank, chance: 1}
+          - {item: hi-potion_tank, chance: 38}
+          - {item: hi-reraiser, chance: 25}
+    mobs:
+      - Lumaayu
+    groups:
+      horde: [Molted_Puk, Molted_Lindwurm, Molted_Bugard, Molted_Ziz, Molted_Mamool_Ja]
+      kaqool: [Bluethunder_Kaqool_Ja]
+      firedrake: [Festive_Firedrake]
+    npcs:
+      - Ancient_Lockbox
+      - Rune_of_Release
+    doors:
+      open: [_1up]
+      shut: [_1uf, _1um, _1un, _1uo, _1uq, _1ur, _jup]
+    warps:
+      camp: [-99.688, -3.852, 59.220]
+
+  marids_in_the_mist:
+    entrance:   runic_seal
+    slot:       1
+    time_limit: 30
+    start:      [339.000, 14.200, 98.000, 192]
+    assault:
+      mission:         marids_in_the_mist
+      suggested_level: 70
+      release_grid:    I-9
+      rune_of_release: [340.000, 14.000, 142.000, 192]
+      ancient_lockbox: [340.000, 14.000, 145.000, 192]
+      loot:
+        appraisal:
+          - chance: 100
+            one_of:
+              '???_necklace': 56
+              '???_ring':     33
+              '???_box':      11
+        bonus:
+          - {item: hi-potion_+3, chance: 100}
+          - {item: hi-ether_tank, chance: 38}
+          - {item: hi-potion_tank, chance: 50}
+          - {item: hi-reraiser, chance: 38}
+    mobs:
+      - Mamool_Ja_Breeder
+      - Mamool_Ja_Mahout
+      - Mamool_Ja_Farrier
+    groups:
+      marids: [Marid]
+      chigoes:
+        - Chigoe: [17047726, 17047727, 17047728]
+    npcs:
+      - Ancient_Lockbox
+      - Rune_of_Release
+      - Zimahd
+    doors:
+      open: [_1uj, _1uk]
+      shut: [_1uv, _1uw, _juq]
+
+  azure_ailments:
+    entrance:   runic_seal
+    slot:       1
+    time_limit: 30
+    start:      [-157.744, -0.058, 180.378, 134]
+    assault:
+      mission:         azure_ailments
+      suggested_level: 70
+      release_grid:    H-8
+      rune_of_release: [-177.192, -0.201, 200.204, 69]
+      ancient_lockbox: [-177.192, -0.201, 199.204, 64]
+      loot:
+        appraisal:
+          - chance: 100
+            one_of:
+              '???_sash':    50
+              '???_earring': 33
+              '???_box':     17
+        bonus:
+          - {item: hi-ether_tank, chance: 33}
+          - {item: hi-potion_+3, chance: 100}
+          - {item: hi-reraiser, chance: 33}
+          - {item: hi-potion_tank, chance: 17}
+    mobs:
+      - Mamool_Ja_Warder: [17047744, 17047745, 17047748, 17047749]
+      - Bugard
+      - Poroggo: [17047766, 17047767, 17047768, 17047769]
+      - Huge_Spider: [17047774, 17047775, 17047776, 17047777, 17047778]
+      - Leech
+      - Slavering_Lizard
+      - Qiqirn_Huckster: [17047801, 17047802, 17047803, 17047804, 17047805]
+    npcs:
+      - Ancient_Lockbox
+      - Rune_of_Release
+      - Garjham
+    doors:
+      open: [_1up]
+      shut: [_1ur, _jup]
+
+  the_susanoo_shuffle:
+    entrance:   runic_seal
+    slot:       1
+    time_limit: 30
+    start:      [-503.000, 1.500, -54.000, 0]
+    assault:
+      mission:         the_susanoo_shuffle
+      suggested_level: 70
+      points:          1500
+      rune_of_release: [-424.000, 2.500, -60.000, 128]
+      ancient_lockbox: [-427.000, 2.500, -60.000, 128]
+      loot:
+        appraisal:
+          - chance: 100
+            one_of:
+              '???_footwear': 55
+              '???_box':      45
+        bonus:
+          - {item: hi-potion_+3, chance: 100}
+          - {item: hi-potion_tank, chance: 36}
+          - {item: hi-ether_tank, chance: 18}
+          - {item: hi-reraiser, chance: 27}
+    groups:
+      orochi: [Orochi]
+    npcs:
+      - Ancient_Lockbox
+      - Rune_of_Release

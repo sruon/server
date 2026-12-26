@@ -8,8 +8,9 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1735
+      entity_flags: 131
+    status:   normal
     widescan: true
 
   17047629:
@@ -18,8 +19,9 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1735
+      entity_flags: 131
+    status:   normal
     widescan: true
 
   17047630:
@@ -28,8 +30,9 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1735
+      entity_flags: 131
+    status:   normal
     widescan: true
 
   17047631:
@@ -38,118 +41,141 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1735
+      entity_flags: 131
+    status:   normal
     widescan: true
 
   17047632:
     script:       Qiqirn_Spy
     display_name: Qiqirn Spy
+    at:           [-317.974, 2.298, -397.565, 52]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1735
+      entity_flags: 131
+    status:   normal
     widescan: true
 
   17047633:
     script:       Qiqirn_Spy
     display_name: Qiqirn Spy
+    at:           [-316.907, 2.246, -397.031, 105]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1735
+      entity_flags: 131
+    status:   normal
     widescan: true
 
   17047634:
     script:       Qiqirn_Spy
     display_name: Qiqirn Spy
+    at:           [-357.182, 2.350, -407.039, 244]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1735
+      entity_flags: 131
+    status:   normal
     widescan: true
 
   17047635:
     script:       Qiqirn_Spy
     display_name: Qiqirn Spy
+    at:           [-342.830, 2.226, -396.048, 72]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1735
+      entity_flags: 131
+    status:   normal
     widescan: true
 
   17047636:
     script:       Qiqirn_Spy
     display_name: Qiqirn Spy
+    at:           [-308.043, 2.780, -445.870, 100]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1735
+      entity_flags: 131
+    status:   normal
     widescan: true
 
   17047637:
     script:       Qiqirn_Spy
     display_name: Qiqirn Spy
+    at:           [-273.996, 2.483, -433.249, 124]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1735
+      entity_flags: 131
+    status:   normal
     widescan: true
 
   17047638:
     script:       Qiqirn_Spy
     display_name: Qiqirn Spy
+    at:           [-280.812, 2.228, -439.349, 145]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1735
+      entity_flags: 131
+    status:   normal
     widescan: true
 
   17047639:
     script:       Qiqirn_Spy
     display_name: Qiqirn Spy
+    at:           [-256.992, 2.305, -429.300, 167]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1735
+      entity_flags: 131
+    status:   normal
     widescan: true
 
   17047640:
     script:       Qiqirn_Spy
     display_name: Qiqirn Spy
+    at:           [-257.706, 2.516, -435.069, 74]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1735
+      entity_flags: 131
+    status:   normal
     widescan: true
 
   17047641:
     script:       Qiqirn_Spy
     display_name: Qiqirn Spy
+    at:           [-309.527, 2.586, -446.267, 200]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1735
+      entity_flags: 131
+    status:   normal
     widescan: true
 
   17047642:
     script:       Qiqirn_Spy
     display_name: Qiqirn Spy
+    at:           [-277.143, 2.205, -442.396, 44]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1735
+      entity_flags: 131
+    status:   normal
     widescan: true
 
   17047643:
@@ -158,8 +184,9 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1735
+      entity_flags: 131
+    status:   normal
     widescan: true
 
   17047644:
@@ -168,8 +195,9 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1735
+      entity_flags: 131
+    status:   normal
     widescan: true
 
   17047645:
@@ -178,8 +206,9 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1735
+      entity_flags: 131
+    status:   normal
     widescan: true
 
   17047646:
@@ -188,8 +217,9 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1735
+      entity_flags: 131
+    status:   normal
     widescan: true
 
   17047647:
@@ -198,8 +228,9 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1735
+      entity_flags: 131
+    status:   normal
     widescan: true
 
   17047648:
@@ -208,28 +239,33 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1735
+      entity_flags: 131
+    status:   normal
     widescan: true
 
   17047649:
     script:       Qiqirn_Spy
     display_name: Qiqirn Spy
+    at:           [-223.051, 1.583, -380.203, 46]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1735
+      entity_flags: 131
+    status:   normal
     widescan: true
 
   17047650:
     script:       Qiqirn_Spy
     display_name: Qiqirn Spy
+    at:           [-227.773, 1.734, -380.415, 137]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1735
+      entity_flags: 131
+    status:   normal
     widescan: true
 
   17047651:
@@ -238,8 +274,9 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1735
+      entity_flags: 131
+    status:   normal
     widescan: true
 
   17047652:
@@ -248,8 +285,9 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1735
+      entity_flags: 131
+    status:   normal
     widescan: true
 
   17047653:
@@ -258,68 +296,87 @@ npcs:
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1735
+      entity_flags: 131
+    status:   normal
     widescan: true
 
   17047683:
     script:       Red_Badge_Mamool_Ja
     display_name: Red Badge Mamool Ja
+    at:           [181.259, 5.268, -141.965, 185]
     render:
       look:
-        type:  standard
-        model: 50
-    status:   cutscene_only
+        type:  misc
+        model: 1607
+      entity_flags: 131
+    speed:    80
+    status:   normal
     widescan: true
 
   17047684:
     script:       Blue_Badge_Mamool_Ja
     display_name: Blue Badge Mamool Ja
+    at:           [180.997, 5.292, -141.174, 185]
     render:
       look:
-        type:  standard
-        model: 50
-    status:   cutscene_only
+        type:  misc
+        model: 1607
+      entity_flags: 131
+    speed:    80
+    status:   normal
     widescan: true
 
   17047685:
     script:       Yellow_Badge_Mamool_Ja
     display_name: Yellow Badge Mamool Ja
+    at:           [257.628, 9.289, -177.784, 166]
     render:
       look:
-        type:  standard
-        model: 50
-    status:   cutscene_only
+        type:  misc
+        model: 1607
+      entity_flags: 131
+    speed:    80
+    status:   normal
     widescan: true
 
   17047686:
     script:       Green_Badge_Mamool_Ja
     display_name: Green Badge Mamool Ja
+    at:           [298.334, 6.294, -370.304, 73]
     render:
       look:
-        type:  standard
-        model: 50
-    status:   cutscene_only
+        type:  misc
+        model: 1607
+      entity_flags: 131
+    speed:    80
+    status:   normal
     widescan: true
 
   17047687:
     script:       White_Badge_Mamool_Ja
     display_name: White Badge Mamool Ja
+    at:           [339.184, 8.607, -328.375, 67]
     render:
       look:
-        type:  standard
-        model: 50
-    status:   cutscene_only
+        type:  misc
+        model: 1607
+      entity_flags: 131
+    speed:    80
+    status:   normal
     widescan: true
 
   17047688:
     script:       Black_Badge_Mamool_Ja
     display_name: Black Badge Mamool Ja
+    at:           [297.462, 6.151, -372.102, 73]
     render:
       look:
-        type:  standard
-        model: 50
-    status:   cutscene_only
+        type:  misc
+        model: 1607
+      entity_flags: 131
+    speed:    80
+    status:   normal
     widescan: true
 
   17047689:
@@ -330,16 +387,6 @@ npcs:
         type:  standard
         model: 50
     status:   cutscene_only
-    widescan: true
-
-  17047717:
-    script:       Lumaayu
-    display_name: Lumaayu
-    render:
-      look:
-        type:  standard
-        model: 50
-    status:   status_7
     widescan: true
 
   17047807:
@@ -417,7 +464,7 @@ npcs:
         type:  standard
         model: 52
       moving: 32768
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17047813:
@@ -428,7 +475,7 @@ npcs:
       look:
         type:  standard
         model: 961
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17047814:
@@ -439,7 +486,7 @@ npcs:
       look:
         type:  standard
         model: 961
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17047815:
@@ -452,7 +499,7 @@ npcs:
         model: 961
       entity_flags: 0
       name_vis:     6
-    status: cutscene_only
+    status:   normal
 
   17047816:
     script:       Supplies_Crate
@@ -462,7 +509,7 @@ npcs:
       look:
         type:  standard
         model: 961
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17047817:
@@ -473,7 +520,7 @@ npcs:
       look:
         type:  standard
         model: 961
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17047818:
@@ -484,7 +531,7 @@ npcs:
       look:
         type:  standard
         model: 961
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17047819:
@@ -495,7 +542,7 @@ npcs:
       look:
         type:  standard
         model: 961
-    status:   cutscene_only
+    status:   normal
     widescan: true
     content:  toau
 
@@ -507,7 +554,7 @@ npcs:
       look:
         type:  standard
         model: 961
-    status:   cutscene_only
+    status:   normal
     widescan: true
     content:  toau
 
@@ -529,7 +576,7 @@ npcs:
         sub:   28717
       entity_flags: 27
       name_prefix:  32
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17047822:
@@ -548,7 +595,7 @@ npcs:
       look:
         type:  standard
         model: 961
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17047824:
@@ -559,7 +606,7 @@ npcs:
       look:
         type:  standard
         model: 961
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17047825:
@@ -570,7 +617,7 @@ npcs:
       look:
         type:  standard
         model: 961
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17047826:
@@ -581,7 +628,7 @@ npcs:
       look:
         type:  standard
         model: 961
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17047827:
@@ -592,7 +639,7 @@ npcs:
       look:
         type:  standard
         model: 961
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17047828:
@@ -603,7 +650,7 @@ npcs:
       look:
         type:  standard
         model: 961
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17047829:
@@ -614,7 +661,7 @@ npcs:
       look:
         type:  standard
         model: 961
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17047830:
@@ -625,7 +672,7 @@ npcs:
       look:
         type:  standard
         model: 961
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17047831:
@@ -636,7 +683,7 @@ npcs:
       look:
         type:  standard
         model: 961
-    status:   cutscene_only
+    status:   normal
     widescan: true
 
   17047832:
@@ -657,7 +704,7 @@ npcs:
         sub:   29177
       entity_flags: 27
       name_prefix:  32
-    status:   cutscene_only
+    status:   normal
     widescan: true
     content:  toau
 
@@ -740,7 +787,7 @@ npcs:
         sub:   28672
       entity_flags: 27
       name_prefix:  32
-    status:   cutscene_only
+    status:   normal
     widescan: true
     content:  toau
 
@@ -754,7 +801,7 @@ npcs:
         model: 1776
       entity_flags: 155
       name_prefix:   32
-    status:          cutscene_only
+    status:   normal
     speed:           40
     animation_speed: 40
     widescan:        true
