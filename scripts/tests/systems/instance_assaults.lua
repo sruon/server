@@ -2,81 +2,7 @@
 -- What wins and loses each assault. The rules all of them share are in instance_flow.lua.
 -----------------------------------
 
-local assaults =
-{
-    golden_salvage =
-    {
-        mission  = xi.assault.mission.GOLDEN_SALVAGE,
-        orders   = xi.keyItem.ILRUSI_ASSAULT_ORDERS,
-        area     = xi.zone.ILRUSI_ATOLL,
-        entrance = { zone = xi.zone.ARRAPAGO_REEF, npc = '_jic', event = 219 },
-    },
-
-    extermination =
-    {
-        mission  = xi.assault.mission.EXTERMINATION,
-        orders   = xi.keyItem.ILRUSI_ASSAULT_ORDERS,
-        area     = xi.zone.ILRUSI_ATOLL,
-        entrance = { zone = xi.zone.ARRAPAGO_REEF, npc = '_jic', event = 219 },
-    },
-
-    excavation_duty =
-    {
-        mission  = xi.assault.mission.EXCAVATION_DUTY,
-        orders   = xi.keyItem.LEBROS_ASSAULT_ORDERS,
-        area     = xi.zone.LEBROS_CAVERN,
-        entrance = { zone = xi.zone.MOUNT_ZHAYOLM, npc = '_1p3', event = 203 },
-    },
-
-    troll_fugitives =
-    {
-        mission  = xi.assault.mission.TROLL_FUGITIVES,
-        orders   = xi.keyItem.LEBROS_ASSAULT_ORDERS,
-        area     = xi.zone.LEBROS_CAVERN,
-        entrance = { zone = xi.zone.MOUNT_ZHAYOLM, npc = '_1p3', event = 203 },
-    },
-
-    wamoura_farm_raid =
-    {
-        mission  = xi.assault.mission.WAMOURA_FARM_RAID,
-        orders   = xi.keyItem.LEBROS_ASSAULT_ORDERS,
-        area     = xi.zone.LEBROS_CAVERN,
-        entrance = { zone = xi.zone.MOUNT_ZHAYOLM, npc = '_1p3', event = 203 },
-    },
-
-    leujaoam_cleansing =
-    {
-        mission  = xi.assault.mission.LEUJAOAM_CLEANSING,
-        orders   = xi.keyItem.LEUJAOAM_ASSAULT_ORDERS,
-        area     = xi.zone.LEUJAOAM_SANCTUM,
-        entrance = { zone = xi.zone.CAEDARVA_MIRE, npc = '_272', event = 140 },
-    },
-
-    imperial_agent_rescue =
-    {
-        mission  = xi.assault.mission.IMPERIAL_AGENT_RESCUE,
-        orders   = xi.keyItem.MAMOOL_JA_ASSAULT_ORDERS,
-        area     = xi.zone.MAMOOL_JA_TRAINING_GROUNDS,
-        entrance = { zone = xi.zone.BHAFLAU_THICKETS, npc = '_1g2', event = 505 },
-    },
-
-    preemptive_strike =
-    {
-        mission  = xi.assault.mission.PREEMPTIVE_STRIKE,
-        orders   = xi.keyItem.MAMOOL_JA_ASSAULT_ORDERS,
-        area     = xi.zone.MAMOOL_JA_TRAINING_GROUNDS,
-        entrance = { zone = xi.zone.BHAFLAU_THICKETS, npc = '_1g2', event = 505 },
-    },
-
-    seagull_grounded =
-    {
-        mission  = xi.assault.mission.SEAGULL_GROUNDED,
-        orders   = xi.keyItem.PERIQIA_ASSAULT_ORDERS,
-        area     = xi.zone.PERIQIA,
-        entrance = { zone = xi.zone.CAEDARVA_MIRE, npc = '_273', event = 143 },
-    },
-}
-
+local assaultHelper = require('scripts.tests.helpers.assault')
 local scriptErrors = require('scripts.tests.helpers.script_errors')
 
 describe('Assaults', function()
@@ -85,86 +11,49 @@ describe('Assaults', function()
     ---@type CClientEntityPair
     local player
 
-    -- capIndex is the level cap the leader picks: 1 is 70, 2 is 60 and 3 is 50.
     local function enter(name, capIndex)
-        local assault  = assaults[name]
-        local entrance = assault.entrance
-
-        xi.test.world:setSetting('main.ASSAULT_MINIMUM', 1)
-        player = xi.test.world:spawnPlayer({ zone = entrance.zone, job = xi.job.WAR, level = 75 })
-        player:addAssault(assault.mission)
-        player:addKeyItem(assault.orders)
-        player:addKeyItem(xi.keyItem.ASSAULT_ARMBAND)
-
-        player.entities:gotoAndTrigger(entrance.npc)
-        player.events:update(entrance.event, bit.lshift(1, 18) + (capIndex or 0))
-        xi.test.world:tick(xi.tick.TIME)
-        player.events:finish(entrance.event, 4)
-        xi.test.world:tick()
-        player.assert:inZone(assault.area)
-
-        -- What a player gets on arrival is handed out shortly after the zone change.
-        for _ = 1, 3 do
-            xi.test.world:tick()
-        end
-
-        player:setUnkillable(true)
-
-        local instance = assert(player:getInstance(), 'No instance')
-        assert(instance:getName() == name, string.format('Got %s', instance:getName()))
+        local instance
+        player, instance = assaultHelper.enter(name, capIndex)
 
         return instance
     end
 
-    local function findAlive(instance, pattern)
-        local found = {}
-        for _, mob in pairs(instance:getMobs()) do
-            if mob:isAlive() and string.find(mob:getName(), pattern) then
-                table.insert(found, mob)
-            end
-        end
+    local findAlive = assaultHelper.findAlive
 
-        return found
-    end
-
-    -- Kills them one at a time. The run may not be won before the last one.
     local function killAll(instance, mobs)
-        for index, mob in ipairs(mobs) do
-            assert(not instance:completed(), string.format('Won with %d left', #mobs - index + 1))
-            player:claimAndKillMob(mob)
-        end
-
-        -- Some only count once the body is gone.
-        xi.test.world:skipTime(30)
+        assaultHelper.killAll(player, instance, mobs)
     end
 
-    for name, assault in pairs(assaults) do
-        it(string.format('%s pays and lets the player out at the Rune of Release', name), function()
-            local instance = enter(name)
-            local rune     = assert(GetNPCByID(zones[assault.area].npc.RUNE_OF_RELEASE, instance))
-            local points   = instance:getAssault().points
-            local area     = xi.assault.missionToArea[assault.mission]
-            assert(rune:getStatus() ~= xi.status.NORMAL, 'The rune is out at the start')
-            assert(points > 0, 'It pays nothing')
-            assert(#instance:getAssault().appraisal == 1, 'The lockbox has no unappraised item')
+    for zoneId, area in pairs(assaultHelper.areas) do
+        for _, name in ipairs(area.names) do
+            it(string.format('%s pays and lets the player out at the Rune of Release', name), function()
+                local instance = enter(name)
+                local rune     = assert(GetNPCByID(zones[zoneId].npc.RUNE_OF_RELEASE, instance))
+                local points   = instance:getAssault().points
+                local paidIn   = xi.assault.missionToArea[instance:getAssault().mission]
+                assert(rune:getStatus() ~= xi.status.NORMAL, 'The rune is out at the start')
+                assert(#instance:getAssault().appraisal == 1, 'The lockbox has no unappraised item')
 
-            instance:complete()
-            player.entities:gotoAndTrigger(rune)
-            player.events:finish(100, 1)
+                instance:complete()
+                player.entities:gotoAndTrigger(rune)
+                player.events:finish(100, 1)
 
-            -- The leader gets 10% more and a first win 50% more.
-            assert(player:getAssaultPoint(area) == math.floor(points * 1.1 * 1.5), string.format('Paid %d', player:getAssaultPoint(area)))
-            player.events:expect({ eventId = 102 })
-            player.assert:inZone(assault.entrance.zone)
-        end)
+                -- The leader gets 10% more and a first win 50% more. Without points in the YAML it depends on how it went.
+                local paid = player:getAssaultPoint(paidIn)
+                assert(points == 0 or paid == math.floor(points * 1.1 * 1.5), string.format('Paid %d', paid))
+                assert(paid > 0, 'It pays nothing')
+                player.events:expect({ eventId = 102 })
+                player.assert:inZone(area.entrance.zone)
+            end)
 
-        it(string.format('%s lowers its mobs with the level cap', name), function()
-            for _, mob in pairs(enter(name, 3):getMobs()) do
-                if mob:isAlive() then
-                    assert(mob:getMainLvl() <= 60, string.format('%s is level %d', mob:getName(), mob:getMainLvl()))
+            it(string.format('%s lowers its mobs with the level cap', name), function()
+                for _, mob in pairs(enter(name, 3):getMobs()) do
+                    if mob:isAlive() then
+                        assert(mob:getMainLvl() <= 60, string.format('%s is level %d', mob:getName(), mob:getMainLvl()))
+                    end
                 end
-            end
-        end)
+            end)
+        end
     end
 
     it('Leujaoam Cleansing is won by killing the worms', function()
