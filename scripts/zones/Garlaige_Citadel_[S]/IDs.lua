@@ -17,6 +17,7 @@ zones[xi.zone.GARLAIGE_CITADEL_S] =
         MEMBERS_LEVELS_ARE_RESTRICTED = 7028, -- Your party is unable to participate because certain members' levels are restricted.
         LYCOPODIUM_ENTRANCED          = 7080, -- The lycopodium is entranced by a sparkling light...
         CAMPAIGN_RESULTS_TALLIED      = 7542, -- Campaign results tallied.
+        MEMBER_NO_REQS                = 7972, -- Not all of your party members meet the requirements for this objective. Unable to enter area.
         COMMON_SENSE_SURVIVAL         = 8903, -- It appears that you have arrived at a new survival guide provided by the Servicemen's Mutual Aid Network. Common sense dictates that you should now be able to teleport here from similar tomes throughout the world.
     },
     mob =

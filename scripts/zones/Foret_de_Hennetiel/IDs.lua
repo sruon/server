@@ -28,6 +28,7 @@ zones[xi.zone.FORET_DE_HENNETIEL] =
         ARTIFACT_HAS_BEEN_CHARGED     = 7709, -- Your artifact has been charged with <number> kinetic unit[/s]. Your current stock of kinetic units totals <number>.
         ARTIFACT_TERMINAL_VOLUME      = 7710, -- Your artifact has been charged to its terminal volume of kinetic units.
         SURPLUS_LOST_TO_AETHER        = 7711, -- A surplus of <number> kinetic unit[/s] has been lost to the aether.
+        MEMBER_NO_REQS                = 7899, -- Not all of your party members meet the requirements for this objective. Unable to enter area.
         LEARNS_SPELL                  = 7948, -- <name> learns <spell>!
         UNCANNY_SENSATION             = 7950, -- You are assaulted by an uncanny sensation.
         RIVER_UNSUITABLE_FOR_SWIMMING = 7959, -- This river is not suitable for swimming.

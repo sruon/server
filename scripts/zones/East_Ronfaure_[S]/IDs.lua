@@ -18,6 +18,7 @@ zones[xi.zone.EAST_RONFAURE_S] =
         MEMBERS_LEVELS_ARE_RESTRICTED = 7028, -- Your party is unable to participate because certain members' levels are restricted.
         LOGGING_IS_POSSIBLE_HERE      = 7170, -- Logging is possible here if you have <item>.
         CAMPAIGN_RESULTS_TALLIED      = 7378, -- Campaign results tallied.
+        MEMBER_NO_REQS                = 7671, -- Not all of your party members meet the requirements for this objective. Unable to enter area.
         FISHING_MESSAGE_OFFSET        = 7754, -- You can't fish here.
         FOUND_ITEM_WITH_EASE          = 7844, -- It appears your chocobo found this item with ease.
         VOIDWALKER_DESPAWN            = 8017, -- The monster fades before your eyes, a look of disappointment on its face.

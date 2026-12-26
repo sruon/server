@@ -769,6 +769,15 @@ describe('Instance entrances', function()
         end)
     end)
 
+    it('The Voracious Resurgence: Moglesse Oblige', function()
+        spawnParty(2, xi.zone.LA_THEINE_PLATEAU, 'Moogle_Meeting')
+
+        local instance = queueIn('Moogle_Meeting', 228, 1, xi.zone.EVERBLOOM_HOLLOW)
+        assert(up(instance)['Spikehelm_Argok'] and up(instance)['Tethys'], 'Nobody is there')
+        clear(instance)
+        assert(instance:completed(), 'Not won')
+    end)
+
     describe('The Voracious Beast', function()
         local function engage(instance, name)
             local mob = find(instance:getMobs(), name)

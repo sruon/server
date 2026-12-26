@@ -495,4 +495,45 @@ describe('Wings of the Goddess battles', function()
         wait(2)
         assert(instance:failed(), 'It goes on')
     end)
+
+    it('refuses a party when someone lacks what it takes', function()
+        local battle = battles['Blood of Heroes']
+        local member = xi.test.world:spawnPlayer({ zone = battle.from, job = xi.job.WAR, level = 99 })
+        player = xi.test.world:spawnPlayer({ zone = battle.from, job = xi.job.WAR, level = 99 })
+        player.actions:inviteToParty(member)
+        member.actions:acceptPartyInvite()
+        player:addKeyItem(battle.keyItem)
+        player:addQuest(crystalWar, battle.quest)
+        xi.quest.setVar(player, crystalWar, battle.quest, 'Prog', battle.before)
+        member.entities:moveTo(battle.npc)
+        player.entities:gotoAndTrigger(battle.npc)
+        player.events:update(battle.event, 1)
+        xi.test.world:tick(xi.tick.TIME)
+        player.events:finish(battle.event, 4)
+        wait(4)
+        player.assert:inZone(battle.from)
+    end)
+
+    it('Campaign Op: the soldier has to be into it before the crab falls', function()
+        for _, isPatient in ipairs({ false, true }) do
+            player = xi.test.world:spawnPlayer({ zone = xi.zone.EAST_RONFAURE_S, job = xi.job.WAR, level = 99 })
+            player.entities:gotoAndTrigger('Allied_Ensign')
+            player.events:update(200, 1)
+            xi.test.world:tick(xi.tick.TIME)
+            player.events:finish(200, 4)
+            wait(4)
+            player.assert:inZone(everbloom)
+
+            local instance = player:getInstance()
+            for _, mob in pairs(instance:getMobs()) do
+                mob:setUnkillable(true)
+            end
+
+            wait(isPatient and 280 or 100)
+            assert(not instance:completed() and not instance:failed(), 'Over already')
+            find(instance, 'Trained_Crab'):setUnkillable(false)
+            fell(instance, 'Trained_Crab')
+            assert(instance:completed() == isPatient and instance:failed() ~= isPatient, 'Wrong outcome')
+        end
+    end)
 end)

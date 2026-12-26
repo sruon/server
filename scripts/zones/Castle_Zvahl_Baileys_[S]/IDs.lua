@@ -18,6 +18,7 @@ zones[xi.zone.CASTLE_ZVAHL_BAILEYS_S] =
         MEMBERS_LEVELS_ARE_RESTRICTED = 7028, -- Your party is unable to participate because certain members' levels are restricted.
         CANNOT_FIND_FLARE             = 7691, -- You cannot find the <keyitem>. Try searching again at a later time.
         NO_RESPONSE                   = 7905, -- There is no response...
+        MEMBER_NO_REQS                = 7920, -- Not all of your party members meet the requirements for this objective. Unable to enter area.
         COMMON_SENSE_SURVIVAL         = 7963, -- It appears that you have arrived at a new survival guide provided by the Servicemen's Mutual Aid Network. Common sense dictates that you should now be able to teleport here from similar tomes throughout the world.
     },
     mob =

@@ -19,6 +19,7 @@ zones[xi.zone.YUGHOTT_GROTTO] =
         GEOMAGNETRON_ATTUNED          = 7176, -- Your <keyitem> has been attuned to a geomagnetic fount in the corresponding locale.
         MEMBERS_LEVELS_ARE_RESTRICTED = 7187, -- Your party is unable to participate because certain members' levels are restricted.
         FISHING_MESSAGE_OFFSET        = 7232, -- You can't fish here.
+        MEMBER_NO_REQS                = 7348, -- Not all of your party members meet the requirements for this objective. Unable to enter area.
         CHEST_UNLOCKED                = 7359, -- You unlock the chest!
         MINING_IS_POSSIBLE_HERE       = 7367, -- Mining is possible here if you have <item>.
         HOMEPOINT_SET                 = 7467, -- Home point set!

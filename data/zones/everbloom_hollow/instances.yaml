@@ -26,6 +26,20 @@ entrances:
     event:  23
     member: 22
 
+  moogle_meeting:
+    zone:    la_theine_plateau
+    npc:     Moogle_Meeting
+    type:    queue
+    event:   228
+    options: 1
+    levels:  [119]
+
+  allied_ensign:
+    zone:   east_ronfaure_s
+    npc:    Allied_Ensign
+    event:  200
+    member: 201
+
   beastman_ensign:
     zone:   vunkerl_inlet_s
     npc:    Beastman_Ensign
@@ -139,3 +153,26 @@ instances:
       - blank: [17129769]
     doors:
       shut: [_ke1, _ke2, _ke3, _ke4, _ke5, _ke6, _ke7, _ke8, _kee, _kef, _keh]
+
+  moglesse_oblige:
+    entrance:   moogle_meeting
+    slot:       1
+    min_level:  99 # TODO: The mission, once it exists
+    time_limit: 15
+    start:      [240.000, 20.000, -332.000, 59]
+    exit: {event: 10000, at: [-77.410, 54.690, -402.700]}
+    music: {day: 217, night: 217, battle_solo: 217, battle_party: 217}
+    groups:
+      envoys: [Spikehelm_Argok, Tethys, Antican_Curule_Aedilis, Garmatur_the_Merciless]
+
+  brave_dawn_i:
+    entrance:   allied_ensign
+    args:       [61]
+    min_level:  1 # TODO: The op, once there are any
+    time_limit: 30
+    start:      [420.310, -0.840, 379.570, 216]
+    exit: {event: 10000, at: [172.870, -61.610, 450.890]}
+    mobs:
+      - Royal_Infantry: [17129494]
+    groups:
+      crab: [{Trained_Crab: [17129497]}]

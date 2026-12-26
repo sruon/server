@@ -30,6 +30,7 @@ zones[xi.zone.JUGNER_FOREST_S] =
         YOU_PLANT_ITEM                = 8547, -- You plant <item>.
         ITEM_IS_PLANTED_HERE          = 8548, -- <item> has been planted here...
         NO_RESPONSE                   = 8552, -- There is no response...
+        MEMBER_NO_REQS                = 8567, -- Not all of your party members meet the requirements for this objective. Unable to enter area.
         VOIDWALKER_DESPAWN            = 8575, -- The monster fades before your eyes, a look of disappointment on its face.
         VOIDWALKER_NO_MOB             = 8622, -- The <keyitem> quivers ever so slightly, but emits no light. There seem to be no monsters in the area.
         VOIDWALKER_MOB_TOO_FAR        = 8623, -- The <keyitem> quivers ever so slightly and emits a faint light. There seem to be no monsters in the immediate vicinity.

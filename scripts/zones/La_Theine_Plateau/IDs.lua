@@ -65,6 +65,13 @@ zones[xi.zone.LA_THEINE_PLATEAU] =
         LEARNS_SPELL                  = 12342, -- <name> learns <spell>!
         UNCANNY_SENSATION             = 12344, -- You are assaulted by an uncanny sensation.
         COMMON_SENSE_SURVIVAL         = 12351, -- It appears that you have arrived at a new survival guide provided by the Adventurers' Mutual Aid Network. Common sense dictates that you should now be able to teleport here from similar tomes throughout the world.
+        MEMBER_NO_REQS                = 12587, -- Unable to occupy the instance. Not all of your party members meet the prerequisites for this objective.
+        AREA_FULL                     = 12590, -- The area is currently full. Please try again later.
+        BATTLE_COMMENCES              = 12594, -- The battle commences! Enter via the <player> by :: on //<number>
+        INSTANCE_BEING_SET_UP         = 12597, -- The instance is currently being set up.
+        AUTO_TRANSPORT                = 12607, -- Auto-transport has been [disabled/enabled].
+        APPLIED_TO_ENTER              = 12648, -- You have applied to enter [/Moglesse Oblige][/: Very Difficult/: Difficult/: Normal/: Easy/: Very Easy].
+        WAIT_FOR_BATTLEFIELD          = 12651, -- Please wait in % while the battlefield is being prepared. Your registration number for entering this nightmare is <number>.
     },
     mob =
     {

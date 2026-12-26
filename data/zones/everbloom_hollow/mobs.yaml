@@ -1425,8 +1425,7 @@ templates:
           feet:  20492
           main:  24769
           sub:   28699
-      spawn:
-        type: [scripted]
+    allegiance: player
 
   Royal_Knight:
     id:         3405
