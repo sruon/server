@@ -505,6 +505,8 @@ templates:
           model: 1383
       behaviors:
         links: true
+      spawn:
+        respawn: 300
 
   Grotto_Panopt:
     id:      7622

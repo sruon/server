@@ -20,6 +20,13 @@ zones[xi.zone.EVERBLOOM_HOLLOW] =
         TIME_REMAINING_SECONDS        = 7172, -- Time remaining: <number> [second/seconds] (Earth time).
         PARTY_FALLEN                  = 7173, -- All party members have fallen in battle. Exiting in <number> [minute/minutes].
         NOW_YOU_FIGHT_ME              = 7388, -- You fight well. You defeat my underlings. But now you fight me!
+        ATTACHED_TO_FUSE              = 7406, -- % is attached to the [red/green/blue] fuse.
+        SWITCH_NO_RESPONSE            = 7407, -- A [red/green/blue] fuse extends from what appears to be an ignition switch. There is no response.
+        THUNDEROUS_EXPLOSION          = 7410, -- A thunderous explosion sounds in the distance.
+        SWITCH_ALREADY_USED           = 7411, -- The ignition switch for the [red/green/blue] fuse has already been activated.
+        TEMPORARY_ITEM                = 7420, -- Obtained temporary item: %!
+        CANNOT_CARRY_MORE             = 7421, -- You cannot carry any more %.
+        HAVE_RUN_OUT                  = 7423, -- You have run out of %.
         GO_FORTH_STONE_LEGION         = 7435, -- Go forth, Fangmonger Stone Legion, and lay waste to those who would defy my will!
         BOSTILLETTE_REPORTING         = 7444, -- Engineer Bostillette reporting for duty!
     },
@@ -30,6 +37,9 @@ zones[xi.zone.EVERBLOOM_HOLLOW] =
     },
     npc =
     {
+        LEFTOVERS     = GetFirstID('qm2'),
+        SWITCH_OFFSET = GetFirstID('Switch'),
+        MAZE_EXIT     = GetFirstID('qm30') + 1,
     },
 }
 

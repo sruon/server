@@ -112,19 +112,6 @@ quest.sections =
             },
         },
 
-        [xi.zone.RUHOTZ_SILVERMINES] =
-        {
-            -- Fire in the Hole instance is not implemented currently
-            onEventFinish =
-            {
-                [10000] = function(player, csid, option, npc)
-                    if quest:getVar(player, 'Prog') == 2 then
-                        quest:setVar(player, 'Prog', 3)
-                    end
-                end,
-            },
-        },
-
         [xi.zone.BASTOK_MARKETS_S] =
         {
             onZoneIn = function(player, prevZone)

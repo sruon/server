@@ -1979,6 +1979,7 @@ xi.item =
     ORCISH_PLATE_ARMOR                  = 2757,
     QUADAV_BACKSCALE                    = 2758,
     YAGUDO_CAULK                        = 2759,
+    RATSTAIL_EXPLOSIVE                  = 2760,
     FEYWEALD_LOG                        = 2761,
     PIECE_OF_FEYWEALD_LOG               = 2762,
     CHUNK_OF_SWAMP_ORE                  = 2763,

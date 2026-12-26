@@ -39,9 +39,6 @@ mission.sections =
                         not player:hasKeyItem(xi.keyItem.AROMA_BUG) and
                         mission:getVar(player, 'Timer') <= VanadielUniqueDay()
                     then
-                        -- TODO: For future Instance implementation, on instance fail,
-                        -- Timer var should be set to VanadielUniqueDay() + 1
-
                         return mission:progressEvent(25, 136, 23, 1756, 0, 0, 7995412, 0, 0)
                     end
                 end,
@@ -65,21 +62,6 @@ mission.sections =
 
                 [25] = function(player, csid, option, npc)
                     npcUtil.giveKeyItem(player, xi.keyItem.AROMA_BUG)
-                end,
-            },
-        },
-
-        [xi.zone.EVERBLOOM_HOLLOW] =
-        {
-            onEventFinish =
-            {
-                [10000] = function(player, csid, option, npc)
-                    -- TODO: The assumption for this mission script is to catch Event 10000 which is
-                    -- sent once the battlefield has been cleared.  This needs to be verified upon
-                    -- implementation of the instance.
-
-                    mission:setVar(player, 'Status', 2)
-                    player:setPos(-148.078, -61.320, -176.608, 32, xi.zone.BEAUCEDINE_GLACIER_S)
                 end,
             },
         },

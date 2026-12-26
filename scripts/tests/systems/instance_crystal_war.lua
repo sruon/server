@@ -107,6 +107,16 @@ describe('Wings of the Goddess battles', function()
         {
             from = xi.zone.FORT_KARUGO_NARUGO_S, npc = 'Colorful_Door', event = 235, zone = ghoyu, keyItem = xi.keyItem.FORT_KEY,
         },
+        ['Dungeons and Dancers'] =
+        {
+            from = xi.zone.BEAUCEDINE_GLACIER_S, npc = 'Regal_Pawprints_8', event = 23, zone = everbloom, keyItem = xi.keyItem.AROMA_BUG,
+            mission = xi.mission.id.wotg.DUNGEONS_AND_DANCERS, var = 'Status', before = 1, after = 2,
+        },
+        ['Fire in the Hole'] =
+        {
+            from = xi.zone.NORTH_GUSTABERG_S, npc = 'Stonehoused_Adit', event = 203, zone = ruhotz, keyItem = xi.keyItem.SILVERMINE_KEY,
+            quest = xi.quest.id.crystalWar.FIRE_IN_THE_HOLE, before = 1, after = 3,
+        },
         ['Prelude to a Storm'] =
         {
             from = xi.zone.XARCABARD_S, npc = 'Spell-worked_Snow', event = 27, zone = ghoyu, keyItem = xi.keyItem.MAGELIGHT_SIGNAL_FLARE,
@@ -222,7 +232,7 @@ describe('Wings of the Goddess battles', function()
         wait(22)
         assert(countUp(instance, 'Tombstone') == 6, 'They did not come back')
         assert(countUp(instance, 'Bostillette') == 0, 'Here already')
-        colossus:setHP(colossus:getMaxHP() * 0.4)
+        colossus:setHP(colossus:getMaxHP() * 0.2)
         wait(2)
         assert(countUp(instance, 'Bostillette') == 1, 'She did not come')
     end)
@@ -333,5 +343,97 @@ describe('Wings of the Goddess battles', function()
         player.entities:gotoAndTrigger(find(instance, 'Antje'))
         player.events:finish(12, 1)
         assertWon('Storm\'s Crescendo', instance)
+    end)
+
+    it('Dungeons and Dancers: explosives, firesand and switches bring down walls', function()
+        local instance = enter('Dungeons and Dancers')
+        local ID       = zones[everbloom]
+
+        local function use(name, event, option)
+            player.entities:gotoAndTrigger(type(name) == 'number' and GetNPCByID(name, instance) or find(instance, name))
+            player.events:finish(event, option)
+        end
+
+        local function isDown(name)
+            return find(instance, name):getAnimation() == xi.animation.OPEN_DOOR
+        end
+
+        local function countExplosives()
+            return player:getItemCount(xi.item.RATSTAIL_EXPLOSIVE)
+        end
+
+        assert(countExplosives() == 2 and not isDown('_kee'), 'Wrong beginning')
+
+        -- A switch does nothing before there is firesand on its fuse.
+        player.entities:gotoAndTrigger(GetNPCByID(ID.npc.SWITCH_OFFSET + 2, instance))
+        player.events:expectNotInEvent()
+        use('qm27', 31, 0)
+        use('qm27', 34, 1)
+        use('qm23', 25, 1)
+        assert(isDown('_kee') and countExplosives() == 1, 'The first wall is still there')
+        player.entities:gotoAndTrigger(find(instance, 'qm24'))
+        player.events:expectNotInEvent()
+
+        fell(instance, 'Goblin_Reaver')
+        for _ = 1, 2 do
+            use(ID.npc.LEFTOVERS, 100, 101)
+        end
+
+        assert(countExplosives() == 3, string.format('%d explosives', countExplosives()))
+        use(ID.npc.LEFTOVERS, 100, 101)
+        assert(countExplosives() == 3 and instance:getData().left == 1, 'Took a fourth one')
+
+        use(ID.npc.SWITCH_OFFSET + 2, 37, 1)
+        assert(isDown('_keh'), 'The switch did nothing')
+        use(ID.npc.MAZE_EXIT, 38, 1)
+        assertWon('Dungeons and Dancers', instance)
+    end)
+
+    it('Fire in the Hole: Adelheid walks on whenever the quadav are gone', function()
+        local instance = enter('Fire in the Hole')
+        local adelheid = find(instance, 'Adelheid')
+        adelheid:setUnkillable(true)
+
+        local function countQuadav()
+            local count = 0
+            for _, mob in pairs(instance:getMobs()) do
+                if mob:isAlive() and string.find(mob:getName(), 'Quadav$') then
+                    count = count + 1
+                end
+            end
+
+            return count
+        end
+
+        assert(countQuadav() == 0, 'They are there already')
+        player.entities:gotoAndTrigger(adelheid)
+
+        -- People take a step each tick, however much time it skips.
+        local waves = {}
+        for _ = 1, 4000 do
+            if instance:completed() then
+                break
+            end
+
+            xi.test.world:tick()
+            if countQuadav() > 0 then
+                table.insert(waves, countQuadav())
+                for _, mob in pairs(instance:getMobs()) do
+                    if mob:isAlive() and string.find(mob:getName(), 'Quadav$') then
+                        mob:setHP(0)
+                    end
+                end
+            end
+        end
+
+        assert(table.concat(waves, ' ') == '5 3 7 4 4 3 4 5', string.format('%s, she is at %d, %d, %d', table.concat(waves, ' '), adelheid:getXPos(), adelheid:getYPos(), adelheid:getZPos()))
+        assertWon('Fire in the Hole', instance)
+    end)
+
+    it('Fire in the Hole: is lost with Adelheid', function()
+        local instance = enter('Fire in the Hole')
+        fell(instance, 'Adelheid')
+        assert(instance:failed(), 'Not lost')
+        assert(getProgress(battles['Fire in the Hole']) == 2, 'No new key for them')
     end)
 end)

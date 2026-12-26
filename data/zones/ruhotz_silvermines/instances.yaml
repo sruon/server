@@ -57,8 +57,22 @@ instances:
   fire_in_the_hole:
     entrance:   stonehoused_adit
     args:       [0, 0, 36]
+    needs:      {key_item: silvermine_key, leader_only: true}
     time_limit: 30
-    start:      [156.000, 0.000, -60.000]
+    start:      [156.000, 0.000, -60.000, 0]
+    exit: {event: 10000, at: [-440.760, 39.900, 279.780]}
+    music: {day: 44, night: 44, battle_solo: 44, battle_party: 44}
+    mobs:
+      - Adelheid
+      - Quadav_Turret
+    # Who comes at her five places. The same ones come back at the next.
+    groups:
+      three: [{Gold_Quadav: [17158222]}, {Ancient_Quadav: [17158221, 17158223]}]
+      four:  [{Gold_Quadav: [17158222, 17158224]}, {Ancient_Quadav: [17158221, 17158223]}]
+      five:  [{Gold_Quadav: [17158222, 17158224]}, {Iron_Quadav: [17158225]}, {Ancient_Quadav: [17158221, 17158223]}]
+      seven: [{Gold_Quadav: [17158222, 17158224]}, {Iron_Quadav: [17158225, 17158226]}, {Ancient_Quadav: [17158221, 17158223, 17158227]}]
+      more:  [{Gold_Quadav: [17158229]}, {Iron_Quadav: [17158226]}, {Ancient_Quadav: [17158227]}, {Magnes_Quadav: [17158228]}]
+      last:  [{Iron_Quadav: [17158231, 17158232]}, {Magnes_Quadav: [17158233, 17158234, 17158235]}]
 
   # Bare: only the two captured expeditions. The expeditions are in different places, and each has its own mobs.
   associate_researcher_sauromugue:

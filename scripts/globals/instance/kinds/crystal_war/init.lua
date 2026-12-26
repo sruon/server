@@ -13,6 +13,7 @@ require('scripts/globals/instance/base')
 ---@field var string?              The variable of the mission or quest that says how far a player is. Missions without one use their status.
 ---@field before integer?          What it is for those who still have to win.
 ---@field after integer?           What it is once they did.
+---@field lost integer?            What it is after a loss, for those who still have to win.
 ---@field isKeyTomorrow boolean?   After a loss, there is a new key item the next game day.
 ---@field mustLive string[]?       It is lost when one of these falls.
 ---@field alliesWait integer?      Seconds until those who help go ahead by themselves.
@@ -97,8 +98,14 @@ end
 
 function InstanceCrystalWar:onFail(instance)
     for _, player in pairs(instance:getChars()) do
-        if self.isKeyTomorrow and hasToWin(player, self) then
-            setVar(player, self, 'Timer', VanadielUniqueDay() + 1)
+        if hasToWin(player, self) then
+            if self.isKeyTomorrow then
+                setVar(player, self, 'Timer', VanadielUniqueDay() + 1)
+            end
+
+            if self.lost then
+                setVar(player, self, self.var, self.lost)
+            end
         end
     end
 end

@@ -20,6 +20,12 @@ entrances:
     event:  103
     member: 102
 
+  regal_pawprints_8:
+    zone:   beaucedine_glacier_s
+    npc:    Regal_Pawprints_8
+    event:  23
+    member: 22
+
   beastman_ensign:
     zone:   vunkerl_inlet_s
     npc:    Beastman_Ensign
@@ -95,3 +101,41 @@ instances:
     groups:
       ahriman: [Arch_Ahriman]
       doubles: [Volker, Five_Moons, Nicolaus]
+
+  dungeons_and_dancers:
+    entrance:   regal_pawprints_8
+    args:       [0, 22]
+    needs:      {key_item: aroma_bug, leader_only: true}
+    time_limit: 30
+    start:      [138.500, 10.000, -155.800, 185]
+    exit: {event: 10000, at: [-148.078, -61.320, -176.608, 32]}
+    music: {day: 249, night: 249, battle_solo: 249, battle_party: 249}
+    mobs:
+      - Goblin_Reaver: [17129611]
+      - Giddy_Bomb: [17129607, 17129608, 17129609]
+    npcs:
+      - qm2
+      - qm9
+      - qm10
+      - qm11
+      - qm12
+      - qm13
+      - qm14
+      - qm15
+      - qm16
+      - qm17
+      - qm18
+      - qm19
+      - qm20
+      - qm21
+      - qm22
+      - qm23
+      - qm24
+      - qm25
+      - qm26
+      - qm27
+      - qm30
+      - Switch: [17129749, 17129750, 17129751]
+      - blank: [17129769]
+    doors:
+      shut: [_ke1, _ke2, _ke3, _ke4, _ke5, _ke6, _ke7, _ke8, _kee, _kef, _keh]
