@@ -119,6 +119,18 @@ CZoneEntities::CZoneEntities(Scheduler& scheduler, MapConfig config, CZone* zone
 
 CZoneEntities::~CZoneEntities()
 {
+    // Those that hate each other point at each other, so all of them have to let go before the first one is gone.
+    for (const auto* list : { &m_mobList, &m_petList, &m_trustList })
+    {
+        for (const auto& [targId, PEntity] : *list)
+        {
+            if (const auto* PMob = dynamic_cast<CMobEntity*>(PEntity); PMob && PMob->PEnmityContainer)
+            {
+                PMob->PEnmityContainer->Clear();
+            }
+        }
+    }
+
     for (auto mob : m_mobList)
     {
         destroy(mob.second);
