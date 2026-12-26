@@ -37,6 +37,24 @@ zones[xi.zone.ILRUSI_ATOLL] =
         MUST_BE_CLOSER_TO_OPEN_CHEST  = 7545, -- You must be closer to the chest to open it.
         CHEST                         = 7546, -- The chest contains...
         GOLDEN                        = 7547, -- ...a golden figurehead!
+        AUTOMATON_OFFSET              = 7548, -- Master not found... Initiating safety program. New master registration required to shut down safety program.
+        UZHAHN_OFFSET                 = 7561, -- You lot are the mercenary reinforcements? Great. Take this construction automaton and use it to clear up those
+        CHIEF_DIVER_OFFSET            = 7569, -- Yooo bring friends here tooo me. They scared of orobooon.
+        DIVER_OFFSET                  = 7572, -- Orobooon! Orobooon! Everybooody be eeeten by orobooon! Can yooo take me to boooss?
+        APKALLU_OFFSET                = 7580, -- You successfully capture the fairy apkallu!
+        TEMP_ITEM                     = 7588, -- Obtained temporary item: <item>!
+        CHANOIX_OFFSET                = 7590, -- Now, this is one fine fairy apkallu! You have my thanks. Come here, little fella...
+        TIAN_TIAN_OFFSET              = 7594, -- You are the mercenary who has come to protect me, yes? Well then...shall we be on our way?
+        CLUE_OFFSET                   = 7600, -- This is it! The Eye of Zahak!
+        TIAN_TIAN_READING             = 7608, -- Ohhh yes, it is close...very close...
+        TIAN_TIAN_CLUE_OFFSET         = 7613, -- That may prove to be a valuable hint.
+        RAUBAHN_OFFSET                = 7623, -- Hm? Oh, the next batch of reinforcements. I sure hope you're better than that last group... Goddess rest their
+        TARGET_DISARMED               = 7630, -- The target has thrown down its weapon!
+        TARGET_SURRENDERED            = 7631, -- The target has surrendered!
+        ULBUUN_OFFSET                 = 7632, -- Good day and chippity-do! Captain Ulbuun of the 41st Fighting Beavers, at your service! You've been sent by th
+        FISHERS_OFFSET                = 7639, -- Whaddaya want? Can't ya see I'm busy here?
+        AHTAPOT_FOUND                 = 7667, -- You find <item> in the belly of the Orobon!
+        MEGOMAK_OFFSET                = 7668, -- Ohahaha! Like a moth to a flame, another foolish mercenary comes looking for excitement, yes? You'll be perfec
     },
     mob =
     {
@@ -50,6 +68,9 @@ zones[xi.zone.ILRUSI_ATOLL] =
         UNDEAD_LEECH    = GetFirstID('Undead_Leech'),
         UNDEAD_SLIME    = GetFirstID('Undead_Slime'),
         UNDEAD_TOAD     = GetFirstID('Undead_Toad'),
+
+        -- Desperately Seeking Cephalopods. The first of six in a row.
+        FISHED_OFFSET   = GetFirstID('Puffer_Pugil') - 1,
     },
 
     npc =

@@ -87,8 +87,6 @@ templates:
           model: 0
         entity_flags:  3
         name_prefix:  32
-      spawn:
-        type: [scripted]
     allegiance: player
 
   Clipper_assault:
@@ -213,6 +211,7 @@ templates:
           model: 1977
       spawn:
         type: [scripted]
+
     allegiance: player
 
   Draugar:
@@ -234,8 +233,6 @@ templates:
         hitbox:         12
       behaviors:
         aggressive: true
-      spawn:
-        type: [scripted]
 
   Draugar2:
     id:         5743
@@ -256,8 +253,6 @@ templates:
         hitbox:        12
       behaviors:
         aggressive: true
-      spawn:
-        type: [scripted]
 
   Fallen_Imperial_Trooper:
     id:         1285
@@ -277,8 +272,6 @@ templates:
         hitbox:        17
       behaviors:
         aggressive: true
-      spawn:
-        type: [scripted]
 
   Fallen_Imperial_Wizard:
     id:         1286
@@ -298,8 +291,6 @@ templates:
         hitbox:        17
       behaviors:
         aggressive: true
-      spawn:
-        type: [scripted]
 
   Fallen_Volunteer:
     id:         1292
@@ -317,8 +308,6 @@ templates:
         hitbox:        17
       behaviors:
         aggressive: true
-      spawn:
-        type: [scripted]
 
   Giant_Pugil_assault:
     id:         5752
@@ -359,8 +348,6 @@ templates:
       behaviors:
         aggressive:     true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   K22B6-LAMIA:
     id:         2172
@@ -464,8 +451,6 @@ templates:
         hitbox:     17
       behaviors:
         aggressive: true
-      spawn:
-        type: [scripted]
 
   Kelp_Pugil:
     id:         2208
@@ -481,8 +466,6 @@ templates:
         hitbox: 23
       behaviors:
         aggressive: true
-      spawn:
-        type: [scripted]
 
   Khimaira_14X:
     id:         2222
@@ -507,6 +490,7 @@ templates:
         true_detection: true
       spawn:
         type: [scripted]
+
       stats:
         hp: 25000
 
@@ -547,8 +531,6 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
-      spawn:
-        type: [scripted]
 
   Martial_Maestro_Megomak:
     id:         2582
@@ -568,8 +550,6 @@ templates:
       behaviors:
         aggressive: true
         links:      true
-      spawn:
-        type: [scripted]
       stats:
         hp: 8000
         mp: 9999
@@ -595,6 +575,7 @@ templates:
         aggressive: true
       spawn:
         type: [scripted]
+
       stats:
         hp: 8500
 
@@ -658,8 +639,6 @@ templates:
         links: true
       mob_mods:
         hp_standback: 1
-      spawn:
-        type: [scripted]
 
   Snipper_assault:
     id:         5753
@@ -765,6 +744,19 @@ templates:
         links:      true
       spawn:
         type: [scripted]
+
+  Wreckage:
+    id:      8499
+    species: unclassified
+    type:    [battlefield]
+    attributes:
+      combat:
+        skill: hand_to_hand
+      render:
+        look:
+          type:  standard
+          model: 1580
+        entity_flags: 2179
 
 spawns:
   17002497:
@@ -961,93 +953,142 @@ spawns:
     level:    [79, 80]
   17002545:
     template: Demolition_Automaton
+    at:       [366.907, -7.500, -463.842, 64]
+    level:    [75, 75]
+  17002546:
+    template: Wreckage
+    at:       [212.838, -6.500, -281.078, 0]
+    level:    [75, 75]
+  17002547:
+    template: Wreckage
+    at:       [294.870, -6.500, -359.301, 0]
+    level:    [75, 75]
+  17002548:
+    template: Wreckage
+    at:       [343.707, -6.500, -363.700, 0]
+    level:    [75, 75]
+  17002549:
+    template: Wreckage
+    at:       [414.269, -6.500, -439.766, 0]
+    level:    [75, 75]
+  17002550:
+    template: Wreckage
+    at:       [464.223, -6.500, -437.038, 0]
+    level:    [75, 75]
   17002551:
     template: Carrion_Crab
-    level:    [76, 78]
+    at:       [213.011, -5.321, -277.785, 66]
+    level:    [75, 77]
   17002552:
     template: Carrion_Crab
-    level:    [76, 78]
+    at:       [294.274, -5.404, -362.826, 198]
+    level:    [75, 77]
   17002553:
     template: Carrion_Crab
-    level:    [76, 78]
+    at:       [342.562, -5.297, -360.661, 76]
+    level:    [75, 77]
   17002554:
     template: Carrion_Crab
-    level:    [76, 78]
+    at:       [413.794, -5.218, -436.790, 70]
+    level:    [75, 77]
   17002555:
     template: Carrion_Crab
-    level:    [76, 78]
+    at:       [463.070, -5.163, -440.296, 73]
+    level:    [75, 77]
   17002556:
     template: Imp
-    level:    [76, 78]
+    at:       [343.501, -4.292, -401.610, 66]
+    level:    [78, 79]
   17002557:
     template: Imp
-    level:    [76, 78]
+    at:       [335.659, -6.879, -411.448, 199]
+    level:    [78, 79]
   17002558:
     template: Imp
-    level:    [76, 78]
+    at:       [219.930, -4.259, -301.491, 141]
+    level:    [78, 79]
   17002559:
     template: Imp
-    level:    [76, 78]
+    at:       [278.401, -6.380, -338.497, 186]
+    level:    [78, 79]
   17002560:
     template: Imp
-    level:    [76, 78]
+    at:       [220.482, -2.375, -332.391, 47]
+    level:    [78, 79]
   17002561:
     template: Imp
-    level:    [76, 78]
+    at:       [408.128, -5.806, -340.506, 56]
+    level:    [78, 79]
   17002562:
     template: Imp
-    level:    [76, 78]
+    at:       [428.472, -4.443, -465.176, 22]
+    level:    [78, 79]
   17002563:
     template: Imp
-    level:    [76, 78]
+    at:       [451.679, -2.490, -469.249, 90]
+    level:    [78, 79]
   17002577:
     template: Kelp_Pugil
-    level:    [55, 55]
+    at:       [-494.738, -2.294, -333.952, 13]
+    level:    [68, 70]
   17002578:
     template: Kelp_Pugil
-    level:    [55, 55]
+    at:       [-470.910, -3.612, -387.430, 132]
+    level:    [68, 70]
   17002579:
     template: Kelp_Pugil
-    level:    [55, 55]
+    at:       [-526.899, -5.411, -302.443, 15]
+    level:    [68, 70]
   17002580:
     template: Kelp_Pugil
-    level:    [55, 55]
+    level:    [68, 70]
   17002581:
     template: Kelp_Pugil
-    level:    [55, 55]
+    level:    [68, 70]
   17002582:
     template: Kelp_Pugil
-    level:    [55, 55]
+    at:       [-454.492, -1.486, -306.877, 210]
+    level:    [68, 70]
   17002583:
     template: Kelp_Pugil
-    level:    [55, 55]
+    at:       [-489.182, -6.949, -259.919, 100]
+    level:    [68, 70]
   17002584:
     template: Kelp_Pugil
-    level:    [55, 55]
+    at:       [-469.429, -5.416, -182.548, 128]
+    level:    [68, 70]
   17002585:
     template: Kelp_Kulshedra
-    level:    [54, 54]
+    at:       [-206.006, -6.701, -420.848, 229]
+    level:    [67, 70]
   17002586:
     template: Kelp_Kulshedra
-    level:    [54, 54]
+    at:       [-228.205, -4.474, -266.441, 49]
+    level:    [67, 70]
   17002587:
     template: Kelp_Kulshedra
-    level:    [54, 54]
+    at:       [-255.736, -6.581, -186.401, 18]
+    level:    [67, 70]
   17002588:
     template: Kelp_Kulshedra
-    level:    [54, 54]
+    at:       [-144.741, -6.945, -310.175, 166]
+    level:    [67, 70]
   17002589:
     template: Kelp_Kulshedra
-    level:    [54, 54]
+    at:       [-165.462, -5.732, -179.370, 211]
+    level:    [67, 70]
   17002590:
     template: Kelp_Crab
-    level:    [54, 54]
+    at:       [-132.080, -4.968, -503.055, 9]
+    level:    [68, 69]
   17002591:
     template: Kelp_Crab
-    level:    [54, 54]
+    at:       [-130.468, -1.962, -422.920, 235]
+    level:    [68, 69]
   17002592:
     template: Kelp_Crab
-    level:    [54, 54]
+    at:       [-271.674, -4.085, -212.542, 1]
+    level:    [68, 69]
   17002593:
     template: K22B6-LAMIA
     at:       [-67.894, -3.068, -421.135, 106]
@@ -1091,9 +1132,11 @@ spawns:
   17002603:
     template: D5S1-MERROW
     at:       [252.487, -3.140, -539.785, 213]
+    level:    [78, 78]
   17002604:
     template: D5S1-MERROW
     at:       [179.846, -1.418, -528.573, 212]
+    level:    [78, 78]
   17002605:
     template: Draugar
     at:       [32.493, -8.578, -548.719, 26]
@@ -1298,3 +1341,5 @@ spawns:
     level:    [78, 80]
   17002659:
     template: Clavauert_B_Chanoix
+    at:       [-609.822, -4.340, -373.391, 224]
+    level:    [75, 75]

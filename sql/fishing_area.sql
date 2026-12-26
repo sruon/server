@@ -93,6 +93,8 @@ INSERT INTO `fishing_area` VALUES (52,1,'Whole Zone',0,0,0,NULL,0.000,0.000,0.00
 INSERT INTO `fishing_area` VALUES (53,1,'Whole Zone',0,0,0,NULL,0.000,0.000,0.000);
 -- Arrapago Reef
 INSERT INTO `fishing_area` VALUES (54,1,'Whole Zone',0,0,0,NULL,0.000,0.000,0.000);
+-- Ilrusi Atoll
+INSERT INTO `fishing_area` VALUES (55,1,'Whole Zone',0,0,0,NULL,0.000,0.000,0.000);
 -- Talacca Cove
 INSERT INTO `fishing_area` VALUES (57,1,'Whole Zone',0,0,0,NULL,0.000,0.000,0.000);
 -- Silver Sea Route to Nashmau

@@ -2,189 +2,174 @@
 
 npcs:
 
-  17002546:
-    script:       Wreckage
-    display_name: Wreckage
-    render:
-      look:
-        type:  standard
-        model: 50
-      moving: 32768
-    status:   status_7
-    widescan: true
-
-  17002547:
-    script:       Wreckage
-    display_name: Wreckage
-    render:
-      look:
-        type:  standard
-        model: 50
-      moving: 32768
-    status:   status_7
-    widescan: true
-
-  17002548:
-    script:       Wreckage
-    display_name: Wreckage
-    render:
-      look:
-        type:  standard
-        model: 50
-      moving: 32768
-    status:   status_7
-    widescan: true
-
-  17002549:
-    script:       Wreckage
-    display_name: Wreckage
-    render:
-      look:
-        type:  standard
-        model: 50
-      moving: 32768
-    status:   status_7
-    widescan: true
-
-  17002550:
-    script:       Wreckage
-    display_name: Wreckage
-    render:
-      look:
-        type:  standard
-        model: 50
-      moving: 32768
-    status:   status_7
-    widescan: true
-
   17002564:
     script:       Qiqirn_Chief_Diver
     display_name: Qiqirn Chief Diver
+    at:           [-165.373, -10.035, 318.011, 86]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1735
+      entity_flags: 133
+    status:   normal
     widescan: true
 
   17002565:
     script:       Qiqirn_Diver
     display_name: Qiqirn Diver
+    at:           [-511.057, -4.327, 24.332, 208]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1735
+      entity_flags: 131
+    status:   normal
     widescan: true
 
   17002566:
     script:       Qiqirn_Diver
     display_name: Qiqirn Diver
+    at:           [-516.049, -6.116, 17.952, 236]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1735
+      entity_flags: 131
+    status:   normal
     widescan: true
 
   17002567:
     script:       Qiqirn_Diver
     display_name: Qiqirn Diver
+    at:           [-523.651, -8.006, 14.015, 131]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1735
+      entity_flags: 131
+    status:   normal
     widescan: true
 
   17002568:
     script:       Qiqirn_Diver
     display_name: Qiqirn Diver
+    at:           [-531.114, -7.307, 17.524, 153]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1735
+      entity_flags: 131
+    status:   normal
     widescan: true
 
   17002569:
     script:       Qiqirn_Diver
     display_name: Qiqirn Diver
+    at:           [-542.041, -4.187, 21.187, 139]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1735
+      entity_flags: 131
+    status:   normal
     widescan: true
 
   17002570:
     script:       Giant_Orobon
     display_name: Giant Orobon
+    at:           [-301.672, -9.595, 343.445, 102]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1729
+      entity_flags: 131
+      animation_sub: 4
+    speed:    80
+    status:   normal
     widescan: true
 
   17002571:
     script:       Giant_Orobon
     display_name: Giant Orobon
+    at:           [-328.602, -7.137, 322.054, 174]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1729
+      entity_flags: 131
+      animation_sub: 4
+    speed:    80
+    status:   normal
     widescan: true
 
   17002572:
     script:       Giant_Orobon
     display_name: Giant Orobon
+    at:           [-239.189, -5.436, 221.309, 125]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1729
+      entity_flags: 131
+      animation_sub: 4
+    speed:    80
+    status:   normal
     widescan: true
 
   17002573:
     script:       Giant_Orobon
     display_name: Giant Orobon
+    at:           [-483.280, -4.157, 134.918, 114]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1729
+      entity_flags: 131
+      animation_sub: 4
+    speed:    80
+    status:   normal
     widescan: true
 
   17002574:
     script:       Giant_Orobon
     display_name: Giant Orobon
+    at:           [-487.242, -4.726, 133.472, 114]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1729
+      entity_flags: 131
+      animation_sub: 4
+    speed:    80
+    status:   normal
     widescan: true
 
   17002575:
     script:       Giant_Orobon
     display_name: Giant Orobon
+    at:           [-460.650, -6.385, 196.103, 69]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1729
+      entity_flags: 131
+      animation_sub: 4
+    speed:    80
+    status:   normal
     widescan: true
 
   17002576:
     script:       Giant_Orobon
     display_name: Giant Orobon
+    at:           [-332.538, -3.667, 307.405, 173]
     render:
       look:
         type:  standard
-        model: 50
-    status:   cutscene_only
+        model: 1729
+      entity_flags: 131
+      animation_sub: 4
+    speed:    80
+    status:   normal
     widescan: true
 
   17002653:
@@ -242,7 +227,7 @@ npcs:
         sub:   28672
       entity_flags: 27
       name_prefix:  32
-    status:   cutscene_only
+    status:   normal
     widescan: true
     content:  toau
 
@@ -271,13 +256,14 @@ npcs:
   17002660:
     script:       Fairy_Apkallu
     display_name: Fairy Apkallu
+    at:           [-543.767, -4.050, -285.565, 224]
     render:
       look:
         type:  standard
         model: 1723
       entity_flags: 153
       name_prefix:   32
-    status:          cutscene_only
+    status:   normal
     speed:           40
     animation_speed: 40
     widescan:        true
@@ -285,13 +271,14 @@ npcs:
   17002661:
     script:       Fairy_Apkallu
     display_name: Fairy Apkallu
+    at:           [-511.993, -5.359, -178.964, 141]
     render:
       look:
         type:  standard
         model: 1723
       entity_flags: 153
       name_prefix:   32
-    status:          cutscene_only
+    status:   normal
     speed:           40
     animation_speed: 40
     widescan:        true
@@ -299,13 +286,14 @@ npcs:
   17002662:
     script:       Fairy_Apkallu
     display_name: Fairy Apkallu
+    at:           [-436.522, -8.287, -345.912, 83]
     render:
       look:
         type:  standard
         model: 1723
       entity_flags: 153
       name_prefix:   32
-    status:          cutscene_only
+    status:   normal
     speed:           40
     animation_speed: 40
     widescan:        true
@@ -313,13 +301,14 @@ npcs:
   17002663:
     script:       Fairy_Apkallu
     display_name: Fairy Apkallu
+    at:           [-504.320, -3.782, -308.090, 91]
     render:
       look:
         type:  standard
         model: 1723
       entity_flags: 153
       name_prefix:   32
-    status:          cutscene_only
+    status:   normal
     speed:           40
     animation_speed: 40
     widescan:        true
@@ -327,13 +316,14 @@ npcs:
   17002664:
     script:       Fairy_Apkallu
     display_name: Fairy Apkallu
+    at:           [-413.384, -3.786, -186.903, 152]
     render:
       look:
         type:  standard
         model: 1723
       entity_flags: 153
       name_prefix:   32
-    status:          cutscene_only
+    status:   normal
     speed:           40
     animation_speed: 40
     widescan:        true
@@ -341,48 +331,52 @@ npcs:
   17002665:
     script:       qm1
     display_name: ???
+    at:           [-449.503, -1.064, -313.904, 0]
     render:
       look:
         type:  standard
         model: 52
       entity_flags: 131
-    status:          cutscene_only
+    status:   normal
     speed:           40
     animation_speed: 40
 
   17002666:
     script:       qm2
     display_name: ???
+    at:           [-457.724, -4.768, -177.230, 0]
     render:
       look:
         type:  standard
         model: 52
       entity_flags: 131
-    status:          cutscene_only
+    status:   normal
     speed:           40
     animation_speed: 40
 
   17002667:
     script:       qm3
     display_name: ???
+    at:           [-478.997, -8.268, -218.409, 0]
     render:
       look:
         type:  standard
         model: 52
       entity_flags: 131
-    status:          cutscene_only
+    status:   normal
     speed:           40
     animation_speed: 40
 
   17002668:
     script:       qm4
     display_name: ???
+    at:           [-472.929, -2.827, -387.862, 0]
     render:
       look:
         type:  standard
         model: 52
       entity_flags: 131
-    status:          cutscene_only
+    status:   normal
     speed:           40
     animation_speed: 40
 
@@ -394,7 +388,7 @@ npcs:
         type:  standard
         model: 52
       entity_flags: 131
-    status:          cutscene_only
+    status:   normal
     speed:           40
     animation_speed: 40
 
@@ -424,7 +418,7 @@ npcs:
         sub:   28672
       entity_flags: 155
       name_prefix:   32
-    status:          cutscene_only
+    status:   normal
     speed:           40
     animation_speed: 40
     widescan:        true
@@ -432,120 +426,130 @@ npcs:
   17002672:
     script:       qm6
     display_name: ???
+    at:           [-223.337, -3.518, -408.127, 0]
     render:
       look:
         type:  standard
         model: 52
       entity_flags: 131
-    status:          cutscene_only
+    status:   disappear
     speed:           40
     animation_speed: 40
 
   17002673:
     script:       qm7
     display_name: ???
+    at:           [-137.094, -4.331, -481.118, 0]
     render:
       look:
         type:  standard
         model: 52
       entity_flags: 131
-    status:          cutscene_only
+    status:   disappear
     speed:           40
     animation_speed: 40
 
   17002674:
     script:       qm8
     display_name: ???
+    at:           [-249.757, -6.627, -420.317, 0]
     render:
       look:
         type:  standard
         model: 52
       entity_flags: 131
-    status:          cutscene_only
+    status:   disappear
     speed:           40
     animation_speed: 40
 
   17002675:
     script:       qm9
     display_name: ???
+    at:           [-149.399, -2.545, -446.025, 0]
     render:
       look:
         type:  standard
         model: 52
       entity_flags: 131
-    status:          cutscene_only
+    status:   disappear
     speed:           40
     animation_speed: 40
 
   17002676:
     script:       qm10
     display_name: ???
+    at:           [-132.081, -4.968, -503.056, 0]
     render:
       look:
         type:  standard
         model: 52
       entity_flags: 131
-    status:          cutscene_only
+    status:   disappear
     speed:           40
     animation_speed: 40
 
   17002677:
     script:       qm11
     display_name: ???
+    at:           [-130.468, -1.961, -422.921, 0]
     render:
       look:
         type:  standard
         model: 52
       entity_flags: 131
-    status:          cutscene_only
+    status:   disappear
     speed:           40
     animation_speed: 40
 
   17002678:
     script:       qm12
     display_name: ???
+    at:           [-149.734, -11.038, -262.201, 0]
     render:
       look:
         type:  standard
         model: 52
       entity_flags: 131
-    status:          cutscene_only
+    status:   disappear
     speed:           40
     animation_speed: 40
 
   17002679:
     script:       qm13
     display_name: ???
+    at:           [-146.024, -6.957, -495.501, 0]
     render:
       look:
         type:  standard
         model: 52
       entity_flags: 131
-    status:          cutscene_only
+    status:   disappear
     speed:           40
     animation_speed: 40
 
   17002680:
     script:       qm14
     display_name: ???
+    at:           [-134.235, -15.104, -253.194, 0]
     render:
       look:
         type:  standard
         model: 52
       entity_flags: 131
-    status:          cutscene_only
+    status:   disappear
     speed:           40
     animation_speed: 40
 
   17002681:
     script:       qm15
     display_name: ???
+    at:           [-101.755, -3.896, -317.803, 0]
     render:
       look:
         type:  standard
         model: 52
       entity_flags: 131
-    status:          cutscene_only
+    status:   disappear
     speed:           40
     animation_speed: 40
 
@@ -575,7 +579,7 @@ npcs:
         sub:   28672
       entity_flags: 27
       name_prefix:  32
-    status:   cutscene_only
+    status:   normal
     widescan: true
     content:  toau
 
@@ -597,7 +601,7 @@ npcs:
         sub:   28672
       entity_flags: 155
       name_prefix:   32
-    status:          cutscene_only
+    status:   normal
     speed:           40
     animation_speed: 40
     widescan:        true
@@ -621,7 +625,7 @@ npcs:
         sub:   28672
       entity_flags: 155
       name_prefix:   32
-    status:          cutscene_only
+    status:   normal
     speed:           40
     animation_speed: 40
     widescan:        true
@@ -645,7 +649,7 @@ npcs:
         sub:   28672
       entity_flags: 155
       name_prefix:   32
-    status:          cutscene_only
+    status:   normal
     speed:           40
     animation_speed: 40
     widescan:        true
@@ -669,7 +673,7 @@ npcs:
         sub:   28672
       entity_flags: 155
       name_prefix:   32
-    status:          cutscene_only
+    status:   normal
     speed:           40
     animation_speed: 40
     widescan:        true
@@ -693,7 +697,7 @@ npcs:
         sub:   28672
       entity_flags: 155
       name_prefix:   32
-    status:          cutscene_only
+    status:   normal
     speed:           40
     animation_speed: 40
     widescan:        true
