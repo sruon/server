@@ -4144,6 +4144,7 @@ mob_skills:
   flame_breath:
     id:        642
     animation: 386
+    flags:     [face_target]
     aoe:
       affects: [hostile]
       cone:    {origin: front, distance: 12}
@@ -4151,6 +4152,7 @@ mob_skills:
   poison_breath_dragon_1:
     id:        643
     animation: 387
+    flags:     [face_target]
     aoe:
       affects: [hostile]
       cone:    {origin: front, distance: 12}
@@ -4158,6 +4160,7 @@ mob_skills:
   wind_breath:
     id:        644
     animation: 388
+    flags:     [face_target]
     aoe:
       affects: [hostile]
       cone:    {origin: front, distance: 12}
@@ -4165,6 +4168,7 @@ mob_skills:
   body_slam:
     id:        645
     animation: 389
+    flags:     [face_target]
     range:      15
     aoe:
       affects: [hostile]
@@ -4173,6 +4177,7 @@ mob_skills:
   heavy_stomp:
     id:        646
     animation: 390
+    flags:     [face_target]
     range:      15
     aoe:
       affects: [hostile]
@@ -4181,11 +4186,13 @@ mob_skills:
   chaos_blade:
     id:        647
     animation: 391
+    flags:     [face_target]
     range:     9.5
 
   petro_eyes:
     id:        648
     animation: 392
+    flags:     [face_target]
     aoe:
       affects: [hostile]
       cone:    {origin: front, distance: 9.5}
@@ -4194,6 +4201,7 @@ mob_skills:
     id:        649
     name:      voidsong
     animation: 393
+    flags:     [face_target]
     range:     20
     aoe:
       affects: [hostile]

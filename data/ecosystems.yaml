@@ -8087,6 +8087,8 @@ ecosystems:
           dragon:
             id: 219
             attributes:
+              behaviors:
+                flags: [no_turn]
               resists:
                 rank_element:
                   fire:    2

@@ -14,3 +14,4 @@ values:
   bloodpact_rage: 0x040
   bloodpact_ward: 0x080
   always_animate: 0x100 # the animation completes even with no targets in range
+  face_target:    0x200 # the user turns to its target when it readies the skill, even with the no_turn behavior

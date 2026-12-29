@@ -126,8 +126,8 @@ auto CMobSkillState::init() -> StateErrorOr<void>
 
         m_PEntity->loc.zone->PushPacket(m_PEntity, CHAR_INRANGE_SELF, std::make_unique<GP_SERV_COMMAND_BATTLE2>(action));
 
-        // face toward target // TODO : add force param to turnTowardsTarget on certain TP moves like Petro Eyes
-        battleutils::turnTowardsTarget(m_PEntity, PTarget);
+        // Face the target. A face_target skill turns even a no_turn mob.
+        battleutils::turnTowardsTarget(m_PEntity, PTarget, m_PSkill->hasFlag(xi::MobSkillFlag::FaceTarget));
     }
     m_PEntity->PAI->EventHandler.triggerListener("WEAPONSKILL_STATE_ENTER", m_PEntity, m_PSkill->getID());
     SpendCost();
@@ -187,12 +187,12 @@ auto CMobSkillState::Update(const timer::time_point tick) -> bool
     // Reset the state for the current skill attempt
     m_skillSuccess = false;
 
-    // Rotate towards target during ability // TODO : add force param to turnTowardsTarget on certain TP moves like Petro Eyes
+    // Rotate towards target during ability
     if (m_castTime > 0s && tick < GetEntryTime() + m_castTime)
     {
         if (CBaseEntity* PTarget = target().resolve())
         {
-            battleutils::turnTowardsTarget(m_PEntity, PTarget);
+            battleutils::turnTowardsTarget(m_PEntity, PTarget, m_PSkill->hasFlag(xi::MobSkillFlag::FaceTarget));
         }
     }
 
