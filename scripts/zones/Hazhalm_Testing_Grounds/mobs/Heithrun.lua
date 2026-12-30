@@ -1,12 +1,9 @@
 -----------------------------------
 -- Area: Hazhalm Testing Grounds
 --   NM: Heithrun (Einherjar; Special mob)
--- Notes: Heithrun grants various bonuses to the final armoury crate when defeated.
--- Effects include:
---  - Doubling the number of items (2x boss drops, up to 6x crafting items)
---  - Increasing the rate of abjuration items (including the secondary roll)
---  - Special unique items specific to Heithrun
--- TODO: The effect is not yet implemented
+-- Notes: Heithrun can add a bonus to the final armoury crate when defeated:
+--  - Four extra items, some only seen after defeating Heithrun
+--  - A second set of boss drops and crafting items
 -----------------------------------
 ---@type TMobEntity
 local entity = {}

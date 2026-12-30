@@ -2658,6 +2658,7 @@ xi.item =
     X_POTION_P2                         = 4122,
     X_POTION_P3                         = 4123,
     MAX_POTION                          = 4124,
+    MAX_POTION_P3                       = 4127,
     ETHER                               = 4128,
     ETHER_P1                            = 4129,
     ETHER_P2                            = 4130,

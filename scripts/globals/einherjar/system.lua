@@ -187,7 +187,7 @@ local function onArmouryCrateTrigger(chamberData, chestOpener, armouryCrate)
         onWin(chamberData)
 
         -- TODO: Rewards are supposed to go in a chamber-scoped treasure pool
-        for _, reward in ipairs(xi.einherjar.getArmouryCrateRewards(chamberData.encounters.boss, chamberData.id)) do
+        for _, reward in ipairs(xi.einherjar.getArmouryCrateRewards(chestOpener, chamberData)) do
             chestOpener:addTreasure(reward, armouryCrate)
         end
 
@@ -266,7 +266,7 @@ xi.einherjar.onSpecialMobDeath = function(mob)
     local specialMobHandlers =
     {
         ['Heithrun'] = function()
-            -- TODO: Not enough data on Heithrun effect
+            chamberData.heithrunKilled = true
         end,
 
         ['Muninn'] = function()

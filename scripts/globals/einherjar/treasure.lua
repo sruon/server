@@ -218,41 +218,74 @@ local function craftingMaterialRewards()
     return rewards
 end
 
--- Einherjar Armoury Crate rewards generation
--- Note: Only for Wing 1-3, no crate in Odin's Chamber
-xi.einherjar.getArmouryCrateRewards = function(bossId, chamberId)
-    local rewards = {}
-    local tier    = math.ceil(chamberId / 3)
+-- From 5 retail crates
+local heithrunItems =
+{
+    {
+        { itemId = xi.item.SUPER_ETHER_P3, weight = 100 },
+    },
+    {
+        { itemId = xi.item.MAX_POTION_P3,     weight = 80 },
+        { itemId = xi.item.SCINTILLANT_INGOT, weight = 20 },
+    },
+    {
+        { itemId = xi.item.BOWL_OF_AMBROSIA, weight = 60 },
+        { itemId = xi.item.STAR_SAPPHIRE,    weight = 20 },
+        { itemId = xi.item.ORICHALCUM_INGOT, weight = 20 },
+    },
+    {
+        { itemId = xi.item.BOTTLE_OF_AMRITA,     weight = 80 },
+        { itemId = xi.item.IMPERIAL_WOOTZ_INGOT, weight = 20 },
+    },
+}
 
-    -- 1. Boss specific drops (1-3 guaranteed items, some bosses also have non-guaranteed drops)
+local function addBaseRewards(rewards, bossId)
+    -- Boss specific drops (1-3 guaranteed items, some bosses also have non-guaranteed drops)
     for _, lootEntry in ipairs(bossDrops[bossId]) do
-        -- Roll each item in the boss table
-        local itemId   = lootEntry.item
-        local itemRate = lootEntry.rate
-
-        if math.randomInt(1, 1000) <= itemRate then
-            table.insert(rewards, itemId)
+        if math.randomInt(1, 1000) <= lootEntry.rate then
+            table.insert(rewards, lootEntry.item)
         end
     end
 
-    -- 2. Crafting materials (1 (guaranteed) to 3 different types, with linear decay quantity)
+    -- Crafting materials (1 (guaranteed) to 3 different types, with linear decay quantity)
     for _, item in ipairs(craftingMaterialRewards()) do
         table.insert(rewards, item)
+    end
+end
+
+-- Einherjar Armoury Crate rewards generation
+-- Note: Only for Wing 1-3, no crate in Odin's Chamber
+xi.einherjar.getArmouryCrateRewards = function(chestOpener, chamberData)
+    local rewards = {}
+    local bossId  = chamberData.encounters.boss
+    local tier    = math.ceil(chamberData.id / 3)
+
+    -- 1. Boss drops and crafting materials
+    addBaseRewards(rewards, bossId)
+
+    -- 2. Defeating Heithrun can add four extra items or a second set of the rewards above
+    if chamberData.heithrunKilled then
+        local roll = math.randomInt(1, 100) -- Capture needed
+
+        if roll <= 40 then
+            for _, entry in ipairs(utils.selectFromLootGroups(chestOpener, heithrunItems)) do
+                table.insert(rewards, entry.itemId)
+            end
+        elseif roll <= 60 then
+            addBaseRewards(rewards, bossId)
+        end
     end
 
     -- 3. Wing specific abjuration (5% chance)
     if math.randomInt(1, 100) <= 5 then
         local selectedAbjuration = abjurations[tier][math.randomInt(1, #abjurations[tier])]
         table.insert(rewards, selectedAbjuration)
-        -- Captures show it is possible to get 2x of the same abjuration, even without Heitrun.
+        -- Captures show it is possible to get 2x of the same abjuration, even without Heithrun.
         -- TODO: Rate of secondary roll is likely between 5 and 10%.
         if math.randomInt(1, 100) <= 5 then
             table.insert(rewards, selectedAbjuration)
         end
     end
-
-    -- 4. (Optional) Heithrun special rewards (not guaranteed)
-    -- TODO: Not enough data to implement
 
     return rewards
 end
