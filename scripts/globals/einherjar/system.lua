@@ -195,6 +195,31 @@ local function onArmouryCrateTrigger(chamberData, chestOpener, armouryCrate)
     end)
 end
 
+local function reduceHP(mob, percent)
+    mob:setHP(math.max(mob:getHP() - math.floor(mob:getMaxHP() * percent / 100), 1))
+end
+
+-- Changes base delay, so TP gain per hit changes with it
+local function addDelay(mob, percent)
+    mob:addMod(xi.mod.DELAY, math.floor(mob:getBaseDelay() * 1000 / 60 * percent / 100))
+end
+
+local function addMagicDamageTaken(mob, percent)
+    mob:addMod(xi.mod.UDMGMAGIC, percent * 100)
+end
+
+-- From 28 retail runs. Weights add up to 100.
+local muninnEffects =
+{
+    { weight = 25, apply = reduceHP,            percent = 10  },
+    { weight =  5, apply = reduceHP,            percent = 7   },
+    { weight =  5, apply = reduceHP,            percent = 3   },
+    { weight = 25, apply = addDelay,            percent = 25  },
+    { weight =  5, apply = addDelay,            percent = 60  },
+    { weight =  5, apply = addDelay,            percent = 150 },
+    { weight = 30, apply = addMagicDamageTaken, percent = 20  }, -- Capture needed
+}
+
 xi.einherjar.onSpecialMobDespawn = function(mob)
     local chamberId = mob:getLocalVar('[ein]chamber')
     local chamberData = xi.einherjar.getChamber(chamberId)
@@ -206,12 +231,16 @@ xi.einherjar.onSpecialMobDespawn = function(mob)
     local specialMobHandlers =
     {
         ['Saehrimnir'] = function()
-            -- TODO: The exact value is unknown but it appears to provide a certain amount of regain to all mobs
-            -- Future mobs will have 30% regain
-            chamberData.mods[xi.mod.REGAIN] = 30
-            -- Apply regain to mobs already spawned
-            for _, spawnedMob in pairs(chamberData.mobs) do
-                spawnedMob:setMod(xi.mod.REGAIN, 30)
+            -- Regular mobs that were up attacked faster in 3 of 37 retail runs
+            if math.randomInt(1, 100) <= 8 then
+                for _, spawnedMob in pairs(chamberData.mobs) do
+                    if
+                        spawnedMob:getLocalVar('[ein]type') == mobType.REGULAR and
+                        spawnedMob:isAlive()
+                    then
+                        addDelay(spawnedMob, -25)
+                    end
+                end
             end
 
             utils.each(chamberData.players, function(_, player)
@@ -241,10 +270,25 @@ xi.einherjar.onSpecialMobDeath = function(mob)
         end,
 
         ['Muninn'] = function()
-            chamberData.mods[xi.mod.HPP] = -10
+            local roll   = math.randomInt(1, 100)
+            local effect = nil
+
+            for _, entry in ipairs(muninnEffects) do
+                effect = entry
+                roll   = roll - entry.weight
+
+                if roll <= 0 then
+                    break
+                end
+            end
+
             for _, spawnedMob in pairs(chamberData.mobs) do
-                spawnedMob:setMod(xi.mod.HPP, -10)
-                spawnedMob:updateHealth()
+                if
+                    spawnedMob:getLocalVar('[ein]type') == mobType.REGULAR and
+                    spawnedMob:isAlive()
+                then
+                    effect.apply(spawnedMob, effect.percent)
+                end
             end
 
             utils.each(chamberData.players, function(_, player)
@@ -402,7 +446,6 @@ xi.einherjar.new = function(chamberId, leader)
             [xi.mobMod.EXP_BONUS]      = -100,
             [xi.mobMod.GIL_BONUS]      = -100,
         },
-        mods        = {},
         waveIndex   = 0,
         eventsQueue = {},
         lootCrate   = GetNPCByID(ID.npc.ARMOURY_CRATE[chamberId]),
@@ -588,10 +631,6 @@ xi.einherjar.spawnMob = function(mob, newMobType, chamberData)
         mob:setMobMod(xi.mobMod.ROAM_DISTANCE, 20)
     elseif newMobType == mobType.BOSS then
         xi.einherjar.onBossInitialize(mob)
-    end
-
-    for mod, value in pairs(chamberData.mods) do
-        mob:setMod(mod, value)
     end
 
     log(chamberData.id, 'Spawned mob: ' .. mob:getName() .. '[' .. mob:getID() .. ']')

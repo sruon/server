@@ -1,13 +1,8 @@
 -----------------------------------
 -- Area: Hazhalm Testing Grounds
 --   NM: Saehrimnir (Einherjar; Special mob)
--- Notes: Saehrimnir buffs chamber mobs (current and future waves) when left to despawn.
--- The buff effect is not yet entirely understood and may be random in nature.
--- It is believed to be an opposite of Muninn debuffs and may include the following:
--- - Lowered delay
--- - Increased PDT
--- - Increased MDT
--- - Regain effect
+-- Notes: Saehrimnir sometimes lowers the delay of the regular mobs that are up by 25% when left to despawn.
+-- Bosses and later waves are not affected.
 -----------------------------------
 ---@type TMobEntity
 local entity = {}

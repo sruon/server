@@ -1,11 +1,11 @@
 -----------------------------------
 -- Area: Hazhalm Testing Grounds
 --   NM: Muninn (Einherjar; Special mob)
--- Notes: Muninn debuffs all chamber mobs when defeated (current and future waves).
--- The debuff effect is not yet entirely understood and may be random in nature.
--- Observed effects include:
---  - Increased physical and magical damage taken
---  - Increased delay (between 50% and 150%)
+-- Notes: Muninn weakens the regular mobs that are up when defeated, in one random way:
+--  - HP loss (3% to 10%)
+--  - Increased delay (25% to 150%)
+--  - Increased magic damage taken (20%)
+-- Bosses and later waves are not affected.
 -----------------------------------
 ---@type TMobEntity
 local entity = {}
