@@ -58,8 +58,8 @@ struct Pet_t
     xi::Species     m_Species{};
     timer::duration time; // Duration of pet's "life span" before despawning
 
-    uint8       mJob;
-    uint8       sJob;
+    xi::Job     mJob{ xi::Job::NONE };
+    xi::Job     sJob{ xi::Job::NONE };
     xi::Element m_Element{};
     float       HPscale; // HP boost percentage
     float       MPscale; // MP boost percentage
@@ -99,8 +99,6 @@ struct Pet_t
     , maxLevel(99)
     , name_prefix(0)
     , time(0s)
-    , mJob(0)
-    , sJob(0)
     , HPscale(1.f)
     , MPscale(1.f)
     , cmbSkill(xi::SkillType::None)

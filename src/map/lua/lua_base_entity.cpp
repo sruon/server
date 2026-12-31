@@ -7100,7 +7100,7 @@ auto CLuaBaseEntity::getSubJob() -> xi::Job
  *  Notes   :
  ************************************************************************/
 
-void CLuaBaseEntity::changeJob(uint8 newJob)
+void CLuaBaseEntity::changeJob(xi::Job newJob)
 {
     if (auto* PChar = dynamic_cast<CCharEntity*>(m_PBaseEntity))
     {
@@ -7109,15 +7109,15 @@ void CLuaBaseEntity::changeJob(uint8 newJob)
         PChar->resetPetZoningInfo();
 
         charutils::RemoveAllEquipMods(PChar);
-        PChar->jobs.unlocked |= (1 << newJob);
+        PChar->jobs.unlocked |= (1 << std::to_underlying(newJob));
         PChar->SetMJob(newJob);
 
-        monstrosity::HandleJobChange(PChar, static_cast<xi::Job>(newJob));
+        monstrosity::HandleJobChange(PChar, newJob);
 
         charutils::ApplyAllEquipMods(PChar);
         puppetutils::LoadAutomaton(PChar);
 
-        if (newJob == static_cast<uint8>(xi::Job::BLU))
+        if (newJob == xi::Job::BLU)
         {
             if (prevjob != xi::Job::BLU)
             {
@@ -7176,7 +7176,7 @@ void CLuaBaseEntity::changeJob(uint8 newJob)
         PWeapon->setDelay(240);
         PWeapon->setBaseDelay(240);
 
-        switch (static_cast<xi::Job>(newJob))
+        switch (newJob)
         {
             case xi::Job::MNK:
             case xi::Job::PUP:
@@ -7254,7 +7254,7 @@ void CLuaBaseEntity::changeJob(uint8 newJob)
  *  Notes   : To Do: Change name to changeSubJob for visual clarity?
  ************************************************************************/
 
-void CLuaBaseEntity::changesJob(uint8 subJob)
+void CLuaBaseEntity::changesJob(xi::Job subJob)
 {
     if (m_PBaseEntity->objtype != TYPE_PC)
     {
@@ -7264,12 +7264,12 @@ void CLuaBaseEntity::changesJob(uint8 subJob)
 
     auto* PChar = static_cast<CCharEntity*>(m_PBaseEntity);
 
-    PChar->jobs.unlocked |= (1 << subJob);
+    PChar->jobs.unlocked |= (1 << std::to_underlying(subJob));
     PChar->SetSJob(subJob);
     puppetutils::LoadAutomaton(PChar);
     charutils::UpdateSubJob(PChar);
 
-    if (subJob == static_cast<uint8>(xi::Job::BLU))
+    if (subJob == xi::Job::BLU)
     {
         blueutils::LoadSetSpells(PChar);
     }
@@ -7306,9 +7306,9 @@ void CLuaBaseEntity::unlockJob(xi::Job JobID)
         {
             JobID = xi::Job::WAR;
         }
-        if (PChar->jobs.job[static_cast<uint8>(JobID)] == 0)
+        if (PChar->jobs.job[JobID] == 0)
         {
-            PChar->jobs.job[static_cast<uint8>(JobID)] = 1;
+            PChar->jobs.job[JobID] = 1;
         }
 
         charutils::SaveCharJob(PChar, JobID);
@@ -7384,7 +7384,7 @@ auto CLuaBaseEntity::getJobLevel(uint8 JobID) -> uint8
     }
 
     auto* PChar = static_cast<CCharEntity*>(m_PBaseEntity);
-    return PChar->jobs.job[static_cast<uint8>(JobID)];
+    return PChar->jobs.job[JobID];
 }
 
 /************************************************************************
@@ -7412,8 +7412,8 @@ void CLuaBaseEntity::setLevel(uint8 level)
     {
         charutils::RemoveAllEquipMods(PChar);
         PChar->SetMLevel(level);
-        PChar->jobs.job[static_cast<uint8>(PChar->GetMJob())] = level;
-        PChar->SetSLevel(PChar->jobs.job[static_cast<uint8>(PChar->GetSJob())]);
+        PChar->jobs.job[PChar->GetMJob()] = level;
+        PChar->SetSLevel(PChar->jobs.job[PChar->GetSJob()]);
 
         // A Monipulator's level lives per species, so record it there or zoning restores the old one.
         if (PChar->m_PMonstrosity)
@@ -7422,7 +7422,7 @@ void CLuaBaseEntity::setLevel(uint8 level)
             monstrosity::WriteMonstrosityData(PChar);
         }
 
-        PChar->jobs.exp[static_cast<uint8>(PChar->GetMJob())] = charutils::GetExpNEXTLevelForChar(PChar, level) - 1;
+        PChar->jobs.exp[PChar->GetMJob()] = charutils::GetExpNEXTLevelForChar(PChar, level) - 1;
         charutils::ApplyAllEquipMods(PChar);
 
         charutils::SetStyleLock(PChar, false);
@@ -7480,9 +7480,9 @@ void CLuaBaseEntity::setsLevel(uint8 slevel)
 
     auto* PChar = static_cast<CCharEntity*>(m_PBaseEntity);
 
-    PChar->jobs.job[static_cast<uint8>(PChar->GetSJob())] = slevel;
-    PChar->SetSLevel(PChar->jobs.job[static_cast<uint8>(PChar->GetSJob())]);
-    PChar->jobs.exp[static_cast<uint8>(PChar->GetSJob())] = charutils::GetExpNEXTLevel(PChar->jobs.job[static_cast<uint8>(PChar->GetSJob())]) - 1;
+    PChar->jobs.job[PChar->GetSJob()] = slevel;
+    PChar->SetSLevel(PChar->jobs.job[PChar->GetSJob()]);
+    PChar->jobs.exp[PChar->GetSJob()] = charutils::GetExpNEXTLevel(PChar->jobs.job[PChar->GetSJob()]) - 1;
 
     charutils::SetStyleLock(PChar, false);
     jobpointutils::RefreshGiftMods(PChar);
@@ -7577,13 +7577,13 @@ auto CLuaBaseEntity::levelRestriction(const sol::object& level) -> uint8
 
         uint8 NewMLevel = 0;
 
-        if (PChar->m_LevelRestriction != 0 && PChar->m_LevelRestriction < PChar->jobs.job[static_cast<uint8>(PChar->GetMJob())])
+        if (PChar->m_LevelRestriction != 0 && PChar->m_LevelRestriction < PChar->jobs.job[PChar->GetMJob()])
         {
             NewMLevel = PChar->m_LevelRestriction;
         }
         else
         {
-            NewMLevel = PChar->jobs.job[static_cast<uint8>(PChar->GetMJob())];
+            NewMLevel = PChar->jobs.job[PChar->GetMJob()];
         }
 
         if (PChar->GetMLevel() != NewMLevel)
@@ -7595,7 +7595,7 @@ auto CLuaBaseEntity::levelRestriction(const sol::object& level) -> uint8
             }
             charutils::RemoveAllEquipMods(PChar);
             PChar->SetMLevel(NewMLevel);
-            PChar->SetSLevel(PChar->jobs.job[static_cast<uint8>(PChar->GetSJob())]);
+            PChar->SetSLevel(PChar->jobs.job[PChar->GetSJob()]);
 
             charutils::ApplyAllEquipMods(PChar);
             blueutils::ValidateBlueSpells(PChar);

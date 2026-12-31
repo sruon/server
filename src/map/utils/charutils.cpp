@@ -590,29 +590,14 @@ auto LoadFromCharJobsSQL(CCharEntity* PChar) -> void
         PChar->jobs.unlocked = rset->get<uint32>("unlocked");
         PChar->jobs.genkai   = rset->get<uint8>("genkai");
 
-        PChar->jobs.job[static_cast<uint8>(xi::Job::WAR)] = rset->get<uint8>("war");
-        PChar->jobs.job[static_cast<uint8>(xi::Job::MNK)] = rset->get<uint8>("mnk");
-        PChar->jobs.job[static_cast<uint8>(xi::Job::WHM)] = rset->get<uint8>("whm");
-        PChar->jobs.job[static_cast<uint8>(xi::Job::BLM)] = rset->get<uint8>("blm");
-        PChar->jobs.job[static_cast<uint8>(xi::Job::RDM)] = rset->get<uint8>("rdm");
-        PChar->jobs.job[static_cast<uint8>(xi::Job::THF)] = rset->get<uint8>("thf");
-        PChar->jobs.job[static_cast<uint8>(xi::Job::PLD)] = rset->get<uint8>("pld");
-        PChar->jobs.job[static_cast<uint8>(xi::Job::DRK)] = rset->get<uint8>("drk");
-        PChar->jobs.job[static_cast<uint8>(xi::Job::BST)] = rset->get<uint8>("bst");
-        PChar->jobs.job[static_cast<uint8>(xi::Job::BRD)] = rset->get<uint8>("brd");
-        PChar->jobs.job[static_cast<uint8>(xi::Job::RNG)] = rset->get<uint8>("rng");
-        PChar->jobs.job[static_cast<uint8>(xi::Job::SAM)] = rset->get<uint8>("sam");
-        PChar->jobs.job[static_cast<uint8>(xi::Job::NIN)] = rset->get<uint8>("nin");
-        PChar->jobs.job[static_cast<uint8>(xi::Job::DRG)] = rset->get<uint8>("drg");
-        PChar->jobs.job[static_cast<uint8>(xi::Job::SMN)] = rset->get<uint8>("smn");
-        PChar->jobs.job[static_cast<uint8>(xi::Job::BLU)] = rset->get<uint8>("blu");
-        PChar->jobs.job[static_cast<uint8>(xi::Job::COR)] = rset->get<uint8>("cor");
-        PChar->jobs.job[static_cast<uint8>(xi::Job::PUP)] = rset->get<uint8>("pup");
-        PChar->jobs.job[static_cast<uint8>(xi::Job::DNC)] = rset->get<uint8>("dnc");
-        PChar->jobs.job[static_cast<uint8>(xi::Job::SCH)] = rset->get<uint8>("sch");
-        PChar->jobs.job[static_cast<uint8>(xi::Job::GEO)] = rset->get<uint8>("geo");
-        PChar->jobs.job[static_cast<uint8>(xi::Job::RUN)] = rset->get<uint8>("run");
-        PChar->jobs.job[static_cast<uint8>(xi::Job::MON)] = rset->get<uint8>("mon");
+        // The char_jobs columns are the job names.
+        for (const auto& [name, job] : xi::data::EnumTraits<xi::Job>::kEntries)
+        {
+            if (job != xi::Job::NONE)
+            {
+                PChar->jobs.job[job] = rset->get<uint8>(std::string(name));
+            }
+        }
     }
 }
 
@@ -629,29 +614,14 @@ auto LoadFromCharExpSQL(CCharEntity* PChar) -> CharExpRow
     {
         PChar->MeritMode = rset->get<uint8>("mode");
 
-        PChar->jobs.exp[static_cast<uint8>(xi::Job::WAR)] = rset->get<uint16>("war");
-        PChar->jobs.exp[static_cast<uint8>(xi::Job::MNK)] = rset->get<uint16>("mnk");
-        PChar->jobs.exp[static_cast<uint8>(xi::Job::WHM)] = rset->get<uint16>("whm");
-        PChar->jobs.exp[static_cast<uint8>(xi::Job::BLM)] = rset->get<uint16>("blm");
-        PChar->jobs.exp[static_cast<uint8>(xi::Job::RDM)] = rset->get<uint16>("rdm");
-        PChar->jobs.exp[static_cast<uint8>(xi::Job::THF)] = rset->get<uint16>("thf");
-        PChar->jobs.exp[static_cast<uint8>(xi::Job::PLD)] = rset->get<uint16>("pld");
-        PChar->jobs.exp[static_cast<uint8>(xi::Job::DRK)] = rset->get<uint16>("drk");
-        PChar->jobs.exp[static_cast<uint8>(xi::Job::BST)] = rset->get<uint16>("bst");
-        PChar->jobs.exp[static_cast<uint8>(xi::Job::BRD)] = rset->get<uint16>("brd");
-        PChar->jobs.exp[static_cast<uint8>(xi::Job::RNG)] = rset->get<uint16>("rng");
-        PChar->jobs.exp[static_cast<uint8>(xi::Job::SAM)] = rset->get<uint16>("sam");
-        PChar->jobs.exp[static_cast<uint8>(xi::Job::NIN)] = rset->get<uint16>("nin");
-        PChar->jobs.exp[static_cast<uint8>(xi::Job::DRG)] = rset->get<uint16>("drg");
-        PChar->jobs.exp[static_cast<uint8>(xi::Job::SMN)] = rset->get<uint16>("smn");
-        PChar->jobs.exp[static_cast<uint8>(xi::Job::BLU)] = rset->get<uint16>("blu");
-        PChar->jobs.exp[static_cast<uint8>(xi::Job::COR)] = rset->get<uint16>("cor");
-        PChar->jobs.exp[static_cast<uint8>(xi::Job::PUP)] = rset->get<uint16>("pup");
-        PChar->jobs.exp[static_cast<uint8>(xi::Job::DNC)] = rset->get<uint16>("dnc");
-        PChar->jobs.exp[static_cast<uint8>(xi::Job::SCH)] = rset->get<uint16>("sch");
-        PChar->jobs.exp[static_cast<uint8>(xi::Job::GEO)] = rset->get<uint16>("geo");
-        PChar->jobs.exp[static_cast<uint8>(xi::Job::RUN)] = rset->get<uint16>("run");
-        PChar->jobs.exp[static_cast<uint8>(xi::Job::MON)] = rset->get<uint16>("mon");
+        // The char_exp columns are the job names.
+        for (const auto& [name, job] : xi::data::EnumTraits<xi::Job>::kEntries)
+        {
+            if (job != xi::Job::NONE)
+            {
+                PChar->jobs.exp[job] = rset->get<uint16>(std::string(name));
+            }
+        }
 
         meritPoints = rset->get<uint8>("merits");
         limitPoints = rset->get<uint16>("limits");
@@ -672,8 +642,8 @@ auto LoadFromCharStatsSQL(CCharEntity* PChar) -> CharStatsRow
                                          PChar->id);
     if (rset && rset->rowsCount() && rset->next())
     {
-        PChar->SetMJob(rset->get<uint8>("mjob"));
-        PChar->SetSJob(rset->get<uint8>("sjob"));
+        PChar->SetMJob(static_cast<xi::Job>(rset->get<uint8>("mjob")));
+        PChar->SetSJob(static_cast<xi::Job>(rset->get<uint8>("sjob")));
 
         HP = rset->get<int32>("hp");
         MP = rset->get<int32>("mp");
@@ -862,8 +832,8 @@ auto LoadChar(const uint32 charId) -> std::unique_ptr<CCharEntity>
         PChar->SetLocalVar("gameLogin", 1);
     }
 
-    PChar->SetMLevel(PChar->jobs.job[static_cast<uint8>(PChar->GetMJob())]);
-    PChar->SetSLevel(PChar->jobs.job[static_cast<uint8>(PChar->GetSJob())]);
+    PChar->SetMLevel(PChar->jobs.job[PChar->GetMJob()]);
+    PChar->SetSLevel(PChar->jobs.job[PChar->GetSJob()]);
 
     LoadFromCharRecastSQL(PChar);
     LoadFromCharSkillsSQL(PChar);
@@ -2076,7 +2046,7 @@ auto EquipArmor(CCharEntity* PChar, uint8 slotID, uint8 equipSlotID, xi::Contain
 
     if ((PChar->m_EquipBlock & (1 << equipSlotID)) || !(PItem->getJobs() & (1 << (static_cast<uint8>(PChar->GetMJob()) - 1))) ||
         (PItem->getSuperiorLevel() > PChar->getMod(xi::Mod::SUPERIOR_LEVEL)) ||
-        (PItem->getReqLvl() > (settings::get<bool>("map.DISABLE_GEAR_SCALING") ? PChar->GetMLevel() : PChar->jobs.job[static_cast<uint8>(PChar->GetMJob())])) ||
+        (PItem->getReqLvl() > (settings::get<bool>("map.DISABLE_GEAR_SCALING") ? PChar->GetMLevel() : PChar->jobs.job[PChar->GetMJob()])) ||
         !PItem->isEquippableByRace(PChar->look.race))
     {
         return false;
@@ -3195,7 +3165,7 @@ void CheckValidEquipment(CCharEntity* PChar, bool isDelevel /* = false */)
             continue;
         }
 
-        if (PItem->getReqLvl() > (settings::get<bool>("map.DISABLE_GEAR_SCALING") ? PChar->GetMLevel() : PChar->jobs.job[static_cast<uint8>(PChar->GetMJob())]))
+        if (PItem->getReqLvl() > (settings::get<bool>("map.DISABLE_GEAR_SCALING") ? PChar->GetMLevel() : PChar->jobs.job[PChar->GetMJob()]))
         {
             UnequipItem(PChar, slotID, Recalculate::Yes, isDelevel);
             continue;
@@ -4430,7 +4400,7 @@ auto GetExpLevel(CBattleEntity* PMember) -> uint8
         CStatusEffect* PRestriction = PChar->StatusEffectContainer->GetStatusEffect(xi::StatusEffect::LevelRestriction);
         if (PRestriction && PRestriction->GetSubPower() == 1) // subPower 1 means EXP rate based on the player's true level
         {
-            return PChar->jobs.job[static_cast<uint8>(PChar->GetMJob())];
+            return PChar->jobs.job[PChar->GetMJob()];
         }
     }
 
@@ -4924,20 +4894,20 @@ void DelExperiencePoints(CCharEntity* PChar, float retainPercent, uint16 forcedX
     PChar->setCharVar("expLost", exploss);
 
     // Handle deleveling
-    if (PChar->jobs.exp[static_cast<uint8>(PChar->GetMJob())] < exploss)
+    if (PChar->jobs.exp[PChar->GetMJob()] < exploss)
     {
-        if (PChar->jobs.job[static_cast<uint8>(PChar->GetMJob())] > 1)
+        if (PChar->jobs.job[PChar->GetMJob()] > 1)
         {
             // de-level!
-            int32 lowerLevelMaxExp = GetExpNEXTLevel(PChar->jobs.job[static_cast<uint8>(PChar->GetMJob())] - 1);
-            exploss -= PChar->jobs.exp[static_cast<uint8>(PChar->GetMJob())];
-            PChar->jobs.exp[static_cast<uint8>(PChar->GetMJob())] = std::max(0, lowerLevelMaxExp - exploss);
-            PChar->jobs.job[static_cast<uint8>(PChar->GetMJob())] -= 1;
+            int32 lowerLevelMaxExp = GetExpNEXTLevel(PChar->jobs.job[PChar->GetMJob()] - 1);
+            exploss -= PChar->jobs.exp[PChar->GetMJob()];
+            PChar->jobs.exp[PChar->GetMJob()] = std::max(0, lowerLevelMaxExp - exploss);
+            PChar->jobs.job[PChar->GetMJob()] -= 1;
 
-            if (PChar->m_LevelRestriction == 0 || PChar->jobs.job[static_cast<uint8>(PChar->GetMJob())] < PChar->m_LevelRestriction)
+            if (PChar->m_LevelRestriction == 0 || PChar->jobs.job[PChar->GetMJob()] < PChar->m_LevelRestriction)
             {
-                PChar->SetMLevel(PChar->jobs.job[static_cast<uint8>(PChar->GetMJob())]);
-                PChar->SetSLevel(PChar->jobs.job[static_cast<uint8>(PChar->GetSJob())]);
+                PChar->SetMLevel(PChar->jobs.job[PChar->GetMJob()]);
+                PChar->SetSLevel(PChar->jobs.job[PChar->GetSJob()]);
             }
 
             jobpointutils::RefreshGiftMods(PChar);
@@ -4974,18 +4944,18 @@ void DelExperiencePoints(CCharEntity* PChar, float retainPercent, uint16 forcedX
                 PChar->PParty->ReloadParty();
             }
 
-            PChar->loc.zone->PushPacket(PChar, CHAR_INRANGE_SELF, std::make_unique<GP_SERV_COMMAND_BATTLE_MESSAGE2>(PChar, PChar, PChar->jobs.job[static_cast<uint8>(PChar->GetMJob())], 0, xi::MsgBasic::LevelDown));
+            PChar->loc.zone->PushPacket(PChar, CHAR_INRANGE_SELF, std::make_unique<GP_SERV_COMMAND_BATTLE_MESSAGE2>(PChar, PChar, PChar->jobs.job[PChar->GetMJob()], 0, xi::MsgBasic::LevelDown));
             luautils::OnPlayerLevelDown(PChar);
             PChar->updatemask |= UPDATE_HP;
         }
         else
         {
-            PChar->jobs.exp[static_cast<uint8>(PChar->GetMJob())] = 0;
+            PChar->jobs.exp[PChar->GetMJob()] = 0;
         }
     }
     else
     {
-        PChar->jobs.exp[static_cast<uint8>(PChar->GetMJob())] -= exploss;
+        PChar->jobs.exp[PChar->GetMJob()] -= exploss;
     }
 
     SaveCharExp(PChar, PChar->GetMJob());
@@ -5012,18 +4982,18 @@ void AddExperiencePoints(bool expFromRaise, bool awardRegionPoints, bool fromScr
     {
         exp = (uint32)(exp * settings::get<float>("map.EXP_RATE"));
     }
-    uint16 currentExp  = PChar->jobs.exp[static_cast<uint8>(PChar->GetMJob())];
+    uint16 currentExp  = PChar->jobs.exp[PChar->GetMJob()];
     bool   onLimitMode = false;
 
     // Incase player de-levels to 74 on the field
-    if (PChar->MeritMode && PChar->jobs.job[static_cast<uint8>(PChar->GetMJob())] > 74 && !expFromRaise)
+    if (PChar->MeritMode && PChar->jobs.job[PChar->GetMJob()] > 74 && !expFromRaise)
     {
         onLimitMode = true;
     }
 
     // we check if the player is level capped and max exp..
-    if (PChar->jobs.job[static_cast<uint8>(PChar->GetMJob())] > 74 && PChar->jobs.job[static_cast<uint8>(PChar->GetMJob())] >= PChar->jobs.genkai &&
-        PChar->jobs.exp[static_cast<uint8>(PChar->GetMJob())] == GetExpNEXTLevelForChar(PChar, PChar->jobs.job[static_cast<uint8>(PChar->GetMJob())]) - 1)
+    if (PChar->jobs.job[PChar->GetMJob()] > 74 && PChar->jobs.job[PChar->GetMJob()] >= PChar->jobs.genkai &&
+        PChar->jobs.exp[PChar->GetMJob()] == GetExpNEXTLevelForChar(PChar, PChar->jobs.job[PChar->GetMJob()]) - 1)
     {
         onLimitMode = true;
     }
@@ -5088,7 +5058,7 @@ void AddExperiencePoints(bool expFromRaise, bool awardRegionPoints, bool fromScr
     else
     {
         // add normal exp
-        PChar->jobs.exp[static_cast<uint8>(PChar->GetMJob())] += exp;
+        PChar->jobs.exp[PChar->GetMJob()] += exp;
     }
 
     if (!expFromRaise && !fromScripts && awardRegionPoints)
@@ -5153,11 +5123,11 @@ void AddExperiencePoints(bool expFromRaise, bool awardRegionPoints, bool fromScr
     }
 
     // Player levels up
-    if ((currentExp + exp) >= GetExpNEXTLevelForChar(PChar, PChar->jobs.job[static_cast<uint8>(PChar->GetMJob())]) && !onLimitMode)
+    if ((currentExp + exp) >= GetExpNEXTLevelForChar(PChar, PChar->jobs.job[PChar->GetMJob()]) && !onLimitMode)
     {
-        if (PChar->jobs.job[static_cast<uint8>(PChar->GetMJob())] >= PChar->jobs.genkai)
+        if (PChar->jobs.job[PChar->GetMJob()] >= PChar->jobs.genkai)
         {
-            PChar->jobs.exp[static_cast<uint8>(PChar->GetMJob())] = GetExpNEXTLevelForChar(PChar, PChar->jobs.job[static_cast<uint8>(PChar->GetMJob())]) - 1;
+            PChar->jobs.exp[PChar->GetMJob()] = GetExpNEXTLevelForChar(PChar, PChar->jobs.job[PChar->GetMJob()]) - 1;
             if (PChar->PParty && PChar->PParty->GetSyncTarget() == PChar)
             {
                 PChar->PParty->SetSyncTarget("", MsgStd::LevelSyncRemoveIneligibleExp);
@@ -5165,12 +5135,12 @@ void AddExperiencePoints(bool expFromRaise, bool awardRegionPoints, bool fromScr
         }
         else
         {
-            PChar->jobs.exp[static_cast<uint8>(PChar->GetMJob())] -= GetExpNEXTLevelForChar(PChar, PChar->jobs.job[static_cast<uint8>(PChar->GetMJob())]);
-            if (PChar->jobs.exp[static_cast<uint8>(PChar->GetMJob())] >= GetExpNEXTLevelForChar(PChar, PChar->jobs.job[static_cast<uint8>(PChar->GetMJob())] + 1))
+            PChar->jobs.exp[PChar->GetMJob()] -= GetExpNEXTLevelForChar(PChar, PChar->jobs.job[PChar->GetMJob()]);
+            if (PChar->jobs.exp[PChar->GetMJob()] >= GetExpNEXTLevelForChar(PChar, PChar->jobs.job[PChar->GetMJob()] + 1))
             {
-                PChar->jobs.exp[static_cast<uint8>(PChar->GetMJob())] = GetExpNEXTLevelForChar(PChar, PChar->jobs.job[static_cast<uint8>(PChar->GetMJob())] + 1) - 1;
+                PChar->jobs.exp[PChar->GetMJob()] = GetExpNEXTLevelForChar(PChar, PChar->jobs.job[PChar->GetMJob()] + 1) - 1;
             }
-            PChar->jobs.job[static_cast<uint8>(PChar->GetMJob())] += 1;
+            PChar->jobs.job[PChar->GetMJob()] += 1;
             if (PChar->m_PMonstrosity)
             {
                 monstrosity::HandleLevelUp(PChar);
@@ -5178,8 +5148,8 @@ void AddExperiencePoints(bool expFromRaise, bool awardRegionPoints, bool fromScr
 
             if (PChar->m_LevelRestriction == 0 || PChar->m_LevelRestriction > PChar->GetMLevel())
             {
-                PChar->SetMLevel(PChar->jobs.job[static_cast<uint8>(PChar->GetMJob())]);
-                PChar->SetSLevel(PChar->jobs.job[static_cast<uint8>(PChar->GetSJob())]);
+                PChar->SetMLevel(PChar->jobs.job[PChar->GetMJob()]);
+                PChar->SetSLevel(PChar->jobs.job[PChar->GetSJob()]);
 
                 jobpointutils::RefreshGiftMods(PChar);
                 BuildingCharSkillsTable(PChar);
@@ -5205,7 +5175,7 @@ void AddExperiencePoints(bool expFromRaise, bool awardRegionPoints, bool fromScr
             if (!expFromRaise)
             {
                 // Level up animation and message
-                PChar->loc.zone->PushPacket(PChar, CHAR_INRANGE_SELF, std::make_unique<GP_SERV_COMMAND_BATTLE_MESSAGE2>(PChar, PMob, PChar->jobs.job[static_cast<uint8>(PChar->GetMJob())], 0, xi::MsgBasic::LevelUp));
+                PChar->loc.zone->PushPacket(PChar, CHAR_INRANGE_SELF, std::make_unique<GP_SERV_COMMAND_BATTLE_MESSAGE2>(PChar, PMob, PChar->jobs.job[PChar->GetMJob()], 0, xi::MsgBasic::LevelUp));
                 // Set HP and MP to max range
                 PChar->health.hp = PChar->GetMaxHP();
                 PChar->health.mp = PChar->GetMaxMP();
@@ -5951,7 +5921,7 @@ void SaveCharJob(const CCharEntity* PChar, const xi::Job job)
         return;
     }
 
-    db::preparedStmt(db::selected(*query), PChar->jobs.unlocked, PChar->jobs.job[static_cast<uint8>(job)], PChar->id);
+    db::preparedStmt(db::selected(*query), PChar->jobs.unlocked, PChar->jobs.job[job], PChar->id);
 }
 
 void SaveCharExp(const CCharEntity* PChar, const xi::Job job)
@@ -6024,7 +5994,7 @@ void SaveCharExp(const CCharEntity* PChar, const xi::Job job)
         return;
     }
 
-    db::preparedStmt(db::selected(*query), PChar->jobs.exp[static_cast<uint8>(job)], PChar->PMeritPoints->GetMeritPoints(), PChar->PMeritPoints->GetLimitPoints(), PChar->id);
+    db::preparedStmt(db::selected(*query), PChar->jobs.exp[job], PChar->PMeritPoints->GetMeritPoints(), PChar->PMeritPoints->GetLimitPoints(), PChar->id);
 }
 
 void SaveCharSkills(const CCharEntity* PChar, const uint8 skillID)

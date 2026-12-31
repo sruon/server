@@ -198,8 +198,8 @@ auto LoadTrust(CCharEntity* PMaster, uint32 TrustID) -> CTrustEntity*
     PTrust->modelHitboxSize = attributes.Hitbox.value_or(0) / 10.0f;
     PTrust->m_EcoSystem     = mobutils::GetSpeciesData(record.Species).Ecosystem;
 
-    PTrust->SetMJob(std::to_underlying(attributes.MainJob.value_or(xi::Job::NONE)));
-    PTrust->SetSJob(std::to_underlying(attributes.SubJob.value_or(xi::Job::NONE)));
+    PTrust->SetMJob(attributes.MainJob.value_or(xi::Job::NONE));
+    PTrust->SetSJob(attributes.SubJob.value_or(xi::Job::NONE));
 
     // assume level matches master
     PTrust->SetMLevel(PMaster->GetMLevel());

@@ -580,11 +580,11 @@ void applySpeciesState(CCharEntity* PChar)
     const auto monstrosityId = PChar->m_PMonstrosity->MonstrosityId;
     const auto speciesLevel  = std::max<uint8>(1, PChar->m_PMonstrosity->levels[monstrosityId]);
 
-    PChar->m_PMonstrosity->levels[monstrosityId]      = speciesLevel;
-    PChar->jobs.job[static_cast<uint8>(xi::Job::MON)] = speciesLevel;
+    PChar->m_PMonstrosity->levels[monstrosityId] = speciesLevel;
+    PChar->jobs.job[xi::Job::MON]                = speciesLevel;
 
     // Retail reports MON as the sub job too, at the same level.
-    PChar->SetSJob(static_cast<uint8>(xi::Job::MON));
+    PChar->SetSJob(xi::Job::MON);
     PChar->SetMLevel(speciesLevel);
     PChar->SetSLevel(speciesLevel);
 
@@ -679,7 +679,7 @@ auto changeSpecies(CCharEntity* PChar, const uint16 speciesCode) -> Maybe<bool>
         applySpeciesState(PChar);
 
         // JP wiki: a new family starts from zero exp, and switching back does not restore it. A variant keeps it.
-        PChar->jobs.exp[static_cast<uint8>(xi::Job::MON)] = 0;
+        PChar->jobs.exp[xi::Job::MON] = 0;
 
         // Retail keeps instincts equipped across species, unless the new level cannot afford them.
         std::ignore = unequipInstinctsOverLimit(PChar);
@@ -1582,7 +1582,7 @@ auto monstrosity::GetEvasionSkill(const CCharEntity* PChar) -> uint16
 void monstrosity::HandleLevelUp(CCharEntity* PChar)
 {
     // The MON job level has already been raised by this point.
-    const auto mLvl = PChar->jobs.job[static_cast<uint8>(xi::Job::MON)];
+    const auto mLvl = PChar->jobs.job[xi::Job::MON];
 
     PChar->m_PMonstrosity->levels[PChar->m_PMonstrosity->MonstrosityId] = mLvl;
 

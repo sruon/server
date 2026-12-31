@@ -414,8 +414,8 @@ public:
     // Player Jobs and Levels
     auto getMainJob() -> xi::Job;
     auto getSubJob() -> xi::Job;
-    void changeJob(uint8 newJob);
-    void changesJob(uint8 subJob);
+    void changeJob(xi::Job newJob);
+    void changesJob(xi::Job subJob);
     void unlockJob(xi::Job JobID);
     auto hasJob(xi::Job job) -> bool;
 

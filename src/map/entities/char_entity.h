@@ -81,14 +81,15 @@ class CTreasurePool;
 
 struct jobs_t
 {
-    uint32 unlocked;         // a bit field of the jobs unlocked. The bit indices are stored inside of of the JOBTYPE enumeration
-    uint8  job[MAX_JOBTYPE]; // the current levels of each of the jobs from above
-    uint16 exp[MAX_JOBTYPE]; // the experience points for each of the jobs above
-    uint8  genkai;           // the maximum genkai level achieved
+    uint32                               unlocked; // a bit field of the jobs unlocked. The bit indices are stored inside of of the JOBTYPE enumeration
+    xi::data::EnumArray<xi::Job, uint8>  job;      // the current levels of each of the jobs from above
+    xi::data::EnumArray<xi::Job, uint16> exp;      // the experience points for each of the jobs above
+    uint8                                genkai;   // the maximum genkai level achieved
 };
 
-// jobs_t::unlocked is a bit per job.
+// jobs_t::unlocked is a bit per job, and packet 0x01B copies jobs_t::job as raw bytes.
 static_assert(MAX_JOBTYPE <= 32);
+static_assert(sizeof(jobs_t::job) == MAX_JOBTYPE);
 
 // Jeuno and Selbina/Rabao fame are derived
 struct Fame

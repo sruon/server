@@ -86,21 +86,21 @@ void GP_CLI_COMMAND_MYROOM_JOB::process(MapSession* PSession, CCharEntity* PChar
         PChar->resetPetZoningInfo();
 
         charutils::RemoveAllEquipment(PChar);
-        PChar->SetMJob(this->MainJobIndex);
+        PChar->SetMJob(static_cast<xi::Job>(this->MainJobIndex));
 
         // New main matches the current sub, swap them like retail.
         if (PChar->GetSJob() == PChar->GetMJob())
         {
-            PChar->SetSJob(static_cast<uint8>(prevMainJob));
+            PChar->SetSJob(prevMainJob);
         }
 
-        PChar->SetMLevel(PChar->jobs.job[static_cast<uint8>(PChar->GetMJob())]);
-        PChar->SetSLevel(PChar->jobs.job[static_cast<uint8>(PChar->GetSJob())]);
+        PChar->SetMLevel(PChar->jobs.job[PChar->GetMJob()]);
+        PChar->SetSLevel(PChar->jobs.job[PChar->GetSJob()]);
 
         // If removing RemoveAllEquipment, please add a charutils::CheckUnarmedItem(PChar) if main hand is empty.
         puppetutils::LoadAutomaton(PChar);
 
-        bool canUseMeritMode = PChar->jobs.job[static_cast<uint8>(PChar->GetMJob())] >= 75 && charutils::hasKeyItem(PChar, xi::KeyItem::LimitBreaker);
+        bool canUseMeritMode = PChar->jobs.job[PChar->GetMJob()] >= 75 && charutils::hasKeyItem(PChar, xi::KeyItem::LimitBreaker);
         if (!canUseMeritMode && PChar->MeritMode)
         {
             if (db::preparedStmt("UPDATE char_exp SET mode = ? WHERE charid = ? LIMIT 1", 0, PChar->id))
@@ -118,8 +118,8 @@ void GP_CLI_COMMAND_MYROOM_JOB::process(MapSession* PSession, CCharEntity* PChar
     {
         PChar->resetPetZoningInfo();
 
-        PChar->SetSJob(this->SupportJobIndex);
-        PChar->SetSLevel(PChar->jobs.job[static_cast<uint8>(PChar->GetSJob())]);
+        PChar->SetSJob(static_cast<xi::Job>(this->SupportJobIndex));
+        PChar->SetSLevel(PChar->jobs.job[PChar->GetSJob()]);
 
         puppetutils::LoadAutomaton(PChar);
     }

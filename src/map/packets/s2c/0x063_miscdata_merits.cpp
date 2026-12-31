@@ -56,10 +56,10 @@ GP_SERV_COMMAND_MISCDATA::MERITS::MERITS(CCharEntity* PChar)
         packet.bluBonus = bluePointBonus;
     }
 
-    const bool atMaxLevelLimit = PChar->jobs.job[static_cast<uint8>(PChar->GetMJob())] >= PChar->jobs.genkai;
-    const bool hasCappedXp     = PChar->jobs.exp[static_cast<uint8>(PChar->GetMJob())] == (charutils::GetExpNEXTLevelForChar(PChar, PChar->jobs.job[static_cast<uint8>(PChar->GetMJob())]) - 1);
+    const bool atMaxLevelLimit = PChar->jobs.job[PChar->GetMJob()] >= PChar->jobs.genkai;
+    const bool hasCappedXp     = PChar->jobs.exp[PChar->GetMJob()] == (charutils::GetExpNEXTLevelForChar(PChar, PChar->jobs.job[PChar->GetMJob()]) - 1);
 
-    packet.canUseMeritMode     = PChar->jobs.job[static_cast<uint8>(PChar->GetMJob())] >= 75 && charutils::hasKeyItem(PChar, xi::KeyItem::LimitBreaker);
+    packet.canUseMeritMode     = PChar->jobs.job[PChar->GetMJob()] >= 75 && charutils::hasKeyItem(PChar, xi::KeyItem::LimitBreaker);
     packet.xpCappedOrMeritMode = (atMaxLevelLimit && hasCappedXp) || PChar->MeritMode;
     packet.meritModeEnabled    = packet.canUseMeritMode && PChar->MeritMode;
     packet.maxMeritPoints      = settings::get<uint8>("map.MAX_MERIT_POINTS") + PChar->PMeritPoints->GetMeritValue(xi::Merit::MaxMerit, PChar);

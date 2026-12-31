@@ -189,12 +189,12 @@ void ApplySpecies(CMobEntity* PMob, const xi::data::MobAttributesData& attribute
 
     if (attributes.MainJob)
     {
-        PMob->SetMJob(static_cast<uint8>(*attributes.MainJob));
+        PMob->SetMJob(*attributes.MainJob);
     }
 
     if (attributes.SubJob)
     {
-        PMob->SetSJob(static_cast<uint8>(*attributes.SubJob));
+        PMob->SetSJob(*attributes.SubJob);
     }
 
     PMob->m_Aggro         = attributes.Aggressive;

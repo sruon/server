@@ -1169,8 +1169,8 @@ void CParty::SetSyncTarget(const std::string& MemberName, MsgStd message)
             // At level 75 and up, players with a full EXP bar can still earn limit points.
             // https://www.playonline.com/pcd/verup/ff11/detail/3654/detail.html
             // https://www.playonline.com/pcd/verup/ff11us/detail/3661/detail.html
-            else if (PChar->jobs.job[static_cast<uint8>(PChar->GetMJob())] < 75 && PChar->jobs.job[static_cast<uint8>(PChar->GetMJob())] >= PChar->jobs.genkai &&
-                     PChar->jobs.exp[static_cast<uint8>(PChar->GetMJob())] >= charutils::GetExpNEXTLevelForChar(PChar, PChar->jobs.job[static_cast<uint8>(PChar->GetMJob())]) - 1)
+            else if (PChar->jobs.job[PChar->GetMJob()] < 75 && PChar->jobs.job[PChar->GetMJob()] >= PChar->jobs.genkai &&
+                     PChar->jobs.exp[PChar->GetMJob()] >= charutils::GetExpNEXTLevelForChar(PChar, PChar->jobs.job[PChar->GetMJob()]) - 1)
             {
                 static_cast<CCharEntity*>(GetLeader())->pushPacket<GP_SERV_COMMAND_BATTLE_MESSAGE>(static_cast<CCharEntity*>(GetLeader()), static_cast<CCharEntity*>(GetLeader()), 0, 0, MsgStd::LevelSyncIneligibleForExp);
                 return;
@@ -1340,7 +1340,7 @@ void CParty::DisableSync()
 void CParty::RefreshSync()
 {
     CCharEntity* sync      = static_cast<CCharEntity*>(m_PSyncTarget);
-    uint8        syncLevel = sync->jobs.job[static_cast<uint8>(sync->GetMJob())];
+    uint8        syncLevel = sync->jobs.job[sync->GetMJob()];
     if (syncLevel < 10)
     {
         SetSyncTarget("", MsgStd::LevelSyncRemoveLowLevel);
@@ -1356,13 +1356,13 @@ void CParty::RefreshSync()
 
         uint8 NewMLevel = 0;
 
-        if (syncLevel < member->jobs.job[static_cast<uint8>(member->GetMJob())])
+        if (syncLevel < member->jobs.job[member->GetMJob()])
         {
             NewMLevel = syncLevel;
         }
         else
         {
-            NewMLevel = member->jobs.job[static_cast<uint8>(member->GetMJob())];
+            NewMLevel = member->jobs.job[member->GetMJob()];
         }
 
         CStatusEffect* syncEffect = member->StatusEffectContainer->GetStatusEffect(xi::StatusEffect::LevelSync);
@@ -1388,7 +1388,7 @@ void CParty::RefreshSync()
         {
             charutils::RemoveAllEquipMods(member);
             member->SetMLevel(NewMLevel);
-            member->SetSLevel(member->jobs.job[static_cast<uint8>(member->GetSJob())]);
+            member->SetSLevel(member->jobs.job[member->GetSJob()]);
             charutils::ApplyAllEquipMods(member);
 
             blueutils::ValidateBlueSpells(member);

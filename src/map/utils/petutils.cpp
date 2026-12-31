@@ -168,8 +168,8 @@ void LoadPetList()
         Pet->modelSize       = attributes.ModelSize.value_or(0);
         Pet->modelHitboxSize = attributes.Hitbox.value_or(0) / 10.0f;
         Pet->m_Species       = entry.Species;
-        Pet->mJob            = std::to_underlying(attributes.MainJob.value_or(xi::Job::NONE));
-        Pet->sJob            = std::to_underlying(attributes.SubJob.value_or(xi::Job::NONE));
+        Pet->mJob            = attributes.MainJob.value_or(xi::Job::NONE);
+        Pet->sJob            = attributes.SubJob.value_or(xi::Job::NONE);
         Pet->m_Element       = entry.Element;
 
         Pet->EcoSystem = species.Ecosystem;

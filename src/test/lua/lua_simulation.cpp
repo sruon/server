@@ -664,11 +664,11 @@ auto CLuaSimulation::spawnPlayer(sol::optional<sol::table> params) -> CLuaClient
 {
     TracyZoneScoped;
 
-    auto                 zoneId = xi::ZoneId::GmHome;
-    auto                 race   = CharRace::HumeMale;
-    sol::optional<uint8> job;
-    sol::optional<uint8> level;
-    bool                 isNewPlayer = false;
+    auto                   zoneId = xi::ZoneId::GmHome;
+    auto                   race   = CharRace::HumeMale;
+    sol::optional<xi::Job> job;
+    sol::optional<uint8>   level;
+    bool                   isNewPlayer = false;
 
     if (params.has_value())
     {
@@ -676,7 +676,7 @@ auto CLuaSimulation::spawnPlayer(sol::optional<sol::table> params) -> CLuaClient
 
         zoneId      = static_cast<xi::ZoneId>(paramTable.get_or("zone", static_cast<uint16>(xi::ZoneId::GmHome)));
         race        = static_cast<CharRace>(paramTable.get_or("race", static_cast<uint8>(CharRace::HumeMale)));
-        job         = paramTable.get<sol::optional<uint8>>("job");
+        job         = paramTable.get<sol::optional<xi::Job>>("job");
         level       = paramTable.get<sol::optional<uint8>>("level");
         isNewPlayer = paramTable.get_or("new", false);
     }

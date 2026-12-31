@@ -1782,26 +1782,26 @@ auto CBattleEntity::GetSLevel() const -> uint8
     return m_slvl;
 }
 
-void CBattleEntity::SetMJob(uint8 mjob)
+void CBattleEntity::SetMJob(const xi::Job mjob)
 {
-    if (mjob == 0 || mjob >= MAX_JOBTYPE)
+    if (mjob == xi::Job::NONE || std::to_underlying(mjob) >= MAX_JOBTYPE)
     {
-        ShowWarning("Invalid Job Type passed to function (%d).", mjob);
+        ShowWarningFmt("Invalid Job Type passed to function ({}).", mjob);
         return;
     }
 
-    m_mjob = static_cast<xi::Job>(mjob);
+    m_mjob = mjob;
 }
 
-void CBattleEntity::SetSJob(uint8 sjob)
+void CBattleEntity::SetSJob(const xi::Job sjob)
 {
-    if (sjob >= MAX_JOBTYPE)
+    if (std::to_underlying(sjob) >= MAX_JOBTYPE)
     {
-        ShowWarning("sjob (%d) exceeds MAX_JOBTYPE", sjob);
+        ShowWarningFmt("sjob ({}) exceeds MAX_JOBTYPE", sjob);
         return;
     }
 
-    m_sjob = static_cast<xi::Job>(sjob);
+    m_sjob = sjob;
 }
 
 void CBattleEntity::SetMLevel(uint8 mlvl)

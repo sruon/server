@@ -1586,12 +1586,12 @@ end
 function CBaseEntity:getSubJob()
 end
 
----@param newJob integer
+---@param newJob xi.job
 ---@return nil
 function CBaseEntity:changeJob(newJob)
 end
 
----@param subJob integer
+---@param subJob xi.job
 ---@return nil
 function CBaseEntity:changesJob(subJob)
 end

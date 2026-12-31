@@ -69,7 +69,7 @@ CCharSyncPacket::CCharSyncPacket(CCharEntity* PChar, const CharSyncRecipient rec
         }
 
         ref<uint8>(0x24) = PChar->moghouse().isOpen(); // MogHouseFlag - Open to visitors
-        ref<uint8>(0x25) = PChar->jobs.job[static_cast<uint8>(PChar->GetMJob())];
+        ref<uint8>(0x25) = PChar->jobs.job[PChar->GetMJob()];
     }
 
     // MogExpansionFlag - Is 2nd floor unlocked, the owner's when visiting

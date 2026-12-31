@@ -174,8 +174,8 @@ public:
     auto GetMLevel() const -> uint8;
     auto GetSLevel() const -> uint8;
 
-    void SetMJob(uint8 mjob);
-    void SetSJob(uint8 sjob);
+    void SetMJob(xi::Job mjob);
+    void SetSJob(xi::Job sjob);
     void SetMLevel(uint8 mlvl);
     void SetSLevel(uint8 slvl);
 
