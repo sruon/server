@@ -74,7 +74,7 @@ auto PetSkillDistanceCheck(CCharEntity* PChar, CBaseEntity* PTarget, const CAbil
             return false;
         }
     }
-    else if (PPetSkill->getMobSkillID() > 0)
+    else if (PPetSkill->getMobSkillID() != xi::MobSkill::None)
     {
         // Jug pet skills:
         // 1 - PC must be within 4y + hitboxes from pet
@@ -285,7 +285,7 @@ auto CAbilityState::CanUseAbility() const -> bool
         {
             // TODO: Rework the way abilities and pet abilities are laid out so it can all go through the same block and have the pet special checks done in lua
             const CPetSkill* PPetSkill = PAbility->isPetAbility() ? battleutils::GetPetSkill(std::to_underlying(PAbility->getID())) : nullptr;
-            if (PPetSkill && !isLuopanAbility && (PPetSkill->isBloodPactRage() || PPetSkill->isBloodPactWard() || PPetSkill->getMobSkillID() > 0))
+            if (PPetSkill && !isLuopanAbility && (PPetSkill->isBloodPactRage() || PPetSkill->isBloodPactWard() || PPetSkill->getMobSkillID() != xi::MobSkill::None))
             {
                 if (!PetSkillDistanceCheck(PChar, PTarget, PAbility))
                 {

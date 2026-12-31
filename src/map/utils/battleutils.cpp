@@ -105,10 +105,10 @@ std::array<CWeaponSkill*, MAX_WEAPONSKILL_ID> g_PWeaponSkillList; // Holds all W
 std::array<CMobSkill*, MAX_MOBSKILL_ID>       g_PMobSkillList;    // List of mob skills
 HashMap<uint32, CPetSkill*>                   g_PPetSkillList;    // List of pet skills
 
-std::array<std::list<CWeaponSkill*>, MAX_SKILLTYPE>   g_PWeaponSkillsList;
-HashMap<xi::MobSkillList, xi::data::MobSkillListData> g_MobSkillLists;        // Mob skill lists from data/mob_skill_lists.yaml, then templates with their own skills
-uint16                                                g_NextMobSkillListId{}; // ID for the next template list, above every list in the file
-xi::data::AnimationLocks                              g_AnimationLocks;       // Caster lock per animation, for mob skills resolved when they finish
+xi::data::EnumArray<xi::SkillType, std::list<CWeaponSkill*>, MAX_SKILLTYPE> g_PWeaponSkillsList;
+HashMap<xi::MobSkillList, xi::data::MobSkillListData>                       g_MobSkillLists;        // Mob skill lists from data/mob_skill_lists.yaml, then templates with their own skills
+uint16                                                                      g_NextMobSkillListId{}; // ID for the next template list, above every list in the file
+xi::data::AnimationLocks                                                    g_AnimationLocks;       // Caster lock per animation, for mob skills resolved when they finish
 
 auto findMobSkillList(const xi::MobSkillList listId) -> const xi::data::MobSkillListData&
 {
@@ -170,17 +170,17 @@ void LoadWeaponSkillsList()
 
         PWeaponSkill->setName(entry.Name);
 
-        std::array<uint8, MAX_JOBTYPE> jobs{};
+        std::bitset<MAX_JOBTYPE> jobs;
         for (const auto job : entry.Jobs)
         {
-            jobs[std::to_underlying(job)] = 1;
+            jobs.set(std::to_underlying(job));
         }
 
-        PWeaponSkill->setJob(jobs);
+        PWeaponSkill->setJobs(jobs);
 
-        PWeaponSkill->setType(std::to_underlying(entry.Skill));
+        PWeaponSkill->setType(entry.Skill);
         PWeaponSkill->setSkillLevel(entry.Level);
-        PWeaponSkill->setElement(std::to_underlying(entry.Element));
+        PWeaponSkill->setElement(entry.Element);
         PWeaponSkill->setAnimationId(entry.Animation);
         PWeaponSkill->setAnimationTime(animationLocks.find(xi::ActionCategory::SkillFinish, entry.Animation).value_or(std::chrono::milliseconds(2000)));
         PWeaponSkill->setRange(entry.Range);
@@ -328,13 +328,13 @@ void LoadPetSkillsList()
         PPetSkill->setMsg(entry.Message);
         PPetSkill->setFlag(entry.Flags);
         PPetSkill->setParam(entry.Param);
-        PPetSkill->setSkillFinishCategory(std::to_underlying(entry.Category));
-        PPetSkill->setKnockback(std::to_underlying(entry.Knockback));
+        PPetSkill->setSkillFinishCategory(entry.Category);
+        PPetSkill->setKnockback(entry.Knockback);
 
         std::array<xi::SkillchainType, 3> skillchains{};
         std::ranges::copy(entry.Skillchain, skillchains.begin());
         PPetSkill->setSkillchains(skillchains);
-        PPetSkill->setMobSkillID(std::to_underlying(entry.MobSkill));
+        PPetSkill->setMobSkillID(entry.MobSkill);
         g_PPetSkillList[PPetSkill->getID()] = PPetSkill;
 
         auto filename = fmt::format("./scripts/actions/abilities/pets/{}.lua", PPetSkill->getName());
@@ -422,11 +422,11 @@ auto isValidSelfTargetWeaponskill(int wsid) -> bool
 
 auto CanUseWeaponskill(CCharEntity* PChar, CWeaponSkill* PSkill) -> bool
 {
-    return ((PSkill->getSkillLevel() > 0 && PChar->GetSkill(static_cast<xi::SkillType>(PSkill->getType())) >= PSkill->getSkillLevel() &&
+    return ((PSkill->getSkillLevel() > 0 && PChar->GetSkill(PSkill->getType()) >= PSkill->getSkillLevel() &&
              (PSkill->getUnlockId() == 0 || charutils::hasLearnedWeaponskill(PChar, PSkill->getUnlockId()))) ||
             (PSkill->getSkillLevel() == 0 && (PSkill->getUnlockId() == 0 ||
                                               (charutils::hasLearnedWeaponskill(PChar, PSkill->getUnlockId()) && PChar->GetMLevel() >= 75)))) &&
-           (PSkill->getJob(PChar->GetMJob()) > 0 || (PSkill->getJob(PChar->GetSJob()) > 0 && !PSkill->mainOnly()));
+           (PSkill->hasJob(PChar->GetMJob()) || (PSkill->hasJob(PChar->GetSJob()) && !PSkill->mainOnly()));
 }
 
 /************************************************************************
@@ -484,7 +484,7 @@ auto GetWeaponSkills(uint8 skill) -> const std::list<CWeaponSkill*>&
     if (skill >= MAX_SKILLTYPE)
     {
         ShowWarning("Skill (%d) exceeds MAX_SKILLTYPE", skill);
-        return g_PWeaponSkillsList[static_cast<uint8>(xi::SkillType::None)];
+        return g_PWeaponSkillsList[xi::SkillType::None];
     }
 
     return g_PWeaponSkillsList[skill];

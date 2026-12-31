@@ -32,7 +32,7 @@
 class CTrait
 {
 public:
-    CTrait(uint16 id);
+    CTrait(xi::Trait id);
     virtual ~CTrait() = default;
 
     DISALLOW_COPY_AND_MOVE(CTrait);

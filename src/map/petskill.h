@@ -26,6 +26,8 @@
 #include "ability.h"
 #include "common/cbasetypes.h"
 #include "common/mmo.h"
+#include "data/enums/action_category.h"
+#include "data/enums/mob_skill.h"
 #include "data/enums/mob_skill_flag.h"
 #include "data/enums/skillchain_type.h"
 #include "data/enums/target_type.h"
@@ -47,7 +49,7 @@ public:
 
     auto getID() const -> uint16;
     auto getAnimationID() const -> ActionAnimation;
-    auto getMobSkillID() const -> uint16;
+    auto getMobSkillID() const -> xi::MobSkill;
     auto getAoe() const -> uint8;
     auto getDistance() const -> float;
     auto getActivationTime() const -> timer::duration;
@@ -72,14 +74,14 @@ public:
 
     void setID(uint16 id);
     void setAnimationID(uint16 aid);
-    void setMobSkillID(uint16 skillID);
+    void setMobSkillID(xi::MobSkill skillID);
     void setAoe(uint8 aoe);
     void setRadius(uint8 radius);
     void setDistance(float distance);
     void setFlag(xi::MobSkillFlag flag);
     void setActivationTime(timer::duration ActivationTime);
     void setMsg(xi::MsgBasic msg);
-    void setSkillFinishCategory(uint8 category);
+    void setSkillFinishCategory(xi::ActionCategory category);
     void setValidTargets(xi::TargetType targ);
     void setTP(int16 tp);
     void setHP(int32 hp);
@@ -88,7 +90,7 @@ public:
     void setPrimaryTargetID(uint32 targid);
     void setFinalAnimationSub(uint8 newAnimationSub);
     void setParam(int16 value);
-    void setKnockback(uint8 knockback);
+    void setKnockback(Knockback knockback);
     void setSkillchains(const std::array<xi::SkillchainType, 3>& skillchains);
     void setAttackType(xi::AttackType attackType);
     void setCritical(bool isCritical);
@@ -99,7 +101,7 @@ public:
 private:
     uint16                            m_ID;
     uint16                            m_AnimID;     // animation id
-    uint16                            m_MobSkillID; // mobskill id for jug petskill packet to use instead of JA ability ID
+    xi::MobSkill                      m_MobSkillID; // mobskill id for jug petskill packet to use instead of JA ability ID
     std::string                       m_name;
     uint8                             m_Aoe;
     uint8                             m_Radius{ 0 };
@@ -109,8 +111,8 @@ private:
     xi::MsgBasic                      m_Message; // message param, scripters can edit this depending on self/resist/etc.
     xi::MobSkillFlag                  m_Flag;
     int16                             m_Param;
-    uint8                             m_SkillFinishCategory;
-    uint8                             m_knockback; // knockback value (0-7)
+    xi::ActionCategory                m_SkillFinishCategory;
+    Knockback                         m_knockback; // knockback value (0-7)
     std::array<xi::SkillchainType, 3> m_skillchains{};
     xi::AttackType                    m_attackType{ xi::AttackType::None };
     bool                              m_isCritical{ false };

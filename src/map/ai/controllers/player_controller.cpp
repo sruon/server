@@ -143,7 +143,7 @@ auto CPlayerController::WeaponSkill(EntityId target, uint16 wsid) -> bool
             return false;
         }
 
-        if (static_cast<xi::SkillType>(PWeaponSkill->getType()) == xi::SkillType::Archery || static_cast<xi::SkillType>(PWeaponSkill->getType()) == xi::SkillType::Marksmanship)
+        if (PWeaponSkill->getType() == xi::SkillType::Archery || PWeaponSkill->getType() == xi::SkillType::Marksmanship)
         {
             auto* PItem  = dynamic_cast<CItemWeapon*>(PChar->getEquip(SLOT_AMMO));
             auto* weapon = dynamic_cast<CItemWeapon*>(PChar->m_Weapons[SLOT_RANGED]);

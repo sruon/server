@@ -87,8 +87,8 @@ auto CPetSkillState::init() -> StateErrorOr<void>
                     .actorId = targetID,
                     .results = {
                         {
-                            .param     = m_PSkill->getMobSkillID() > 0 ? m_PSkill->getMobSkillID() : m_PSkill->getID(),
-                            .messageID = m_PSkill->getMobSkillID() > 0 ? xi::MsgBasic::ReadiesWs : xi::MsgBasic::ReadiesSkill2,
+                            .param     = m_PSkill->getMobSkillID() != xi::MobSkill::None ? std::to_underlying(m_PSkill->getMobSkillID()) : m_PSkill->getID(),
+                            .messageID = m_PSkill->getMobSkillID() != xi::MobSkill::None ? xi::MsgBasic::ReadiesWs : xi::MsgBasic::ReadiesSkill2,
                         },
                     },
                 },

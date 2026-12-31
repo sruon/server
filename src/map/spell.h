@@ -26,6 +26,7 @@
 #include "data/enums/content.h"
 #include "data/enums/element.h"
 #include "data/enums/job.h"
+#include "data/enums/mob_skill.h"
 #include "data/enums/skill_type.h"
 #include "data/enums/spell.h"
 #include "data/enums/spell_aoe.h"
@@ -192,7 +193,7 @@ namespace spell
 
 void LoadSpellList();
 
-auto GetSpellByMonsterSkillId(uint16 SkillID) -> CSpell*;
+auto GetSpellByMonsterSkillId(xi::MobSkill SkillID) -> CSpell*;
 auto GetSpell(xi::Spell spellId) -> CSpell*;
 auto CanUseSpell(CBattleEntity* PCaster, xi::Spell spellId) -> bool;
 auto CanUseSpell(CBattleEntity* PCaster, CSpell* PSpell) -> bool;

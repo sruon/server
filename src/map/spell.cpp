@@ -22,6 +22,8 @@
 #include <array>
 #include <cstring>
 
+#include "common/types/hash_map.h"
+
 #include "data/datasets/animation_locks/dataset.h"
 #include "data/datasets/spells/dataset.h"
 
@@ -464,8 +466,8 @@ namespace spell
 namespace
 {
 
-std::array<CSpell*, MAX_SPELL_ID> PSpellList;           // spell list
-std::map<uint16, uint16>          PMobSkillToBlueSpell; // maps the skill id (key) to spell id (value).
+xi::data::EnumArray<xi::Spell, CSpell*, MAX_SPELL_ID> PSpellList;           // spell list
+HashMap<xi::MobSkill, xi::Spell>                      PMobSkillToBlueSpell; // maps the skill id (key) to spell id (value).
 
 void SetBlueMagic(CBlueSpell* PSpell, const xi::data::BlueMagicData& data)
 {
@@ -497,7 +499,7 @@ void SetBlueMagic(CBlueSpell* PSpell, const xi::data::BlueMagicData& data)
 
     for (const auto mobSkill : data.LearnedFrom)
     {
-        PMobSkillToBlueSpell.emplace(std::to_underlying(mobSkill), std::to_underlying(PSpell->getID()));
+        PMobSkillToBlueSpell.emplace(mobSkill, PSpell->getID());
     }
 }
 
@@ -555,7 +557,7 @@ void LoadSpellList()
             SetBlueMagic(static_cast<CBlueSpell*>(PSpell), *entry.BlueMagic);
         }
 
-        PSpellList[std::to_underlying(entry.Id)] = PSpell;
+        PSpellList[entry.Id] = PSpell;
 
         std::string switchKey = "";
         switch (PSpell->getSpellGroup())
@@ -612,21 +614,17 @@ void LoadSpellList()
     }
 }
 
-auto GetSpellByMonsterSkillId(uint16 SkillID) -> CSpell*
+auto GetSpellByMonsterSkillId(const xi::MobSkill SkillID) -> CSpell*
 {
-    std::map<uint16, uint16>::iterator it = PMobSkillToBlueSpell.find(SkillID);
+    const auto it = PMobSkillToBlueSpell.find(SkillID);
     if (it == PMobSkillToBlueSpell.end())
     {
         return nullptr;
     }
-    else
-    {
-        uint16 spellId = it->second;
 
-        // False positive: this is CSpell*, so it's OK
-        // cppcheck-suppress CastIntegerToAddressAtReturn
-        return PSpellList[spellId];
-    }
+    // False positive: this is CSpell*, so it's OK
+    // cppcheck-suppress CastIntegerToAddressAtReturn
+    return PSpellList[it->second];
 }
 
 // Get Spell By ID
@@ -824,7 +822,7 @@ auto CanUseSpellWith(xi::Spell spellId, xi::Job job, uint8 level) -> bool
 {
     if (GetSpell(spellId) != nullptr)
     {
-        uint8 jobMLevel = PSpellList[static_cast<size_t>(spellId)]->getJob(job);
+        uint8 jobMLevel = PSpellList[spellId]->getJob(job);
 
         return level > jobMLevel;
     }

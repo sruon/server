@@ -21,9 +21,13 @@
 
 #pragma once
 
+#include <bitset>
+
 #include <array>
 
 #include "common/cbasetypes.h"
+#include "data/enums/element.h"
+#include "data/enums/skill_type.h"
 #include "data/enums/skillchain_type.h"
 
 #include "entities/battle_entity.h"
@@ -37,10 +41,10 @@ public:
     CWeaponSkill(uint16 id);
 
     auto getID() const -> uint16;
-    auto getJob(xi::Job JobID) -> uint8;
+    auto hasJob(xi::Job job) const -> bool;
     auto getSkillLevel() const -> uint16;
     auto getRange() const -> float;
-    auto getElement() const -> uint8;
+    auto getElement() const -> xi::Element;
     auto isElemental() const -> bool;
 
     auto isAoE() const -> bool;
@@ -49,20 +53,20 @@ public:
     auto getRadius() const -> float;
     auto getAnimationId() const -> ActionAnimation;
     auto getAnimationTime() -> timer::duration;
-    auto getType() const -> uint8;
+    auto getType() const -> xi::SkillType;
     auto getUnlockId() const -> uint8;
 
     void setID(uint16 id);
-    void setJob(const std::array<uint8, MAX_JOBTYPE>& jobs);
+    void setJobs(const std::bitset<MAX_JOBTYPE>& jobs);
     void setSkillLevel(uint16 level);
     void setRange(float range);
-    void setElement(uint8 element);
+    void setElement(xi::Element element);
     void setSkillchains(const std::array<xi::SkillchainType, 3>& skillchains);
     void setAoe(uint8 aoe);
     void setRadius(float radius);
     void setAnimationId(uint8 id);
     void setAnimationTime(timer::duration time);
-    void setType(uint8 type);
+    void setType(xi::SkillType type);
     void setMainOnly(uint8 main);
     void setUnlockId(uint8 id);
 
@@ -73,12 +77,12 @@ public:
 
 private:
     uint16                            m_ID;
-    uint8                             m_TypeID;
-    std::array<uint8, MAX_JOBTYPE>    m_Job{};
+    xi::SkillType                     m_TypeID{};
+    std::bitset<MAX_JOBTYPE>          m_Jobs{};
     uint16                            m_Skilllevel;
     uint8                             m_AnimationId;
     timer::duration                   m_AnimationTime{};
-    uint8                             m_Element;
+    xi::Element                       m_Element{};
     std::array<xi::SkillchainType, 3> m_skillchains{};
     float                             m_Range;
     uint8                             m_AOE;

@@ -23,10 +23,8 @@
 
 CWeaponSkill::CWeaponSkill(const uint16 id)
 : m_ID(id)
-, m_TypeID(0)
 , m_Skilllevel(0)
 , m_AnimationId(0)
-, m_Element(0)
 , m_Range(0)
 , m_AOE(0)
 , m_mainOnly(0)
@@ -39,7 +37,7 @@ void CWeaponSkill::setID(uint16 id)
     m_ID = id;
 }
 
-void CWeaponSkill::setType(uint8 type)
+void CWeaponSkill::setType(const xi::SkillType type)
 {
     m_TypeID = type;
 }
@@ -64,9 +62,9 @@ void CWeaponSkill::setUnlockId(uint8 id)
     m_unlockId = id;
 }
 
-void CWeaponSkill::setJob(const std::array<uint8, MAX_JOBTYPE>& jobs)
+void CWeaponSkill::setJobs(const std::bitset<MAX_JOBTYPE>& jobs)
 {
-    m_Job = jobs;
+    m_Jobs = jobs;
 }
 
 void CWeaponSkill::setSkillLevel(uint16 level)
@@ -79,7 +77,7 @@ auto CWeaponSkill::getName() -> const std::string&
     return m_name;
 }
 
-void CWeaponSkill::setElement(uint8 element)
+void CWeaponSkill::setElement(const xi::Element element)
 {
     m_Element = element;
 }
@@ -129,7 +127,7 @@ auto CWeaponSkill::getID() const -> uint16
     return m_ID;
 }
 
-auto CWeaponSkill::getType() const -> uint8
+auto CWeaponSkill::getType() const -> xi::SkillType
 {
     return m_TypeID;
 }
@@ -139,9 +137,9 @@ auto CWeaponSkill::getUnlockId() const -> uint8
     return m_unlockId;
 }
 
-auto CWeaponSkill::getJob(xi::Job job) -> uint8
+auto CWeaponSkill::hasJob(const xi::Job job) const -> bool
 {
-    return m_Job[static_cast<uint8>(job)];
+    return m_Jobs.test(std::to_underlying(job));
 }
 
 auto CWeaponSkill::getSkillLevel() const -> uint16
@@ -149,14 +147,14 @@ auto CWeaponSkill::getSkillLevel() const -> uint16
     return m_Skilllevel;
 }
 
-auto CWeaponSkill::getElement() const -> uint8
+auto CWeaponSkill::getElement() const -> xi::Element
 {
     return m_Element;
 }
 
 auto CWeaponSkill::isElemental() const -> bool
 {
-    return m_Element != 0;
+    return m_Element != xi::Element::None;
 }
 
 auto CWeaponSkill::getAnimationId() const -> ActionAnimation

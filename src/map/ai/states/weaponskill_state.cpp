@@ -181,7 +181,7 @@ auto CWeaponSkillState::Update(const timer::time_point tick) -> bool
 
                 if (auto* PChar = dynamic_cast<CCharEntity*>(m_PEntity))
                 {
-                    roeutils::event(ROE_EVENT::ROE_WSKILL_USE, PChar, RoeDatagram("skillType", m_PSkill->getType()));
+                    roeutils::event(ROE_EVENT::ROE_WSKILL_USE, PChar, RoeDatagram("skillType", std::to_underlying(m_PSkill->getType())));
                 }
             }
         }

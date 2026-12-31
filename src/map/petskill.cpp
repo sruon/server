@@ -27,7 +27,7 @@
 CPetSkill::CPetSkill(uint16 id)
 : m_ID(id)
 , m_AnimID(0)
-, m_MobSkillID(0)
+, m_MobSkillID(xi::MobSkill::None)
 , m_Aoe(0)
 , m_Distance(0)
 , m_ActivationTime(0s)
@@ -35,8 +35,8 @@ CPetSkill::CPetSkill(uint16 id)
 , m_Message(xi::MsgBasic::None)
 , m_Flag(xi::MobSkillFlag::None)
 , m_Param(0)
-, m_SkillFinishCategory(0)
-, m_knockback(0)
+, m_SkillFinishCategory(xi::ActionCategory::None)
+, m_knockback(Knockback::None)
 , m_TP(0)
 , m_HP(0)
 , m_HPP(0)
@@ -103,7 +103,7 @@ void CPetSkill::setMsg(xi::MsgBasic msg)
     m_Message = msg;
 }
 
-void CPetSkill::setSkillFinishCategory(uint8 category)
+void CPetSkill::setSkillFinishCategory(const xi::ActionCategory category)
 {
     m_SkillFinishCategory = category;
 }
@@ -123,7 +123,7 @@ void CPetSkill::setAnimationID(uint16 animID)
     m_AnimID = animID;
 }
 
-void CPetSkill::setMobSkillID(uint16 skillID)
+void CPetSkill::setMobSkillID(const xi::MobSkill skillID)
 {
     m_MobSkillID = skillID;
 }
@@ -194,7 +194,7 @@ auto CPetSkill::getAnimationID() const -> ActionAnimation
     return static_cast<ActionAnimation>(m_AnimID);
 }
 
-auto CPetSkill::getMobSkillID() const -> uint16
+auto CPetSkill::getMobSkillID() const -> xi::MobSkill
 {
     return m_MobSkillID;
 }
@@ -242,7 +242,7 @@ auto CPetSkill::getMsg() const -> xi::MsgBasic
 
 auto CPetSkill::getSkillFinishCategory() const -> xi::ActionCategory
 {
-    return static_cast<xi::ActionCategory>(m_SkillFinishCategory);
+    return m_SkillFinishCategory;
 }
 
 auto CPetSkill::getMsgForAction() const -> uint16
@@ -272,7 +272,7 @@ auto CPetSkill::getParam() const -> int16
 
 auto CPetSkill::getKnockback() const -> Knockback
 {
-    return static_cast<Knockback>(m_knockback);
+    return m_knockback;
 }
 
 auto CPetSkill::isDamageMsg() const -> bool
@@ -292,7 +292,7 @@ void CPetSkill::setParam(int16 value)
     m_Param = value;
 }
 
-void CPetSkill::setKnockback(uint8 knockback)
+void CPetSkill::setKnockback(const Knockback knockback)
 {
     m_knockback = knockback;
 }

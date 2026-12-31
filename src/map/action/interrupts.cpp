@@ -52,7 +52,7 @@ void AvatarOutOfRange(CBattleEntity* PAvatar, const CPetSkill* PSkill, const CBa
                 .results = {
                     {
                         .animation = ActionAnimation::SkillInterrupt,
-                        .param     = PSkill->getMobSkillID() > 0 ? PSkill->getMobSkillID() : PSkill->getID(),
+                        .param     = PSkill->getMobSkillID() != xi::MobSkill::None ? std::to_underlying(PSkill->getMobSkillID()) : PSkill->getID(),
                         .messageID = xi::MsgBasic::TooFarAway2,
                     },
                 },
@@ -98,7 +98,7 @@ void WyvernOutOfRange(CBattleEntity* PWyvern, const CPetSkill* PSkill, const CBa
                     {
                         .resolution = ActionResolution::Miss,
                         .animation  = ActionAnimation::SkillInterrupt,
-                        .param      = PSkill->getMobSkillID() > 0 ? PSkill->getMobSkillID() : PSkill->getID(),
+                        .param      = PSkill->getMobSkillID() != xi::MobSkill::None ? std::to_underlying(PSkill->getMobSkillID()) : PSkill->getID(),
                         .messageID  = xi::MsgBasic::TooFarAway2,
                     },
                 },

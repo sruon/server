@@ -22,7 +22,7 @@
 #include "blue_trait.h"
 
 CBlueTrait::CBlueTrait(const xi::Trait category, const xi::Trait id, const uint8 points, const bool giftOnly)
-: CTrait(std::to_underlying(id))
+: CTrait(id)
 , m_category(category)
 , m_points(points)
 , m_giftOnly(giftOnly)

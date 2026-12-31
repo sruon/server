@@ -31,8 +31,8 @@
  *                                                                       *
  *                                                                       *
  ************************************************************************/
-CTrait::CTrait(const uint16 id)
-: m_id(static_cast<xi::Trait>(id))
+CTrait::CTrait(const xi::Trait id)
+: m_id(id)
 {
 }
 
@@ -47,7 +47,7 @@ namespace traits
 namespace
 {
 
-TraitList_t PTraitsList[MAX_JOBTYPE]; // Trait lists by job
+xi::data::EnumArray<xi::Job, TraitList_t> PTraitsList; // Trait lists by job
 
 } // namespace
 
@@ -67,7 +67,7 @@ void LoadTraitsList()
             continue;
         }
 
-        auto* PTrait = new CTrait(std::to_underlying(entry.Id));
+        auto* PTrait = new CTrait(entry.Id);
 
         PTrait->setJob(entry.Job);
         PTrait->setLevel(entry.Level);
@@ -76,7 +76,7 @@ void LoadTraitsList()
         PTrait->setValue(entry.Value);
         PTrait->setMerit(entry.Merit);
 
-        PTraitsList[std::to_underlying(entry.Job)].emplace_back(PTrait);
+        PTraitsList[entry.Job].emplace_back(PTrait);
     }
 
     for (const auto& entry : records.Blue)
@@ -88,13 +88,13 @@ void LoadTraitsList()
         PTrait->setMod(entry.Mod);
         PTrait->setValue(entry.Value);
 
-        PTraitsList[std::to_underlying(xi::Job::BLU)].emplace_back(PTrait);
+        PTraitsList[xi::Job::BLU].emplace_back(PTrait);
     }
 }
 
 auto HasBlueTrait(const xi::Trait category) -> bool
 {
-    return std::ranges::any_of(PTraitsList[std::to_underlying(xi::Job::BLU)],
+    return std::ranges::any_of(PTraitsList[xi::Job::BLU],
                                [&](const CTrait* PTrait)
                                {
                                    const auto* PBlueTrait = dynamic_cast<const CBlueTrait*>(PTrait);
@@ -123,13 +123,13 @@ void ClearTraitsList()
 
 auto GetTraits(xi::Job JobID) -> TraitList_t*
 {
-    if (static_cast<uint8>(JobID) >= MAX_JOBTYPE)
+    if (std::to_underlying(JobID) >= MAX_JOBTYPE)
     {
-        ShowWarning("JobID (%d) exceeds MAX_JOBTYPE.", static_cast<uint8>(JobID));
+        ShowWarningFmt("JobID ({}) exceeds MAX_JOBTYPE.", JobID);
         return nullptr;
     }
 
-    return &PTraitsList[static_cast<uint8>(JobID)];
+    return &PTraitsList[JobID];
 }
 
 }; // namespace traits

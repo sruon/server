@@ -4212,7 +4212,7 @@ auto canUseWeaponSkill(CCharEntity* PChar, uint16 wsid) -> bool
         return false;
     }
 
-    return PChar->GetSkill(static_cast<xi::SkillType>(PWeaponSkill->getType())) >= PWeaponSkill->getSkillLevel();
+    return PChar->GetSkill(PWeaponSkill->getType()) >= PWeaponSkill->getSkillLevel();
 }
 
 /************************************************************************

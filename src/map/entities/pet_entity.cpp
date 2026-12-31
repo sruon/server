@@ -425,10 +425,10 @@ void CPetEntity::OnPetSkillFinished(CPetSkillState& state, action_t& action)
 
     action.actorId    = id;
     action.actiontype = PSkill->getSkillFinishCategory();
-    if (PSkill->getMobSkillID() > 0)
+    if (PSkill->getMobSkillID() != xi::MobSkill::None)
     {
         // jug pet skills emulate mob skills but still have the same flow as wyvern and smn pet skills
-        action.actionid = PSkill->getMobSkillID();
+        action.actionid = std::to_underlying(PSkill->getMobSkillID());
     }
     else
     {
