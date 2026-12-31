@@ -248,11 +248,12 @@ templates:
         crab_shell:              0
 
   Stubborn_Dredvodd:
-    id:         3796
-    species:    orc
-    type:       [notorious]
-    spell_list: default_buff
-    skill_list: orc_drg
+    id:             3796
+    species:        orc
+    type:           [notorious]
+    spell_list:     default_buff
+    pet_spell_list: stubborn_dredvodd
+    skill_list:     orc_drg
     attributes:
       combat:
         skill: polearm
@@ -270,8 +271,6 @@ templates:
       behaviors:
         aggressive: true
         links:      true
-      mob_mods:
-        pet_spell_list: 97
       spawn:
         type: [scripted]
       stats:

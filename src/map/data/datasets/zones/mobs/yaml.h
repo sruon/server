@@ -96,6 +96,7 @@ struct Template
     std::optional<std::vector<yaml::EnumToken<xi::RoamFlag>>> roam;
     std::optional<shared::MobSpells>                          spells;
     std::optional<yaml::EnumToken<xi::MobSpellList>>          spell_list;
+    std::optional<yaml::EnumToken<xi::MobSpellList>>          pet_spell_list;
     std::optional<std::vector<yaml::EnumToken<xi::MobSkill>>> skills;
     std::optional<yaml::EnumToken<xi::MobSkillList>>          skill_list; // a list several mobs share
     std::optional<shared::MobAttributes>                      attributes;
@@ -191,6 +192,7 @@ struct glz::json_schema<xi::data::datasets::zones::mobs::wire::Template>
     glz::schema roam{ .description = "Roaming behaviour flags. Defaults to an empty list.", .uniqueItems = true };
     glz::schema spells{ .description = "Spells this mob casts, written as in data/mob_spell_lists.yaml. Not used with spell_list." };
     glz::schema spell_list{ .description = "Spell list from data/mob_spell_lists.yaml. Not used with spells." };
+    glz::schema pet_spell_list{ .description = "Spell list from data/mob_spell_lists.yaml that this mob's pet casts from." };
     glz::schema skills{ .description = "Mob skills this mob uses as TP moves, in order. Mutually exclusive with skill_list.", .uniqueItems = true };
     glz::schema skill_list{ .description = "A list in data/mob_skill_lists.yaml, by name. Omitted means none. Mutually exclusive with skills." };
     glz::schema attributes{ .description = "Attribute overrides applied over the species chain. Same block families and species use." };

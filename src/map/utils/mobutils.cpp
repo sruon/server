@@ -1700,6 +1700,11 @@ void ApplyTemplate(CMobEntity* PMob, const MobTemplate& mobTemplate, const xi::d
     {
         PMob->setMobMod(id, value);
     }
+
+    if (data.PetSpellList != xi::MobSpellList::None)
+    {
+        PMob->setMobMod(xi::MobMod::PetSpellList, std::to_underlying(data.PetSpellList));
+    }
 }
 
 void LoadTemplates(const xi::ZoneId zoneId, HashMap<std::string, xi::data::MobTemplateData> zoneTemplates)
