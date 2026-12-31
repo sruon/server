@@ -65,8 +65,27 @@ list(FILTER ENUM_CODEGEN_INPUTS EXCLUDE REGEX "^${CMAKE_SOURCE_DIR}/data/zones/"
 # The headers it writes depend on what the YAML declares, so the stamp stands in for them.
 # Targets that include them depend on enum_codegen.
 set(ENUM_CODEGEN_STAMP ${CMAKE_BINARY_DIR}/generated/.enum_codegen.stamp)
+
+# Ninja only rebuilds a file in the same run when it knows a command writes the header that file
+# includes. Generated ids renumber when an entry is inserted, so a header it does not know about
+# leaves stale objects next to fresh ones. Write the headers once so their names can be declared.
+if(NOT EXISTS ${ENUM_CODEGEN_STAMP})
+    message(STATUS "Generating enums")
+    execute_process(
+        COMMAND ${Python_EXECUTABLE} -m tools.codegen ${CMAKE_BINARY_DIR}
+        WORKING_DIRECTORY ${CMAKE_SOURCE_DIR}
+        OUTPUT_QUIET
+        RESULT_VARIABLE enum_codegen_exit_code
+    )
+    if(NOT enum_codegen_exit_code EQUAL 0)
+        message(FATAL_ERROR "Failed to generate enums")
+    endif()
+endif()
+file(GLOB ENUM_CODEGEN_HEADERS ${CMAKE_BINARY_DIR}/generated/data/enums/*.h)
+
 add_custom_command(
     OUTPUT ${ENUM_CODEGEN_STAMP}
+    BYPRODUCTS ${ENUM_CODEGEN_HEADERS}
     COMMAND ${Python_EXECUTABLE} -m tools.codegen ${CMAKE_BINARY_DIR}
     DEPENDS ${ENUM_CODEGEN_INPUTS}
     WORKING_DIRECTORY ${CMAKE_SOURCE_DIR}
