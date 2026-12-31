@@ -145,8 +145,8 @@ def union_into(target: Any, patch: Any) -> None:
 
 
 def module_copies(yaml_path: Path) -> list[Path]:
-    """Every module's copy of this data file, enabled or not."""
-    return sorted(ROOT.glob(f"modules/*/data/{yaml_path.name}"))
+    """Every module's copy of this data file, enabled or not, at any depth the loader can merge it from."""
+    return sorted({path for path in ROOT.glob(f"modules/**/data/**/{yaml_path.name}") if "zones" not in path.relative_to(ROOT).parts})
 
 
 def emit_table_enums(yaml_path: Path) -> list[dict[str, Any]]:

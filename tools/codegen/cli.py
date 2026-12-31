@@ -14,7 +14,7 @@ def enum_inputs_newer_than(stamp: Path) -> bool:
         *Path(__file__).parent.glob("*.py"),
         *TEMPLATES_DIR.glob("*.j2"),
         *(path for path in (ROOT / "data").rglob("*.yaml") if not path.is_relative_to(ZONES_DIR)),
-        *ROOT.glob("modules/*/data/*.yaml"),
+        *(path for path in ROOT.glob("modules/**/data/**/*.yaml") if "zones" not in path.relative_to(ROOT).parts),
     ]
     return any(input_path.stat().st_mtime > stamp_mtime for input_path in inputs)
 
