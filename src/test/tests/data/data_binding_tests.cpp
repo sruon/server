@@ -68,8 +68,7 @@ status_effects:
 
     const std::string              ecosystemsCore = R"(
 ecosystems:
-  module_ecosystem:
-    id: 250
+  amorph:
     attributes:
       element: fire
       detects:
@@ -79,7 +78,7 @@ ecosystems:
 )";
     const std::vector<std::string> ecosystemsModules{ R"(
 ecosystems:
-  module_ecosystem:
+  amorph:
     attributes:
       detects:
         - hearing
@@ -87,7 +86,7 @@ ecosystems:
 )" };
 
     const auto  ecosystems = EcosystemsDataset::decode(xi::data::mergeYaml(ecosystemsCore, ecosystemsModules));
-    const auto& attributes = ecosystems.at(static_cast<xi::Ecosystem>(250)).MobAttributes;
+    const auto& attributes = ecosystems.at(xi::Ecosystem::Amorph).MobAttributes;
     CHECK(attributes.Element == xi::Element::Fire);
     CHECK(attributes.Detects == xi::Detects::Hearing);
     CHECK(attributes.Speed == 32);
@@ -158,24 +157,20 @@ status_effects:
 
     CHECK_THROWS(EcosystemsDataset::decode(R"(
 ecosystems:
-  module_ecosystem:
-    id: 250
+  amorph:
     families:
-      module_family:
-        id: 0
+      not_a_family: {}
 )"));
 
     CHECK_THROWS(EcosystemsDataset::decode(R"(
 ecosystems:
-  module_ecosystem:
-    id: 250
+  amorph:
     speed: 32
 )"));
 
     CHECK_THROWS(EcosystemsDataset::decode(R"(
 ecosystems:
-  module_ecosystem:
-    id: 250
+  amorph:
     attributes:
       stats:
         intelligence: a
@@ -211,21 +206,20 @@ status_effects:
 
     const std::vector<std::string> ecosystemsModules{ R"(
 ecosystems:
-  module_ecosystem:
+  amorph:
     attributes: null
 )" };
     const auto                     ecosystems = EcosystemsDataset::decode(xi::data::mergeYaml(R"(
 ecosystems:
-  module_ecosystem:
-    id: 250
+  amorph:
     attributes:
       speed: 32
 )",
                                                                                               ecosystemsModules));
-    CHECK_FALSE(ecosystems.at(static_cast<xi::Ecosystem>(250)).MobAttributes.Speed.has_value());
+    CHECK_FALSE(ecosystems.at(xi::Ecosystem::Amorph).MobAttributes.Speed.has_value());
 }
 
-TEST_CASE("data binding: numeric IDs are authoritative and unique", "[data][binding]")
+TEST_CASE("data binding: explicit IDs are unique and generated IDs come from the name", "[data][binding]")
 {
     CHECK_THROWS(StatusEffectDataset::decode(R"(
 status_effects:
@@ -237,28 +231,25 @@ status_effects:
 
     const auto ecosystems = EcosystemsDataset::decode(R"(
 ecosystems:
-  module_defined_name:
-    id: 250
+  amorph:
     attributes:
       speed: 0
       charmable: false
       element: none
     families:
-      another_module_name:
-        id: 65000
+      flan:
         species:
-          final_module_name:
-            id: 64999
+          gold_flan:
+            id: 6
             attributes:
               detects:
                 - hearing
-      second_module_name:
-        id: 64998
+      slime: {}
 )");
 
-    const auto  ecosystemId = static_cast<xi::Ecosystem>(250);
-    const auto  familyId    = static_cast<xi::Family>(65000);
-    const auto  speciesId   = static_cast<xi::Species>(64999);
+    const auto  ecosystemId = xi::Ecosystem::Amorph;
+    const auto  familyId    = xi::Family::Flan;
+    const auto  speciesId   = xi::Species::GoldFlan;
     const auto& ecosystem   = ecosystems.at(ecosystemId);
     REQUIRE(ecosystem.MobAttributes.Speed.has_value());
     CHECK(*ecosystem.MobAttributes.Speed == 0);
@@ -271,9 +262,12 @@ ecosystems:
 
     CHECK_THROWS(EcosystemsDataset::decode(R"(
 ecosystems:
-  first:
-    id: 1
-  second:
+  not_an_ecosystem: {}
+)"));
+
+    CHECK_THROWS(EcosystemsDataset::decode(R"(
+ecosystems:
+  amorph:
     id: 1
 )"));
 }
@@ -282,8 +276,7 @@ TEST_CASE("data binding: every stat-rank field resolves by name", "[data][bindin
 {
     const auto ecosystems = EcosystemsDataset::decode(R"(
 ecosystems:
-  module_ecosystem:
-    id: 250
+  amorph:
     attributes:
       stats:
         str: a
@@ -299,7 +292,7 @@ ecosystems:
         acc: d
 )");
 
-    const auto& overrides = ecosystems.at(static_cast<xi::Ecosystem>(250)).MobAttributes;
+    const auto& overrides = ecosystems.at(xi::Ecosystem::Amorph).MobAttributes;
     REQUIRE(overrides.Stats.has_value());
     const auto& ranks = *overrides.Stats;
     CHECK(ranks.Str == xi::StatRank::A);

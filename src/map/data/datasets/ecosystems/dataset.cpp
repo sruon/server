@@ -76,18 +76,8 @@ auto convertFamilies(const std::optional<std::map<std::string, wire::Family>>& e
     HashMap<xi::Family, FamilyData> families;
     for (const auto& [name, source] : *entries)
     {
-        yaml::verifyNamedMapEntry<xi::Family>(name, source.id);
-        if (source.id == 0)
-        {
-            throw std::runtime_error(fmt::format("family '{}' declares reserved id 0", name));
-        }
-
-        const auto id = static_cast<xi::Family>(source.id);
-        FamilyData family{ id, convertAttributes(source.attributes, name), convertSpecies(source.species) };
-        if (!families.try_emplace(id, std::move(family)).second)
-        {
-            throw std::runtime_error(fmt::format("duplicate family id {}", source.id));
-        }
+        const auto id = yaml::resolveNamedMapEntry<xi::Family>(name);
+        families.try_emplace(id, FamilyData{ id, convertAttributes(source.attributes, name), convertSpecies(source.species) });
     }
     return families;
 }
@@ -101,13 +91,8 @@ auto Dataset::decode(const std::string_view text) -> Records
 
     for (const auto& [name, source] : document.ecosystems)
     {
-        yaml::verifyNamedMapEntry<xi::Ecosystem>(name, source.id);
-        const auto    id = static_cast<xi::Ecosystem>(source.id);
-        EcosystemData ecosystem{ id, convertAttributes(source.attributes, name), convertFamilies(source.families) };
-        if (!records.try_emplace(id, std::move(ecosystem)).second)
-        {
-            throw std::runtime_error(fmt::format("duplicate ecosystem id {}", source.id));
-        }
+        const auto id = yaml::resolveNamedMapEntry<xi::Ecosystem>(name);
+        records.try_emplace(id, EcosystemData{ id, convertAttributes(source.attributes, name), convertFamilies(source.families) });
     }
     return records;
 }

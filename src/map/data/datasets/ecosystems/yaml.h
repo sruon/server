@@ -41,14 +41,12 @@ struct Species
 
 struct Family
 {
-    uint16                                        id{};
     std::optional<shared::MobAttributes>          attributes;
     std::optional<std::map<std::string, Species>> species;
 };
 
 struct Ecosystem
 {
-    uint8                                        id{};
     std::optional<shared::MobAttributes>         attributes;
     std::optional<std::map<std::string, Family>> families;
 };
@@ -72,7 +70,6 @@ struct glz::json_schema<xi::data::datasets::ecosystems::wire::Species>
 template <>
 struct glz::json_schema<xi::data::datasets::ecosystems::wire::Family>
 {
-    glz::schema id{ .description = "Unique family ID. To be deprecated.", .minimum = 1L, .maximum = 65535L };
     glz::schema attributes{ .description = "Attribute overrides inherited by species in this family." };
     glz::schema species{ .description = "Species in this family, keyed by name. Names must be unique across all ecosystems." };
 };
@@ -80,7 +77,6 @@ struct glz::json_schema<xi::data::datasets::ecosystems::wire::Family>
 template <>
 struct glz::json_schema<xi::data::datasets::ecosystems::wire::Ecosystem>
 {
-    glz::schema id{ .description = "Unique ecosystem ID. To be deprecated.", .minimum = 0L, .maximum = 255L };
     glz::schema attributes{ .description = "Attribute overrides inherited by families in this ecosystem." };
     glz::schema families{ .description = "Families in this ecosystem, keyed by name. Names must be unique across all ecosystems." };
 };

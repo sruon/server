@@ -109,14 +109,12 @@ TEST_CASE("ecosystem tree: mods merge key by key down the tree", "[data][ecosyst
     const auto  parsed    = EcosystemsDataset::decode(R"(
 ecosystems:
   amorph:
-    id: 1
     attributes:
       mods:
         eva: 10
         def: 5
     families:
       flan:
-        id: 3
         attributes:
           mob_mods:
             roam_rate: 30
@@ -148,7 +146,6 @@ TEST_CASE("ecosystem tree: an unknown mod name is rejected", "[data][ecosystem]"
     CHECK_THROWS(EcosystemsDataset::decode(R"(
 ecosystems:
   amorph:
-    id: 1
     attributes:
       mob_mods:
         sight_angle: 60
@@ -160,10 +157,8 @@ TEST_CASE("ecosystem tree: a partial stats block inherits its siblings", "[data]
     const auto  parsed = EcosystemsDataset::decode(R"(
 ecosystems:
   amorph:
-    id: 1
     families:
       flan:
-        id: 3
         attributes:
           stats:
             str: e
@@ -192,7 +187,6 @@ TEST_CASE("ecosystem tree: a level records only what it wrote", "[data][ecosyste
     const auto  parsed = EcosystemsDataset::decode(R"(
 ecosystems:
   amorph:
-    id: 1
     attributes:
       speed: 32
       stats:
