@@ -117,7 +117,7 @@ auto GetWeaponSkill(uint16 WSkillID) -> CWeaponSkill*;
 auto GetMobSkill(xi::MobSkill skillId) -> CMobSkill*;
 auto GetPetSkill(uint16 SkillID) -> CPetSkill*;
 
-auto GetWeaponSkills(uint8 skill) -> const std::list<CWeaponSkill*>&;
+auto GetWeaponSkills(xi::SkillType skill) -> const std::list<CWeaponSkill*>&;
 auto GetMobSkillList(xi::MobSkillList listId) -> const std::vector<xi::MobSkill>&;
 auto AddMobSkillList(std::vector<xi::MobSkill> skills) -> xi::MobSkillList;
 auto GetAnimationLock(xi::ActionCategory category, uint16 animation) -> Maybe<timer::duration>;

@@ -25,6 +25,7 @@
 #include "data/enums/merit.h"
 #include "data/enums/merit_category.h"
 #include "data/enums/skill_type.h"
+#include "data/enums/spell.h"
 
 #include <optional>
 
@@ -48,7 +49,7 @@ struct Merit_t
     uint8             upgrade;    // maximum number of upgrades, and the length of costs
     uint32            jobs;       // bitmask of jobs for which merit has effect
     xi::MeritCategory category;   // category which merit belongs to
-    uint16            spellid;    // associated spell ID to learn/unlearn
+    xi::Spell         spellid;    // associated spell ID to learn/unlearn
     uint16            wsunlockid; // associated Weaponskill Unlock ID to learn/unlearn
     const uint8*      costs;      // merit points required for each successive upgrade, owned by the dataset
 };

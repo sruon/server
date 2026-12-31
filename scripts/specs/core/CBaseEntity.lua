@@ -2356,7 +2356,7 @@ end
 function CBaseEntity:getAverageItemLevel()
 end
 
----@param skill integer
+---@param skill xi.skill
 ---@return nil
 function CBaseEntity:capSkill(skill)
 end
@@ -2371,7 +2371,7 @@ end
 function CBaseEntity:getSkillLevel(skillId)
 end
 
----@param SkillID integer
+---@param SkillID xi.skill
 ---@param SkillAmount integer
 ---@return nil
 function CBaseEntity:setSkillLevel(SkillID, SkillAmount)
@@ -2391,14 +2391,14 @@ end
 function CBaseEntity:getSkillRank(rankID)
 end
 
----@param skillID integer
+---@param skillID xi.skill
 ---@param newrank integer
 ---@return nil
 function CBaseEntity:setSkillRank(skillID, newrank)
 end
 
 ---@nodiscard
----@param skillID integer
+---@param skillID xi.skill
 ---@return integer
 function CBaseEntity:getCharSkillLevel(skillID)
 end
@@ -2434,47 +2434,47 @@ end
 function CBaseEntity:addWeaponSkillPoints(slotID, points)
 end
 
----@param abilityID integer
+---@param abilityID xi.jobAbility
 ---@return nil
 function CBaseEntity:addLearnedAbility(abilityID)
 end
 
 ---@nodiscard
----@param abilityID integer
+---@param abilityID xi.jobAbility
 ---@return boolean
 function CBaseEntity:hasLearnedAbility(abilityID)
 end
 
 ---@nodiscard
----@param abilityID integer
+---@param abilityID xi.jobAbility
 ---@return integer
 function CBaseEntity:canLearnAbility(abilityID)
 end
 
----@param abilityID integer
+---@param abilityID xi.jobAbility
 ---@return nil
 function CBaseEntity:delLearnedAbility(abilityID)
 end
 
----@param spellID integer
+---@param spellID xi.magic.spell
 ---@param arg0 table?
 ---@return nil
 function CBaseEntity:addSpell(spellID, arg0)
 end
 
 ---@nodiscard
----@param spellID integer
+---@param spellID xi.magic.spell
 ---@return boolean
 function CBaseEntity:hasSpell(spellID)
 end
 
 ---@nodiscard
----@param spellID integer
+---@param spellID xi.magic.spell
 ---@return integer
 function CBaseEntity:canLearnSpell(spellID)
 end
 
----@param spellID integer
+---@param spellID xi.magic.spell
 ---@param arg0 table?
 ---@return nil
 function CBaseEntity:delSpell(spellID, arg0)

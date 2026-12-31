@@ -275,7 +275,7 @@ void CMeritPoints::RaiseMerit(const xi::Merit merit)
     {
         m_MeritPoints -= PMerit->next;
 
-        if (PMerit->spellid != 0)
+        if (PMerit->spellid != xi::Spell::None)
         {
             if (charutils::addSpell(m_PChar, PMerit->spellid))
             {
@@ -314,7 +314,7 @@ void CMeritPoints::LowerMerit(const xi::Merit merit)
         PMerit->next = nextUpgradeCost(*PMerit);
     }
 
-    if (PMerit->spellid != 0 && PMerit->count == 0)
+    if (PMerit->spellid != xi::Spell::None && PMerit->count == 0)
     {
         if (charutils::delSpell(m_PChar, PMerit->spellid))
         {
@@ -423,7 +423,7 @@ void LoadMeritsList()
             .upgrade    = entry.MaxUpgrades,
             .jobs       = jobs,
             .category   = entry.Category,
-            .spellid    = std::to_underlying(entry.Spell),
+            .spellid    = entry.Spell,
             .wsunlockid = resolveGrant(wsUnlocks, entry.WeaponSkill, name, "weapon_skills"),
             .costs      = entry.UpgradeCosts.data(),
         };

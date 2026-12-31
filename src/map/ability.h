@@ -137,7 +137,7 @@ void LoadAbilitiesList();
 auto GetAbility(xi::JobAbility AbilityID) -> CAbility*;
 
 auto GetTwoHourAbility(xi::Job JobID) -> CAbility*;
-auto CanLearnAbility(CBattleEntity* PUser, uint16 AbilityID) -> bool;
+auto CanLearnAbility(CBattleEntity* PUser, xi::JobAbility AbilityID) -> bool;
 auto GetCharge(CBattleEntity* PUser, xi::Recast chargeID) -> Charge_t*;
 
 auto GetAbilities(xi::Job JobID) -> std::vector<CAbility*>;

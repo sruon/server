@@ -1112,7 +1112,7 @@ void doSynthSkillUp(CCharEntity* PChar)
             PChar->pushPacket<GP_SERV_COMMAND_BATTLE_MESSAGE>(PChar, PChar, skillID, (charSkill + skillUpAmount) / 10, xi::MsgBasic::SkillLevelUp);
         }
 
-        charutils::SaveCharSkills(PChar, skillID);
+        charutils::SaveCharSkills(PChar, static_cast<xi::SkillType>(skillID));
 
         // Skill Up removal if using spezialization system
         if (skillCumulation > settings::get<uint16>("map.CRAFT_SPECIALIZATION_POINTS"))
@@ -1127,7 +1127,7 @@ void doSynthSkillUp(CCharEntity* PChar)
                 PChar->pushPacket<GP_SERV_COMMAND_BATTLE_MESSAGE>(PChar, PChar, skillHighest, (PChar->RealSkills.skill[skillHighest] - skillUpAmount) / 10, xi::MsgBasic::SkillLevelUp);
             }
 
-            charutils::SaveCharSkills(PChar, skillHighest);
+            charutils::SaveCharSkills(PChar, static_cast<xi::SkillType>(skillHighest));
         }
     }
 }

@@ -334,9 +334,9 @@ void RefreshGiftMods(CCharEntity* PChar)
             break;
         }
 
-        if (charutils::addSpell(PChar, std::to_underlying(gift.Spell)))
+        if (charutils::addSpell(PChar, gift.Spell))
         {
-            charutils::SaveSpell(PChar, std::to_underlying(gift.Spell));
+            charutils::SaveSpell(PChar, gift.Spell);
             learnedSpell = true;
         }
     }

@@ -3245,8 +3245,8 @@ void BuildingCharWeaponSkills(CCharEntity* PChar)
     }
 
     // add in melee ws
-    PItem       = dynamic_cast<CItemWeapon*>(PChar->getEquip(SLOT_MAIN));
-    uint8 skill = PItem ? static_cast<uint8>(PItem->getSkillType()) : (uint8)xi::SkillType::HandToHand;
+    PItem      = dynamic_cast<CItemWeapon*>(PChar->getEquip(SLOT_MAIN));
+    auto skill = PItem ? PItem->getSkillType() : xi::SkillType::HandToHand;
 
     const auto& MeleeWeaponSkillList = battleutils::GetWeaponSkills(skill);
     for (auto&& PSkill : MeleeWeaponSkillList)
@@ -3261,7 +3261,7 @@ void BuildingCharWeaponSkills(CCharEntity* PChar)
     PItem = dynamic_cast<CItemWeapon*>(PChar->getEquip(SLOT_RANGED));
     if (PItem != nullptr && PItem->isType(ITEM_WEAPON) && PItem->getSkillType() != xi::SkillType::Throwing)
     {
-        skill                             = PItem ? static_cast<uint8>(PItem->getSkillType()) : 0;
+        skill                             = PItem->getSkillType();
         const auto& RangedWeaponSkillList = battleutils::GetWeaponSkills(skill);
         for (auto&& PSkill : RangedWeaponSkillList)
         {
@@ -3283,9 +3283,10 @@ void BuildingCharPetAbilityTable(CCharEntity* PChar, const CPetEntity* PPet)
 
     std::memset(&PChar->m_PetCommands, 0, sizeof(PChar->m_PetCommands));
 
+    // Pet skills share their ids with the pet commands.
     const auto addCommand = [&](const auto id)
     {
-        addPetAbility(PChar, std::to_underlying(id) - std::to_underlying(xi::JobAbility::HealingRuby));
+        addPetAbility(PChar, static_cast<xi::JobAbility>(std::to_underlying(id)));
     };
 
     if (PPet != nullptr && PPet->isAvatar() && !PPet->isTemporaryAvatar() && (PChar->GetMJob() == xi::Job::SMN || PChar->GetSJob() == xi::Job::SMN))
@@ -3336,7 +3337,7 @@ void BuildingCharAbilityTable(CCharEntity* PChar)
 
     const auto learn = [&](CAbility* PAbility)
     {
-        addAbility(PChar, std::to_underlying(PAbility->getID()));
+        addAbility(PChar, PAbility->getID());
         const auto* charge     = ability::GetCharge(PChar, PAbility->getRecastId());
         auto        chargeTime = timer::duration{ 0s };
         auto        maxCharges = 0;
@@ -3882,7 +3883,7 @@ void TrySkillUP(CCharEntity* PChar, xi::SkillType SkillID, uint8 lvl, bool force
                 PChar->pushPacket<GP_SERV_COMMAND_CLISTATUS2>(PChar);
                 PChar->pushPacket<GP_SERV_COMMAND_BATTLE_MESSAGE>(PChar, PChar, rawSkillID, (CurSkill + SkillAmount) / 10, xi::MsgBasic::SkillLevelUp);
 
-                CheckWeaponSkill(PChar, rawSkillID);
+                CheckWeaponSkill(PChar, SkillID);
                 /* ignoring this for now
                 if (SkillID >= 1 && SkillID <= 12)
                 {
@@ -3891,7 +3892,7 @@ void TrySkillUP(CCharEntity* PChar, xi::SkillType SkillID, uint8 lvl, bool force
                 }
                 */
             }
-            SaveCharSkills(PChar, rawSkillID);
+            SaveCharSkills(PChar, SkillID);
         }
     }
 }
@@ -3902,13 +3903,13 @@ void TrySkillUP(CCharEntity* PChar, xi::SkillType SkillID, uint8 lvl, bool force
  *                                                                       *
  ************************************************************************/
 
-void CheckWeaponSkill(CCharEntity* PChar, uint8 skill)
+void CheckWeaponSkill(CCharEntity* PChar, const xi::SkillType skill)
 {
     auto* weapon       = dynamic_cast<CItemWeapon*>(PChar->m_Weapons[SLOT_MAIN]);
     auto* rangedWeapon = dynamic_cast<CItemWeapon*>(PChar->m_Weapons[SLOT_RANGED]);
 
-    bool noOrInvalidMainWeapon   = !weapon || static_cast<uint8>(weapon->getSkillType()) != skill;
-    bool noOrInvalidRangedWeapon = !rangedWeapon || static_cast<uint8>(rangedWeapon->getSkillType()) != skill;
+    bool noOrInvalidMainWeapon   = !weapon || weapon->getSkillType() != skill;
+    bool noOrInvalidRangedWeapon = !rangedWeapon || rangedWeapon->getSkillType() != skill;
 
     if (noOrInvalidMainWeapon && noOrInvalidRangedWeapon)
     {
@@ -3916,7 +3917,7 @@ void CheckWeaponSkill(CCharEntity* PChar, uint8 skill)
     }
 
     const auto& WeaponSkillList = battleutils::GetWeaponSkills(skill);
-    uint16      curSkill        = PChar->RealSkills.skill[skill] / 10;
+    uint16      curSkill        = PChar->RealSkills.skill[std::to_underlying(skill)] / 10;
 
     for (auto&& PSkill : WeaponSkillList)
     {
@@ -4025,28 +4026,28 @@ void delKeyItem(CCharEntity* PChar, xi::KeyItem keyItemId)
  *                                                                       *
  ************************************************************************/
 
-auto hasSpell(CCharEntity* PChar, uint16 spellId) -> int32
+auto hasSpell(CCharEntity* PChar, const xi::Spell spellId) -> int32
 {
-    return PChar->m_SpellList[spellId];
+    return PChar->m_SpellList[std::to_underlying(spellId)];
 }
 
-auto addSpell(CCharEntity* PChar, uint16 spellID) -> int32
+auto addSpell(CCharEntity* PChar, const xi::Spell spellID) -> int32
 {
-    auto* PSpell = spell::GetSpell(static_cast<xi::Spell>(spellID));
+    auto* PSpell = spell::GetSpell(spellID);
     if (PSpell && !hasSpell(PChar, spellID))
     {
-        PChar->m_SpellList[spellID] = true;
+        PChar->m_SpellList[std::to_underlying(spellID)] = true;
         return 1;
     }
     return 0;
 }
 
-auto delSpell(CCharEntity* PChar, uint16 spellID) -> int32
+auto delSpell(CCharEntity* PChar, const xi::Spell spellID) -> int32
 {
-    auto* PSpell = spell::GetSpell(static_cast<xi::Spell>(spellID));
+    auto* PSpell = spell::GetSpell(spellID);
     if (PSpell && hasSpell(PChar, spellID))
     {
-        PChar->m_SpellList[spellID] = false;
+        PChar->m_SpellList[std::to_underlying(spellID)] = false;
         return 1;
     }
     return 0;
@@ -4058,19 +4059,19 @@ auto delSpell(CCharEntity* PChar, uint16 spellID) -> int32
  *                                                                       *
  ************************************************************************/
 
-auto hasLearnedAbility(CCharEntity* PChar, uint16 AbilityID) -> int32
+auto hasLearnedAbility(CCharEntity* PChar, const xi::JobAbility AbilityID) -> int32
 {
-    return hasBit(AbilityID, PChar->m_LearnedAbilities, sizeof(PChar->m_LearnedAbilities));
+    return hasBit(std::to_underlying(AbilityID), PChar->m_LearnedAbilities, sizeof(PChar->m_LearnedAbilities));
 }
 
-auto addLearnedAbility(CCharEntity* PChar, uint16 AbilityID) -> int32
+auto addLearnedAbility(CCharEntity* PChar, const xi::JobAbility AbilityID) -> int32
 {
-    return addBit(AbilityID, PChar->m_LearnedAbilities, sizeof(PChar->m_LearnedAbilities));
+    return addBit(std::to_underlying(AbilityID), PChar->m_LearnedAbilities, sizeof(PChar->m_LearnedAbilities));
 }
 
-auto delLearnedAbility(CCharEntity* PChar, uint16 AbilityID) -> int32
+auto delLearnedAbility(CCharEntity* PChar, const xi::JobAbility AbilityID) -> int32
 {
-    return delBit(AbilityID, PChar->m_LearnedAbilities, sizeof(PChar->m_LearnedAbilities));
+    return delBit(std::to_underlying(AbilityID), PChar->m_LearnedAbilities, sizeof(PChar->m_LearnedAbilities));
 }
 
 /************************************************************************
@@ -4166,19 +4167,19 @@ void setTitle(CCharEntity* PChar, const xi::Title Title)
  *                                                                       *
  ************************************************************************/
 
-auto hasAbility(CCharEntity* PChar, uint16 AbilityID) -> int32
+auto hasAbility(CCharEntity* PChar, const xi::JobAbility AbilityID) -> int32
 {
-    return hasBit(AbilityID, PChar->m_Abilities, sizeof(PChar->m_Abilities));
+    return hasBit(std::to_underlying(AbilityID), PChar->m_Abilities, sizeof(PChar->m_Abilities));
 }
 
-auto addAbility(CCharEntity* PChar, uint16 AbilityID) -> int32
+auto addAbility(CCharEntity* PChar, const xi::JobAbility AbilityID) -> int32
 {
-    return addBit(AbilityID, PChar->m_Abilities, sizeof(PChar->m_Abilities));
+    return addBit(std::to_underlying(AbilityID), PChar->m_Abilities, sizeof(PChar->m_Abilities));
 }
 
-auto delAbility(CCharEntity* PChar, uint16 AbilityID) -> int32
+auto delAbility(CCharEntity* PChar, const xi::JobAbility AbilityID) -> int32
 {
-    return delBit(AbilityID, PChar->m_Abilities, sizeof(PChar->m_Abilities));
+    return delBit(std::to_underlying(AbilityID), PChar->m_Abilities, sizeof(PChar->m_Abilities));
 }
 
 /************************************************************************
@@ -4242,19 +4243,22 @@ auto delTrait(CCharEntity* PChar, const xi::Trait trait) -> int32
  *                                                                       *
  ************************************************************************/
 
-auto hasPetAbility(CCharEntity* PChar, uint16 AbilityID) -> int32
+auto hasPetAbility(CCharEntity* PChar, const xi::JobAbility AbilityID) -> int32
 {
-    return hasBit(AbilityID, PChar->m_PetCommands, sizeof(PChar->m_PetCommands));
+    // Pet commands are stored from Healing Ruby on.
+    return hasBit(std::to_underlying(AbilityID) - std::to_underlying(xi::JobAbility::HealingRuby), PChar->m_PetCommands, sizeof(PChar->m_PetCommands));
 }
 
-auto addPetAbility(CCharEntity* PChar, uint16 AbilityID) -> int32
+auto addPetAbility(CCharEntity* PChar, const xi::JobAbility AbilityID) -> int32
 {
-    return addBit(AbilityID, PChar->m_PetCommands, sizeof(PChar->m_PetCommands));
+    // Pet commands are stored from Healing Ruby on.
+    return addBit(std::to_underlying(AbilityID) - std::to_underlying(xi::JobAbility::HealingRuby), PChar->m_PetCommands, sizeof(PChar->m_PetCommands));
 }
 
-auto delPetAbility(CCharEntity* PChar, uint16 AbilityID) -> int32
+auto delPetAbility(CCharEntity* PChar, const xi::JobAbility AbilityID) -> int32
 {
-    return delBit(AbilityID, PChar->m_PetCommands, sizeof(PChar->m_PetCommands));
+    // Pet commands are stored from Healing Ruby on.
+    return delBit(std::to_underlying(AbilityID) - std::to_underlying(xi::JobAbility::HealingRuby), PChar->m_PetCommands, sizeof(PChar->m_PetCommands));
 }
 
 /************************************************************************
@@ -5469,24 +5473,24 @@ void SaveKeyItems(CCharEntity* PChar)
                      PChar->id);
 }
 
-void SaveSpell(CCharEntity* PChar, uint16 spellID)
+void SaveSpell(CCharEntity* PChar, const xi::Spell spellID)
 {
     TracyZoneScoped;
 
     db::preparedStmt("INSERT IGNORE INTO char_spells "
                      "VALUES (?, ?) LIMIT 1",
                      PChar->id,
-                     spellID);
+                     std::to_underlying(spellID));
 }
 
-void DeleteSpell(CCharEntity* PChar, uint16 spellID)
+void DeleteSpell(CCharEntity* PChar, const xi::Spell spellID)
 {
     TracyZoneScoped;
 
     db::preparedStmt("DELETE FROM char_spells "
                      "WHERE charid = ? AND spellid = ? LIMIT 1",
                      PChar->id,
-                     spellID);
+                     std::to_underlying(spellID));
 }
 
 void SaveLearnedAbilities(CCharEntity* PChar)
@@ -5997,10 +6001,11 @@ void SaveCharExp(const CCharEntity* PChar, const xi::Job job)
     db::preparedStmt(db::selected(*query), PChar->jobs.exp[job], PChar->PMeritPoints->GetMeritPoints(), PChar->PMeritPoints->GetLimitPoints(), PChar->id);
 }
 
-void SaveCharSkills(const CCharEntity* PChar, const uint8 skillID)
+void SaveCharSkills(const CCharEntity* PChar, const xi::SkillType skill)
 {
     TracyZoneScoped;
 
+    const auto skillID = std::to_underlying(skill);
     if (skillID >= MAX_SKILLTYPE)
     {
         ShowWarningFmt("charutils::SaveCharSkills() - skillID >= MAX_SKILLTYPE.");
@@ -6291,7 +6296,7 @@ auto CheckAbilityAddtype(CCharEntity* PChar, const CAbility* PAbility) -> bool
     }
     if (PAbility->hasAddType(xi::AbilityAddType::Learned))
     {
-        if (!hasLearnedAbility(PChar, std::to_underlying(PAbility->getID())))
+        if (!hasLearnedAbility(PChar, PAbility->getID()))
         {
             return false;
         }

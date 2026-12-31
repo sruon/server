@@ -274,8 +274,8 @@ auto CAbilityState::CanUseAbility() const -> bool
 
         if (PChar->StatusEffectContainer->HasStatusEffect(xi::StatusEffect::Amnesia) ||
             (PChar->StatusEffectContainer->HasStatusEffect(xi::StatusEffect::Impairment) && (PChar->StatusEffectContainer->GetStatusEffect(xi::StatusEffect::Impairment)->GetPower() == 0x01 || PChar->StatusEffectContainer->GetStatusEffect(xi::StatusEffect::Impairment)->GetPower() == 0x03)) ||
-            ((!PAbility->isPetAbility() || isLuopanAbility) && !charutils::hasAbility(PChar, std::to_underlying(PAbility->getID()))) ||
-            (PAbility->isPetAbility() && PAbility->getID() >= xi::JobAbility::HealingRuby && !charutils::hasPetAbility(PChar, std::to_underlying(PAbility->getID()) - std::to_underlying(xi::JobAbility::HealingRuby))))
+            ((!PAbility->isPetAbility() || isLuopanAbility) && !charutils::hasAbility(PChar, PAbility->getID())) ||
+            (PAbility->isPetAbility() && PAbility->getID() >= xi::JobAbility::HealingRuby && !charutils::hasPetAbility(PChar, PAbility->getID())))
         {
             PChar->pushPacket<GP_SERV_COMMAND_BATTLE_MESSAGE>(PChar, PChar, 0, 0, xi::MsgBasic::UnableToUseJa2);
             return false;

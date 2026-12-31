@@ -649,7 +649,7 @@ void TrySkillUP(CAutomatonEntity* PAutomaton, xi::SkillType SkillID, uint8 lvl)
                 charutils::SendExtendedJobPackets(PChar);
                 PChar->pushPacket<GP_SERV_COMMAND_BATTLE_MESSAGE>(PAutomaton, PAutomaton, static_cast<uint8>(SkillID), (CurSkill + SkillAmount) / 10, xi::MsgBasic::SkillLevelUp);
             }
-            charutils::SaveCharSkills(PChar, static_cast<uint8>(SkillID));
+            charutils::SaveCharSkills(PChar, SkillID);
         }
     }
 }

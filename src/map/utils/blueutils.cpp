@@ -66,7 +66,7 @@ void SetBlueSpell(CCharEntity* PChar, CBlueSpell* PSpell, uint8 slotIndex, bool 
             if (addingSpell && !IsSpellSet(PChar, PSpell) && HasEnoughSetPoints(PChar, PSpell, slotIndex))
             {
                 uint16 spellID = static_cast<uint16>(PSpell->getID());
-                if (charutils::hasSpell(PChar, spellID))
+                if (charutils::hasSpell(PChar, PSpell->getID()))
                 {
                     PChar->m_SetBlueSpells[slotIndex] = spellID - 0x200;
                     PChar->addModifiers(&PSpell->modList);
@@ -154,7 +154,7 @@ void TryLearningSpells(CCharEntity* PChar, CMobEntity* PMob)
 
         for (auto PSpell : PLearnableSpells)
         {
-            if (charutils::hasSpell(PBlueMage, static_cast<uint16>(PSpell->getID())))
+            if (charutils::hasSpell(PBlueMage, PSpell->getID()))
             {
                 continue;
             }
@@ -170,10 +170,10 @@ void TryLearningSpells(CCharEntity* PChar, CMobEntity* PMob)
                 auto chanceToLearn = 33 + PBlueMage->getMod(xi::Mod::BLUE_LEARN_CHANCE);
                 if (xirand::GetRandomNumber(100) < chanceToLearn)
                 {
-                    if (charutils::addSpell(PBlueMage, static_cast<uint16>(PSpell->getID())))
+                    if (charutils::addSpell(PBlueMage, PSpell->getID()))
                     {
                         PBlueMage->pushPacket<GP_SERV_COMMAND_BATTLE_MESSAGE>(PBlueMage, PBlueMage, static_cast<uint16>(PSpell->getID()), 0, xi::MsgBasic::LearnsSpell);
-                        charutils::SaveSpell(PBlueMage, static_cast<uint16>(PSpell->getID()));
+                        charutils::SaveSpell(PBlueMage, PSpell->getID());
                         PBlueMage->pushPacket<GP_SERV_COMMAND_MAGIC_DATA>(PBlueMage);
                     }
                 }

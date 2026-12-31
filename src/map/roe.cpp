@@ -460,11 +460,19 @@ void UpdateUnityTrust(CCharEntity* PChar, const bool sendUpdate)
 {
     TracyZoneScoped;
 
-    int32  curPoints        = charutils::GetPoints(PChar, "prev_accolades") / 1000;
-    int32  prevPoints       = charutils::GetPoints(PChar, "current_accolades") / 1000;
-    uint16 unityLeaderTrust = (PChar->profile.unity_leader > 0) ? ROE_TRUST_ID[PChar->profile.unity_leader - 1] : 0;
+    int32      curPoints        = charutils::GetPoints(PChar, "prev_accolades") / 1000;
+    int32      prevPoints       = charutils::GetPoints(PChar, "current_accolades") / 1000;
+    const auto unityLeaderTrust = [&]
+    {
+        if (PChar->profile.unity_leader > 0)
+        {
+            return ROE_TRUST_ID[PChar->profile.unity_leader - 1];
+        }
 
-    if (unityLeaderTrust > 0)
+        return xi::Spell::None;
+    }();
+
+    if (unityLeaderTrust != xi::Spell::None)
     {
         if (curPoints >= 5 || prevPoints >= 5)
         {

@@ -479,11 +479,11 @@ auto GetWeaponSkill(uint16 WSkillID) -> CWeaponSkill*
  *                                                                       *
  ************************************************************************/
 
-auto GetWeaponSkills(uint8 skill) -> const std::list<CWeaponSkill*>&
+auto GetWeaponSkills(const xi::SkillType skill) -> const std::list<CWeaponSkill*>&
 {
-    if (skill >= MAX_SKILLTYPE)
+    if (std::to_underlying(skill) >= MAX_SKILLTYPE)
     {
-        ShowWarning("Skill (%d) exceeds MAX_SKILLTYPE", skill);
+        ShowWarningFmt("Skill ({}) exceeds MAX_SKILLTYPE", skill);
         return g_PWeaponSkillsList[xi::SkillType::None];
     }
 

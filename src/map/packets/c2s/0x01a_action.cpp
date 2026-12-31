@@ -364,7 +364,7 @@ void GP_CLI_COMMAND_ACTION::process(MapSession* PSession, CCharEntity* PChar) co
         case GP_CLI_COMMAND_ACTION_ACTIONID::JobAbility:
         {
             // Don't allow BST to use ready before level 25
-            if (PChar->PPet != nullptr && (!charutils::hasAbility(PChar, std::to_underlying(xi::JobAbility::Ready)) || !PChar->PPet->PAI->IsEngaged()))
+            if (PChar->PPet != nullptr && (!charutils::hasAbility(PChar, xi::JobAbility::Ready) || !PChar->PPet->PAI->IsEngaged()))
             {
                 if (this->JobAbility.SkillId >= std::to_underlying(xi::JobAbility::FootKick) && this->JobAbility.SkillId <= std::to_underlying(xi::JobAbility::Pentapeck)) // Is this a BST ability?
                 {

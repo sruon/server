@@ -29,6 +29,7 @@
 
 #include "ai/helpers/event_handler.h"
 #include "common/cbasetypes.h"
+#include "data/enums/spell.h"
 #include "entities/mob_entity.h"
 
 class CItemContainer;
@@ -59,18 +60,18 @@ enum ROE_EVENT
     ROE_NONE // End of enum marker and OOB checkpost. Do not move or remove, place any new types above.
 };
 
-const uint16 ROE_TRUST_ID[11] = {
-    953,  // Pieuje
-    1005, // Ayame
-    954,  // Invincible Shield
-    955,  // Apururu
-    1006, // Maat
-    1007, // Aldo
-    956,  // Jakoh Wahcondalo
-    1008, // Naja Salaheem
-    957,  // Flaviria
-    980,  // Yoran-Oran
-    981   // Sylvie
+constexpr std::array ROE_TRUST_ID{
+    xi::Spell::PieujeUc,
+    xi::Spell::AyameUc,
+    xi::Spell::InvincibleShieldUc,
+    xi::Spell::ApururuUc,
+    xi::Spell::MaatUc,
+    xi::Spell::AldoUc,
+    xi::Spell::JakohUc,
+    xi::Spell::NajaUc,
+    xi::Spell::FlaviriaUc,
+    xi::Spell::YoranOranUc,
+    xi::Spell::SylvieUc,
 };
 
 using RecordTimetable_D = std::array<uint16, 6>;

@@ -23,7 +23,10 @@
 
 #include "common/cbasetypes.h"
 #include "common/types/flag.h"
+#include "data/enums/job_ability.h"
 #include "data/enums/quest_log.h"
+#include "data/enums/skill_type.h"
+#include "data/enums/spell.h"
 #include "data/enums/title.h"
 
 #include <memory>
@@ -135,7 +138,7 @@ void BuildingCharAbilityTable(CCharEntity* PChar);
 void BuildingCharTraitsTable(CCharEntity* PChar);
 void BuildingCharPetAbilityTable(CCharEntity* PChar, const CPetEntity* PPet); // no pet clears the commands
 
-void CheckWeaponSkill(CCharEntity* PChar, uint8 skill);
+void CheckWeaponSkill(CCharEntity* PChar, xi::SkillType skill);
 auto HasItem(CCharEntity* PChar, uint16 ItemID, IncludeRecycleBin includeRecycleBin = IncludeRecycleBin::Yes) -> bool;
 auto getItemCount(CCharEntity* PChar, uint16 ItemID) -> uint32;
 auto MoveItem(CCharEntity* PChar, xi::Container LocationID, uint8 SlotID, uint8 NewSlotID) -> uint8;
@@ -167,30 +170,30 @@ void unseenKeyItem(CCharEntity* PChar, xi::KeyItem keyItemId);            // att
 void addKeyItem(CCharEntity* PChar, xi::KeyItem keyItemId);               // add a key item
 void delKeyItem(CCharEntity* PChar, xi::KeyItem keyItemId);               // delete a key item
 
-auto hasSpell(CCharEntity* PChar, uint16 spellId) -> int32; // checking for the presence of a spell
-auto addSpell(CCharEntity* PChar, uint16 spellId) -> int32; // add a spell
-auto delSpell(CCharEntity* PChar, uint16 spellId) -> int32; // delete a spell
+auto hasSpell(CCharEntity* PChar, xi::Spell spellId) -> int32; // checking for the presence of a spell
+auto addSpell(CCharEntity* PChar, xi::Spell spellId) -> int32; // add a spell
+auto delSpell(CCharEntity* PChar, xi::Spell spellId) -> int32; // delete a spell
 
-auto hasLearnedAbility(CCharEntity* PChar, uint16 AbilityID) -> int32; // checking for the presence of a learned ability
-auto addLearnedAbility(CCharEntity* PChar, uint16 AbilityID) -> int32; // add a learned ability
-auto delLearnedAbility(CCharEntity* PChar, uint16 AbilityID) -> int32; // delete a learned ability
+auto hasLearnedAbility(CCharEntity* PChar, xi::JobAbility AbilityID) -> int32; // checking for the presence of a learned ability
+auto addLearnedAbility(CCharEntity* PChar, xi::JobAbility AbilityID) -> int32; // add a learned ability
+auto delLearnedAbility(CCharEntity* PChar, xi::JobAbility AbilityID) -> int32; // delete a learned ability
 
 auto hasLearnedWeaponskill(CCharEntity* PChar, uint8 wsUnlockId) -> bool;
 void addLearnedWeaponskill(CCharEntity* PChar, uint8 wsUnlockId);
 void delLearnedWeaponskill(CCharEntity* PChar, uint8 wsUnlockId);
 
-auto hasAbility(CCharEntity* PChar, uint16 AbilityID) -> int32; // checking the presence of an ability
-auto addAbility(CCharEntity* PChar, uint16 AbilityID) -> int32; // add an ability
-auto delAbility(CCharEntity* PChar, uint16 AbilityID) -> int32; // delete an ability
+auto hasAbility(CCharEntity* PChar, xi::JobAbility AbilityID) -> int32; // checking the presence of an ability
+auto addAbility(CCharEntity* PChar, xi::JobAbility AbilityID) -> int32; // add an ability
+auto delAbility(CCharEntity* PChar, xi::JobAbility AbilityID) -> int32; // delete an ability
 
 auto hasTitle(CCharEntity* PChar, xi::Title Title) -> int32;
 auto addTitle(CCharEntity* PChar, xi::Title Title) -> int32;
 auto delTitle(CCharEntity* PChar, xi::Title Title) -> int32;
 void setTitle(CCharEntity* PChar, xi::Title Title); // set title if not, save and update player
 
-auto hasPetAbility(CCharEntity* PChar, uint16 AbilityID) -> int32; // same as Ability but for pet commands (e.g. Healing Ruby)
-auto addPetAbility(CCharEntity* PChar, uint16 AbilityID) -> int32;
-auto delPetAbility(CCharEntity* PChar, uint16 AbilityID) -> int32;
+auto hasPetAbility(CCharEntity* PChar, xi::JobAbility AbilityID) -> int32; // same as Ability but for pet commands (e.g. Healing Ruby)
+auto addPetAbility(CCharEntity* PChar, xi::JobAbility AbilityID) -> int32;
+auto delPetAbility(CCharEntity* PChar, xi::JobAbility AbilityID) -> int32;
 
 auto hasTrait(CCharEntity* PChar, xi::Trait trait) -> int32;
 auto addTrait(CCharEntity* PChar, xi::Trait trait) -> int32;
@@ -211,35 +214,35 @@ void SaveCharAppearances(const std::vector<CharAppearance>& rows);
 void PersistCharVars(const std::vector<CharVarChange>& rows);
 auto BuildCharEquipSlots(const CCharEntity* PChar) -> std::vector<CharEquipSlot>;
 auto BuildCharAppearance(const CCharEntity* PChar) -> CharAppearance;
-void SaveMissionsList(CCharEntity* PChar);          // save the missions list
-void SaveEminenceData(CCharEntity* PChar);          // save Eminence Record (RoE) data
-void SaveQuestsList(CCharEntity* PChar);            // save the list of quests
-void SaveFame(CCharEntity* PChar);                  // save area fame / reputation
-void SaveZonesVisited(CCharEntity* PChar);          // save visited areas
-void SaveKeyItems(CCharEntity* PChar);              // save key items
-void SaveCharInventoryCapacity(CCharEntity* PChar); // save Character inventory capacity
-void SaveSpell(CCharEntity* PChar, uint16 spellID); // save learned spells
-void DeleteSpell(CCharEntity* PChar, uint16 spellID);
-void SaveLearnedAbilities(CCharEntity* PChar);                  // save learned abilities (e.g., corsair rolls)
-void SaveTitles(CCharEntity* PChar);                            // save character's titles
-void SaveCharStats(CCharEntity* PChar);                         // save flags, current values of character stats (jobs/HP/MP/etc.)
-void SaveCharGMLevel(CCharEntity* PChar);                       // save the character's gm level
-void SaveMentorFlag(CCharEntity* PChar);                        // save the character's mentor flag
-void SaveJobMasterDisplay(CCharEntity* PChar);                  // Save the character's job master display status
-void SavePlayerSettings(CCharEntity* PChar);                    // save the character's settings
-void SaveChatFilterFlags(CCharEntity* PChar);                   // save the character's chat filters
-void SaveLanguages(CCharEntity* PChar);                         // save the character's language preference
-void SaveCharNation(CCharEntity* PChar);                        // save the character's nation of allegiance
-void SaveCampaignAllegiance(const CCharEntity* PChar);          // save the character's campaign allegiance
-void SaveCharMoghancement(const CCharEntity* PChar);            // save the character's current moghancement
-void SaveCharSkills(const CCharEntity* PChar, uint8 skillID);   // save the character's skills
-void SaveTeleport(CCharEntity* PChar, TELEPORT_TYPE type);      // save the character's teleports (homepoints, outposts, maws, etc)
-void SaveMazeUnlocks(CCharEntity* PChar);                       // save the character's learned Moblin Maze Mongers vouchers and runes
-void SaveDeathTime(CCharEntity* PChar);                         // save when this character last died
-void SavePlayTime(CCharEntity* PChar);                          // save this character's total play time
-void SaveLastLogout(const CCharEntity* PChar);                  // save the last logout time of this character
-void SavePrevZoneLineID(CCharEntity* PChar, uint32 ZoneLineID); // save the last zoneline the player crossed.
-auto hasMogLockerAccess(const CCharEntity* PChar) -> bool;      // true if have access, false otherwise
+void SaveMissionsList(CCharEntity* PChar);             // save the missions list
+void SaveEminenceData(CCharEntity* PChar);             // save Eminence Record (RoE) data
+void SaveQuestsList(CCharEntity* PChar);               // save the list of quests
+void SaveFame(CCharEntity* PChar);                     // save area fame / reputation
+void SaveZonesVisited(CCharEntity* PChar);             // save visited areas
+void SaveKeyItems(CCharEntity* PChar);                 // save key items
+void SaveCharInventoryCapacity(CCharEntity* PChar);    // save Character inventory capacity
+void SaveSpell(CCharEntity* PChar, xi::Spell spellID); // save learned spells
+void DeleteSpell(CCharEntity* PChar, xi::Spell spellID);
+void SaveLearnedAbilities(CCharEntity* PChar);                        // save learned abilities (e.g., corsair rolls)
+void SaveTitles(CCharEntity* PChar);                                  // save character's titles
+void SaveCharStats(CCharEntity* PChar);                               // save flags, current values of character stats (jobs/HP/MP/etc.)
+void SaveCharGMLevel(CCharEntity* PChar);                             // save the character's gm level
+void SaveMentorFlag(CCharEntity* PChar);                              // save the character's mentor flag
+void SaveJobMasterDisplay(CCharEntity* PChar);                        // Save the character's job master display status
+void SavePlayerSettings(CCharEntity* PChar);                          // save the character's settings
+void SaveChatFilterFlags(CCharEntity* PChar);                         // save the character's chat filters
+void SaveLanguages(CCharEntity* PChar);                               // save the character's language preference
+void SaveCharNation(CCharEntity* PChar);                              // save the character's nation of allegiance
+void SaveCampaignAllegiance(const CCharEntity* PChar);                // save the character's campaign allegiance
+void SaveCharMoghancement(const CCharEntity* PChar);                  // save the character's current moghancement
+void SaveCharSkills(const CCharEntity* PChar, xi::SkillType skillID); // save the character's skills
+void SaveTeleport(CCharEntity* PChar, TELEPORT_TYPE type);            // save the character's teleports (homepoints, outposts, maws, etc)
+void SaveMazeUnlocks(CCharEntity* PChar);                             // save the character's learned Moblin Maze Mongers vouchers and runes
+void SaveDeathTime(CCharEntity* PChar);                               // save when this character last died
+void SavePlayTime(CCharEntity* PChar);                                // save this character's total play time
+void SaveLastLogout(const CCharEntity* PChar);                        // save the last logout time of this character
+void SavePrevZoneLineID(CCharEntity* PChar, uint32 ZoneLineID);       // save the last zoneline the player crossed.
+auto hasMogLockerAccess(const CCharEntity* PChar) -> bool;            // true if have access, false otherwise
 
 auto getQuestStatus(CCharEntity* PChar, uint8 log, uint8 quest) -> uint8; // Get Quest status (used in FishingUtils.cpp, allows to fish quest specific mobs, like PLD AF NM)
 

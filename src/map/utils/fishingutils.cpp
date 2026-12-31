@@ -2057,7 +2057,7 @@ void FishingSkillup(CCharEntity* PChar, uint8 catchLevel, uint8 successType)
                 PChar->pushPacket<GP_SERV_COMMAND_BATTLE_MESSAGE>(PChar, PChar, static_cast<uint8>(xi::SkillType::Fishing), (charSkill + skillAmount) / 10, xi::MsgBasic::SkillLevelUp);
             }
 
-            charutils::SaveCharSkills(PChar, static_cast<uint8>(xi::SkillType::Fishing));
+            charutils::SaveCharSkills(PChar, xi::SkillType::Fishing);
         }
     }
 }

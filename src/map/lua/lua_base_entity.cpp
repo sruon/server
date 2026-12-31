@@ -3154,7 +3154,7 @@ auto CLuaBaseEntity::getZoneName() -> std::string
  *  Notes   : Mainly used for teleport items (like to Bibiki Bay)
  ************************************************************************/
 
-auto CLuaBaseEntity::hasVisitedZone(uint16 zone) -> bool
+auto CLuaBaseEntity::hasVisitedZone(xi::ZoneId zone) -> bool
 {
     if (m_PBaseEntity->objtype != TYPE_PC)
     {
@@ -3163,7 +3163,7 @@ auto CLuaBaseEntity::hasVisitedZone(uint16 zone) -> bool
     }
 
     auto* PChar = static_cast<CCharEntity*>(m_PBaseEntity);
-    return hasBit(zone, PChar->m_ZonesVisitedList, sizeof(PChar->m_ZonesVisitedList));
+    return hasBit(std::to_underlying(zone), PChar->m_ZonesVisitedList, sizeof(PChar->m_ZonesVisitedList));
 }
 
 /************************************************************************
@@ -11100,9 +11100,9 @@ auto CLuaBaseEntity::getAverageItemLevel() -> uint8
  *  Notes   :
  ************************************************************************/
 
-void CLuaBaseEntity::capSkill(uint8 skill)
+void CLuaBaseEntity::capSkill(const xi::SkillType skillType)
 {
-    if (skill < MAX_SKILLTYPE)
+    if (const auto skill = std::to_underlying(skillType); skill < MAX_SKILLTYPE)
     {
         auto* PChar = dynamic_cast<CCharEntity*>(m_PBaseEntity);
 
@@ -11120,12 +11120,12 @@ void CLuaBaseEntity::capSkill(uint8 skill)
             PChar->delModifier(Mod::ACC, PChar->GetSkill(skill));
         }
         */
-        uint16 maxSkill                   = 10 * battleutils::GetMaxSkill((xi::SkillType)skill, PChar->GetMJob(), PChar->GetMLevel());
+        uint16 maxSkill                   = 10 * battleutils::GetMaxSkill(skillType, PChar->GetMJob(), PChar->GetMLevel());
         PChar->RealSkills.skill[skill]    = maxSkill; // set to capped
         PChar->WorkingSkills.skill[skill] = maxSkill / 10;
         PChar->WorkingSkills.skill[skill] |= 0x8000; // set blue capped flag
         PChar->pushPacket<GP_SERV_COMMAND_CLISTATUS2>(PChar);
-        charutils::CheckWeaponSkill(PChar, skill);
+        charutils::CheckWeaponSkill(PChar, skillType);
         /* and ignore this part
         //reapply modifiers if valid
         if(skill>=1 && skill<=12 && PItem!=nullptr && static_cast<uint8>(PItem->getSkillType())==skill){
@@ -11133,7 +11133,7 @@ void CLuaBaseEntity::capSkill(uint8 skill)
             PChar->addModifier(Mod::ACC, PChar->GetSkill(skill));
         }
         */
-        charutils::SaveCharSkills(PChar, skill); // save to db
+        charutils::SaveCharSkills(PChar, skillType); // save to db
     }
 }
 
@@ -11167,7 +11167,7 @@ void CLuaBaseEntity::capAllSkills() const
             PChar->WorkingSkills.skill[i] |= 0x8000; // set blue capped flag
         }
 
-        charutils::CheckWeaponSkill(PChar, static_cast<uint8>(xi::SkillType::None));
+        charutils::CheckWeaponSkill(PChar, xi::SkillType::None);
         PChar->pushPacket<GP_SERV_COMMAND_CLISTATUS2>(PChar);
         return;
     }
@@ -11206,9 +11206,10 @@ auto CLuaBaseEntity::getSkillLevel(xi::SkillType skillId) -> uint16
  *  Notes   :
  ************************************************************************/
 
-void CLuaBaseEntity::setSkillLevel(uint8 SkillID, uint16 SkillAmount)
+void CLuaBaseEntity::setSkillLevel(const xi::SkillType SkillID, uint16 SkillAmount)
 {
-    if (m_PBaseEntity->objtype != TYPE_PC || SkillID >= MAX_SKILLTYPE)
+    const auto skill = std::to_underlying(SkillID);
+    if (m_PBaseEntity->objtype != TYPE_PC || skill >= MAX_SKILLTYPE)
     {
         ShowWarning("CLuaBaseEntity::setSkillLevel() - Non-PC or Invalid SkillID passed to function.");
         return;
@@ -11216,8 +11217,8 @@ void CLuaBaseEntity::setSkillLevel(uint8 SkillID, uint16 SkillAmount)
 
     auto* PChar = static_cast<CCharEntity*>(m_PBaseEntity);
 
-    PChar->RealSkills.skill[SkillID]    = SkillAmount;
-    PChar->WorkingSkills.skill[SkillID] = (SkillAmount / 10) * 0x20 + PChar->WorkingSkills.rank[SkillID];
+    PChar->RealSkills.skill[skill]    = SkillAmount;
+    PChar->WorkingSkills.skill[skill] = (SkillAmount / 10) * 0x20 + PChar->WorkingSkills.rank[skill];
 
     jobpointutils::RefreshGiftMods(PChar);
     charutils::BuildingCharSkillsTable(PChar);
@@ -11263,13 +11264,14 @@ auto CLuaBaseEntity::getSkillRank(uint8 rankID) -> uint8
  *  Notes   :
  ************************************************************************/
 
-void CLuaBaseEntity::setSkillRank(uint8 skillID, uint8 newrank)
+void CLuaBaseEntity::setSkillRank(const xi::SkillType skillID, uint8 newrank)
 {
     if (auto* PChar = dynamic_cast<CCharEntity*>(m_PBaseEntity))
     {
-        PChar->WorkingSkills.rank[skillID]  = newrank;
-        PChar->WorkingSkills.skill[skillID] = (PChar->RealSkills.skill[skillID] / 10) * 0x20 + newrank;
-        PChar->RealSkills.rank[skillID]     = newrank;
+        const auto skill                  = std::to_underlying(skillID);
+        PChar->WorkingSkills.rank[skill]  = newrank;
+        PChar->WorkingSkills.skill[skill] = (PChar->RealSkills.skill[skill] / 10) * 0x20 + newrank;
+        PChar->RealSkills.rank[skill]     = newrank;
 
         jobpointutils::RefreshGiftMods(PChar);
         charutils::BuildingCharSkillsTable(PChar);
@@ -11285,13 +11287,13 @@ void CLuaBaseEntity::setSkillRank(uint8 skillID, uint8 newrank)
  *  Notes   : Only used for Chocobo Digging currently
  ************************************************************************/
 
-auto CLuaBaseEntity::getCharSkillLevel(uint8 skillID) -> uint16
+auto CLuaBaseEntity::getCharSkillLevel(const xi::SkillType skillID) -> uint16
 {
     if (m_PBaseEntity->objtype == TYPE_PC)
     {
         auto* PChar = static_cast<CCharEntity*>(m_PBaseEntity);
 
-        return PChar->RealSkills.skill[skillID];
+        return PChar->RealSkills.skill[std::to_underlying(skillID)];
     }
 
     return 0;
@@ -11411,7 +11413,7 @@ auto CLuaBaseEntity::addWeaponSkillPoints(uint8 slotID, uint16 points) -> bool
  *  Notes   : Used exclusively for Corsair Die usage
  ************************************************************************/
 
-void CLuaBaseEntity::addLearnedAbility(uint16 abilityID)
+void CLuaBaseEntity::addLearnedAbility(xi::JobAbility abilityID)
 {
     if (m_PBaseEntity->objtype != TYPE_PC)
     {
@@ -11437,7 +11439,7 @@ void CLuaBaseEntity::addLearnedAbility(uint16 abilityID)
  *  Notes   : Although canLearnAbility is similar, they have distinct diff
  ************************************************************************/
 
-auto CLuaBaseEntity::hasLearnedAbility(uint16 abilityID) -> bool
+auto CLuaBaseEntity::hasLearnedAbility(xi::JobAbility abilityID) -> bool
 {
     if (m_PBaseEntity->objtype != TYPE_PC)
     {
@@ -11456,7 +11458,7 @@ auto CLuaBaseEntity::hasLearnedAbility(uint16 abilityID) -> bool
  *          : not bool type, according to header, 0 is can learn
  ************************************************************************/
 
-auto CLuaBaseEntity::canLearnAbility(uint16 abilityID) -> uint32
+auto CLuaBaseEntity::canLearnAbility(xi::JobAbility abilityID) -> uint32
 {
     if (m_PBaseEntity->objtype != TYPE_PC)
     {
@@ -11485,7 +11487,7 @@ auto CLuaBaseEntity::canLearnAbility(uint16 abilityID) -> uint32
  *  Notes   :
  ************************************************************************/
 
-void CLuaBaseEntity::delLearnedAbility(uint16 abilityID)
+void CLuaBaseEntity::delLearnedAbility(xi::JobAbility abilityID)
 {
     if (m_PBaseEntity->objtype != TYPE_PC)
     {
@@ -11509,7 +11511,7 @@ void CLuaBaseEntity::delLearnedAbility(uint16 abilityID)
  *  Notes   : Optional config table accepts bools for: silentLog, saveToDB, sendUpdate.
  ************************************************************************/
 
-void CLuaBaseEntity::addSpell(uint16 spellID, const sol::optional<sol::table>& paramTable)
+void CLuaBaseEntity::addSpell(xi::Spell spellID, const sol::optional<sol::table>& paramTable)
 {
     if (m_PBaseEntity->objtype != TYPE_PC)
     {
@@ -11566,7 +11568,7 @@ void CLuaBaseEntity::addSpell(uint16 spellID, const sol::optional<sol::table>& p
  *  Notes   :
  ************************************************************************/
 
-auto CLuaBaseEntity::hasSpell(uint16 spellID) -> bool
+auto CLuaBaseEntity::hasSpell(xi::Spell spellID) -> bool
 {
     if (m_PBaseEntity->objtype != TYPE_PC)
     {
@@ -11584,7 +11586,7 @@ auto CLuaBaseEntity::hasSpell(uint16 spellID) -> bool
  *  Notes   : Just like learned ability, message or 0 (for can learn), not bool
  ************************************************************************/
 
-auto CLuaBaseEntity::canLearnSpell(uint16 spellID) -> uint32
+auto CLuaBaseEntity::canLearnSpell(xi::Spell spellID) -> uint32
 {
     if (m_PBaseEntity->objtype != TYPE_PC)
     {
@@ -11599,7 +11601,7 @@ auto CLuaBaseEntity::canLearnSpell(uint16 spellID) -> uint32
     {
         Message = 96;
     }
-    else if (!spell::CanUseSpell(PChar, static_cast<xi::Spell>(spellID)))
+    else if (!spell::CanUseSpell(PChar, spellID))
     {
         Message = 95;
     }
@@ -11614,7 +11616,7 @@ auto CLuaBaseEntity::canLearnSpell(uint16 spellID) -> uint32
  *  Notes   : Optional config table accepts bools for: saveToDB, sendUpdate.
  ************************************************************************/
 
-void CLuaBaseEntity::delSpell(uint16 spellID, const sol::optional<sol::table>& paramTable)
+void CLuaBaseEntity::delSpell(xi::Spell spellID, const sol::optional<sol::table>& paramTable)
 {
     if (m_PBaseEntity->objtype != TYPE_PC)
     {

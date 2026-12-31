@@ -460,9 +460,9 @@ auto GetTwoHourAbility(xi::Job JobID) -> CAbility*
     return nullptr;
 }
 
-auto CanLearnAbility(CBattleEntity* PUser, uint16 AbilityID) -> bool
+auto CanLearnAbility(CBattleEntity* PUser, const xi::JobAbility AbilityID) -> bool
 {
-    auto* PAbility = GetAbility(static_cast<xi::JobAbility>(AbilityID));
+    auto* PAbility = GetAbility(AbilityID);
     if (PAbility)
     {
         const auto Job    = PAbility->getJob();

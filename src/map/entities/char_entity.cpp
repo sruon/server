@@ -1437,7 +1437,7 @@ auto CCharEntity::CanUseSpell(CSpell* PSpell) -> bool
         return false;
     }
 
-    return charutils::hasSpell(this, static_cast<uint16>(PSpell->getID())) && CBattleEntity::CanUseSpell(PSpell);
+    return charutils::hasSpell(this, PSpell->getID()) && CBattleEntity::CanUseSpell(PSpell);
 }
 
 void CCharEntity::OnChangeTarget(CBattleEntity* PNewTarget)

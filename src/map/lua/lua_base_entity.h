@@ -239,7 +239,7 @@ public:
     auto getZone(const sol::object& arg0) -> CZone*;
     auto getZoneID() -> xi::ZoneId;
     auto getZoneName() -> std::string;
-    auto hasVisitedZone(uint16 zone) -> bool;
+    auto hasVisitedZone(xi::ZoneId zone) -> bool;
     auto getPreviousZone() -> xi::ZoneId;
     auto getPreviousZoneLineID() -> uint32;
     auto getCurrentRegion() -> uint8;
@@ -587,15 +587,15 @@ public:
     auto getAverageItemLevel() -> uint8;
 
     // Skills and Abilities
-    void capSkill(uint8 skill);
+    void capSkill(xi::SkillType skill);
     void capAllSkills() const;
 
     auto getSkillLevel(xi::SkillType skillId) -> uint16;
-    void setSkillLevel(uint8 SkillID, uint16 SkillAmount);
+    void setSkillLevel(xi::SkillType SkillID, uint16 SkillAmount);
     auto getMaxSkillLevel(uint8 level, xi::Job job, xi::SkillType skill) -> uint16;
     auto getSkillRank(uint8 rankID) -> uint8;
-    void setSkillRank(uint8 skillID, uint8 newrank);
-    auto getCharSkillLevel(uint8 skillID) -> uint16;
+    void setSkillRank(xi::SkillType skillID, uint8 newrank);
+    auto getCharSkillLevel(xi::SkillType skillID) -> uint16;
 
     void addLearnedWeaponskill(uint8 wsUnlockId);
     auto hasLearnedWeaponskill(uint8 wsUnlockId) -> bool;
@@ -605,15 +605,15 @@ public:
 
     auto addWeaponSkillPoints(uint8 slotID, uint16 points) -> bool;
 
-    void addLearnedAbility(uint16 abilityID);
-    auto hasLearnedAbility(uint16 abilityID) -> bool;
-    auto canLearnAbility(uint16 abilityID) -> uint32;
-    void delLearnedAbility(uint16 abilityID);
+    void addLearnedAbility(xi::JobAbility abilityID);
+    auto hasLearnedAbility(xi::JobAbility abilityID) -> bool;
+    auto canLearnAbility(xi::JobAbility abilityID) -> uint32;
+    void delLearnedAbility(xi::JobAbility abilityID);
 
-    void addSpell(uint16 spellID, const sol::optional<sol::table>& paramTable);
-    auto hasSpell(uint16 spellID) -> bool;
-    auto canLearnSpell(uint16 spellID) -> uint32;
-    void delSpell(uint16 spellID, const sol::optional<sol::table>& paramTable);
+    void addSpell(xi::Spell spellID, const sol::optional<sol::table>& paramTable);
+    auto hasSpell(xi::Spell spellID) -> bool;
+    auto canLearnSpell(xi::Spell spellID) -> uint32;
+    void delSpell(xi::Spell spellID, const sol::optional<sol::table>& paramTable);
     auto getSetBlueSpells() -> sol::table;
 
     void recalculateSkillsTable();
