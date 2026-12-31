@@ -144,4 +144,7 @@ struct Dataset
     static auto decode(std::string_view text) -> Records;
 };
 
+// Every zone's settings file, read once on first use. nullptr when the zone has none.
+auto find(xi::ZoneId zoneId) -> const xi::data::ZoneSettings*;
+
 } // namespace xi::data::datasets::zones::settings

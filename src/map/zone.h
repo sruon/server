@@ -162,7 +162,7 @@ using QueryByNameResult_t = std::vector<CBaseEntity*>;
 class CZone
 {
 public:
-    CZone(Scheduler& scheduler, MapConfig config, xi::ZoneId ZoneID, xi::Region RegionID, xi::Continent ContinentID, uint8 levelRestriction, const std::optional<xi::data::ZoneSettings>& settings);
+    CZone(Scheduler& scheduler, MapConfig config, xi::ZoneId ZoneID, xi::Region RegionID, xi::Continent ContinentID, uint8 levelRestriction, const xi::data::ZoneSettings* settings);
     virtual ~CZone();
 
     DISALLOW_COPY_AND_MOVE(CZone);
@@ -300,9 +300,9 @@ protected:
     HashMap<std::string, uint32> localVars_;
 
 private:
-    void LoadZoneSettings(const std::optional<xi::data::ZoneSettings>& settings);
+    void LoadZoneSettings(const xi::data::ZoneSettings* settings);
     void applyNavMeshOverrides(NavMeshConfig& config) const;
-    void LoadZoneLines(const std::optional<xi::data::ZoneSettings>& settings);
+    void LoadZoneLines(const xi::data::ZoneSettings* settings);
     void applyWeather(const xi::weather::WeatherChange& change);
     auto followWeather(const xi::weather::WeatherSchedule& schedule) -> Task<void>;
 

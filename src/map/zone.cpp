@@ -33,10 +33,9 @@
 namespace
 {
 
-using ZoneSettingsDataset = xi::data::datasets::zones::settings::Dataset;
-using MobsDataset         = xi::data::datasets::zones::mobs::Dataset;
-using NpcsDataset         = xi::data::datasets::zones::npcs::Dataset;
-using RegionsDataset      = xi::data::datasets::zones::regions::Dataset;
+using MobsDataset    = xi::data::datasets::zones::mobs::Dataset;
+using NpcsDataset    = xi::data::datasets::zones::npcs::Dataset;
+using RegionsDataset = xi::data::datasets::zones::regions::Dataset;
 
 // Weather set by a GM has no roll, so it uses the shortest fade of most retail zones.
 constexpr uint16 kManualWeatherFade = 6;
@@ -90,7 +89,7 @@ constexpr uint16 kManualWeatherFade = 6;
 #include <map/ximesh/ximesh.h>
 #include <map/ximesh/ximesh_impl.h>
 
-CZone::CZone(Scheduler& scheduler, MapConfig config, const xi::ZoneId ZoneID, const xi::Region RegionID, const xi::Continent ContinentID, const uint8 levelRestriction, const std::optional<xi::data::ZoneSettings>& settings)
+CZone::CZone(Scheduler& scheduler, MapConfig config, const xi::ZoneId ZoneID, const xi::Region RegionID, const xi::Continent ContinentID, const uint8 levelRestriction, const xi::data::ZoneSettings* settings)
 : scheduler_(scheduler)
 , config_(config)
 , navMesh_{ std::make_unique<NullNavMesh>() }
@@ -353,7 +352,7 @@ auto zoneLine_t::nextSpawnPosition() -> position_t
     };
 }
 
-void CZone::LoadZoneLines(const std::optional<xi::data::ZoneSettings>& settings)
+void CZone::LoadZoneLines(const xi::data::ZoneSettings* settings)
 {
     TracyZoneScoped;
 
@@ -377,7 +376,7 @@ void CZone::LoadZoneLines(const std::optional<xi::data::ZoneSettings>& settings)
     }
 }
 
-void CZone::LoadZoneSettings(const std::optional<xi::data::ZoneSettings>& settings)
+void CZone::LoadZoneSettings(const xi::data::ZoneSettings* settings)
 {
     TracyZoneScoped;
 

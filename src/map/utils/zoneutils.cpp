@@ -69,11 +69,10 @@ std::map<xi::ZoneId, CZone*> g_PZoneList; // Global array of pointers for zones
 namespace
 {
 
-using WeatherDataset      = xi::data::datasets::weather::Dataset;
-using ZoneSettingsDataset = xi::data::datasets::zones::settings::Dataset;
-using NpcsDataset         = xi::data::datasets::zones::npcs::Dataset;
-using MobsDataset         = xi::data::datasets::zones::mobs::Dataset;
-using RegionsDataset      = xi::data::datasets::zones::regions::Dataset;
+using WeatherDataset = xi::data::datasets::weather::Dataset;
+using NpcsDataset    = xi::data::datasets::zones::npcs::Dataset;
+using MobsDataset    = xi::data::datasets::zones::mobs::Dataset;
+using RegionsDataset = xi::data::datasets::zones::regions::Dataset;
 
 // Each zone's entity files, parsed once: the id lookups and the entity inserts both read these.
 struct ZoneEntityFiles
@@ -694,7 +693,7 @@ auto LoadMOBList(Scheduler& scheduler, const std::vector<xi::ZoneId>& zoneIds, c
 
 auto CreateZone(Scheduler& scheduler, MapConfig config, const xi::ZoneId ZoneID) -> CZone*
 {
-    const auto make = [&](const xi::ZoneType zoneType, const uint8 restriction, const std::optional<xi::data::ZoneSettings>& settings) -> CZone*
+    const auto make = [&](const xi::ZoneType zoneType, const uint8 restriction, const xi::data::ZoneSettings* settings) -> CZone*
     {
         if ((zoneType & xi::ZoneType::Instanced) != xi::ZoneType::Unknown)
         {
@@ -704,7 +703,7 @@ auto CreateZone(Scheduler& scheduler, MapConfig config, const xi::ZoneId ZoneID)
         return new CZone(scheduler, config, ZoneID, GetCurrentRegion(ZoneID), GetCurrentContinent(ZoneID), restriction, settings);
     };
 
-    const auto settings = xi::data::loadZoneFile<ZoneSettingsDataset>(ZoneID);
+    const auto* settings = xi::data::datasets::zones::settings::find(ZoneID);
 
     if (!settings)
     {
@@ -1393,7 +1392,7 @@ auto GetZoneIPP(xi::ZoneId zoneId) -> uint64
 
 auto CanZoneUseMisc(xi::ZoneId zoneId, xi::ZoneMisc misc) -> bool
 {
-    const auto settings = xi::data::loadZoneFile<ZoneSettingsDataset>(zoneId);
+    const auto* settings = xi::data::datasets::zones::settings::find(zoneId);
 
     return settings && (settings->Misc & misc) == misc;
 }
@@ -1409,7 +1408,7 @@ auto IsZoneAtPlayerCap(xi::ZoneId zoneId, bool isGM) -> bool
     const auto reserved  = settings::get<uint16>("map.ZONE_PLAYER_GM_RESERVED");
     const auto threshold = isGM ? cap : static_cast<uint16>(cap > reserved ? cap - reserved : 0);
 
-    const auto settings = xi::data::loadZoneFile<ZoneSettingsDataset>(zoneId);
+    const auto* settings = xi::data::datasets::zones::settings::find(zoneId);
     if (settings && (settings->Type & xi::ZoneType::Instanced) != xi::ZoneType::Unknown)
     {
         return false;

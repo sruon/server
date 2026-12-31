@@ -488,7 +488,7 @@ auto instancedZones() -> const std::unordered_set<xi::ZoneId>&
         std::unordered_set<xi::ZoneId> instanced;
         for (const auto& [name, zoneId] : xi::data::EnumTraits<xi::ZoneId>::kEntries)
         {
-            const auto settings = xi::data::loadZoneFile<xi::data::datasets::zones::settings::Dataset>(zoneId);
+            const auto* settings = xi::data::datasets::zones::settings::find(zoneId);
             if (settings && (settings->Type & xi::ZoneType::Instanced) != xi::ZoneType::Unknown)
             {
                 instanced.insert(zoneId);

@@ -35,8 +35,6 @@
 namespace
 {
 
-using ZoneSettingsDataset = xi::data::datasets::zones::settings::Dataset;
-
 // Seconds into the current cycle.
 auto cyclePosition(const uint32 now, const uint32 offset, const uint32 every) -> uint32
 {
@@ -61,7 +59,7 @@ void ShipHandler::InitializeShips()
     // Read every zone's file and keep whichever half is ours.
     for (const auto& [name, zoneId] : xi::data::EnumTraits<xi::ZoneId>::kEntries)
     {
-        const auto settings = xi::data::loadZoneFile<ZoneSettingsDataset>(zoneId);
+        const auto* settings = xi::data::datasets::zones::settings::find(zoneId);
         if (!settings)
         {
             continue;

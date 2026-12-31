@@ -42,9 +42,9 @@ class ZoneSettings final
 private:
     struct ZoneSettingsEntry final
     {
-        xi::ZoneId zoneid{};
-        IPP        ipp{};
-        uint32     misc{};
+        xi::ZoneId   zoneid{};
+        IPP          ipp{};
+        xi::ZoneMisc misc{};
     };
 
 public:
@@ -70,20 +70,19 @@ public:
             ZoneSettingsEntry zone_settings{};
             zone_settings.zoneid = rset->get<xi::ZoneId>("zoneid");
             zone_settings.ipp    = IPP(ip, port);
-            const auto settings  = xi::data::loadZoneFile<xi::data::datasets::zones::settings::Dataset>(zone_settings.zoneid);
-            if (settings)
+            if (const auto* settings = xi::data::datasets::zones::settings::find(zone_settings.zoneid))
             {
-                zone_settings.misc = static_cast<uint32>(settings->Misc);
+                zone_settings.misc = settings->Misc;
             }
 
             mapEndpointSet.insert(zone_settings.ipp);
 
-            if (zone_settings.misc & static_cast<uint32>(xi::ZoneMisc::Yell))
+            if ((zone_settings.misc & xi::ZoneMisc::Yell) != xi::ZoneMisc::None)
             {
                 yellMapEndpointSet.insert(zone_settings.ipp);
             }
 
-            if (zone_settings.misc & static_cast<uint32>(xi::ZoneMisc::Assist))
+            if ((zone_settings.misc & xi::ZoneMisc::Assist) != xi::ZoneMisc::None)
             {
                 assistMapEndpointSet.insert(zone_settings.ipp);
             }

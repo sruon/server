@@ -22,6 +22,7 @@
 #include "data/datasets/zones/settings/dataset.h"
 
 #include "data/datasets/zones/settings/yaml.h"
+#include "data/loader.h"
 #include "data/shared_types/position.h"
 #include "data/yaml/read.h"
 
@@ -287,6 +288,31 @@ auto Dataset::decode(const std::string_view text) -> Records
         .Transports       = convertTransports(document.transport),
         .NavMesh          = convertNavMesh(document.navmesh),
     };
+}
+
+auto find(const xi::ZoneId zoneId) -> const xi::data::ZoneSettings*
+{
+    static const auto all = []
+    {
+        HashMap<xi::ZoneId, xi::data::ZoneSettings> zones;
+        for (const auto& [name, id] : EnumTraits<xi::ZoneId>::kEntries)
+        {
+            if (auto settings = loadZoneFile<Dataset>(id))
+            {
+                zones.emplace(id, std::move(*settings));
+            }
+        }
+
+        return zones;
+    }();
+
+    const auto it = all.find(zoneId);
+    if (it == all.end())
+    {
+        return nullptr;
+    }
+
+    return &it->second;
 }
 
 } // namespace xi::data::datasets::zones::settings
