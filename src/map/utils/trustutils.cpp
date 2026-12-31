@@ -578,9 +578,7 @@ void LoadTrustStatsAndSkills(CTrustEntity* PTrust)
             skill = TrustSkill_t{
                 G_REACTION::WS,
                 skillId,
-                PWeaponSkill->getPrimarySkillchain(),
-                PWeaponSkill->getSecondarySkillchain(),
-                PWeaponSkill->getTertiarySkillchain(),
+                PWeaponSkill->getSkillchains(),
                 battleutils::isValidSelfTargetWeaponskill(skillId) ? xi::TargetType::Self : xi::TargetType::Enemy,
             };
         }
@@ -595,9 +593,7 @@ void LoadTrustStatsAndSkills(CTrustEntity* PTrust)
             skill = {
                 G_REACTION::MS,
                 skillId,
-                PMobSkill->getPrimarySkillchain(),
-                PMobSkill->getSecondarySkillchain(),
-                PMobSkill->getTertiarySkillchain(),
+                PMobSkill->getSkillchains(),
                 PMobSkill->getValidTargets(),
             };
 
@@ -605,7 +601,10 @@ void LoadTrustStatsAndSkills(CTrustEntity* PTrust)
         }
 
         // Only get access to skills that produce Lv3 SCs after Lv60
-        bool canFormLv3Skillchain = skill.primary >= std::to_underlying(xi::SkillchainType::Gravitation) || skill.secondary >= std::to_underlying(xi::SkillchainType::Gravitation) || skill.tertiary >= std::to_underlying(xi::SkillchainType::Gravitation);
+        bool canFormLv3Skillchain = std::ranges::any_of(skill.skillchains, [](const xi::SkillchainType property)
+                                                        {
+                                                            return property >= xi::SkillchainType::Gravitation;
+                                                        });
 
         // Special case for Zeid II and others who only have Lv3+ skills
         bool onlyHasLv3Skillchains = canFormLv3Skillchain && controller->m_GambitsContainer->tp_skills.empty();

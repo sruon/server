@@ -27,9 +27,6 @@ CWeaponSkill::CWeaponSkill(const uint16 id)
 , m_Skilllevel(0)
 , m_AnimationId(0)
 , m_Element(0)
-, m_PrimarySkillchain(std::to_underlying(xi::SkillchainType::None))
-, m_SecondarySkillchain(std::to_underlying(xi::SkillchainType::None))
-, m_TertiarySkillchain(std::to_underlying(xi::SkillchainType::None))
 , m_Range(0)
 , m_AOE(0)
 , m_mainOnly(0)
@@ -87,19 +84,14 @@ void CWeaponSkill::setElement(uint8 element)
     m_Element = element;
 }
 
-void CWeaponSkill::setPrimarySkillchain(uint8 skillchain)
+auto CWeaponSkill::getSkillchains() const -> const std::array<xi::SkillchainType, 3>&
 {
-    m_PrimarySkillchain = skillchain;
+    return m_skillchains;
 }
 
-void CWeaponSkill::setSecondarySkillchain(uint8 skillchain)
+void CWeaponSkill::setSkillchains(const std::array<xi::SkillchainType, 3>& skillchains)
 {
-    m_SecondarySkillchain = skillchain;
-}
-
-void CWeaponSkill::setTertiarySkillchain(uint8 skillchain)
-{
-    m_TertiarySkillchain = skillchain;
+    m_skillchains = skillchains;
 }
 
 void CWeaponSkill::setName(const std::string& name)
@@ -190,19 +182,4 @@ auto CWeaponSkill::getRadius() const -> float
 auto CWeaponSkill::getRange() const -> float
 {
     return m_Range;
-}
-
-auto CWeaponSkill::getPrimarySkillchain() const -> uint8
-{
-    return m_PrimarySkillchain;
-}
-
-auto CWeaponSkill::getSecondarySkillchain() const -> uint8
-{
-    return m_SecondarySkillchain;
-}
-
-auto CWeaponSkill::getTertiarySkillchain() const -> uint8
-{
-    return m_TertiarySkillchain;
 }

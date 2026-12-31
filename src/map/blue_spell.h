@@ -21,6 +21,9 @@
 
 #pragma once
 
+#include <array>
+
+#include "data/enums/skillchain_type.h"
 #include "data/enums/trait.h"
 #include "enums/action/knockback.h"
 #include "spell.h"
@@ -35,30 +38,24 @@ public:
     auto getEcosystem() const -> uint8;
     auto getTrait() const -> xi::Trait;
     auto getTraitPoints() const -> uint8;
-    auto getPrimarySkillchain() const -> uint8;
-    auto getSecondarySkillchain() const -> uint8;
-    auto getTertiarySkillchain() const -> uint8;
+    auto getSkillchains() const -> const std::array<xi::SkillchainType, 3>&;
     auto getKnockback() const -> Knockback;
 
     void setSetPoints(uint8 setpoints);
     void setEcosystem(uint8 ecosystem);
     void setTrait(xi::Trait trait);
     void setTraitPoints(uint8 points);
-    void setPrimarySkillchain(uint8 sc);
-    void setSecondarySkillchain(uint8 sc);
-    void setTertiarySkillchain(uint8 sc);
+    void setSkillchains(const std::array<xi::SkillchainType, 3>& skillchains);
     void setKnockback(Knockback kb);
     void addModifier(CModifier modifier);
 
     std::vector<CModifier> modList; // modifiers added when blue spell is equipped
 
 private:
-    uint8     m_setPoints{};
-    uint8     m_ecosystem{};
-    xi::Trait m_trait{};
-    uint8     m_traitPoints{};
-    uint8     m_PrimarySkillchain{};
-    uint8     m_SecondarySkillchain{};
-    uint8     m_TertiarySkillchain{};
-    Knockback knockback_{ Knockback::None };
+    uint8                             m_setPoints{};
+    uint8                             m_ecosystem{};
+    xi::Trait                         m_trait{};
+    uint8                             m_traitPoints{};
+    std::array<xi::SkillchainType, 3> m_skillchains{};
+    Knockback                         knockback_{ Knockback::None };
 };

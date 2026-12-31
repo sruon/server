@@ -583,13 +583,9 @@ void CPetEntity::OnPetSkillFinished(CPetSkillState& state, action_t& action)
         if (actionResult.resolution != ActionResolution::Miss && actionResult.resolution != ActionResolution::Parry)
         {
             actionResult.knockback = PSkill->getKnockback();
-            if (first && PTargetFound->health.hp > 0 && PSkill->getPrimarySkillchain() != 0)
+            if (first && PTargetFound->health.hp > 0 && PSkill->getSkillchains()[0] != xi::SkillchainType::None)
             {
-                const auto effect = battleutils::GetSkillChainEffect(
-                    PTargetFound,
-                    PSkill->getPrimarySkillchain(),
-                    PSkill->getSecondarySkillchain(),
-                    PSkill->getTertiarySkillchain());
+                const auto effect = battleutils::GetSkillChainEffect(PTargetFound, PSkill->getSkillchains());
                 if (effect != ActionProcSkillChain::None)
                 {
                     actionResult.recordSkillchain(effect, battleutils::TakeSkillchainDamage(this, PTargetFound, actionResult.param, nullptr));

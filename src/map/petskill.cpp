@@ -37,9 +37,6 @@ CPetSkill::CPetSkill(uint16 id)
 , m_Param(0)
 , m_SkillFinishCategory(0)
 , m_knockback(0)
-, m_primarySkillchain(0)
-, m_secondarySkillchain(0)
-, m_tertiarySkillchain(0)
 , m_TP(0)
 , m_HP(0)
 , m_HPP(0)
@@ -310,34 +307,14 @@ auto CPetSkill::getActivationTime() const -> timer::duration
     return m_ActivationTime;
 }
 
-auto CPetSkill::getPrimarySkillchain() const -> uint8
+auto CPetSkill::getSkillchains() const -> const std::array<xi::SkillchainType, 3>&
 {
-    return m_primarySkillchain;
+    return m_skillchains;
 }
 
-auto CPetSkill::getSecondarySkillchain() const -> uint8
+void CPetSkill::setSkillchains(const std::array<xi::SkillchainType, 3>& skillchains)
 {
-    return m_secondarySkillchain;
-}
-
-auto CPetSkill::getTertiarySkillchain() const -> uint8
-{
-    return m_tertiarySkillchain;
-}
-
-void CPetSkill::setPrimarySkillchain(uint8 skillchain)
-{
-    m_primarySkillchain = skillchain;
-}
-
-void CPetSkill::setSecondarySkillchain(uint8 skillchain)
-{
-    m_secondarySkillchain = skillchain;
-}
-
-void CPetSkill::setTertiarySkillchain(uint8 skillchain)
-{
-    m_tertiarySkillchain = skillchain;
+    m_skillchains = skillchains;
 }
 
 auto CPetSkill::getAttackType() const -> xi::AttackType

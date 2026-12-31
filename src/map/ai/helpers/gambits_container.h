@@ -23,6 +23,9 @@
 
 #include "common/cbasetypes.h"
 #include "common/macros.h"
+#include "data/enums/skillchain_type.h"
+
+#include <array>
 
 #include <common/types/hash_map.h>
 
@@ -262,27 +265,20 @@ struct Chain_t
 // TODO: smaller types, make less bad.
 struct TrustSkill_t
 {
-    G_REACTION     skill_type{};
-    uint32         skill_id;
-    uint8          primary;
-    uint8          secondary;
-    uint8          tertiary;
-    xi::TargetType valid_targets{};
+    G_REACTION                        skill_type{};
+    uint32                            skill_id;
+    std::array<xi::SkillchainType, 3> skillchains{};
+    xi::TargetType                    valid_targets{};
 
     TrustSkill_t()
     : skill_id(0)
-    , primary(0)
-    , secondary(0)
-    , tertiary(0)
     {
     }
 
-    TrustSkill_t(G_REACTION _skill_type, uint32 _skill_id, uint8 _primary, uint8 _secondary, uint8 _tertiary, xi::TargetType _valid_targets)
+    TrustSkill_t(G_REACTION _skill_type, uint32 _skill_id, const std::array<xi::SkillchainType, 3>& _skillchains, xi::TargetType _valid_targets)
     : skill_type(_skill_type)
     , skill_id(_skill_id)
-    , primary(_primary)
-    , secondary(_secondary)
-    , tertiary(_tertiary)
+    , skillchains(_skillchains)
     , valid_targets(_valid_targets)
     {
     }

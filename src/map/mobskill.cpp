@@ -41,9 +41,6 @@ CMobSkill::CMobSkill(const xi::MobSkill id)
 , m_HP(0)
 , m_HPP(0)
 , m_knockback(Knockback::None)
-, m_primarySkillchain(0)
-, m_secondarySkillchain(0)
-, m_tertiarySkillchain(0)
 {
 }
 
@@ -333,34 +330,14 @@ auto CMobSkill::getActivationTime() const -> timer::duration
     return m_ActivationTime;
 }
 
-auto CMobSkill::getPrimarySkillchain() const -> uint8
+auto CMobSkill::getSkillchains() const -> const std::array<xi::SkillchainType, 3>&
 {
-    return m_primarySkillchain;
+    return m_skillchains;
 }
 
-auto CMobSkill::getSecondarySkillchain() const -> uint8
+void CMobSkill::setSkillchains(const std::array<xi::SkillchainType, 3>& skillchains)
 {
-    return m_secondarySkillchain;
-}
-
-auto CMobSkill::getTertiarySkillchain() const -> uint8
-{
-    return m_tertiarySkillchain;
-}
-
-void CMobSkill::setPrimarySkillchain(uint8 skillchain)
-{
-    m_primarySkillchain = skillchain;
-}
-
-void CMobSkill::setSecondarySkillchain(uint8 skillchain)
-{
-    m_secondarySkillchain = skillchain;
-}
-
-void CMobSkill::setTertiarySkillchain(uint8 skillchain)
-{
-    m_tertiarySkillchain = skillchain;
+    m_skillchains = skillchains;
 }
 
 auto CMobSkill::getAttackType() const -> xi::AttackType

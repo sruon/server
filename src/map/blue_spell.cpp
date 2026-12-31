@@ -73,34 +73,14 @@ void CBlueSpell::setTraitPoints(const uint8 points)
     m_traitPoints = points;
 }
 
-auto CBlueSpell::getPrimarySkillchain() const -> uint8
+auto CBlueSpell::getSkillchains() const -> const std::array<xi::SkillchainType, 3>&
 {
-    return m_PrimarySkillchain;
+    return m_skillchains;
 }
 
-void CBlueSpell::setPrimarySkillchain(uint8 sc)
+void CBlueSpell::setSkillchains(const std::array<xi::SkillchainType, 3>& skillchains)
 {
-    m_PrimarySkillchain = sc;
-}
-
-auto CBlueSpell::getSecondarySkillchain() const -> uint8
-{
-    return m_SecondarySkillchain;
-}
-
-void CBlueSpell::setSecondarySkillchain(uint8 sc)
-{
-    m_SecondarySkillchain = sc;
-}
-
-auto CBlueSpell::getTertiarySkillchain() const -> uint8
-{
-    return m_TertiarySkillchain;
-}
-
-void CBlueSpell::setTertiarySkillchain(uint8 sc)
-{
-    m_TertiarySkillchain = sc;
+    m_skillchains = skillchains;
 }
 
 auto CBlueSpell::getKnockback() const -> Knockback

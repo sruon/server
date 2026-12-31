@@ -425,9 +425,9 @@ auto CGambitsContainer::Tick(timer::time_point tick) -> Task<void>
                 std::list<xi::SkillchainType> resonanceProperties;
                 if (uint16 power = PSCEffect->GetPower())
                 {
-                    resonanceProperties.emplace_back((xi::SkillchainType)(power & 0xF));
-                    resonanceProperties.emplace_back((xi::SkillchainType)(power >> 4 & 0xF));
-                    resonanceProperties.emplace_back((xi::SkillchainType)(power >> 8));
+                    resonanceProperties.emplace_back(static_cast<xi::SkillchainType>(power & 0xF));
+                    resonanceProperties.emplace_back(static_cast<xi::SkillchainType>(power >> 4 & 0xF));
+                    resonanceProperties.emplace_back(static_cast<xi::SkillchainType>(power >> 8));
                 }
 
                 Maybe<xi::Spell> spell_id;
@@ -697,9 +697,9 @@ auto CGambitsContainer::Tick(timer::time_point tick) -> Task<void>
                         std::list<xi::SkillchainType> resonanceProperties;
                         if (uint16 power = PSCEffect->GetPower())
                         {
-                            resonanceProperties.emplace_back((xi::SkillchainType)(power & 0xF));
-                            resonanceProperties.emplace_back((xi::SkillchainType)(power >> 4 & 0xF));
-                            resonanceProperties.emplace_back((xi::SkillchainType)(power >> 8));
+                            resonanceProperties.emplace_back(static_cast<xi::SkillchainType>(power & 0xF));
+                            resonanceProperties.emplace_back(static_cast<xi::SkillchainType>(power >> 4 & 0xF));
+                            resonanceProperties.emplace_back(static_cast<xi::SkillchainType>(power >> 8));
                         }
 
                         Maybe<xi::Spell> spell_id;
@@ -1614,15 +1614,12 @@ auto CGambitsContainer::TryTrustSkill() -> bool
                     std::list<xi::SkillchainType> resonanceProperties;
                     if (uint16 power = PSCEffect->GetPower())
                     {
-                        resonanceProperties.emplace_back((xi::SkillchainType)(power & 0xF));
-                        resonanceProperties.emplace_back((xi::SkillchainType)(power >> 4 & 0xF));
-                        resonanceProperties.emplace_back((xi::SkillchainType)(power >> 8));
+                        resonanceProperties.emplace_back(static_cast<xi::SkillchainType>(power & 0xF));
+                        resonanceProperties.emplace_back(static_cast<xi::SkillchainType>(power >> 4 & 0xF));
+                        resonanceProperties.emplace_back(static_cast<xi::SkillchainType>(power >> 8));
                     }
 
-                    std::list<xi::SkillchainType> skillProperties;
-                    skillProperties.emplace_back((xi::SkillchainType)skill.primary);
-                    skillProperties.emplace_back((xi::SkillchainType)skill.secondary);
-                    skillProperties.emplace_back((xi::SkillchainType)skill.tertiary);
+                    std::list<xi::SkillchainType> skillProperties(skill.skillchains.begin(), skill.skillchains.end());
                     if (xi::SkillchainType possible_skillchain = battleutils::FormSkillchain(resonanceProperties, skillProperties);
                         possible_skillchain != xi::SkillchainType::None)
                     {
@@ -1653,15 +1650,12 @@ auto CGambitsContainer::TryTrustSkill() -> bool
                     std::list<xi::SkillchainType> resonanceProperties;
                     if (uint16 power = PSCEffect->GetPower())
                     {
-                        resonanceProperties.emplace_back((xi::SkillchainType)(power & 0xF));
-                        resonanceProperties.emplace_back((xi::SkillchainType)(power >> 4 & 0xF));
-                        resonanceProperties.emplace_back((xi::SkillchainType)(power >> 8));
+                        resonanceProperties.emplace_back(static_cast<xi::SkillchainType>(power & 0xF));
+                        resonanceProperties.emplace_back(static_cast<xi::SkillchainType>(power >> 4 & 0xF));
+                        resonanceProperties.emplace_back(static_cast<xi::SkillchainType>(power >> 8));
                     }
 
-                    std::list<xi::SkillchainType> skillProperties;
-                    skillProperties.emplace_back((xi::SkillchainType)skill.primary);
-                    skillProperties.emplace_back((xi::SkillchainType)skill.secondary);
-                    skillProperties.emplace_back((xi::SkillchainType)skill.tertiary);
+                    std::list<xi::SkillchainType> skillProperties(skill.skillchains.begin(), skill.skillchains.end());
                     if (xi::SkillchainType possible_skillchain = battleutils::FormSkillchain(resonanceProperties, skillProperties);
                         possible_skillchain != xi::SkillchainType::None)
                     {
@@ -1684,15 +1678,9 @@ auto CGambitsContainer::TryTrustSkill() -> bool
                 {
                     for (auto& skill : tp_skills)
                     {
-                        std::list<xi::SkillchainType> resonanceProperties;
-                        resonanceProperties.emplace_back((xi::SkillchainType)skill.primary);
-                        resonanceProperties.emplace_back((xi::SkillchainType)skill.secondary);
-                        resonanceProperties.emplace_back((xi::SkillchainType)skill.tertiary);
+                        std::list<xi::SkillchainType> resonanceProperties(skill.skillchains.begin(), skill.skillchains.end());
 
-                        std::list<xi::SkillchainType> skillProperties;
-                        skillProperties.emplace_back((xi::SkillchainType)PMasterLastWeaponSkill->getPrimarySkillchain());
-                        skillProperties.emplace_back((xi::SkillchainType)PMasterLastWeaponSkill->getSecondarySkillchain());
-                        skillProperties.emplace_back((xi::SkillchainType)PMasterLastWeaponSkill->getTertiarySkillchain());
+                        std::list<xi::SkillchainType> skillProperties(PMasterLastWeaponSkill->getSkillchains().begin(), PMasterLastWeaponSkill->getSkillchains().end());
                         if (xi::SkillchainType possible_skillchain = battleutils::FormSkillchain(resonanceProperties, skillProperties);
                             possible_skillchain != xi::SkillchainType::None)
                         {

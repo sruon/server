@@ -1618,10 +1618,7 @@ auto CAutomatonController::TryTPMove() -> bool
                 {
                     if (hasSkillPriority(PSkill, skillLevel, 1))
                     {
-                        std::list<xi::SkillchainType> skillProperties;
-                        skillProperties.emplace_back(static_cast<xi::SkillchainType>(PSkill->getPrimarySkillchain()));
-                        skillProperties.emplace_back(static_cast<xi::SkillchainType>(PSkill->getSecondarySkillchain()));
-                        skillProperties.emplace_back(static_cast<xi::SkillchainType>(PSkill->getTertiarySkillchain()));
+                        std::list<xi::SkillchainType> skillProperties(PSkill->getSkillchains().begin(), PSkill->getSkillchains().end());
                         if (battleutils::FormSkillchain(resonanceProperties, skillProperties) != xi::SkillchainType::None)
                         {
                             currentManeuvers  = 1;

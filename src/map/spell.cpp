@@ -491,19 +491,9 @@ void SetBlueMagic(CBlueSpell* PSpell, const xi::data::BlueMagicData& data)
     PSpell->setTraitPoints(data.TraitPoints);
     PSpell->setKnockback(data.Knockback);
 
-    const auto skillchain = [&](const std::size_t index) -> uint8
-    {
-        if (index < data.Skillchain.size())
-        {
-            return std::to_underlying(data.Skillchain[index]);
-        }
-
-        return 0;
-    };
-
-    PSpell->setPrimarySkillchain(skillchain(0));
-    PSpell->setSecondarySkillchain(skillchain(1));
-    PSpell->setTertiarySkillchain(skillchain(2));
+    std::array<xi::SkillchainType, 3> skillchains{};
+    std::ranges::copy(data.Skillchain, skillchains.begin());
+    PSpell->setSkillchains(skillchains);
 
     for (const auto mobSkill : data.LearnedFrom)
     {

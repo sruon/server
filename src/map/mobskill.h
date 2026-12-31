@@ -21,8 +21,11 @@
 
 #pragma once
 
+#include <array>
+
 #include "common/cbasetypes.h"
 #include "common/mmo.h"
+#include "data/enums/skillchain_type.h"
 #include "entities/mob_entity.h"
 #include "enums/action/animation.h"
 #include "enums/action/knockback.h"
@@ -78,9 +81,7 @@ public:
     auto getRadius() const -> float;
     auto getParam() const -> int16;
     auto getKnockback() const -> Knockback;
-    auto getPrimarySkillchain() const -> uint8;
-    auto getSecondarySkillchain() const -> uint8;
-    auto getTertiarySkillchain() const -> uint8;
+    auto getSkillchains() const -> const std::array<xi::SkillchainType, 3>&;
     auto getAttackType() const -> xi::AttackType;
     auto isCritical() const -> bool;
 
@@ -105,9 +106,7 @@ public:
     void setFinalAnimationSub(uint8 newAnimationSub);
     void setParam(int16 value);
     void setKnockback(Knockback knockback);
-    void setPrimarySkillchain(uint8 skillchain);
-    void setSecondarySkillchain(uint8 skillchain);
-    void setTertiarySkillchain(uint8 skillchain);
+    void setSkillchains(const std::array<xi::SkillchainType, 3>& skillchains);
     void setAttackType(xi::AttackType attackType);
     void setCritical(bool isCritical);
 
@@ -115,28 +114,26 @@ public:
     void setName(const std::string& name);
 
 private:
-    xi::MobSkill           m_ID;
-    uint16                 m_TotalTargets;
-    uint32                 m_primaryTargetID; // Primary target ID
-    int16                  m_Param;
-    uint16                 m_AnimID;
-    uint8                  m_Aoe;       // Defines the type of AOE
-    float                  m_AoeRadius; // Radius of any aoe skill
-    float                  m_Distance;  // Distance at which the skill will be triggered
-    xi::MobSkillFlag       m_Flag;
-    xi::TargetType         m_ValidTarget;
-    Maybe<timer::duration> m_AnimationTime;  // set by scripts only; otherwise the animation lock table decides when the skill finishes
-    timer::duration        m_ActivationTime; // how long the mob prepares the tp move for
-    xi::MsgBasic           m_Message;        // message param, scripters can edit this depending on self/resist/etc.
-    int16                  m_TP;             // the tp at the time of finish readying (for scripts)
-    int32                  m_HP;             // HP at the time of using mob skill (for scripts)
-    uint8                  m_HPP;            // HPP at the time of using mob skill (for scripts)
-    Knockback              m_knockback;      // knockback value (0-7)
-    uint8                  m_primarySkillchain;
-    uint8                  m_secondarySkillchain;
-    uint8                  m_tertiarySkillchain;
-    xi::AttackType         m_attackType{ xi::AttackType::None };
-    bool                   m_isCritical{ false };
+    xi::MobSkill                      m_ID;
+    uint16                            m_TotalTargets;
+    uint32                            m_primaryTargetID; // Primary target ID
+    int16                             m_Param;
+    uint16                            m_AnimID;
+    uint8                             m_Aoe;       // Defines the type of AOE
+    float                             m_AoeRadius; // Radius of any aoe skill
+    float                             m_Distance;  // Distance at which the skill will be triggered
+    xi::MobSkillFlag                  m_Flag;
+    xi::TargetType                    m_ValidTarget;
+    Maybe<timer::duration>            m_AnimationTime;  // set by scripts only; otherwise the animation lock table decides when the skill finishes
+    timer::duration                   m_ActivationTime; // how long the mob prepares the tp move for
+    xi::MsgBasic                      m_Message;        // message param, scripters can edit this depending on self/resist/etc.
+    int16                             m_TP;             // the tp at the time of finish readying (for scripts)
+    int32                             m_HP;             // HP at the time of using mob skill (for scripts)
+    uint8                             m_HPP;            // HPP at the time of using mob skill (for scripts)
+    Knockback                         m_knockback;      // knockback value (0-7)
+    std::array<xi::SkillchainType, 3> m_skillchains{};
+    xi::AttackType                    m_attackType{ xi::AttackType::None };
+    bool                              m_isCritical{ false };
 
     Maybe<uint8> m_FinalAnimationSub; // If non-null, entity will get this new animation sub after state exits
 

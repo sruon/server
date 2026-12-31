@@ -1555,10 +1555,10 @@ void CCharEntity::OnCastFinished(CMagicState& state, action_t& action)
                 PSpell->dealsDamage() &&
                 PSpell->getSpellGroup() == xi::SpellGroup::Blue &&
                 (StatusEffectContainer->HasStatusEffect(xi::StatusEffect::ChainAffinity) || getMod(xi::Mod::AZURE_LORE_CHAIN_BURST) > 0) &&
-                static_cast<CBlueSpell*>(PSpell)->getPrimarySkillchain() != 0)
+                static_cast<CBlueSpell*>(PSpell)->getSkillchains()[0] != xi::SkillchainType::None)
             {
                 auto*      PBlueSpell = static_cast<CBlueSpell*>(PSpell);
-                const auto effect     = battleutils::GetSkillChainEffect(PTarget, PBlueSpell->getPrimarySkillchain(), PBlueSpell->getSecondarySkillchain(), 0);
+                const auto effect     = battleutils::GetSkillChainEffect(PTarget, { PBlueSpell->getSkillchains()[0], PBlueSpell->getSkillchains()[1] });
                 if (effect != ActionProcSkillChain::None)
                 {
                     actionResult.recordSkillchain(effect, battleutils::TakeSkillchainDamage(this, PTarget, actionResult.param, taChar));
@@ -1596,45 +1596,45 @@ void CCharEntity::OnCastFinished(CMagicState& state, action_t& action)
                         isHelix = true;
                         [[fallthrough]];
                     case xi::SpellFamily::Stone:
-                        effect = battleutils::GetSkillChainEffect(PTarget, std::to_underlying(xi::SkillchainType::Scission), 0, 0);
+                        effect = battleutils::GetSkillChainEffect(PTarget, { xi::SkillchainType::Scission });
                         break;
                     case xi::SpellFamily::Hydrohelix:
                         isHelix = true;
                         [[fallthrough]];
                     case xi::SpellFamily::Water:
-                        effect = battleutils::GetSkillChainEffect(PTarget, std::to_underlying(xi::SkillchainType::Reverberation), 0, 0);
+                        effect = battleutils::GetSkillChainEffect(PTarget, { xi::SkillchainType::Reverberation });
                         break;
                     case xi::SpellFamily::Anemohelix:
                         isHelix = true;
                         [[fallthrough]];
                     case xi::SpellFamily::Aero:
-                        effect = battleutils::GetSkillChainEffect(PTarget, std::to_underlying(xi::SkillchainType::Detonation), 0, 0);
+                        effect = battleutils::GetSkillChainEffect(PTarget, { xi::SkillchainType::Detonation });
                         break;
                     case xi::SpellFamily::Pyrohelix:
                         isHelix = true;
                         [[fallthrough]];
                     case xi::SpellFamily::Fire:
-                        effect = battleutils::GetSkillChainEffect(PTarget, std::to_underlying(xi::SkillchainType::Liquefaction), 0, 0);
+                        effect = battleutils::GetSkillChainEffect(PTarget, { xi::SkillchainType::Liquefaction });
                         break;
                     case xi::SpellFamily::Cryohelix:
                         isHelix = true;
                         [[fallthrough]];
                     case xi::SpellFamily::Blizzard:
-                        effect = battleutils::GetSkillChainEffect(PTarget, std::to_underlying(xi::SkillchainType::Induration), 0, 0);
+                        effect = battleutils::GetSkillChainEffect(PTarget, { xi::SkillchainType::Induration });
                         break;
                     case xi::SpellFamily::Ionohelix:
                         isHelix = true;
                         [[fallthrough]];
                     case xi::SpellFamily::Thunder:
-                        effect = battleutils::GetSkillChainEffect(PTarget, std::to_underlying(xi::SkillchainType::Impaction), 0, 0);
+                        effect = battleutils::GetSkillChainEffect(PTarget, { xi::SkillchainType::Impaction });
                         break;
                     case xi::SpellFamily::Noctohelix:
                         isHelix = true;
-                        effect  = battleutils::GetSkillChainEffect(PTarget, std::to_underlying(xi::SkillchainType::Compression), 0, 0);
+                        effect  = battleutils::GetSkillChainEffect(PTarget, { xi::SkillchainType::Compression });
                         break;
                     case xi::SpellFamily::Luminohelix:
                         isHelix = true;
-                        effect  = battleutils::GetSkillChainEffect(PTarget, std::to_underlying(xi::SkillchainType::Transfixion), 0, 0);
+                        effect  = battleutils::GetSkillChainEffect(PTarget, { xi::SkillchainType::Transfixion });
                         break;
                     default:
                         immanenceApplies = false;
@@ -1793,15 +1793,11 @@ void CCharEntity::OnWeaponSkillFinished(CWeaponSkillState& state, action_t& acti
                 {
                     int wspoints = settings::get<uint8>("map.WS_POINTS_BASE");
 
-                    if (PBattleTarget->health.hp > 0 && PWeaponSkill->getPrimarySkillchain() != 0)
+                    if (PBattleTarget->health.hp > 0 && PWeaponSkill->getSkillchains()[0] != xi::SkillchainType::None)
                     {
                         // NOTE: GetSkillChainEffect is INSIDE this if statement because it
                         //  ALTERS the state of the resonance, which misses and non-elemental skills should NOT do.
-                        const auto effect = battleutils::GetSkillChainEffect(
-                            PBattleTarget,
-                            PWeaponSkill->getPrimarySkillchain(),
-                            PWeaponSkill->getSecondarySkillchain(),
-                            PWeaponSkill->getTertiarySkillchain());
+                        const auto effect = battleutils::GetSkillChainEffect(PBattleTarget, PWeaponSkill->getSkillchains());
                         if (effect != ActionProcSkillChain::None)
                         {
                             actionResult.recordSkillchain(effect, battleutils::TakeSkillchainDamage(this, PBattleTarget, damage, taChar));

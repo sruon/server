@@ -3076,9 +3076,9 @@ void CBattleEntity::OnMobSkillFinished(CMobSkillState& state, action_t& action)
             bool isNegated = result.resolution == ActionResolution::Miss || result.resolution == ActionResolution::Parry;
             if (!isNegated)
             {
-                if (PTargetFound->health.hp > 0 && PSkill->getPrimarySkillchain() != 0)
+                if (PTargetFound->health.hp > 0 && PSkill->getSkillchains()[0] != xi::SkillchainType::None)
                 {
-                    const auto effect = battleutils::GetSkillChainEffect(PTargetFound, PSkill->getPrimarySkillchain(), PSkill->getSecondarySkillchain(), PSkill->getTertiarySkillchain());
+                    const auto effect = battleutils::GetSkillChainEffect(PTargetFound, PSkill->getSkillchains());
                     if (effect != ActionProcSkillChain::None)
                     {
                         result.recordSkillchain(effect, battleutils::TakeSkillchainDamage(this, PTargetFound, result.param, nullptr));

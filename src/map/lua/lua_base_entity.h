@@ -51,6 +51,7 @@
 #include "data/enums/recast_type.h"
 #include "data/enums/roam_flag.h"
 #include "data/enums/skill_type.h"
+#include "data/enums/skillchain_type.h"
 #include "data/enums/species.h"
 #include "data/enums/status_effect.h"
 #include "data/enums/status_effect_flag.h"
@@ -816,11 +817,11 @@ public:
 
     void removeAmmo(const sol::object& ammoUsed) const;
 
-    auto getWeaponSkillLevel(uint8 slotID) -> uint16;              // Get Skill for equipped weapon
-    auto getWeaponDamageType(uint8 slotID) -> uint16;              // gets the type of weapon equipped
-    auto getWeaponSkillType(uint8 slotID) -> uint8;                // gets the skill type of weapon equipped
-    auto getWeaponSubSkillType(uint8 slotID) -> uint8;             // gets the subskill of weapon equipped
-    auto getWSSkillchainProp() -> std::tuple<uint8, uint8, uint8>; // returns weapon skill's skillchain properties (up to 3)
+    auto getWeaponSkillLevel(uint8 slotID) -> uint16;                                                     // Get Skill for equipped weapon
+    auto getWeaponDamageType(uint8 slotID) -> uint16;                                                     // gets the type of weapon equipped
+    auto getWeaponSkillType(uint8 slotID) -> uint8;                                                       // gets the skill type of weapon equipped
+    auto getWeaponSubSkillType(uint8 slotID) -> uint8;                                                    // gets the subskill of weapon equipped
+    auto getWSSkillchainProp() -> std::tuple<xi::SkillchainType, xi::SkillchainType, xi::SkillchainType>; // returns weapon skill's skillchain properties (up to 3)
 
     auto takeWeaponskillDamage(CLuaBaseEntity* attacker, int32 damage, xi::AttackType atkType, xi::DamageType dmgType, uint8 slot, bool primary, float tpMultiplier, uint16 bonusTP, float targetTPMultiplier) -> int32;
 

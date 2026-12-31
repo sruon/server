@@ -16014,26 +16014,23 @@ auto CLuaBaseEntity::getWeaponSubSkillType(uint8 slotID) -> uint8
 *  Notes   : Used in determining Obi/Gorget bonuses (scripts/globals/weaponskills.lua)
 ************************************************************************/
 
-auto CLuaBaseEntity::getWSSkillchainProp() -> std::tuple<uint8, uint8, uint8>
+auto CLuaBaseEntity::getWSSkillchainProp() -> std::tuple<xi::SkillchainType, xi::SkillchainType, xi::SkillchainType>
 {
     if (m_PBaseEntity->objtype != TYPE_PC)
     {
         ShowWarning("Invalid entity type calling function (%s).", m_PBaseEntity->getName());
-        return { 0, 0, 0 };
+        return {};
     }
 
     auto* state = dynamic_cast<CWeaponSkillState*>(m_PBaseEntity->PAI->GetCurrentState());
 
     if (state)
     {
-        return {
-            state->GetSkill()->getPrimarySkillchain(),
-            state->GetSkill()->getSecondarySkillchain(),
-            state->GetSkill()->getTertiarySkillchain()
-        };
+        const auto& skillchains = state->GetSkill()->getSkillchains();
+        return { skillchains[0], skillchains[1], skillchains[2] };
     }
 
-    return { 0, 0, 0 }; // TODO: Verify this condition to make sure failed case is acceptable
+    return {}; // TODO: Verify this condition to make sure failed case is acceptable
 }
 
 /************************************************************************

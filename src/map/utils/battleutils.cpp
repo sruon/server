@@ -203,15 +203,9 @@ void LoadWeaponSkillsList()
             PWeaponSkill->setAoe(1);
         }
 
-        std::array<uint8, 3> skillchains{};
-        for (std::size_t index = 0; index < entry.Skillchain.size(); ++index)
-        {
-            skillchains[index] = std::to_underlying(entry.Skillchain[index]);
-        }
-
-        PWeaponSkill->setPrimarySkillchain(skillchains[0]);
-        PWeaponSkill->setSecondarySkillchain(skillchains[1]);
-        PWeaponSkill->setTertiarySkillchain(skillchains[2]);
+        std::array<xi::SkillchainType, 3> skillchains{};
+        std::ranges::copy(entry.Skillchain, skillchains.begin());
+        PWeaponSkill->setSkillchains(skillchains);
         PWeaponSkill->setMainOnly(entry.MainJobOnly);
         PWeaponSkill->setUnlockId(std::to_underlying(entry.Unlock));
 
@@ -281,15 +275,9 @@ void LoadMobSkillsList()
         PMobSkill->setParam(entry.Param);
         PMobSkill->setKnockback(entry.Knockback);
 
-        std::array<uint8, 3> skillchains{};
-        for (std::size_t index = 0; index < entry.Skillchain.size(); ++index)
-        {
-            skillchains[index] = std::to_underlying(entry.Skillchain[index]);
-        }
-
-        PMobSkill->setPrimarySkillchain(skillchains[0]);
-        PMobSkill->setSecondarySkillchain(skillchains[1]);
-        PMobSkill->setTertiarySkillchain(skillchains[2]);
+        std::array<xi::SkillchainType, 3> skillchains{};
+        std::ranges::copy(entry.Skillchain, skillchains.begin());
+        PMobSkill->setSkillchains(skillchains);
         PMobSkill->setMsg(xi::MsgBasic::Damage); // standard damage message. Scripters will change this.
         g_PMobSkillList[mobSkillId] = PMobSkill;
 
@@ -343,15 +331,9 @@ void LoadPetSkillsList()
         PPetSkill->setSkillFinishCategory(std::to_underlying(entry.Category));
         PPetSkill->setKnockback(std::to_underlying(entry.Knockback));
 
-        std::array<uint8, 3> skillchains{};
-        for (std::size_t index = 0; index < entry.Skillchain.size(); ++index)
-        {
-            skillchains[index] = std::to_underlying(entry.Skillchain[index]);
-        }
-
-        PPetSkill->setPrimarySkillchain(skillchains[0]);
-        PPetSkill->setSecondarySkillchain(skillchains[1]);
-        PPetSkill->setTertiarySkillchain(skillchains[2]);
+        std::array<xi::SkillchainType, 3> skillchains{};
+        std::ranges::copy(entry.Skillchain, skillchains.begin());
+        PPetSkill->setSkillchains(skillchains);
         PPetSkill->setMobSkillID(std::to_underlying(entry.MobSkill));
         g_PPetSkillList[PPetSkill->getID()] = PPetSkill;
 
@@ -3429,12 +3411,12 @@ auto FormSkillchain(const std::list<xi::SkillchainType>& resonance, const std::l
     return xi::SkillchainType::None;
 }
 
-auto GetSkillChainEffect(const CBattleEntity* PDefender, uint8 primary, uint8 secondary, uint8 tertiary) -> ActionProcSkillChain
+auto GetSkillChainEffect(const CBattleEntity* PDefender, const std::array<xi::SkillchainType, 3>& properties) -> ActionProcSkillChain
 {
     CStatusEffect*     PSCEffect           = PDefender->StatusEffectContainer->GetStatusEffect(xi::StatusEffect::Skillchain, 0);
     CStatusEffect*     PCBEffect           = PDefender->StatusEffectContainer->GetStatusEffect(xi::StatusEffect::Chainbound, 0);
     xi::SkillchainType skillchain          = xi::SkillchainType::None;
-    const auto         combined_properties = primary | (secondary << 4) | (tertiary << 8);
+    const auto         combined_properties = std::to_underlying(properties[0]) | (std::to_underlying(properties[1]) << 4) | (std::to_underlying(properties[2]) << 8);
 
     if (PSCEffect == nullptr && PCBEffect == nullptr)
     {
@@ -3444,7 +3426,7 @@ auto GetSkillChainEffect(const CBattleEntity* PDefender, uint8 primary, uint8 se
     }
 
     std::list<xi::SkillchainType>       resonanceProperties;
-    const std::list<xi::SkillchainType> skillProperties = { static_cast<xi::SkillchainType>(primary), static_cast<xi::SkillchainType>(secondary), static_cast<xi::SkillchainType>(tertiary) };
+    const std::list<xi::SkillchainType> skillProperties(properties.begin(), properties.end());
 
     // Chainbound active on target
     if (PCBEffect)

@@ -302,15 +302,11 @@ void CTrustEntity::OnWeaponSkillFinished(CWeaponSkillState& state, action_t& act
             {
                 if (actionResult.resolution == ActionResolution::Hit)
                 {
-                    if (PBattleTarget->health.hp > 0 && PWeaponSkill->getPrimarySkillchain() != 0)
+                    if (PBattleTarget->health.hp > 0 && PWeaponSkill->getSkillchains()[0] != xi::SkillchainType::None)
                     {
                         // NOTE: GetSkillChainEffect is INSIDE this if statement because it
                         //  ALTERS the state of the resonance, which misses and non-elemental skills should NOT do.
-                        const auto effect = battleutils::GetSkillChainEffect(
-                            PBattleTarget,
-                            PWeaponSkill->getPrimarySkillchain(),
-                            PWeaponSkill->getSecondarySkillchain(),
-                            PWeaponSkill->getTertiarySkillchain());
+                        const auto effect = battleutils::GetSkillChainEffect(PBattleTarget, PWeaponSkill->getSkillchains());
                         if (effect != ActionProcSkillChain::None)
                         {
                             actionResult.recordSkillchain(effect, battleutils::TakeSkillchainDamage(this, PBattleTarget, damage, taChar));
