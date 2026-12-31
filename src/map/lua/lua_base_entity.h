@@ -22,24 +22,35 @@
 #pragma once
 
 #include "common/cbasetypes.h"
+#include "data/enums/attack_type.h"
 #include "data/enums/behavior.h"
+#include "data/enums/container.h"
+#include "data/enums/damage_type.h"
 #include "data/enums/element.h"
 #include "data/enums/emote.h"
 #include "data/enums/emote_mode.h"
 #include "data/enums/entity_flags.h"
 #include "data/enums/fame_area.h"
+#include "data/enums/job.h"
+#include "data/enums/job_point.h"
 #include "data/enums/latent.h"
+#include "data/enums/merit.h"
 #include "data/enums/mob_mod.h"
 #include "data/enums/mob_skill.h"
 #include "data/enums/mob_skill_list.h"
 #include "data/enums/mob_spell_list.h"
 #include "data/enums/mob_type.h"
 #include "data/enums/mod.h"
+#include "data/enums/msg_basic.h"
 #include "data/enums/music_slot.h"
 #include "data/enums/pet_id.h"
 #include "data/enums/pet_type.h"
 #include "data/enums/quest_log.h"
+#include "data/enums/recast.h"
+#include "data/enums/recast_type.h"
 #include "data/enums/roam_flag.h"
+#include "data/enums/skill_type.h"
+#include "data/enums/status_effect.h"
 #include "data/enums/status_effect_flag.h"
 #include "data/enums/terrain_type.h"
 #include "data/enums/title.h"
@@ -87,9 +98,9 @@ public:
     void messageText(CLuaBaseEntity* PLuaBaseEntity, uint16 messageID, const sol::object& arg2, const sol::object& arg3);
     void printToPlayer(const std::string& message, const sol::object& messageTypeObj, const sol::object& nameObj);
     void printToArea(const std::string& message, const sol::object& arg1, const sol::object& arg2, const sol::object& arg3, const sol::object& arg4);
-    void messageBasic(uint16 messageID, const sol::object& p0, const sol::object& p1, const sol::object& target);
+    void messageBasic(xi::MsgBasic messageID, const sol::object& p0, const sol::object& p1, const sol::object& target);
     void messageName(uint16 messageID, const sol::object& entity, const sol::object& p0, const sol::object& p1, const sol::object& p2, const sol::object& p3, const sol::object& chat, const sol::object& sender, const sol::object& showSender);
-    void messagePublic(uint16 messageID, const CLuaBaseEntity* PEntity, const sol::object& arg2, const sol::object& arg3);
+    void messagePublic(xi::MsgBasic messageID, const CLuaBaseEntity* PEntity, const sol::object& arg2, const sol::object& arg3);
     void messageSpecial(uint16 messageID, sol::variadic_args va);
     void messageSystem(MsgStd messageID, const sol::object& p0, const sol::object& p1);
     void messageCombat(const sol::object& speaker, int32 p0, int32 p1, xi::MsgBasic message) const;
@@ -286,7 +297,7 @@ public:
     auto getItemCount(uint16 itemID) -> uint32;
     auto addItem(sol::variadic_args va) const -> CItem*;
     auto delItem(uint16 itemID, int32 quantity, const sol::object& containerID) -> bool;
-    auto delItemAt(uint16 itemID, int32 quantity, uint8 containerId, uint8 slotId) -> bool;
+    auto delItemAt(uint16 itemID, int32 quantity, xi::Container containerId, uint8 slotId) -> bool;
     auto delContainerItems(const sol::object& containerID) -> bool;
     auto addUsedItem(uint16 itemID) -> bool;
     auto addTempItem(uint16 itemID, const sol::object& arg1) -> bool;
@@ -303,11 +314,11 @@ public:
     auto addLinkpearl(const std::string& lsname, bool equip) -> bool;
 
     // Trading
-    auto getContainerSize(uint8 locationID) -> uint8;
-    void changeContainerSize(uint8 locationID, int8 newSize);  // Increase/Decreases container size
-    auto getFreeSlotsCount(const sol::object& locID) -> uint8; // Gets value of free slots in Entity inventory
-    auto confirmTrade() const -> bool;                         // Complete trade with an npc, only removing confirmed items. False if any of it was not taken
-    auto tradeComplete() const -> bool;                        // Complete trade with an npc. False if any of it was not taken
+    auto getContainerSize(xi::Container locationID) -> uint8;
+    void changeContainerSize(xi::Container locationID, int8 newSize); // Increase/Decreases container size
+    auto getFreeSlotsCount(const sol::object& locID) -> uint8;        // Gets value of free slots in Entity inventory
+    auto confirmTrade() const -> bool;                                // Complete trade with an npc, only removing confirmed items. False if any of it was not taken
+    auto tradeComplete() const -> bool;                               // Complete trade with an npc. False if any of it was not taken
     auto getTrade() -> CLuaTradeContainer;
 
     // Equipping
@@ -327,7 +338,7 @@ public:
     void clearGearSetMods();
 
     // Storing
-    auto getStorageItem(uint8 container, uint8 slotID, uint8 equipID) -> CItem*;
+    auto getStorageItem(xi::Container container, uint8 slotID, uint8 equipID) -> CItem*;
     auto storeWithPorterMoogle(uint16 slipId, const sol::table& extraTable, const sol::table& storableItemIdsTable) -> uint8;
     auto getRetrievableItemsForSlip(uint16 slipId) const -> sol::table;
     void retrieveItemFromSlip(uint16 slipId, uint16 itemId, uint16 extraId, uint8 extraData);
@@ -403,8 +414,8 @@ public:
     auto getSubJob() -> xi::Job;
     void changeJob(uint8 newJob);
     void changesJob(uint8 subJob);
-    void unlockJob(uint8 JobID);
-    auto hasJob(uint8 job) -> bool;
+    void unlockJob(xi::Job JobID);
+    auto hasJob(xi::Job job) -> bool;
 
     auto getMainLvl() -> uint8;
     auto getSubLvl() -> uint8;
@@ -414,7 +425,7 @@ public:
     auto getLevelCap() -> uint8;            // genkai
     void setLevelCap(uint8 cap);
     auto levelRestriction(const sol::object& level) -> uint8; // Establish/return current level restriction
-    void addWyvernJobTraits(uint8 jobID, uint8 level);
+    void addWyvernJobTraits(xi::Job jobID, uint8 level);
 
     // Monstrosity
     auto getMonstrosityData() -> sol::table;
@@ -498,12 +509,12 @@ public:
     void addExp(uint32 exp, const sol::object& allowLimitPointsObj);
     void addCapacityPoints(uint32 capacity);
     void delExp(uint32 exp);
-    auto getMerit(uint16 merit) -> int32;
+    auto getMerit(xi::Merit merit) -> int32;
     auto getMeritCount() -> uint8;
     void setMerits(uint8 numPoints);
 
     auto getSpentJobPoints() -> uint16;
-    auto getJobPointLevel(uint16 jpType) -> uint8;
+    auto getJobPointLevel(xi::JobPoint jpType) -> uint8;
     void setJobPoints(uint16 amount);
     void addJobPoints(uint8 jobID, uint16 amount);
     void delJobPoints(uint8 jobID, uint16 amount);
@@ -541,15 +552,15 @@ public:
     auto getHP() -> int32;
     auto getHPP() -> uint8;
     auto getMaxHP() -> int32;
-    auto getBaseHP() -> int32;                                                                                                                    // Returns Entity base Hit Points (before modifiers)
-    auto addHP(int32 hpAdd) -> int32;                                                                                                             // Increase hp of Entity
-    auto addHPLeaveSleeping(int32 hpAdd) -> int32;                                                                                                // Increase hp of Entity but do not awaken the Entity
-    void setHP(int32 value);                                                                                                                      // Set hp of Entity to value
-    void die(const sol::object& params);                                                                                                          // Kill a player, describing the circumstances of the death
-    void setMaxHP(int32 value);                                                                                                                   // Set max hp of Entity to value
-    auto restoreHP(int32 restoreAmt) -> int32;                                                                                                    // Modify hp of Entity, but check if alive first
-    void delHP(int32 delAmt);                                                                                                                     // Decrease hp of Entity
-    void takeDamage(int32 damage, const sol::object& attacker, const sol::object& atkType, const sol::object& dmgType, const sol::object& flags); // Takes damage from the provided attacker
+    auto getBaseHP() -> int32;                                                                                                                                          // Returns Entity base Hit Points (before modifiers)
+    auto addHP(int32 hpAdd) -> int32;                                                                                                                                   // Increase hp of Entity
+    auto addHPLeaveSleeping(int32 hpAdd) -> int32;                                                                                                                      // Increase hp of Entity but do not awaken the Entity
+    void setHP(int32 value);                                                                                                                                            // Set hp of Entity to value
+    void die(const sol::object& params);                                                                                                                                // Kill a player, describing the circumstances of the death
+    void setMaxHP(int32 value);                                                                                                                                         // Set max hp of Entity to value
+    auto restoreHP(int32 restoreAmt) -> int32;                                                                                                                          // Modify hp of Entity, but check if alive first
+    void delHP(int32 delAmt);                                                                                                                                           // Decrease hp of Entity
+    void takeDamage(int32 damage, const sol::object& attacker, sol::optional<xi::AttackType> atkType, sol::optional<xi::DamageType> dmgType, const sol::object& flags); // Takes damage from the provided attacker
     void hideHP(bool value);
     auto getDeathType() -> int32;   // Returns Death Type (for Abyssea)
     void setDeathType(int32 value); // Sets Death Type (for Abyssea)
@@ -576,9 +587,9 @@ public:
     void capSkill(uint8 skill);
     void capAllSkills() const;
 
-    auto getSkillLevel(uint16 skillId) -> uint16;
+    auto getSkillLevel(xi::SkillType skillId) -> uint16;
     void setSkillLevel(uint8 SkillID, uint16 SkillAmount);
-    auto getMaxSkillLevel(uint8 level, uint8 jobId, uint8 skillId) -> uint16;
+    auto getMaxSkillLevel(uint8 level, xi::Job job, xi::SkillType skill) -> uint16;
     auto getSkillRank(uint8 rankID) -> uint8;
     void setSkillRank(uint8 skillID, uint8 newrank);
     auto getCharSkillLevel(uint8 skillID) -> uint16;
@@ -587,7 +598,7 @@ public:
     auto hasLearnedWeaponskill(uint8 wsUnlockId) -> bool;
     void delLearnedWeaponskill(uint8 wsUnlockId);
 
-    void trySkillUp(uint8 skill, uint8 level, const sol::object& forceSkillUpObj, const sol::object& useSubSkillObj);
+    void trySkillUp(xi::SkillType skill, uint8 level, const sol::object& forceSkillUpObj, const sol::object& useSubSkillObj);
 
     auto addWeaponSkillPoints(uint8 slotID, uint16 points) -> bool;
 
@@ -618,8 +629,8 @@ public:
     void forMembersInRange(float range, sol::function function);
 
     void addPartyEffect(sol::variadic_args va);
-    auto hasPartyEffect(uint16 effectid) -> bool;
-    void removePartyEffect(uint16 effectid);
+    auto hasPartyEffect(xi::StatusEffect effectid) -> bool;
+    void removePartyEffect(xi::StatusEffect effectid);
 
     auto getAlliance() -> sol::table;
     auto getAllianceSize() -> uint8;
@@ -675,10 +686,10 @@ public:
     void disengage();
     void timer(int ms, sol::function func); // execute lua closure after some time
     void queue(int ms, sol::function func);
-    void addRecast(uint8 recastCont, uint16 recastID, uint32 duration);
-    auto hasRecast(uint8 rType, uint16 recastID, const sol::object& arg2) -> bool;
-    void resetRecast(uint8 rType, uint16 recastID); // Reset one recast ID
-    void resetRecasts();                            // Reset recasts for the caller
+    void addRecast(xi::RecastType recastContainer, xi::Recast recastID, uint32 duration);
+    auto hasRecast(xi::RecastType recastContainer, xi::Recast recastID, const sol::object& arg2) -> bool;
+    void resetRecast(xi::RecastType recastContainer, xi::Recast recastID); // Reset one recast ID
+    void resetRecasts();                                                   // Reset recasts for the caller
 
     void addListener(const std::string& eventName, const std::string& identifier, const sol::function& func);
     void removeListener(const std::string& identifier);
@@ -809,10 +820,10 @@ public:
     auto getWeaponSubSkillType(uint8 slotID) -> uint8;             // gets the subskill of weapon equipped
     auto getWSSkillchainProp() -> std::tuple<uint8, uint8, uint8>; // returns weapon skill's skillchain properties (up to 3)
 
-    auto takeWeaponskillDamage(CLuaBaseEntity* attacker, int32 damage, uint8 atkType, xi::DamageType dmgType, uint8 slot, bool primary, float tpMultiplier, uint16 bonusTP, float targetTPMultiplier) -> int32;
+    auto takeWeaponskillDamage(CLuaBaseEntity* attacker, int32 damage, xi::AttackType atkType, xi::DamageType dmgType, uint8 slot, bool primary, float tpMultiplier, uint16 bonusTP, float targetTPMultiplier) -> int32;
 
-    void takeSpellDamage(CLuaBaseEntity* caster, CLuaSpell* spell, int32 damage, uint8 atkType, uint8 dmgType);
-    auto takeSwipeLungeDamage(CLuaBaseEntity* caster, int32 damage, uint8 atkType, xi::DamageType dmgType) -> int32;
+    void takeSpellDamage(CLuaBaseEntity* caster, CLuaSpell* spell, int32 damage, xi::AttackType atkType, xi::DamageType dmgType);
+    auto takeSwipeLungeDamage(CLuaBaseEntity* caster, int32 damage, xi::AttackType atkType, xi::DamageType dmgType) -> int32;
     auto checkDamageCap(int32 damage) -> int32;
     auto handleSevereDamage(int32 damage, bool isPhysical) -> int32;
 

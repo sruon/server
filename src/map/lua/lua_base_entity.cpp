@@ -473,7 +473,7 @@ void CLuaBaseEntity::printToArea(const std::string& message, const sol::object& 
  *  Notes   : Mainly used when effects are applied
  ************************************************************************/
 
-void CLuaBaseEntity::messageBasic(uint16 messageID, const sol::object& p0, const sol::object& p1, const sol::object& target)
+void CLuaBaseEntity::messageBasic(xi::MsgBasic messageID, const sol::object& p0, const sol::object& p1, const sol::object& target)
 {
     uint32 param0 = (p0 != sol::lua_nil) ? p0.as<uint32>() : 0;
     uint32 param1 = (p1 != sol::lua_nil) ? p1.as<uint32>() : 0;
@@ -482,12 +482,12 @@ void CLuaBaseEntity::messageBasic(uint16 messageID, const sol::object& p0, const
 
     if (m_PBaseEntity->objtype == TYPE_PC)
     {
-        static_cast<CCharEntity*>(m_PBaseEntity)->pushPacket<GP_SERV_COMMAND_BATTLE_MESSAGE>(m_PBaseEntity, PTarget, param0, param1, static_cast<xi::MsgBasic>(messageID));
+        static_cast<CCharEntity*>(m_PBaseEntity)->pushPacket<GP_SERV_COMMAND_BATTLE_MESSAGE>(m_PBaseEntity, PTarget, param0, param1, messageID);
     }
     else if (m_PBaseEntity->loc.zone)
     {
         // Broadcast in range
-        m_PBaseEntity->loc.zone->PushPacket(m_PBaseEntity, CHAR_INRANGE, std::make_unique<GP_SERV_COMMAND_BATTLE_MESSAGE>(m_PBaseEntity, PTarget, param0, param1, static_cast<xi::MsgBasic>(messageID)));
+        m_PBaseEntity->loc.zone->PushPacket(m_PBaseEntity, CHAR_INRANGE, std::make_unique<GP_SERV_COMMAND_BATTLE_MESSAGE>(m_PBaseEntity, PTarget, param0, param1, messageID));
     }
 }
 
@@ -545,14 +545,14 @@ void CLuaBaseEntity::messageName(uint16 messageID, const sol::object& entity, co
  *  Notes   : Used in Doom countdown messages, as an example
  ************************************************************************/
 
-void CLuaBaseEntity::messagePublic(uint16 messageID, const CLuaBaseEntity* PEntity, const sol::object& arg2, const sol::object& arg3)
+void CLuaBaseEntity::messagePublic(xi::MsgBasic messageID, const CLuaBaseEntity* PEntity, const sol::object& arg2, const sol::object& arg3)
 {
     uint32 param0 = (arg2 != sol::lua_nil) ? arg2.as<uint32>() : 0;
     uint32 param1 = (arg3 != sol::lua_nil) ? arg3.as<uint32>() : 0;
 
     if (PEntity != nullptr && m_PBaseEntity->loc.zone)
     {
-        m_PBaseEntity->loc.zone->PushPacket(m_PBaseEntity, CHAR_INRANGE_SELF, std::make_unique<GP_SERV_COMMAND_BATTLE_MESSAGE>(m_PBaseEntity, PEntity->GetBaseEntity(), param0, param1, static_cast<xi::MsgBasic>(messageID)));
+        m_PBaseEntity->loc.zone->PushPacket(m_PBaseEntity, CHAR_INRANGE_SELF, std::make_unique<GP_SERV_COMMAND_BATTLE_MESSAGE>(m_PBaseEntity, PEntity->GetBaseEntity(), param0, param1, messageID));
     }
 }
 
@@ -4723,7 +4723,7 @@ auto CLuaBaseEntity::delItem(uint16 itemID, int32 quantity, const sol::object& c
  *  Example : player:delItemAt(4102, 1, xi.inv.INVENTORY, 5)
  *  Notes   :
  ************************************************************************/
-auto CLuaBaseEntity::delItemAt(const uint16 itemID, const int32 quantity, uint8 containerId, const uint8 slotId) -> bool
+auto CLuaBaseEntity::delItemAt(const uint16 itemID, const int32 quantity, xi::Container containerId, const uint8 slotId) -> bool
 {
     auto* PChar = dynamic_cast<CCharEntity*>(m_PBaseEntity);
     if (!PChar)
@@ -4732,16 +4732,16 @@ auto CLuaBaseEntity::delItemAt(const uint16 itemID, const int32 quantity, uint8 
         return false;
     }
 
-    if (containerId >= MAX_CONTAINER_ID)
+    if (std::to_underlying(containerId) >= MAX_CONTAINER_ID)
     {
         ShowWarning("Lua::delItemAt: Attempting to delete an item from an invalid slot. Defaulting to main inventory.");
-        containerId = static_cast<uint8>(xi::Container::Inventory);
+        containerId = xi::Container::Inventory;
     }
 
-    if (const auto* PItem = PChar->getStorage(static_cast<xi::Container>(containerId))->GetItem(slotId); PItem && PItem->getID() == itemID)
+    if (const auto* PItem = PChar->getStorage(containerId)->GetItem(slotId); PItem && PItem->getID() == itemID)
     {
         auto transaction = ItemClaimTransaction::start(PChar);
-        if (!transaction || !transaction->take(static_cast<xi::Container>(containerId), slotId, quantity) || !transaction->commit())
+        if (!transaction || !transaction->take(containerId, slotId, quantity) || !transaction->commit())
         {
             ShowErrorFmt("CLuaBaseEntity::delItem: {} kept item in slot {}", PChar->getName(), slotId);
             return false;
@@ -5317,7 +5317,7 @@ auto CLuaBaseEntity::addLinkpearl(const std::string& lsname, bool equip) -> bool
  *  Example : player:getContainerSize(xi.inv.INVENTORY)
  ************************************************************************/
 
-auto CLuaBaseEntity::getContainerSize(uint8 locationID) -> uint8
+auto CLuaBaseEntity::getContainerSize(xi::Container locationID) -> uint8
 {
     if (m_PBaseEntity->objtype != TYPE_PC)
     {
@@ -5327,7 +5327,7 @@ auto CLuaBaseEntity::getContainerSize(uint8 locationID) -> uint8
 
     auto* PChar = static_cast<CCharEntity*>(m_PBaseEntity);
 
-    const auto* PStorage = PChar->getStorage(static_cast<xi::Container>(locationID));
+    const auto* PStorage = PChar->getStorage(locationID);
     return PStorage ? PStorage->GetSize() : 0;
 }
 
@@ -5338,7 +5338,7 @@ auto CLuaBaseEntity::getContainerSize(uint8 locationID) -> uint8
  *  Notes   : Used primarily for Gobbie Bag quests
  ************************************************************************/
 
-void CLuaBaseEntity::changeContainerSize(uint8 locationID, int8 newSize)
+void CLuaBaseEntity::changeContainerSize(xi::Container locationID, int8 newSize)
 {
     if (m_PBaseEntity->objtype != TYPE_PC)
     {
@@ -5346,17 +5346,17 @@ void CLuaBaseEntity::changeContainerSize(uint8 locationID, int8 newSize)
         return;
     }
 
-    if (locationID < MAX_CONTAINER_ID)
+    if (std::to_underlying(locationID) < MAX_CONTAINER_ID)
     {
         auto* PChar = static_cast<CCharEntity*>(m_PBaseEntity);
 
-        PChar->getStorage(static_cast<xi::Container>(locationID))->AddBuff(newSize);
+        PChar->getStorage(locationID)->AddBuff(newSize);
         PChar->pushPacket<GP_SERV_COMMAND_ITEM_MAX>(PChar);
         charutils::SaveCharInventoryCapacity(PChar);
     }
     else
     {
-        ShowError("CLuaBaseEntity::changeContainerSize: bad container id (%u)", locationID);
+        ShowErrorFmt("CLuaBaseEntity::changeContainerSize: bad container id ({})", locationID);
     }
 }
 
@@ -5768,7 +5768,7 @@ void CLuaBaseEntity::clearGearSetMods()
  *  Notes   :
  ************************************************************************/
 
-auto CLuaBaseEntity::getStorageItem(uint8 container, uint8 slotID, uint8 equipID) -> CItem*
+auto CLuaBaseEntity::getStorageItem(xi::Container container, uint8 slotID, uint8 equipID) -> CItem*
 {
     if (m_PBaseEntity->objtype != TYPE_PC)
     {
@@ -5782,7 +5782,7 @@ auto CLuaBaseEntity::getStorageItem(uint8 container, uint8 slotID, uint8 equipID
 
     if (equipID == 255)
     {
-        if (auto* PStorage = PChar->getStorage(static_cast<xi::Container>(container)))
+        if (auto* PStorage = PChar->getStorage(container))
         {
             PItem = PStorage->GetItem(slotID);
         }
@@ -7288,7 +7288,7 @@ void CLuaBaseEntity::changesJob(uint8 subJob)
  *  Notes   : Changes value of job from 0 (locked) to 1(unlocked)
  ************************************************************************/
 
-void CLuaBaseEntity::unlockJob(uint8 JobID)
+void CLuaBaseEntity::unlockJob(xi::Job JobID)
 {
     if (m_PBaseEntity->objtype != TYPE_PC)
     {
@@ -7298,20 +7298,20 @@ void CLuaBaseEntity::unlockJob(uint8 JobID)
 
     auto* PChar = static_cast<CCharEntity*>(m_PBaseEntity);
 
-    if (JobID < MAX_JOBTYPE)
+    if (std::to_underlying(JobID) < MAX_JOBTYPE)
     {
-        PChar->jobs.unlocked |= (1 << static_cast<uint8>(JobID));
+        PChar->jobs.unlocked |= (1 << std::to_underlying(JobID));
 
-        if (JobID == static_cast<uint8>(xi::Job::NONE))
+        if (JobID == xi::Job::NONE)
         {
-            JobID = static_cast<uint8>(xi::Job::WAR);
+            JobID = xi::Job::WAR;
         }
         if (PChar->jobs.job[static_cast<uint8>(JobID)] == 0)
         {
             PChar->jobs.job[static_cast<uint8>(JobID)] = 1;
         }
 
-        charutils::SaveCharJob(PChar, static_cast<xi::Job>(JobID));
+        charutils::SaveCharJob(PChar, JobID);
         PChar->pushPacket<GP_SERV_COMMAND_JOB_INFO>(PChar);
     }
 }
@@ -7322,18 +7322,17 @@ void CLuaBaseEntity::unlockJob(uint8 JobID)
  *  Example : player:hasJob(xi.job.BRD)
  ************************************************************************/
 
-auto CLuaBaseEntity::hasJob(uint8 job) -> bool
+auto CLuaBaseEntity::hasJob(xi::Job job) -> bool
 {
-    if (m_PBaseEntity->objtype != TYPE_PC || job >= MAX_JOBTYPE)
+    if (m_PBaseEntity->objtype != TYPE_PC || std::to_underlying(job) >= MAX_JOBTYPE)
     {
         ShowWarning("CLuaBaseEntity::unlockJob() - Non-PC calling function or invalid JOBTYPE");
         return false;
     }
 
-    xi::Job JobID = static_cast<xi::Job>(job);
-    auto*   PChar = static_cast<CCharEntity*>(m_PBaseEntity);
+    auto* PChar = static_cast<CCharEntity*>(m_PBaseEntity);
 
-    return (PChar->jobs.unlocked >> static_cast<uint8>(JobID)) & 1;
+    return (PChar->jobs.unlocked >> std::to_underlying(job)) & 1;
 }
 
 /************************************************************************
@@ -7666,7 +7665,7 @@ auto CLuaBaseEntity::levelRestriction(const sol::object& level) -> uint8
                             // Reset Activate if Automaton is full HP
                             if (PPet->health.hp == PPet->GetMaxHP())
                             {
-                                resetRecast(std::to_underlying(xi::RecastType::Ability), std::to_underlying(xi::Recast::Activate));
+                                resetRecast(xi::RecastType::Ability, xi::Recast::Activate);
                             }
 
                             PChar->pushPacket<GP_SERV_COMMAND_BATTLE_MESSAGE>(PChar, PChar, 0, 0, xi::MsgBasic::AutoExceedsCapacity);
@@ -7709,14 +7708,14 @@ auto CLuaBaseEntity::levelRestriction(const sol::object& level) -> uint8
  *  Example : wyvern:addWyvernJobTraits(xi.job.SAM, 49)
  ************************************************************************/
 
-void CLuaBaseEntity::addWyvernJobTraits(uint8 jobID, uint8 level)
+void CLuaBaseEntity::addWyvernJobTraits(xi::Job jobID, uint8 level)
 {
     auto* PPet = dynamic_cast<CPetEntity*>(m_PBaseEntity);
 
     // Under no circumstances should this be called for anything but a dragoon pet wyvern
     if (PPet && PPet->getPetType() == xi::PetType::Wyvern)
     {
-        battleutils::AddTraits(PPet, traits::GetTraits(static_cast<xi::Job>(jobID)), level);
+        battleutils::AddTraits(PPet, traits::GetTraits(jobID), level);
     }
     else
     {
@@ -9613,13 +9612,13 @@ void CLuaBaseEntity::delExp(uint32 exp)
  *  Notes   :
  ************************************************************************/
 
-auto CLuaBaseEntity::getMerit(uint16 merit) -> int32
+auto CLuaBaseEntity::getMerit(xi::Merit merit) -> int32
 {
     if (m_PBaseEntity->objtype == TYPE_PC)
     {
         auto* PChar = static_cast<CCharEntity*>(m_PBaseEntity);
 
-        return PChar->PMeritPoints->GetMeritValue(static_cast<xi::Merit>(merit), PChar);
+        return PChar->PMeritPoints->GetMeritValue(merit, PChar);
     }
 
     return 0;
@@ -9697,12 +9696,12 @@ auto CLuaBaseEntity::getSpentJobPoints() -> uint16
  *  Example : player:getJobPointLevel(xi.jp.MIGHTY_STRIKES_EFFECT)
  *  Notes   :
  ************************************************************************/
-auto CLuaBaseEntity::getJobPointLevel(uint16 jpType) -> uint8
+auto CLuaBaseEntity::getJobPointLevel(xi::JobPoint jpType) -> uint8
 {
     if (m_PBaseEntity->objtype == TYPE_PC)
     {
         CCharEntity* PChar = static_cast<CCharEntity*>(m_PBaseEntity);
-        return PChar->PJobPoints->GetJobPointValue(static_cast<xi::JobPoint>(jpType));
+        return PChar->PJobPoints->GetJobPointValue(jpType);
     }
 
     return 0;
@@ -10698,7 +10697,7 @@ void CLuaBaseEntity::delHP(int32 delAmt)
  *  Example : target:takeDamage(500, attacker=nil, attackType=ATTACK_NONE, damageType=DAMAGE_NONE, flags={wakeUp=true})
  ************************************************************************/
 
-void CLuaBaseEntity::takeDamage(int32 damage, const sol::object& attacker, const sol::object& atkType, const sol::object& dmgType, const sol::object& flags)
+void CLuaBaseEntity::takeDamage(int32 damage, const sol::object& attacker, sol::optional<xi::AttackType> atkType, sol::optional<xi::DamageType> dmgType, const sol::object& flags)
 {
     if (m_PBaseEntity->objtype == TYPE_NPC)
     {
@@ -10765,10 +10764,7 @@ void CLuaBaseEntity::takeDamage(int32 damage, const sol::object& attacker, const
         removePetrify = true;
     }
 
-    xi::AttackType attackType = (atkType != sol::lua_nil) ? static_cast<xi::AttackType>(atkType.as<uint8>()) : xi::AttackType::None;
-    xi::DamageType damageType = (dmgType != sol::lua_nil) ? static_cast<xi::DamageType>(dmgType.as<uint8>()) : xi::DamageType::None;
-
-    PDefender->takeDamage(damage, PAttacker, attackType, damageType);
+    PDefender->takeDamage(damage, PAttacker, atkType.value_or(xi::AttackType::None), dmgType.value_or(xi::DamageType::None));
 
     // liberate target when applicable
     if (damage > 0)
@@ -11186,7 +11182,7 @@ void CLuaBaseEntity::capAllSkills() const
  *  Notes   :
  ************************************************************************/
 
-auto CLuaBaseEntity::getSkillLevel(uint16 skillId) -> uint16
+auto CLuaBaseEntity::getSkillLevel(xi::SkillType skillId) -> uint16
 {
     if (m_PBaseEntity->objtype == TYPE_NPC)
     {
@@ -11194,13 +11190,13 @@ auto CLuaBaseEntity::getSkillLevel(uint16 skillId) -> uint16
         return 0;
     }
 
-    if (skillId >= MAX_SKILLTYPE)
+    if (std::to_underlying(skillId) >= MAX_SKILLTYPE)
     {
-        ShowWarning("skillId (%d) exceeds MAX_SKILLTYPE.", skillId);
+        ShowWarningFmt("skillId ({}) exceeds MAX_SKILLTYPE.", skillId);
         return 0;
     }
 
-    return static_cast<CBattleEntity*>(m_PBaseEntity)->GetSkill(static_cast<xi::SkillType>(skillId));
+    return static_cast<CBattleEntity*>(m_PBaseEntity)->GetSkill(skillId);
 }
 
 /************************************************************************
@@ -11238,11 +11234,8 @@ void CLuaBaseEntity::setSkillLevel(uint8 SkillID, uint16 SkillAmount)
  *  Notes   : Used in Meteor, summons, and some Mob TP moves
  ************************************************************************/
 
-auto CLuaBaseEntity::getMaxSkillLevel(uint8 level, uint8 jobId, uint8 skillId) -> uint16
+auto CLuaBaseEntity::getMaxSkillLevel(uint8 level, xi::Job job, xi::SkillType skill) -> uint16
 {
-    auto skill = static_cast<xi::SkillType>(skillId);
-    auto job   = static_cast<xi::Job>(jobId);
-
     return battleutils::GetMaxSkill(skill, job, level);
 }
 
@@ -11375,7 +11368,7 @@ void CLuaBaseEntity::delLearnedWeaponskill(uint8 wsUnlockId)
  *  Notes   :
  ************************************************************************/
 
-void CLuaBaseEntity::trySkillUp(uint8 skill, uint8 level, const sol::object& forceSkillUpObj, const sol::object& useSubSkillObj)
+void CLuaBaseEntity::trySkillUp(xi::SkillType skill, uint8 level, const sol::object& forceSkillUpObj, const sol::object& useSubSkillObj)
 {
     if (m_PBaseEntity->objtype != TYPE_PC)
     {
@@ -11387,7 +11380,7 @@ void CLuaBaseEntity::trySkillUp(uint8 skill, uint8 level, const sol::object& for
     bool useSubSkill  = (useSubSkillObj != sol::lua_nil) ? forceSkillUpObj.as<bool>() : false;
 
     auto* PChar = static_cast<CCharEntity*>(m_PBaseEntity);
-    charutils::TrySkillUP(PChar, static_cast<xi::SkillType>(skill), level, forceSkillUp, useSubSkill);
+    charutils::TrySkillUP(PChar, skill, level, forceSkillUp, useSubSkill);
 }
 
 /************************************************************************
@@ -12107,7 +12100,7 @@ void CLuaBaseEntity::addPartyEffect(sol::variadic_args va)
  *  Notes   : Currently not used in any script
  ************************************************************************/
 
-auto CLuaBaseEntity::hasPartyEffect(uint16 effectid) -> bool
+auto CLuaBaseEntity::hasPartyEffect(xi::StatusEffect effectid) -> bool
 {
     if (m_PBaseEntity->objtype != TYPE_PC)
     {
@@ -12124,7 +12117,7 @@ auto CLuaBaseEntity::hasPartyEffect(uint16 effectid) -> bool
             if (member->loc.zone == PChar->loc.zone)
             {
                 // Bail out if someone DOESN'T have the desired effect
-                if (!member->StatusEffectContainer->HasStatusEffect(static_cast<xi::StatusEffect>(effectid)))
+                if (!member->StatusEffectContainer->HasStatusEffect(effectid))
                 {
                     return false;
                 }
@@ -12141,7 +12134,7 @@ auto CLuaBaseEntity::hasPartyEffect(uint16 effectid) -> bool
  *  Notes   :
  ************************************************************************/
 
-void CLuaBaseEntity::removePartyEffect(uint16 effectid)
+void CLuaBaseEntity::removePartyEffect(xi::StatusEffect effectid)
 {
     if (m_PBaseEntity->objtype != TYPE_PC)
     {
@@ -12155,7 +12148,7 @@ void CLuaBaseEntity::removePartyEffect(uint16 effectid)
     {
         if (member->loc.zone == PChar->loc.zone)
         {
-            member->StatusEffectContainer->DelStatusEffect(static_cast<xi::StatusEffect>(effectid));
+            member->StatusEffectContainer->DelStatusEffect(effectid);
         }
     }
 }
@@ -13303,14 +13296,12 @@ void CLuaBaseEntity::queue(int ms, sol::function func)
  *  Notes   :
  ************************************************************************/
 
-void CLuaBaseEntity::addRecast(uint8 recastCont, uint16 recastID, uint32 duration)
+void CLuaBaseEntity::addRecast(xi::RecastType recastContainer, xi::Recast recastID, uint32 duration)
 {
     CBattleEntity* PBattleEntity = dynamic_cast<CBattleEntity*>(m_PBaseEntity);
     if (PBattleEntity)
     {
-        xi::RecastType recastContainer = static_cast<xi::RecastType>(recastCont);
-
-        PBattleEntity->PRecastContainer->Add(recastContainer, static_cast<xi::Recast>(recastID), std::chrono::seconds(duration));
+        PBattleEntity->PRecastContainer->Add(recastContainer, recastID, std::chrono::seconds(duration));
         if (PBattleEntity->objtype == TYPE_PC)
         {
             CCharEntity* PChar = static_cast<CCharEntity*>(m_PBaseEntity);
@@ -13327,17 +13318,16 @@ void CLuaBaseEntity::addRecast(uint8 recastCont, uint16 recastID, uint32 duratio
  *  Notes   : Recast parameter is optional to check charges
  ************************************************************************/
 
-auto CLuaBaseEntity::hasRecast(uint8 rType, uint16 recastID, const sol::object& arg2) -> bool
+auto CLuaBaseEntity::hasRecast(xi::RecastType recastContainer, xi::Recast recastID, const sol::object& arg2) -> bool
 {
     bool  hasRecast     = false;
     auto* PBattleEntity = dynamic_cast<CBattleEntity*>(m_PBaseEntity);
 
     if (PBattleEntity)
     {
-        xi::RecastType recastContainer = static_cast<xi::RecastType>(rType);
-        auto           recast          = (arg2 != sol::lua_nil) ? std::chrono::seconds(arg2.as<uint32>()) : 0s;
+        auto recast = (arg2 != sol::lua_nil) ? std::chrono::seconds(arg2.as<uint32>()) : 0s;
 
-        hasRecast = PBattleEntity->PRecastContainer->HasRecast(recastContainer, static_cast<xi::Recast>(recastID), recast);
+        hasRecast = PBattleEntity->PRecastContainer->HasRecast(recastContainer, recastID, recast);
     }
 
     return hasRecast;
@@ -13351,18 +13341,17 @@ auto CLuaBaseEntity::hasRecast(uint8 rType, uint16 recastID, const sol::object& 
  *          : I imagine the Magic container can be specified?
  ************************************************************************/
 
-void CLuaBaseEntity::resetRecast(uint8 rType, uint16 recastID)
+void CLuaBaseEntity::resetRecast(xi::RecastType recastContainer, xi::Recast recastID)
 {
     // only reset for players
     if (m_PBaseEntity->objtype == TYPE_PC)
     {
-        auto*          PChar           = static_cast<CCharEntity*>(m_PBaseEntity);
-        xi::RecastType recastContainer = static_cast<xi::RecastType>(rType);
+        auto* PChar = static_cast<CCharEntity*>(m_PBaseEntity);
 
-        if (PChar->PRecastContainer->Has(recastContainer, static_cast<xi::Recast>(recastID)))
+        if (PChar->PRecastContainer->Has(recastContainer, recastID))
         {
-            PChar->PRecastContainer->Del(recastContainer, static_cast<xi::Recast>(recastID));
-            PChar->PRecastContainer->Add(recastContainer, static_cast<xi::Recast>(recastID), 0s);
+            PChar->PRecastContainer->Del(recastContainer, recastID);
+            PChar->PRecastContainer->Add(recastContainer, recastID, 0s);
         }
 
         PChar->pushPacket<GP_SERV_COMMAND_CLISTATUS2>(PChar);
@@ -16054,7 +16043,7 @@ auto CLuaBaseEntity::getWSSkillchainProp() -> std::tuple<uint8, uint8, uint8>
  *targetTPMult) Notes   : Global function of same name in weaponskills.lua, calls this member function from within
  ************************************************************************/
 
-auto CLuaBaseEntity::takeWeaponskillDamage(CLuaBaseEntity* attacker, int32 damage, uint8 atkType, xi::DamageType dmgType, uint8 slot, bool primary, float tpMultiplier, uint16 bonusTP, float targetTPMultiplier) -> int32
+auto CLuaBaseEntity::takeWeaponskillDamage(CLuaBaseEntity* attacker, int32 damage, xi::AttackType atkType, xi::DamageType dmgType, uint8 slot, bool primary, float tpMultiplier, uint16 bonusTP, float targetTPMultiplier) -> int32
 {
     auto* PBattleDefender = dynamic_cast<CBattleEntity*>(m_PBaseEntity);
     if (!PBattleDefender)
@@ -16070,9 +16059,7 @@ auto CLuaBaseEntity::takeWeaponskillDamage(CLuaBaseEntity* attacker, int32 damag
         return 0;
     }
 
-    xi::AttackType attackType = static_cast<xi::AttackType>(atkType);
-
-    return battleutils::TakeWeaponskillDamage(PBattleAttacker, PBattleDefender, damage, attackType, dmgType, slot, primary, tpMultiplier, bonusTP, targetTPMultiplier);
+    return battleutils::TakeWeaponskillDamage(PBattleAttacker, PBattleDefender, damage, atkType, dmgType, slot, primary, tpMultiplier, bonusTP, targetTPMultiplier);
 }
 
 /************************************************************************
@@ -16082,7 +16069,7 @@ auto CLuaBaseEntity::takeWeaponskillDamage(CLuaBaseEntity* attacker, int32 damag
  *  Notes   : Global function of same name in bluemagic.lua, calls this member function from within
  ************************************************************************/
 
-void CLuaBaseEntity::takeSpellDamage(CLuaBaseEntity* caster, CLuaSpell* spell, int32 damage, uint8 atkType, uint8 dmgType)
+void CLuaBaseEntity::takeSpellDamage(CLuaBaseEntity* caster, CLuaSpell* spell, int32 damage, xi::AttackType atkType, xi::DamageType dmgType)
 {
     auto* PBattleDefender = dynamic_cast<CBattleEntity*>(m_PBaseEntity);
     if (!PBattleDefender)
@@ -16098,11 +16085,9 @@ void CLuaBaseEntity::takeSpellDamage(CLuaBaseEntity* caster, CLuaSpell* spell, i
         return;
     }
 
-    auto*          PSpell     = spell->GetSpell();
-    xi::AttackType attackType = static_cast<xi::AttackType>(atkType);
-    xi::DamageType damageType = static_cast<xi::DamageType>(dmgType);
+    auto* PSpell = spell->GetSpell();
 
-    battleutils::TakeSpellDamage(PBattleDefender, PBattleAttacker, PSpell, damage, attackType, damageType);
+    battleutils::TakeSpellDamage(PBattleDefender, PBattleAttacker, PSpell, damage, atkType, dmgType);
 }
 
 /************************************************************************
@@ -16112,7 +16097,7 @@ void CLuaBaseEntity::takeSpellDamage(CLuaBaseEntity* caster, CLuaSpell* spell, i
  *  Notes   :
  ************************************************************************/
 
-auto CLuaBaseEntity::takeSwipeLungeDamage(CLuaBaseEntity* caster, int32 damage, uint8 atkType, xi::DamageType dmgType) -> int32
+auto CLuaBaseEntity::takeSwipeLungeDamage(CLuaBaseEntity* caster, int32 damage, xi::AttackType atkType, xi::DamageType dmgType) -> int32
 {
     auto* PBattleDefender = dynamic_cast<CBattleEntity*>(m_PBaseEntity);
     if (!PBattleDefender)
@@ -16128,9 +16113,7 @@ auto CLuaBaseEntity::takeSwipeLungeDamage(CLuaBaseEntity* caster, int32 damage, 
         return 0;
     }
 
-    xi::AttackType attackType = static_cast<xi::AttackType>(atkType);
-
-    return battleutils::TakeSwipeLungeDamage(PBattleDefender, PBattleAttacker, damage, attackType, dmgType);
+    return battleutils::TakeSwipeLungeDamage(PBattleDefender, PBattleAttacker, damage, atkType, dmgType);
 }
 
 /************************************************************************

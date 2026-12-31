@@ -23,6 +23,7 @@
 
 #include "ability.h"
 #include "common/cbasetypes.h"
+#include "data/enums/action_category.h"
 #include "enums/action/knockback.h"
 #include "enums/action/proc_kind.h"
 
@@ -61,7 +62,7 @@ public:
     auto getAnimation(uint32 actionTargetId) const -> Maybe<ActionAnimation>;
     void setAnimation(uint32 actionTargetId, ActionAnimation animation) const;
     auto getCategory() const -> xi::ActionCategory;
-    void setCategory(uint8 category) const;
+    void setCategory(xi::ActionCategory category) const;
     void resolution(uint32 actionTargetId, ActionResolution resolution) const;
     void info(uint32 actionTargetId, ActionInfo info) const;
     void hitDistortion(uint32 actionTargetId, HitDistortion distortion) const;

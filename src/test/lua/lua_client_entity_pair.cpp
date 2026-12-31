@@ -352,7 +352,7 @@ void CLuaClientEntityPair::claimAndKillMob(const sol::object& mobQuery, sol::opt
     mob.updateClaim(playerObj);
 
     // Deal massive damage
-    mob.takeDamage(2000000000, playerObj, sol::lua_nil, sol::lua_nil, sol::lua_nil);
+    mob.takeDamage(2000000000, playerObj, sol::nullopt, sol::nullopt, sol::lua_nil);
 
     // Check death if expected
     if (expectDeath)

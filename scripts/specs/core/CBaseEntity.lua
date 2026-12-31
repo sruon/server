@@ -41,7 +41,7 @@ end
 function CBaseEntity:printToArea(message, arg1, arg2, arg3, arg4)
 end
 
----@param messageID integer
+---@param messageID xi.msg.basic
 ---@param p0 integer?
 ---@param p1 integer?
 ---@param target CBaseEntity?
@@ -62,7 +62,7 @@ end
 function CBaseEntity:messageName(messageID, entity, p0, p1, p2, p3, chat, sender, showSender)
 end
 
----@param messageID integer
+---@param messageID xi.msg.basic
 ---@param PEntity CBaseEntity
 ---@param arg2 integer?
 ---@param arg3 integer?
@@ -1020,7 +1020,7 @@ end
 
 ---@param itemId integer
 ---@param quantity integer
----@param containerId integer
+---@param containerId xi.inv
 ---@param slotId integer
 ---@return boolean
 function CBaseEntity:delItemAt(itemId, quantity, containerId, slotId)
@@ -1174,12 +1174,12 @@ function CBaseEntity:sendChocoboRace(race)
 end
 
 ---@nodiscard
----@param locationID integer
+---@param locationID xi.inv|integer
 ---@return integer
 function CBaseEntity:getContainerSize(locationID)
 end
 
----@param locationID integer
+---@param locationID xi.inv
 ---@param newSize integer
 ---@return nil
 function CBaseEntity:changeContainerSize(locationID, newSize)
@@ -1265,7 +1265,7 @@ function CBaseEntity:clearGearSetMods()
 end
 
 ---@nodiscard
----@param container integer
+---@param container xi.inv|integer
 ---@param slotID integer
 ---@param equipID integer
 ---@return CItem?
@@ -1596,13 +1596,13 @@ end
 function CBaseEntity:changesJob(subJob)
 end
 
----@param JobID integer
+---@param JobID xi.job
 ---@return nil
 function CBaseEntity:unlockJob(JobID)
 end
 
 ---@nodiscard
----@param job integer
+---@param job xi.job
 ---@return boolean
 function CBaseEntity:hasJob(job)
 end
@@ -1648,7 +1648,7 @@ end
 function CBaseEntity:levelRestriction(level)
 end
 
----@param jobID integer
+---@param jobID xi.job
 ---@param level integer
 ---@return nil
 function CBaseEntity:addWyvernJobTraits(jobID, level)
@@ -2040,7 +2040,7 @@ function CBaseEntity:delExp(exp)
 end
 
 ---@nodiscard
----@param merit integer
+---@param merit xi.merit
 ---@return integer
 function CBaseEntity:getMerit(merit)
 end
@@ -2061,7 +2061,7 @@ function CBaseEntity:getSpentJobPoints()
 end
 
 ---@nodiscard
----@param jpType integer
+---@param jpType xi.jp
 ---@return integer
 function CBaseEntity:getJobPointLevel(jpType)
 end
@@ -2260,8 +2260,8 @@ end
 
 ---@param damage integer
 ---@param attacker CBaseEntity?
----@param atkType integer?
----@param dmgType integer?
+---@param atkType xi.attackType?
+---@param dmgType xi.damageType?
 ---@param flags table?
 ---@return nil
 function CBaseEntity:takeDamage(damage, attacker, atkType, dmgType, flags)
@@ -2366,7 +2366,7 @@ function CBaseEntity:capAllSkills()
 end
 
 ---@nodiscard
----@param skillId integer
+---@param skillId xi.skill
 ---@return integer
 function CBaseEntity:getSkillLevel(skillId)
 end
@@ -2379,8 +2379,8 @@ end
 
 ---@nodiscard
 ---@param level integer
----@param jobId integer
----@param skillId integer
+---@param jobId xi.job
+---@param skillId xi.skill
 ---@return integer
 function CBaseEntity:getMaxSkillLevel(level, jobId, skillId)
 end
@@ -2419,7 +2419,7 @@ end
 function CBaseEntity:delLearnedWeaponskill(wsUnlockId)
 end
 
----@param skill integer
+---@param skill xi.skill
 ---@param level integer
 ---@param forceSkillUpObj boolean?
 ---@param useSubSkillObj boolean?
@@ -2565,12 +2565,12 @@ function CBaseEntity:addPartyEffect(statusId, icon, power, tick, duration, subid
 end
 
 ---@nodiscard
----@param effectid integer
+---@param effectid xi.effect
 ---@return boolean
 function CBaseEntity:hasPartyEffect(effectid)
 end
 
----@param effectid integer
+---@param effectid xi.effect
 ---@return nil
 function CBaseEntity:removePartyEffect(effectid)
 end
@@ -2785,23 +2785,23 @@ end
 function CBaseEntity:queue(ms, func)
 end
 
----@param recastCont integer
----@param recastID integer
+---@param recastCont xi.recast
+---@param recastID xi.recastID|integer
 ---@param duration integer
 ---@return nil
 function CBaseEntity:addRecast(recastCont, recastID, duration)
 end
 
 ---@nodiscard
----@param rType integer
----@param recastID integer
+---@param rType xi.recast
+---@param recastID xi.recastID|integer
 ---@param arg2 integer?
 ---@return boolean
 function CBaseEntity:hasRecast(rType, recastID, arg2)
 end
 
----@param rType integer
----@param recastID integer
+---@param rType xi.recast
+---@param recastID xi.recastID|integer
 ---@return nil
 function CBaseEntity:resetRecast(rType, recastID)
 end
@@ -3431,7 +3431,7 @@ end
 ---@nodiscard
 ---@param attacker CBaseEntity
 ---@param damage integer
----@param atkType integer
+---@param atkType xi.attackType
 ---@param dmgType integer
 ---@param slot integer
 ---@param primary boolean
@@ -3445,8 +3445,8 @@ end
 ---@param caster CBaseEntity
 ---@param spell CSpell
 ---@param damage integer
----@param atkType integer|xi.attackType
----@param dmgType integer|xi.damageType
+---@param atkType xi.attackType
+---@param dmgType xi.damageType
 ---@return nil
 function CBaseEntity:takeSpellDamage(caster, spell, damage, atkType, dmgType)
 end
@@ -3454,7 +3454,7 @@ end
 ---@nodiscard
 ---@param caster CBaseEntity
 ---@param damage integer
----@param atkType integer
+---@param atkType xi.attackType
 ---@param dmgType integer
 ---@return integer
 function CBaseEntity:takeSwipeLungeDamage(caster, damage, atkType, dmgType)
