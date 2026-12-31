@@ -12,13 +12,13 @@ entity.onTrigger = function(player, npc)
     npc:timer(750, function(npcArg)
         local lever = npcArg:getID()
 
-        if GetNPCByID(lever - 6):getAnimation() == 9 then
+        if GetNPCByID(lever - 6):getAnimation() == xi.animation.CLOSE_DOOR then
             -- send dustcloud animation
             SendEntityVisualPacket(GetNPCByID(lever - 6):getID(), 'kem1')
 
-            GetNPCByID(lever - 8):setAnimation(9) -- close door F
-            GetNPCByID(lever - 7):setAnimation(9) -- close door E
-            GetNPCByID(lever - 6):setAnimation(8) -- open door D
+            GetNPCByID(lever - 8):setAnimation(xi.animation.CLOSE_DOOR) -- close door F
+            GetNPCByID(lever - 7):setAnimation(xi.animation.CLOSE_DOOR) -- close door E
+            GetNPCByID(lever - 6):setAnimation(xi.animation.OPEN_DOOR) -- open door D
         end
     end)
 end

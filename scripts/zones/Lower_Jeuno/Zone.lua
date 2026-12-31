@@ -53,7 +53,7 @@ zoneObject.onGameHour = function(zone)
             end
 
             vhana:clearPath()
-            vhana:setStatus(0)
+            vhana:setStatus(xi.status.NORMAL)
             vhana:initNpcAi()
             vhana:setLocalVar('path', 1)
             vhana:setPos(xi.path.first(lowerJeunoGlobal.lampPath[1]))

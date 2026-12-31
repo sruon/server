@@ -41,7 +41,7 @@ spellObject.onMobSpawn = function(mob)
     mob:setTrustTPSkillSettings(ai.tp.CLOSER_UNTIL_TP, ai.s.HIGHEST, 2500)
 
     mob:addListener('WEAPONSKILL_USE', 'SHANTOTTO_II_WEAPONSKILL_USE', function(mobArg, target, skill, tp, action, damage)
-        if skill:getID() == 3740 then -- Final Exam
+        if skill:getID() == xi.mobSkill.FINAL_EXAM then
             -- And yet again, the flames of life are snuffed out, and I'll say this--it was an out and out rout!
             xi.trust.message(mobArg, xi.trust.messageOffset.SPECIAL_MOVE_1)
         end

@@ -33,7 +33,7 @@ entity.onMobFight = function(mob)
 end
 
 entity.onMobWeaponSkill = function(mob, target, skill, action)
-    if skill:getID() == 329 then
+    if skill:getID() == xi.mobSkill.PINECONE_BOMB then
         for i = ID.mob.FRADUBIO + 1, ID.mob.FRADUBIO + 5 do
             local pet = GetMobByID(i)
             if pet and not pet:isSpawned() then

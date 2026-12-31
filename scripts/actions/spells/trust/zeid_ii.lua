@@ -18,7 +18,7 @@ spellObject.onMobSpawn = function(mob)
     })
 
     mob:addListener('WEAPONSKILL_USE', 'ZEID_II_WEAPONSKILL_USE', function(mobArg, target, skill, tp, action, damage)
-        if skill:getID() == 56 then -- Ground Strike
+        if skill:getID() == xi.mobSkill.GROUND_STRIKE then
             -- Never again will I lose sight of who I am
             xi.trust.message(mobArg, xi.trust.messageOffset.SPECIAL_MOVE_1)
         end

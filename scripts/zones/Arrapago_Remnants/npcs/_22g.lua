@@ -21,7 +21,7 @@ entity.onEventFinish = function(player, csid, option, door)
 
         instance:setStage(8)
         instance:setProgress(0)
-        door:setAnimation(8)
+        door:setAnimation(xi.animation.OPEN_DOOR)
         door:setUntargetable(true)
     end
 end

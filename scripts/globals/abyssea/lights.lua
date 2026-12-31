@@ -579,7 +579,7 @@ end
 
 xi.abyssea.DropLights = function(killer, mobName, killType, mob)
     if killer then
-        if not killer:isPC() and killer:getAllegiance() == 1 then
+        if not killer:isPC() and killer:getAllegiance() == xi.allegiance.PLAYER then
             local master = killer:getMaster()
             if master then
                 killer = master

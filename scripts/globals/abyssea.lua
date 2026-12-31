@@ -851,7 +851,7 @@ xi.abyssea.getNewBlueWeakness = function(mob)
 end
 
 xi.abyssea.procMonster = function(mob, player, triggerType)
-    if player and player:getAllegiance() == 1 then
+    if player and player:getAllegiance() == xi.allegiance.PLAYER then
         local master = player:getMaster()
 
         if master then

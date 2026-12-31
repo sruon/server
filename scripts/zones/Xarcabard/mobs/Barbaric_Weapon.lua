@@ -16,7 +16,7 @@ end
 
 entity.onMobWeaponSkill = function(mob, target, skill, action)
     -- Gains Dread Spikes effect when using Whirl of Rage TP move
-    if skill:getID() == 514 then
+    if skill:getID() == xi.mobSkill.WHIRL_OF_RAGE then
         mob:addStatusEffect(xi.effect.DREAD_SPIKES, { power = 10, duration = 180, origin = mob, icon = 0, subPower = 310, tier = 1, silent = true })
     end
 end

@@ -154,7 +154,7 @@ end
 -- Ability Check.
 -----------------------------------
 xi.job_utils.dancer.checkStepAbility = function(player, target, ability)
-    if player:getAnimation() ~= 1 then
+    if player:getAnimation() ~= xi.animation.ATTACK then
         return xi.msg.basic.REQUIRES_COMBAT, 0
     else
         if player:hasStatusEffect(xi.effect.TRANCE) then
@@ -185,7 +185,7 @@ xi.job_utils.dancer.checkFlourishAbility = function(player, target, ability, com
     -- Combat Check.
     if
         combatOnly and
-        player:getAnimation() ~= 1
+        player:getAnimation() ~= xi.animation.ATTACK
     then
         return xi.msg.basic.REQUIRES_COMBAT, 0
     end

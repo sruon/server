@@ -21,7 +21,7 @@ spellObject.onMobSpawn = function(mob)
     })
 
     mob:addListener('WEAPONSKILL_USE', 'LION_II_WEAPONSKILL_USE', function(mobArg, target, skill, tp, action, damage)
-        if skill:getID() == 3493 then -- Powder Keg
+        if skill:getID() == xi.mobSkill.POWDER_KEG_3493 then
             --  I won't sit by and let Vana'diel be engulged!
             xi.trust.message(mobArg, xi.trust.messageOffset.SPECIAL_MOVE_1)
         end

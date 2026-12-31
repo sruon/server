@@ -15,7 +15,7 @@ entity.onMobSpawn = function(mob)
 end
 
 entity.onMobWeaponSkill = function(mob, target, skill, action)
-    if skill:getID() == 1970 then
+    if skill:getID() == xi.mobSkill.ECLOSION then
         mob:setLocalVar('usedEclosion', 1)
     end
 end

@@ -28,7 +28,7 @@ spellObject.onMobSpawn = function(mob)
     })
 
     mob:addListener('WEAPONSKILL_USE', 'TENZEN_II_WEAPONSKILL_USE', function(mobArg, target, skill, tp, action, damage)
-        if skill:getID() == 3542 then -- Oisoya
+        if skill:getID() == xi.mobSkill.OISOYA_3542 then
             -- Epehemeral, fleeting, fading. You are but a memory
             xi.trust.message(mobArg, xi.trust.messageOffset.SPECIAL_MOVE_1)
         end

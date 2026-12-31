@@ -39,7 +39,7 @@ commandObj.onTrigger = function(player, target)
             local immortal = false
             if targ:isPC() then
                 if targ:getCharVar('Immortal') == 1 then
-                    targ:delStatusEffectSilent(0)
+                    targ:delStatusEffectSilent(xi.effect.KO)
                     targ:setCharVar('Immortal', 0)
                 else
                     targ:addStatusEffect(xi.effect.NONE, { origin = player, icon = xi.effect.TRANSCENDENCY })

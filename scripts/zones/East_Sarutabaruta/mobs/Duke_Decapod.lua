@@ -19,7 +19,7 @@ entity.onMobFight = function(mob, target)
     local castTime = mob:getLocalVar('dukeWater')
 
     if GetSystemTime() > castTime then
-        mob:castSpell(169, target)
+        mob:castSpell(xi.magic.spell.WATER, target)
         mob:setLocalVar('dukeWater', GetSystemTime() + 10)
     end
 end

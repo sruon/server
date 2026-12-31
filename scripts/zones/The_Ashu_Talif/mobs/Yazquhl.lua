@@ -14,7 +14,7 @@ entity.onMobSpawn = function(mob)
     mob:setMod(xi.mod.LIGHT_SLEEP_RES_RANK, 10)
     mob:setMobMod(xi.mobMod.BASE_DAMAGE_MULTIPLIER, 150)
     mob:setMod(xi.mod.ACC, 290)
-    mob:setMobMod(xi.mobMod.DETECTION, 0x002)
+    mob:setMobMod(xi.mobMod.DETECTION, xi.detects.HEARING)
     mob:setMobMod(xi.mobMod.SOUND_RANGE, 10)
 end
 

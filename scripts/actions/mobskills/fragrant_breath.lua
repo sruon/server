@@ -23,7 +23,7 @@ mobskillObject.onMobWeaponSkill = function(mob, target, skill, action)
         return typeEffect
     end
 
-    if skill:getID() == 1606 then -- Weaker version
+    if skill:getID() == xi.mobSkill.FRAGRANT_BREATH then -- Weaker version
         duration = 15
     end
 

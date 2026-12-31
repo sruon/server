@@ -9,7 +9,7 @@
 local abilityObject = {}
 
 abilityObject.onAbilityCheck = function(player, target, ability)
-    if player:getAnimation() ~= 1 then
+    if player:getAnimation() ~= xi.animation.ATTACK then
         return xi.msg.basic.REQUIRES_COMBAT, 0
     end
 

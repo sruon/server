@@ -9,7 +9,7 @@ local ID = zones[xi.zone.PSOXJA]
 local entity = {}
 
 entity.onTrigger = function(player, npc)
-    if npc:getAnimation() == 9 then
+    if npc:getAnimation() == xi.animation.CLOSE_DOOR then
         player:startEvent(58)
     else
         player:messageSpecial(ID.text.DEVICE_IN_OPERATION)

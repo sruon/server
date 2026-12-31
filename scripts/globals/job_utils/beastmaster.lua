@@ -677,7 +677,7 @@ xi.job_utils.beastmaster.useStay = function(player, target, ability)
         local tick = 10 - math.ceil(math.max(0, level / 20))
 
         pet:addStatusEffect(xi.effect.HEALING, { origin = player, tick = tick, icon = 0 })
-        pet:setAnimation(0)
+        pet:setAnimation(xi.animation.NONE)
     end
 end
 

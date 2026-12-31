@@ -42,7 +42,7 @@ abilityObject.onPetAbility = function(target, pet, petskill, summoner, action)
 
         if
             math.randomInt(1, 100) <= chance and
-            target:getAnimation() ~= 33
+            target:getAnimation() ~= xi.animation.HEALING
         then
             petskill:setMsg(xi.msg.basic.SKILL_ENFEEB_IS)
             target:takeDamage(target:getHP(), pet, xi.attackType.MAGICAL, xi.damageType.DARK)

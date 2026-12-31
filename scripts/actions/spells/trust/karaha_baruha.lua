@@ -57,7 +57,7 @@ spellObject.onMobSpawn = function(mob)
     end)
 
     mob:addListener('WEAPONSKILL_USE', 'KARAHA-BARUHA_WEAPONSKILL_USE', function(mobArg, target, skill, tp, action, damage)
-        if skill:getID() == 3336 then -- Howling Moon
+        if skill:getID() == xi.mobSkill.HOWLING_MOON_4 then
         -- The light shall never fade!
             if math.randomInt(1, 100) <= 25 then
                 xi.trust.message(mobArg, xi.trust.messageOffset.SPECIAL_MOVE_1)

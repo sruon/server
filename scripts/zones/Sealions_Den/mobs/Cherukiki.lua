@@ -63,7 +63,7 @@ entity.onMobFight = function(mob, target)
         battlefield:getLocalVar('fireworks') == 0
     then
         if mob:getLocalVar('cooldown') == 0 then
-            mob:castSpell(4, tenzenObj)
+            mob:castSpell(xi.magic.spell.CURE_IV, tenzenObj)
             mob:setLocalVar('cooldown', 70) -- every 30 seconds Cherukiki will cast Cure IV on tenzen
         end
     else

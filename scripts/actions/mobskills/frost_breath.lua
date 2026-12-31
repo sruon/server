@@ -8,7 +8,7 @@ local mobskillObject = {}
 
 mobskillObject.onMobSkillCheck = function(target, mob, skill)
     -- Only used in Uleguerand_Range
-    if mob:getZoneID() == 5 then -- TODO: Use a skill list.
+    if mob:getZoneID() == xi.zone.ULEGUERAND_RANGE then -- TODO: Use a skill list.
         return 0
     end
 

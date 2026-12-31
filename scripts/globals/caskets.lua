@@ -213,7 +213,7 @@ local function setCasketData(player, x, y, z, r, npc, partyID, mobLvl)
     end
 
     npc:resetLocalVars()
-    npc:setAnimation(0)
+    npc:setAnimation(xi.animation.NONE)
     npc:setAnimationSub(4)
     -----------------------------------
     -- Chest data

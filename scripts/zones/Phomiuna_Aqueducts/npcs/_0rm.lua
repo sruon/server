@@ -10,7 +10,7 @@ local entity = {}
 entity.onTrigger = function(player, npc)
     local DoorOffset = npc:getID() - 1
 
-    if GetNPCByID(DoorOffset):getAnimation() == 9 then
+    if GetNPCByID(DoorOffset):getAnimation() == xi.animation.CLOSE_DOOR then
         if player:getZPos() < 84 then
             npc:openDoor(7) -- lamp animation
             GetNPCByID(DoorOffset):openDoor(7) -- _0rf

@@ -25,7 +25,7 @@ entity.onPath = function(npc)
             else
                 npc:clearPath()
                 npc:setLocalVar('path', 1)
-                npc:setStatus(2)
+                npc:setStatus(xi.status.DISAPPEAR)
             end
         end
     end

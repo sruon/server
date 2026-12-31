@@ -76,7 +76,7 @@ end)
 -- Starlight
 -----------------------------------
 m:addOverride('xi.actions.weaponskills.starlight.onUseWeaponSkill', function(player, target, wsID, tp, primary, action, taChar)
-    local lvl       = player:getSkillLevel(11)
+    local lvl       = player:getSkillLevel(xi.skill.CLUB)
     local damage    = (lvl - 10) / 9
     local damagemod = damage * (tp / 1000)
     damagemod       = damagemod * xi.settings.main.WEAPON_SKILL_POWER
@@ -88,7 +88,7 @@ end)
 -- Moonlight
 -----------------------------------
 m:addOverride('xi.actions.weaponskills.moonlight.onUseWeaponSkill', function(player, target, wsID, tp, primary, action, taChar)
-    local lvl       = player:getSkillLevel(11)
+    local lvl       = player:getSkillLevel(xi.skill.CLUB)
     local damage    = (lvl / 9) - 1
     local damagemod = damage * ((50 + (tp * 0.05)) / 100)
     damagemod       = damagemod * xi.settings.main.WEAPON_SKILL_POWER

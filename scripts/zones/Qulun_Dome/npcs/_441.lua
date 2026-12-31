@@ -10,7 +10,7 @@ local ID = zones[xi.zone.QULUN_DOME]
 local entity = {}
 
 entity.onTrigger = function(player, npc)
-    if npc:getAnimation() == 9 then
+    if npc:getAnimation() == xi.animation.CLOSE_DOOR then
         if player:getZPos() < 46 then
             if
                 player:hasKeyItem(xi.keyItem.SILVER_BELL) and

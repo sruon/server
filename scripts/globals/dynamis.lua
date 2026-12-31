@@ -806,7 +806,7 @@ local function getExtensions(player)
 end
 
 xi.dynamis.procMonster = function(mob, player)
-    if player and player:getAllegiance() == 1 then
+    if player and player:getAllegiance() == xi.allegiance.PLAYER then
         local master = player:getMaster()
         if master then
             player = master

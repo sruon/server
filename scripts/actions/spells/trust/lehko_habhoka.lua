@@ -29,7 +29,7 @@ spellObject.onMobSpawn = function(mob)
     mob:setTrustTPSkillSettings(ai.tp.ASAP, ai.s.RANDOM)
 
     mob:addListener('WEAPONSKILL_USE', 'LEHKO_WEAPONSKILL_USE', function(mobArg, target, skill, tp, action, damage)
-        if skill:getID() == 3231 then -- Debonair Rush
+        if skill:getID() == xi.mobSkill.DEBONAIR_RUSH then
             --  Here's betting your bark is worrrse than your bite!
             xi.trust.message(mobArg, xi.trust.messageOffset.SPECIAL_MOVE_1)
         end

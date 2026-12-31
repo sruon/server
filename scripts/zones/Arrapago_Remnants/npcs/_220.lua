@@ -9,7 +9,7 @@ end
 
 entity.onEventFinish = function(player, csid, option, door)
     if csid == 300 and option == 1 then
-        door:setAnimation(8)
+        door:setAnimation(xi.animation.OPEN_DOOR)
 
         local instance = door:getInstance()
         if not instance then

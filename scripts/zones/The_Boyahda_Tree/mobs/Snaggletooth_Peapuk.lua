@@ -12,7 +12,7 @@ entity.onMobInitialize = function(mob)
 end
 
 entity.onMobWeaponSkill = function(mob, target, skill, action)
-    if skill:getID() == 1724 then
+    if skill:getID() == xi.mobSkill.WHITE_WIND then
         mob:setLocalVar('UsedWhiteWind', 1)
     end
 end

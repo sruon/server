@@ -9,7 +9,7 @@ local ID = zones[xi.zone.GUSGEN_MINES]
 local entity = {}
 
 entity.onTrigger = function(player, npc)
-    if npc:getAnimation() == 9 then
+    if npc:getAnimation() == xi.animation.CLOSE_DOOR then
         player:messageSpecial(ID.text.LOCK_OTHER_DEVICE)
     end
 end

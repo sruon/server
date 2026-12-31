@@ -52,7 +52,7 @@ end
 
 entity.onMobWeaponSkill = function(mob, target, skill, action)
     -- if not all four elementals are alive then respawn one after using level 75 BP
-    if skill:getID() == 883 then
+    if skill:getID() == xi.mobSkill.HEAVENLY_STRIKE then
         local pos = target:getPos()
 
         for i = 1, 4 do

@@ -20,7 +20,7 @@ end
 entity.onMobSpawn = function(mob)
     -- Petribreath resets hate on use
     mob:addListener('WEAPONSKILL_USE', 'PETRIBREATH_HATE_RESET', function(mobArg, target, skill, tp, action, damage)
-        if skill:getID() == 269 then
+        if skill:getID() == xi.mobSkill.PETRIBREATH then
             mob:resetEnmity(target)
         end
     end)

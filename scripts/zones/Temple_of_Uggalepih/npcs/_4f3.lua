@@ -33,7 +33,7 @@ entity.onEventFinish = function(player, csid, option, npc)
             --[[
             TODO: The Priest should cast a spell on the player at the end of the Cutscene.
 
-            GetNPCByID(ID.npc.PLONGEUR_MONBERRY):castSpell(260)
+            GetNPCByID(ID.npc.PLONGEUR_MONBERRY):castSpell(xi.magic.spell.DISPEL)
             local mob = GetNPCByID(ID.npc.PLONGEUR_MONBERRY)
             if mob ~= nil then
                 mob:injectActionPacket(43, 43)

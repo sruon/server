@@ -51,7 +51,7 @@ xi.job_utils.samurai.checkSeigan = function(player, target, ability)
 end
 
 xi.job_utils.samurai.checkKonzenIttai = function(player, target, ability)
-    if player:getAnimation() ~= 1 then
+    if player:getAnimation() ~= xi.animation.ATTACK then
         return xi.msg.basic.REQUIRES_COMBAT, 0
     end
 

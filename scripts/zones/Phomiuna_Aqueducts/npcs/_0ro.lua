@@ -20,7 +20,7 @@ entity.onTrigger = function(player, npc)
         day == xi.day.LIGHTSDAY or
         day == xi.day.DARKSDAY
     then
-        if GetNPCByID(doorOffset-1):getAnimation() == 8 then -- Is the Dark lamp open?
+        if GetNPCByID(doorOffset-1):getAnimation() == xi.animation.OPEN_DOOR then -- Is the Dark lamp open?
             GetNPCByID(doorOffset-3):openDoor(15) -- Open Door _0rk
         end
     end

@@ -17,11 +17,11 @@ entity.onTrigger = function(player, npc)
     local day = VanadielDayOfTheWeek()
 
     if day == xi.day.FIRESDAY then
-        if GetNPCByID(doorOffset + 4):getAnimation() == 8 then -- Is the Fire lamp open?
+        if GetNPCByID(doorOffset + 4):getAnimation() == xi.animation.OPEN_DOOR then -- Is the Fire lamp open?
             GetNPCByID(doorOffset - 5):openDoor(15) -- Open Door _0rk
         end
     elseif day == xi.day.ICEDAY then
-        if GetNPCByID(doorOffset + 1):getAnimation() == 8 then -- Is the Wind lamp open?
+        if GetNPCByID(doorOffset + 1):getAnimation() == xi.animation.OPEN_DOOR then -- Is the Wind lamp open?
             GetNPCByID(doorOffset - 5):openDoor(15) -- Open Door _0rk
         end
     end

@@ -21,7 +21,7 @@ entity.onEventFinish = function(player, csid, option, door)
 
         instance:setStage(6)
         instance:setProgress(2)
-        door:setAnimation(8)
+        door:setAnimation(xi.animation.OPEN_DOOR)
         SpawnMob(ID.mob[5][1].chariot, instance)
         SpawnMob(ID.mob[5][1].astrologer, instance)
         for _, v in pairs(ID.npc[5][1]) do

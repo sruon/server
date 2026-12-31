@@ -41,7 +41,7 @@ xi.server.setExplorerMoogles = function(moogleId)
         if npc == nil then
             printf('SetExplorerMoogles: Error trying to load undefined npc (%d)', moogleId)
         else
-            npc:setStatus(0)
+            npc:setStatus(xi.status.NORMAL)
         end
     end
 end

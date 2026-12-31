@@ -21,7 +21,7 @@ entity.onEventFinish = function(player, csid, option, door)
 
         instance:setStage(2)
         instance:setProgress(0)
-        door:setAnimation(8)
+        door:setAnimation(xi.animation.OPEN_DOOR)
         for _, v in pairs(ID.npc[1][3]) do
             local npc = GetNPCByID(v, instance)
 
