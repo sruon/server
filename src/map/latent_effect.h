@@ -28,8 +28,6 @@
 
 #include "data/enums/latent.h"
 
-#define MAX_LATENTEFFECTID 65
-
 /************************************************************************
  *                                                                       *
  * Unsolved problems:                                                    *

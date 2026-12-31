@@ -57,9 +57,12 @@ enum class DEATH_TYPE : uint8
 };
 DECLARE_FORMAT_AS_UNDERLYING(DEATH_TYPE);
 
-#define MAX_JOBTYPE 24
+inline constexpr auto MAX_JOBTYPE = static_cast<uint8>(xi::data::kEnumSize<xi::Job>);
 
 #define MAX_SKILLTYPE 64
+
+// The skill array in packet 0x062 is MAX_SKILLTYPE entries.
+static_assert(xi::data::kEnumSize<xi::SkillType> <= MAX_SKILLTYPE);
 
 enum SUBSKILLTYPE : uint8
 {

@@ -23,7 +23,9 @@
 
 #include <common/types/hash_map.h>
 
+#include <array>
 #include <concepts>
+#include <cstddef>
 #include <fmt/format.h>
 #include <span>
 #include <stdexcept>
@@ -94,5 +96,26 @@ auto toName(const E value, const std::span<const std::pair<std::string_view, E>>
 }
 
 } // namespace enum_detail
+
+// One past the highest value of a generated enum. Module enums extend it.
+template <class E>
+inline constexpr std::size_t kEnumSize = static_cast<std::size_t>(std::to_underlying(EnumTraits<E>::kMaxValue)) + 1;
+
+// std::array indexed by an enum. Same layout as std::array<T, N>, so memcpy and blob users keep working.
+template <class E, class T, std::size_t N = kEnumSize<E>>
+struct EnumArray : std::array<T, N>
+{
+    using std::array<T, N>::operator[];
+
+    constexpr auto operator[](const E value) -> T&
+    {
+        return std::array<T, N>::operator[](static_cast<std::size_t>(std::to_underlying(value)));
+    }
+
+    constexpr auto operator[](const E value) const -> const T&
+    {
+        return std::array<T, N>::operator[](static_cast<std::size_t>(std::to_underlying(value)));
+    }
+};
 
 } // namespace xi::data

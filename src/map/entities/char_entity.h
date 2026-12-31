@@ -87,6 +87,9 @@ struct jobs_t
     uint8  genkai;           // the maximum genkai level achieved
 };
 
+// jobs_t::unlocked is a bit per job.
+static_assert(MAX_JOBTYPE <= 32);
+
 // Jeuno and Selbina/Rabao fame are derived
 struct Fame
 {

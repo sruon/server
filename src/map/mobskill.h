@@ -42,7 +42,7 @@ enum AOE_TYPE
     REAR_CONE = 8, // conal AoE behind the source
 };
 
-#define MAX_MOBSKILL_ID 4262
+inline constexpr auto MAX_MOBSKILL_ID = static_cast<uint16>(xi::data::kEnumSize<xi::MobSkill>);
 
 class CMobSkill
 {

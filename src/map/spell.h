@@ -56,6 +56,9 @@ enum SPELLFLAG
 
 #define MAX_SPELL_ID 1024U
 
+// The spell bitfield in the DB and in packets is MAX_SPELL_ID bits wide.
+static_assert(xi::data::kEnumSize<xi::Spell> <= MAX_SPELL_ID);
+
 class CSpell
 {
 public:

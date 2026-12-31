@@ -48,6 +48,7 @@ def render_header(*, source_name: str, cls_name: str, underlying: str, is_flags:
         none_name=none_name,
         values=values,
         cpp_names=cpp_names,
+        max_name=cpp_names[max(values, key=values.__getitem__)],
         enum_width=max(len(cpp_name) for cpp_name in [*cpp_names.values(), none_name or ""]),
         quote_width=max(len(name) for name in values) + 2,
     )

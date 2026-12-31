@@ -47,6 +47,10 @@ struct EnumTraits<xi::{{ cls_name }}>
         std::pair{ std::string_view{ {{ "%-*s"|format(quote_width, '"' + key + '"') }} }, xi::{{ cls_name }}::{{ cpp_names[key] }} },
 {% endfor %}
     } };
+{% if not is_flags %}
+
+    static constexpr auto kMaxValue{ xi::{{ cls_name }}::{{ max_name }} };
+{% endif %}
 
     static auto fromName(const std::string_view name) -> xi::{{ cls_name }}
     {

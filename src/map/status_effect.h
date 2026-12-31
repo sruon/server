@@ -31,7 +31,7 @@
 #include "data/enums/status_effect.h"
 #include "data/enums/status_effect_flag.h"
 
-#define MAX_EFFECTID 814 // 768 real + 46 custom
+inline constexpr auto MAX_EFFECTID = static_cast<uint16>(xi::data::kEnumSize<xi::StatusEffect>);
 
 /************************************************************************
  *                                                                       *

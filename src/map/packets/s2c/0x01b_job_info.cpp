@@ -35,6 +35,8 @@ GP_SERV_COMMAND_JOB_INFO::GP_SERV_COMMAND_JOB_INFO(CCharEntity* PChar)
     packet.dancer.sjob_no      = PChar->GetSJob();
     packet.dancer.get_job_flag = PChar->jobs.unlocked;
 
+    static_assert(sizeof(PChar->jobs.job) >= sizeof(packet.dancer.job_lev2));
+
     std::memcpy(packet.dancer.job_lev, &PChar->jobs.job, sizeof(packet.dancer.job_lev));
     std::memcpy(packet.dancer.bp_base, &PChar->stats, sizeof(packet.dancer.bp_base));
     std::memcpy(packet.dancer.job_lev2, &PChar->jobs.job, sizeof(packet.dancer.job_lev2));

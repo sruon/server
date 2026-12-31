@@ -71,7 +71,7 @@ class NavMesh;
 class RoamRegion;
 class SpawnHandler;
 
-#define MAX_ZONEID 300
+inline constexpr auto MAX_ZONEID = static_cast<uint16>(xi::data::kEnumSize<xi::ZoneId>);
 
 inline constexpr auto ZONE_NO_DESTINATION = static_cast<xi::ZoneId>(0xFFFF);
 
