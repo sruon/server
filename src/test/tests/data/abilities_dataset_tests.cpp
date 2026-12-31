@@ -67,7 +67,7 @@ TEST_CASE("abilities: fields read from data/abilities.yaml", "[data][ability]")
     const auto& provoke = find(abilities, xi::JobAbility::Provoke);
     CHECK(provoke.Job == xi::Job::WAR);
     CHECK(provoke.Level == 5);
-    CHECK(provoke.Target == xi::ActionTarget::Hostile);
+    CHECK(provoke.Target == xi::TargetType::Enemy);
     CHECK(provoke.Range == 16.0f);
     CHECK(provoke.Category == xi::ActionCategory::AbilityFinish);
     CHECK(provoke.Recast == 30);
@@ -77,7 +77,7 @@ TEST_CASE("abilities: fields read from data/abilities.yaml", "[data][ability]")
     CHECK_FALSE(provoke.Aoe.has_value());
 
     const auto& benediction = find(abilities, xi::JobAbility::Benediction);
-    CHECK(benediction.Target == xi::ActionTarget::Self);
+    CHECK(benediction.Target == xi::TargetType::Self);
     REQUIRE(benediction.Aoe.has_value());
     CHECK(benediction.Aoe->Affects == (xi::ActionTarget::Self | xi::ActionTarget::Party));
     const auto* sphere = std::get_if<xi::data::AoeSphereData>(&benediction.Aoe->Shape);
@@ -85,7 +85,7 @@ TEST_CASE("abilities: fields read from data/abilities.yaml", "[data][ability]")
     CHECK(sphere->Origin == xi::SphereOrigin::Caster);
     CHECK(sphere->Radius == 14.0f);
 
-    CHECK(find(abilities, xi::JobAbility::CuttingCards).Target == (xi::ActionTarget::Self | xi::ActionTarget::Party));
+    CHECK(find(abilities, xi::JobAbility::CuttingCards).Target == (xi::TargetType::Self | xi::TargetType::PlayerParty));
     CHECK(find(abilities, xi::JobAbility::HealingBreath).Job == xi::Job::NONE);
     CHECK(find(abilities, xi::JobAbility::HealingBreath).CastTime == 1500ms);
     CHECK(find(abilities, xi::JobAbility::Trance).Content == xi::Content::Wotg);
@@ -99,7 +99,7 @@ TEST_CASE("abilities: charges sit on the ability that opens them", "[data][abili
 
     const auto& ready = find(abilities, xi::JobAbility::Ready);
     REQUIRE(ready.Charges.has_value());
-    CHECK(ready.Charges->RecastId == 102);
+    CHECK(ready.Charges->RecastId == xi::Recast::Sic);
     REQUIRE(ready.Charges->Tiers.size() == 1);
     CHECK(ready.Charges->Tiers[0].MaxCharges == 3);
     CHECK(ready.Charges->Tiers[0].ChargeTime == 30);
@@ -107,10 +107,10 @@ TEST_CASE("abilities: charges sit on the ability that opens them", "[data][abili
 
     const auto& stratagems = find(abilities, xi::JobAbility::Stratagems);
     REQUIRE(stratagems.Charges.has_value());
-    CHECK(stratagems.Charges->RecastId == 231);
+    CHECK(stratagems.Charges->RecastId == xi::Recast::Stratagem);
     CHECK(stratagems.Charges->Tiers.size() == 5);
 
-    CHECK(find(abilities, xi::JobAbility::QuickDraw).Charges->RecastId == 195);
+    CHECK(find(abilities, xi::JobAbility::QuickDraw).Charges->RecastId == xi::Recast::Quickdraw);
 }
 
 TEST_CASE("abilities: a recast can get charges only once", "[data][ability]")

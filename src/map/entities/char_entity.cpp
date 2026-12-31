@@ -1881,9 +1881,9 @@ void CCharEntity::OnAbility(CAbilityState& state, action_t& action)
         // TODO: this is DIFFERENT than gear reduction mod which is a static reduction for the entire ability!
         auto recastReduction = 0s;
 
-        if (PAbility->getMeritModID() > 0 && !PAbility->hasAddType(xi::AbilityAddType::Merit))
+        if (PAbility->getMeritModID() != xi::Merit::None && !PAbility->hasAddType(xi::AbilityAddType::Merit))
         {
-            recastReduction = std::chrono::seconds(PMeritPoints->GetMeritValue(static_cast<xi::Merit>(PAbility->getMeritModID()), this));
+            recastReduction = std::chrono::seconds(PMeritPoints->GetMeritValue(PAbility->getMeritModID(), this));
 
             if (PAbility->getID() == xi::JobAbility::ThirdEye && StatusEffectContainer->HasStatusEffect(xi::StatusEffect::Seigan))
             {
@@ -1891,7 +1891,7 @@ void CCharEntity::OnAbility(CAbilityState& state, action_t& action)
             }
         }
 
-        auto* charge         = ability::GetCharge(this, static_cast<uint16>(PAbility->getRecastId()));
+        auto* charge         = ability::GetCharge(this, PAbility->getRecastId());
         auto  baseChargeTime = 0ns; // this can be reduced with merits/job point gifts. NOT the same as Recast- gear (so far...)
 
         timer::duration bloodPactRecast = 0s;

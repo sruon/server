@@ -26,6 +26,7 @@
 #include "data/enums/ability_add_type.h"
 #include "data/enums/action_category.h"
 #include "data/enums/job_ability.h"
+#include "data/enums/merit.h"
 #include "data/enums/recast.h"
 #include "data/enums/target_type.h"
 #include "entities/battle_entity.h"
@@ -34,12 +35,12 @@
 
 struct Charge_t
 {
-    uint16          ID;         // recastId
+    xi::Recast      ID;         // recastId
     xi::Job         job;        // job
     uint8           level;      // level
     uint8           maxCharges; // maximum number of stored charges
     timer::duration chargeTime; // time required to restore one charge
-    uint16          merit;
+    xi::Merit       merit;
 };
 
 /************************************************************************
@@ -74,7 +75,7 @@ public:
     auto getRecastId() const -> xi::Recast;
     auto getCE() const -> int32;
     auto getVE() const -> int32;
-    auto getMeritModID() const -> uint16;
+    auto getMeritModID() const -> xi::Merit;
     auto getActionType() const -> xi::ActionCategory;
     auto getPostActionEffectCleanup() -> xi::StatusEffect;
 
@@ -93,7 +94,7 @@ public:
     void setRecastId(xi::Recast recastId);
     void setCE(int32 CE);
     void setVE(int32 VE);
-    void setMeritModID(uint16 value);
+    void setMeritModID(xi::Merit value);
     void setActionType(xi::ActionCategory type);
     void setPostActionEffectCleanup(xi::StatusEffect effectToCleanup);
 
@@ -116,7 +117,7 @@ private:
     xi::Recast         m_recastId;
     int32              m_CE;
     int32              m_VE;
-    uint16             m_meritModID;
+    xi::Merit          m_meritModID{};
     std::string        m_name;
     xi::ActionCategory m_actionType{};
     xi::StatusEffect   m_cleanupEffect{};
@@ -137,7 +138,7 @@ auto GetAbility(xi::JobAbility AbilityID) -> CAbility*;
 
 auto GetTwoHourAbility(xi::Job JobID) -> CAbility*;
 auto CanLearnAbility(CBattleEntity* PUser, uint16 AbilityID) -> bool;
-auto GetCharge(CBattleEntity* PUser, uint16 chargeID) -> Charge_t*;
+auto GetCharge(CBattleEntity* PUser, xi::Recast chargeID) -> Charge_t*;
 
 auto GetAbilities(xi::Job JobID) -> std::vector<CAbility*>;
 

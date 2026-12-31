@@ -50,7 +50,7 @@ GP_SERV_COMMAND_ABIL_RECAST::GP_SERV_COMMAND_ABIL_RECAST(CCharEntity* PChar)
 
             if (recast.maxCharges != 0)
             {
-                if (const auto* charge = ability::GetCharge(PChar, static_cast<uint16>(recast.ID)))
+                if (const auto* charge = ability::GetCharge(PChar, recast.ID))
                 {
                     const uint16_t actualChargeTime = timer::count_seconds(recast.chargeTime);
                     const uint16_t baseChargeTime   = timer::count_seconds(charge->chargeTime);

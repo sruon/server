@@ -699,7 +699,7 @@ auto LoadFromCharRecastSQL(CCharEntity* PChar) -> void
             auto            recast     = std::chrono::seconds(rset->get<uint32>("recast"));
             timer::duration chargeTime = 0s;
             uint8           maxCharges = 0;
-            Charge_t*       charge     = ability::GetCharge(PChar, rset->get<uint32>("id"));
+            Charge_t*       charge     = ability::GetCharge(PChar, static_cast<xi::Recast>(rset->get<uint32>("id")));
             if (charge != nullptr)
             {
                 chargeTime = charge->chargeTime;
@@ -3337,12 +3337,12 @@ void BuildingCharAbilityTable(CCharEntity* PChar)
     const auto learn = [&](CAbility* PAbility)
     {
         addAbility(PChar, std::to_underlying(PAbility->getID()));
-        const auto* charge     = ability::GetCharge(PChar, static_cast<uint16>(PAbility->getRecastId()));
+        const auto* charge     = ability::GetCharge(PChar, PAbility->getRecastId());
         auto        chargeTime = timer::duration{ 0s };
         auto        maxCharges = 0;
         if (charge)
         {
-            chargeTime = charge->chargeTime - std::chrono::seconds(PChar->PMeritPoints->GetMeritValue(static_cast<xi::Merit>(charge->merit), PChar));
+            chargeTime = charge->chargeTime - std::chrono::seconds(PChar->PMeritPoints->GetMeritValue(charge->merit, PChar));
             maxCharges = charge->maxCharges;
         }
         if (charge || !PChar->PRecastContainer->Has(xi::RecastType::Ability, PAbility->getRecastId()))
@@ -6271,13 +6271,13 @@ auto CheckAbilityAddtype(CCharEntity* PChar, const CAbility* PAbility) -> bool
 {
     if (PAbility->hasAddType(xi::AbilityAddType::Merit))
     {
-        if (!PChar->PMeritPoints->GetMerit(static_cast<xi::Merit>(PAbility->getMeritModID())))
+        if (!PChar->PMeritPoints->GetMerit(PAbility->getMeritModID()))
         {
-            ShowWarning("charutils::CheckAbilityAddtype: Attempt to add invalid Merit Ability (%d).", PAbility->getMeritModID());
+            ShowWarningFmt("charutils::CheckAbilityAddtype: Attempt to add invalid Merit Ability ({}).", PAbility->getMeritModID());
             return false;
         }
 
-        if (!(PChar->PMeritPoints->GetMerit(static_cast<xi::Merit>(PAbility->getMeritModID()))->count > 0))
+        if (!(PChar->PMeritPoints->GetMerit(PAbility->getMeritModID())->count > 0))
         {
             return false;
         }

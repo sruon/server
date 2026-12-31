@@ -30,6 +30,8 @@
 #include "data/enums/job_ability.h"
 #include "data/enums/merit.h"
 #include "data/enums/msg_basic.h"
+#include "data/enums/recast.h"
+#include "data/enums/target_type.h"
 #include "data/shared_types/action_area/dataset.h"
 
 #include <chrono>
@@ -51,7 +53,7 @@ struct AbilityChargeTier
 
 struct AbilityCharges
 {
-    uint16                         RecastId{};
+    xi::Recast                     RecastId{};
     std::vector<AbilityChargeTier> Tiers{};
 };
 
@@ -61,7 +63,7 @@ struct AbilityData
     std::string                   Name{};
     xi::Job                       Job{};
     uint8                         Level{};
-    xi::ActionTarget              Target{};
+    xi::TargetType                Target{};
     float                         Range{};
     std::optional<AoeData>        Aoe{};
     xi::ActionCategory            Category{};
@@ -69,7 +71,7 @@ struct AbilityData
     std::chrono::milliseconds     CastTime{};
     xi::MsgBasic                  Message{};
     uint16                        Recast{}; // seconds
-    uint16                        RecastId{};
+    xi::Recast                    RecastId{};
     int32                         CE{};
     int32                         VE{};
     xi::Merit                     Merit{};

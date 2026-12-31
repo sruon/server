@@ -47,7 +47,6 @@ CAbility::CAbility(xi::JobAbility id)
 , m_recastId(xi::Recast::Special)
 , m_CE(0)
 , m_VE(0)
-, m_meritModID(0)
 {
 }
 
@@ -82,7 +81,7 @@ void CAbility::setJob(xi::Job Job)
     m_Job = Job;
 }
 
-void CAbility::setMeritModID(uint16 value)
+void CAbility::setMeritModID(const xi::Merit value)
 {
     m_meritModID = value;
 }
@@ -172,7 +171,7 @@ auto CAbility::getRecastTime() const -> timer::duration
     return m_recastTime;
 }
 
-auto CAbility::getMeritModID() const -> uint16
+auto CAbility::getMeritModID() const -> xi::Merit
 {
     return m_meritModID;
 }
@@ -284,37 +283,6 @@ std::map<xi::JobAbility, std::unique_ptr<CAbility>> PAbilityList;    // Complete
 std::map<xi::Job, std::vector<CAbility*>>           PAbilitiesByJob; // Abilities by Job
 std::vector<std::unique_ptr<Charge_t>>              PChargesList;    // Abilities with charges
 
-auto toTargetType(const xi::ActionTarget targets, const std::string_view name) -> xi::TargetType
-{
-    constexpr std::array mapping{
-        std::pair{ xi::ActionTarget::Self, xi::TargetType::Self },
-        std::pair{ xi::ActionTarget::Pet, xi::TargetType::Pet },
-        std::pair{ xi::ActionTarget::Party, xi::TargetType::PlayerParty },
-        std::pair{ xi::ActionTarget::Alliance, xi::TargetType::PlayerAlliance },
-        std::pair{ xi::ActionTarget::Friendly, xi::TargetType::Player },
-        std::pair{ xi::ActionTarget::Hostile, xi::TargetType::Enemy },
-        std::pair{ xi::ActionTarget::Dead, xi::TargetType::PlayerDead },
-    };
-
-    auto result  = xi::TargetType::None;
-    auto pending = targets;
-    for (const auto& [target, type] : mapping)
-    {
-        if ((targets & target) != xi::ActionTarget::None)
-        {
-            result |= type;
-            pending = pending & ~target;
-        }
-    }
-
-    if (pending != xi::ActionTarget::None)
-    {
-        throw std::runtime_error(fmt::format("{} has an unsupported target", name));
-    }
-
-    return result;
-}
-
 } // namespace
 
 /************************************************************************
@@ -344,7 +312,7 @@ void LoadAbilitiesList()
                     .level      = tier.Level,
                     .maxCharges = tier.MaxCharges,
                     .chargeTime = std::chrono::seconds(tier.ChargeTime),
-                    .merit      = std::to_underlying(tier.Merit),
+                    .merit      = tier.Merit,
                 }));
             }
         }
@@ -358,17 +326,17 @@ void LoadAbilitiesList()
         PAbility->setName(entry.Name);
         PAbility->setJob(entry.Job);
         PAbility->setLevel(entry.Level);
-        PAbility->setValidTarget(toTargetType(entry.Target, entry.Name));
+        PAbility->setValidTarget(entry.Target);
         PAbility->setRecastTime(std::chrono::seconds(entry.Recast));
         PAbility->setMessage(entry.Message);
         PAbility->setAnimationID(entry.Animation);
         PAbility->setCastTime(entry.CastTime);
         PAbility->setActionType(entry.Category);
         PAbility->setRange(entry.Range);
-        PAbility->setRecastId(static_cast<xi::Recast>(entry.RecastId));
+        PAbility->setRecastId(entry.RecastId);
         PAbility->setCE(entry.CE);
         PAbility->setVE(entry.VE);
-        PAbility->setMeritModID(std::to_underlying(entry.Merit));
+        PAbility->setMeritModID(entry.Merit);
         PAbility->setAddType(entry.AddType);
 
         if (const auto& aoe = entry.Aoe)
@@ -516,7 +484,7 @@ auto GetAbilities(xi::Job JobID) -> std::vector<CAbility*>
     return PAbilitiesByJob[JobID];
 }
 
-auto GetCharge(CBattleEntity* PUser, uint16 chargeID) -> Charge_t*
+auto GetCharge(CBattleEntity* PUser, const xi::Recast chargeID) -> Charge_t*
 {
     Charge_t* charge = nullptr;
     for (auto& PCharge : PChargesList)
