@@ -1562,11 +1562,11 @@ void RecalculateSpellContainer(CMobEntity* PMob)
     PMob->SpellContainer->ClearSpells();
 
     // insert the rest of the spells
-    for (std::vector<MobSpell_t>::iterator it = PMob->m_SpellListContainer->m_spellList.begin(); it != PMob->m_SpellListContainer->m_spellList.end(); ++it)
+    for (const auto& entry : PMob->m_SpellListContainer->m_spellList)
     {
-        if (PMob->GetMLevel() >= (*it).min_level && PMob->GetMLevel() <= (*it).max_level)
+        if (PMob->GetMLevel() >= entry.MinLevel && PMob->GetMLevel() <= entry.MaxLevel)
         {
-            PMob->SpellContainer->AddSpell((*it).spellId);
+            PMob->SpellContainer->AddSpell(entry.Spell);
         }
     }
 }

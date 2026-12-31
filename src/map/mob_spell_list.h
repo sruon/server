@@ -30,25 +30,17 @@
 
 #include "spell.h"
 
-struct MobSpell_t
-{
-    xi::Spell spellId;
-    uint16    min_level;
-    uint16    max_level;
-};
-
 class CMobSpellList
 {
 public:
-    CMobSpellList(Maybe<xi::MobSpellList> listId);
+    CMobSpellList(Maybe<xi::MobSpellList> listId, std::vector<xi::data::MobSpellData> spells);
 
     auto getId() const -> Maybe<xi::MobSpellList>;
 
-    void AddSpell(xi::Spell spellId, uint16 minLvl, uint16 maxLvl);
     auto GetSpellMinLevel(xi::Spell spellId) const -> uint16;
 
     // main spell list
-    std::vector<MobSpell_t> m_spellList;
+    std::vector<xi::data::MobSpellData> m_spellList;
 
 private:
     Maybe<xi::MobSpellList> m_listId{};

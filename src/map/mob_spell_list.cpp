@@ -32,8 +32,9 @@
 #include "mob_spell_list.h"
 #include "spell.h"
 
-CMobSpellList::CMobSpellList(Maybe<xi::MobSpellList> listId)
-: m_listId(listId)
+CMobSpellList::CMobSpellList(Maybe<xi::MobSpellList> listId, std::vector<xi::data::MobSpellData> spells)
+: m_spellList(std::move(spells))
+, m_listId(listId)
 {
 }
 
@@ -42,18 +43,11 @@ auto CMobSpellList::getId() const -> Maybe<xi::MobSpellList>
     return m_listId;
 }
 
-void CMobSpellList::AddSpell(const xi::Spell spellId, const uint16 minLvl, const uint16 maxLvl)
-{
-    MobSpell_t Mob_Spell = { spellId, minLvl, maxLvl };
-
-    m_spellList.emplace_back(Mob_Spell);
-}
-
 auto CMobSpellList::GetSpellMinLevel(const xi::Spell spellId) const -> uint16
 {
-    if (const auto it = std::ranges::find(m_spellList, spellId, &MobSpell_t::spellId); it != m_spellList.end())
+    if (const auto it = std::ranges::find(m_spellList, spellId, &xi::data::MobSpellData::Spell); it != m_spellList.end())
     {
-        return it->min_level;
+        return it->MinLevel;
     }
 
     return 255;
@@ -75,17 +69,11 @@ Synchronized<std::deque<CMobSpellList>> ownedSpellLists;
 // Load list of spells
 void LoadMobSpellList()
 {
-    PMobSpellList[xi::MobSpellList::None] = std::make_unique<CMobSpellList>(xi::MobSpellList::None);
+    PMobSpellList[xi::MobSpellList::None] = std::make_unique<CMobSpellList>(xi::MobSpellList::None, std::vector<xi::data::MobSpellData>{});
 
     for (const auto& list : xi::data::loadDataset<xi::data::datasets::mob_spell_lists::Dataset>())
     {
-        auto PSpellList = std::make_unique<CMobSpellList>(list.Id);
-        for (const auto& entry : list.Spells)
-        {
-            PSpellList->AddSpell(entry.Spell, entry.MinLevel, entry.MaxLevel);
-        }
-
-        PMobSpellList[list.Id] = std::move(PSpellList);
+        PMobSpellList[list.Id] = std::make_unique<CMobSpellList>(list.Id, list.Spells);
     }
 }
 
@@ -103,12 +91,7 @@ auto GetMobSpellList(const xi::MobSpellList mobSpellListId) -> CMobSpellList*
 
 auto AddMobSpellList(const std::vector<xi::data::MobSpellData>& spells) -> CMobSpellList*
 {
-    CMobSpellList spellList(std::nullopt);
-
-    for (const auto& entry : spells)
-    {
-        spellList.AddSpell(entry.Spell, entry.MinLevel, entry.MaxLevel);
-    }
+    CMobSpellList spellList(std::nullopt, spells);
 
     return ownedSpellLists.write([&](auto& lists) -> CMobSpellList*
                                  {
