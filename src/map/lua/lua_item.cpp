@@ -141,36 +141,33 @@ auto CLuaItem::getReqLvl() -> uint16
     return static_cast<const CItemEquipment*>(m_readItem)->getReqLvl();
 }
 
-auto CLuaItem::getMod(uint16 modID) -> int16
+auto CLuaItem::getMod(xi::Mod mod) -> int16
 {
-    auto*   PItem = static_cast<const CItemEquipment*>(m_readItem);
-    xi::Mod mod   = static_cast<xi::Mod>(modID);
+    auto* PItem = static_cast<const CItemEquipment*>(m_readItem);
 
     return PItem->getModifier(mod);
 }
 
-void CLuaItem::addMod(uint16 modID, int16 power)
+void CLuaItem::addMod(xi::Mod mod, int16 power)
 {
     if (!m_writeItem)
     {
         return;
     }
 
-    auto*   PItem = static_cast<CItemEquipment*>(m_writeItem);
-    xi::Mod mod   = static_cast<xi::Mod>(modID);
+    auto* PItem = static_cast<CItemEquipment*>(m_writeItem);
 
     PItem->addModifier(CModifier(mod, power));
 }
 
-void CLuaItem::delMod(uint16 modID, int16 power)
+void CLuaItem::delMod(xi::Mod mod, int16 power)
 {
     if (!m_writeItem)
     {
         return;
     }
 
-    auto*   PItem = static_cast<CItemEquipment*>(m_writeItem);
-    xi::Mod mod   = static_cast<xi::Mod>(modID);
+    auto* PItem = static_cast<CItemEquipment*>(m_writeItem);
 
     PItem->addModifier(CModifier(mod, -power));
 }

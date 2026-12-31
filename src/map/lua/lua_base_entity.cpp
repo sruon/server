@@ -14876,7 +14876,7 @@ auto CLuaBaseEntity::stealStatusEffect(CLuaBaseEntity* PTargetEntity, const sol:
  *  Notes   : If Mod ID already exists, adds the amount to existing amount
  ************************************************************************/
 
-void CLuaBaseEntity::addMod(uint16 type, int16 amount)
+void CLuaBaseEntity::addMod(xi::Mod type, int16 amount)
 {
     if (m_PBaseEntity->objtype == TYPE_NPC)
     {
@@ -14886,7 +14886,7 @@ void CLuaBaseEntity::addMod(uint16 type, int16 amount)
 
     auto* PBattleEntity = static_cast<CBattleEntity*>(m_PBaseEntity);
 
-    PBattleEntity->addModifier(static_cast<xi::Mod>(type), amount);
+    PBattleEntity->addModifier(type, amount);
 }
 
 /************************************************************************
@@ -14896,7 +14896,7 @@ void CLuaBaseEntity::addMod(uint16 type, int16 amount)
  *  Notes   :
  ************************************************************************/
 
-auto CLuaBaseEntity::getMod(uint16 modID) -> int16
+auto CLuaBaseEntity::getMod(xi::Mod modID) -> int16
 {
     if (m_PBaseEntity->objtype == TYPE_NPC)
     {
@@ -14904,12 +14904,12 @@ auto CLuaBaseEntity::getMod(uint16 modID) -> int16
         return 0;
     }
 
-    if (modID == 0)
+    if (modID == xi::Mod::NONE)
     {
         return 0;
     }
 
-    return static_cast<CBattleEntity*>(m_PBaseEntity)->getMod(static_cast<xi::Mod>(modID));
+    return static_cast<CBattleEntity*>(m_PBaseEntity)->getMod(modID);
 }
 
 /************************************************************************
@@ -14919,7 +14919,7 @@ auto CLuaBaseEntity::getMod(uint16 modID) -> int16
  *  Notes   :
  ************************************************************************/
 
-void CLuaBaseEntity::setMod(uint16 modID, int16 value)
+void CLuaBaseEntity::setMod(xi::Mod modID, int16 value)
 {
     if (m_PBaseEntity->objtype == TYPE_NPC)
     {
@@ -14927,12 +14927,12 @@ void CLuaBaseEntity::setMod(uint16 modID, int16 value)
         return;
     }
 
-    if (modID == 0)
+    if (modID == xi::Mod::NONE)
     {
         return;
     }
 
-    static_cast<CBattleEntity*>(m_PBaseEntity)->setModifier(static_cast<xi::Mod>(modID), value);
+    static_cast<CBattleEntity*>(m_PBaseEntity)->setModifier(modID, value);
 }
 
 /************************************************************************
@@ -14942,7 +14942,7 @@ void CLuaBaseEntity::setMod(uint16 modID, int16 value)
  *  Notes   :
  ************************************************************************/
 
-void CLuaBaseEntity::delMod(uint16 modID, int16 value)
+void CLuaBaseEntity::delMod(xi::Mod modID, int16 value)
 {
     if (m_PBaseEntity->objtype == TYPE_NPC)
     {
@@ -14950,12 +14950,12 @@ void CLuaBaseEntity::delMod(uint16 modID, int16 value)
         return;
     }
 
-    if (modID == 0)
+    if (modID == xi::Mod::NONE)
     {
         return;
     }
 
-    static_cast<CBattleEntity*>(m_PBaseEntity)->delModifier(static_cast<xi::Mod>(modID), value);
+    static_cast<CBattleEntity*>(m_PBaseEntity)->delModifier(modID, value);
 }
 
 /************************************************************************
@@ -15003,16 +15003,13 @@ void CLuaBaseEntity::printAllMods()
  *  Example : player:addLatent(xi.latent.LATENT_HP_UNDER_PERCENT, 95, xi.mod.REGEN, 1)
  ************************************************************************/
 
-void CLuaBaseEntity::addLatent(uint16 condID, uint16 conditionValue, uint16 mID, int16 modValue)
+void CLuaBaseEntity::addLatent(xi::Latent conditionID, uint16 conditionValue, xi::Mod modID, int16 modValue)
 {
     if (m_PBaseEntity->objtype != TYPE_PC)
     {
         ShowWarning("Invalid entity type calling function (%s).", m_PBaseEntity->getName());
         return;
     }
-
-    xi::Latent conditionID = static_cast<xi::Latent>(condID);
-    xi::Mod    modID       = static_cast<xi::Mod>(mID);
 
     static_cast<CCharEntity*>(m_PBaseEntity)->PLatentEffectContainer->AddLatentEffect(conditionID, conditionValue, modID, modValue);
 }
@@ -15024,16 +15021,13 @@ void CLuaBaseEntity::addLatent(uint16 condID, uint16 conditionValue, uint16 mID,
  *  Notes   :
  ************************************************************************/
 
-auto CLuaBaseEntity::delLatent(uint16 condID, uint16 conditionValue, uint16 mID, int16 modValue) -> bool
+auto CLuaBaseEntity::delLatent(xi::Latent conditionID, uint16 conditionValue, xi::Mod modID, int16 modValue) -> bool
 {
     if (m_PBaseEntity->objtype != TYPE_PC)
     {
         ShowWarning("Invalid entity type calling function (%s).", m_PBaseEntity->getName());
         return false;
     }
-
-    xi::Latent conditionID = static_cast<xi::Latent>(condID);
-    xi::Mod    modID       = static_cast<xi::Mod>(mID);
 
     return static_cast<CCharEntity*>(m_PBaseEntity)->PLatentEffectContainer->DelLatentEffect(conditionID, conditionValue, modID, modValue);
 }
@@ -15385,7 +15379,7 @@ void CLuaBaseEntity::setStatDebilitation(uint16 statDebil)
  *  Notes   : weaponSlot param is used only for ATT (optional and defaults to SLOT_MAIN)
  ************************************************************************/
 
-auto CLuaBaseEntity::getStat(uint16 statId, sol::variadic_args va) -> uint16
+auto CLuaBaseEntity::getStat(xi::Mod statId, sol::variadic_args va) -> uint16
 {
     if (m_PBaseEntity->objtype == TYPE_NPC)
     {
@@ -15396,7 +15390,7 @@ auto CLuaBaseEntity::getStat(uint16 statId, sol::variadic_args va) -> uint16
     auto*  PEntity = static_cast<CBattleEntity*>(m_PBaseEntity);
     uint16 value   = 0;
 
-    switch (static_cast<xi::Mod>(statId))
+    switch (statId)
     {
         case xi::Mod::STR:
             value = PEntity->STR();
@@ -17123,7 +17117,7 @@ void CLuaBaseEntity::extendCharm(uint16 minSeconds, uint16 maxSeconds)
  *  Notes   : Adds on top of existing values?
  ************************************************************************/
 
-void CLuaBaseEntity::addPetMod(uint16 modID, int16 amount)
+void CLuaBaseEntity::addPetMod(xi::Mod modID, int16 amount)
 {
     if (m_PBaseEntity->objtype == TYPE_NPC)
     {
@@ -17131,7 +17125,7 @@ void CLuaBaseEntity::addPetMod(uint16 modID, int16 amount)
         return;
     }
 
-    static_cast<CBattleEntity*>(m_PBaseEntity)->addPetModifier(static_cast<xi::Mod>(modID), PetModType::All, amount);
+    static_cast<CBattleEntity*>(m_PBaseEntity)->addPetModifier(modID, PetModType::All, amount);
 }
 
 /************************************************************************
@@ -17141,7 +17135,7 @@ void CLuaBaseEntity::addPetMod(uint16 modID, int16 amount)
  *  Notes   :
  ************************************************************************/
 
-void CLuaBaseEntity::setPetMod(uint16 modID, int16 amount)
+void CLuaBaseEntity::setPetMod(xi::Mod modID, int16 amount)
 {
     if (m_PBaseEntity->objtype == TYPE_NPC)
     {
@@ -17149,7 +17143,7 @@ void CLuaBaseEntity::setPetMod(uint16 modID, int16 amount)
         return;
     }
 
-    static_cast<CBattleEntity*>(m_PBaseEntity)->setPetModifier(static_cast<xi::Mod>(modID), PetModType::All, amount);
+    static_cast<CBattleEntity*>(m_PBaseEntity)->setPetModifier(modID, PetModType::All, amount);
 }
 
 /************************************************************************
@@ -17159,7 +17153,7 @@ void CLuaBaseEntity::setPetMod(uint16 modID, int16 amount)
  *  Notes   :
  ************************************************************************/
 
-void CLuaBaseEntity::delPetMod(uint16 modID, int16 amount)
+void CLuaBaseEntity::delPetMod(xi::Mod modID, int16 amount)
 {
     if (m_PBaseEntity->objtype == TYPE_NPC)
     {
@@ -17167,7 +17161,7 @@ void CLuaBaseEntity::delPetMod(uint16 modID, int16 amount)
         return;
     }
 
-    static_cast<CBattleEntity*>(m_PBaseEntity)->delPetModifier(static_cast<xi::Mod>(modID), PetModType::All, amount);
+    static_cast<CBattleEntity*>(m_PBaseEntity)->delPetModifier(modID, PetModType::All, amount);
 }
 
 /************************************************************************

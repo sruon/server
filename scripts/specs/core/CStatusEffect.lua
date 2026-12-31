@@ -103,7 +103,7 @@ end
 function CStatusEffect:resetStartTime()
 end
 
----@param mod integer
+---@param mod xi.mod
 ---@param amount integer
 ---@return nil
 function CStatusEffect:addMod(mod, amount)

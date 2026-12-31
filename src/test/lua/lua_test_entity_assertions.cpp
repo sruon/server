@@ -355,7 +355,7 @@ auto CLuaTestEntityAssertions::hasItem(const uint16 itemId) -> CLuaTestEntityAss
 
 auto CLuaTestEntityAssertions::hasModifier(const xi::Mod modifierId, int32 expectedValue) -> CLuaTestEntityAssertions&
 {
-    auto actualValue = entity_->getMod(static_cast<uint16>(modifierId));
+    auto actualValue = entity_->getMod(modifierId);
 
     assertCondition(actualValue == expectedValue,
                     std::format("Modifier {} != {} (actual {})", getEnumKey("xi.mod", static_cast<uint32>(modifierId)), expectedValue, actualValue),

@@ -74,7 +74,7 @@ public:
     void setStartTime(uint32 time);
     void resetStartTime();
 
-    void addMod(uint16 mod, int16 amount);
+    void addMod(xi::Mod mod, int16 amount);
     auto getEffectFlags() -> uint32;
     void setEffectFlags(uint32 flags);
     void addEffectFlag(uint32 flag);

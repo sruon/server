@@ -92,18 +92,18 @@ function CItem:getReqLvl()
 end
 
 ---@nodiscard
----@param modID integer
+---@param modID xi.mod
 ---@return integer
 function CItem:getMod(modID)
 end
 
----@param modID integer
+---@param modID xi.mod
 ---@param power integer
 ---@return nil
 function CItem:addMod(modID, power)
 end
 
----@param modID integer
+---@param modID xi.mod
 ---@param power integer
 ---@return nil
 function CItem:delMod(modID, power)

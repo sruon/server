@@ -3142,25 +3142,25 @@ end
 function CBaseEntity:stealStatusEffect(PTargetEntity, flagObj, silentObj)
 end
 
----@param type integer
+---@param type xi.mod
 ---@param amount integer
 ---@return nil
 function CBaseEntity:addMod(type, amount)
 end
 
 ---@nodiscard
----@param modID integer
+---@param modID xi.mod
 ---@return integer
 function CBaseEntity:getMod(modID)
 end
 
----@param modID integer
+---@param modID xi.mod
 ---@param value integer
 ---@return nil
 function CBaseEntity:setMod(modID, value)
 end
 
----@param modID integer
+---@param modID xi.mod
 ---@param value integer
 ---@return nil
 function CBaseEntity:delMod(modID, value)
@@ -3183,17 +3183,17 @@ end
 function CBaseEntity:getGearModFromSlot(slot, modId)
 end
 
----@param condID integer
+---@param condID xi.latent
 ---@param conditionValue integer
----@param mID integer
+---@param mID xi.mod
 ---@param modValue integer
 ---@return nil
 function CBaseEntity:addLatent(condID, conditionValue, mID, modValue)
 end
 
----@param condID integer
+---@param condID xi.latent
 ---@param conditionValue integer
----@param mID integer
+---@param mID xi.mod
 ---@param modValue integer
 ---@return nil
 function CBaseEntity:delLatent(condID, conditionValue, mID, modValue)
@@ -3663,19 +3663,19 @@ end
 function CBaseEntity:familiar()
 end
 
----@param modID integer
+---@param modID xi.mod
 ---@param amount integer
 ---@return nil
 function CBaseEntity:addPetMod(modID, amount)
 end
 
----@param modID integer
+---@param modID xi.mod
 ---@param amount integer
 ---@return nil
 function CBaseEntity:setPetMod(modID, amount)
 end
 
----@param modID integer
+---@param modID xi.mod
 ---@param amount integer
 ---@return nil
 function CBaseEntity:delPetMod(modID, amount)

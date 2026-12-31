@@ -24,6 +24,7 @@
 #include "common/cbasetypes.h"
 #include "data/enums/item_flag.h"
 #include "data/enums/item_state.h"
+#include "data/enums/mod.h"
 
 #include <sol/forward.hpp>
 
@@ -70,9 +71,9 @@ public:
     auto getILvl() -> uint16;      // get the item's ilvl
     auto getReqLvl() -> uint16;    // get the item's level
 
-    auto getMod(uint16 modID) -> int16;     // get the power of a mod
-    void addMod(uint16 modID, int16 power); // add mod to item (or add to a mod already applied on item)
-    void delMod(uint16 modID, int16 power); // remove power from mod
+    auto getMod(xi::Mod mod) -> int16;     // get the power of a mod
+    void addMod(xi::Mod mod, int16 power); // add mod to item (or add to a mod already applied on item)
+    void delMod(xi::Mod mod, int16 power); // remove power from mod
 
     auto getAugment(uint8 slot) -> sol::table; // get the augment id and power in slot
     // int32 setAugment(lua_State*);           // set the augment id and power in slot

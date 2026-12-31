@@ -28,11 +28,13 @@
 #include "data/enums/emote_mode.h"
 #include "data/enums/entity_flags.h"
 #include "data/enums/fame_area.h"
+#include "data/enums/latent.h"
 #include "data/enums/mob_mod.h"
 #include "data/enums/mob_skill.h"
 #include "data/enums/mob_skill_list.h"
 #include "data/enums/mob_spell_list.h"
 #include "data/enums/mob_type.h"
+#include "data/enums/mod.h"
 #include "data/enums/music_slot.h"
 #include "data/enums/pet_id.h"
 #include "data/enums/pet_type.h"
@@ -745,16 +747,16 @@ public:
     auto dispelAllStatusEffect(const sol::object& flagObj) -> uint8;
     auto stealStatusEffect(CLuaBaseEntity* PTargetEntity, const sol::object& flagObj, const sol::object& silentObj) -> uint16;
 
-    void addMod(uint16 type, int16 amount);
-    auto getMod(uint16 modID) -> int16;
-    void setMod(uint16 modID, int16 value);
-    void delMod(uint16 modID, int16 value);
+    void addMod(xi::Mod type, int16 amount);
+    auto getMod(xi::Mod modID) -> int16;
+    void setMod(xi::Mod modID, int16 value);
+    void delMod(xi::Mod modID, int16 value);
     void printAllMods();
     auto getMaxGearMod(xi::Mod modId) -> int16;
     auto getGearModFromSlot(uint8 slot, xi::Mod modId) -> int16;
 
-    void addLatent(uint16 condID, uint16 conditionValue, uint16 mID, int16 modValue);
-    auto delLatent(uint16 condID, uint16 conditionValue, uint16 mID, int16 modValue) -> bool;
+    void addLatent(xi::Latent conditionID, uint16 conditionValue, xi::Mod modID, int16 modValue);
+    auto delLatent(xi::Latent conditionID, uint16 conditionValue, xi::Mod modID, int16 modValue) -> bool;
     auto hasAllLatentsActive(uint8 slot) -> bool;
 
     void doWildCard(CLuaBaseEntity* PEntity, uint8 total);
@@ -774,7 +776,7 @@ public:
     void setStatDebilitation(uint16 statDebil);
 
     // Damage Calculation
-    auto getStat(uint16 statId, sol::variadic_args va) -> uint16; // STR,DEX,VIT,AGI,INT,MND,CHR,ATT,DEF
+    auto getStat(xi::Mod statId, sol::variadic_args va) -> uint16; // STR,DEX,VIT,AGI,INT,MND,CHR,ATT,DEF
     auto getACC(const sol::object& maybeAttackNumber) -> uint16;
     auto getEVA() -> uint16;
     auto getRACC() -> int;
@@ -853,9 +855,9 @@ public:
     void petRetreat();
     void extendCharm(uint16 minSeconds, uint16 maxSeconds);
 
-    void addPetMod(uint16 modID, int16 amount);
-    void setPetMod(uint16 modID, int16 amount);
-    void delPetMod(uint16 modID, int16 amount);
+    void addPetMod(xi::Mod modID, int16 amount);
+    void setPetMod(xi::Mod modID, int16 amount);
+    void delPetMod(xi::Mod modID, int16 amount);
 
     auto hasAttachment(uint16 itemID) const -> bool;
     auto hasAttachmentSet(uint16 itemID) const -> bool;

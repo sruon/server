@@ -224,9 +224,9 @@ void CLuaStatusEffect::setStartTime(uint32 time)
 
 //======================================================//
 
-void CLuaStatusEffect::addMod(uint16 mod, int16 amount)
+void CLuaStatusEffect::addMod(xi::Mod mod, int16 amount)
 {
-    m_PLuaStatusEffect->addMod(static_cast<xi::Mod>(mod), amount);
+    m_PLuaStatusEffect->addMod(mod, amount);
 }
 
 //======================================================//
