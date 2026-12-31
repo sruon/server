@@ -69,6 +69,11 @@
           "name_from": {
             "type": "string",
             "description": "Dot-path to a string inside each entry, slugged into the member name (e.g. `name.en`). When set, the YAML key is the integer id."
+          },
+          "ids": {
+            "type": "string",
+            "enum": ["generated"],
+            "description": "Number the entries in file order at build time instead of reading their `id:`. Never store these ids in the DB, exdata or packets."
           }
         }
       }

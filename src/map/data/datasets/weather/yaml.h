@@ -54,7 +54,6 @@ struct Weather
 
 struct Pool
 {
-    uint16                                   id{};
     std::array<uint32, 2>                    rolls{};
     yaml::EnumToken<xi::Weather>             initial_weather;
     yaml::EnumKeyedMap<xi::Weather, Weather> weathers;
@@ -88,7 +87,6 @@ struct glz::json_schema<xi::data::datasets::weather::wire::Weather>
 template <>
 struct glz::json_schema<xi::data::datasets::weather::wire::Pool>
 {
-    glz::schema id{ .description = "Pool ID.", .minimum = 1L, .maximum = 65535L };
     glz::schema rolls{ .description = "First and last roll of a cycle, counted along the random numbers all pools share." };
     glz::schema initial_weather{ .description = "Weather at the start of a cycle." };
     glz::schema weathers{ .description = "The weather the pool can have." };

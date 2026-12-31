@@ -99,9 +99,8 @@ auto resolveFlags(const std::optional<std::vector<EnumToken<Enum>>>& tokens) -> 
     return static_cast<Enum>(result);
 }
 
-// Check key syntax and IDs for names already known to the enum.
-template <SchemaEnum Enum, class Id>
-void verifyNamedMapEntry(const std::string_view key, const Id id)
+// Check the key is lower snake case.
+inline void verifyNamedMapKey(const std::string_view key)
 {
     const auto isLower = [](const char value)
     {
@@ -124,6 +123,13 @@ void verifyNamedMapEntry(const std::string_view key, const Id id)
             throw std::runtime_error("invalid named-map key '" + std::string{ key } + "'");
         }
     }
+}
+
+// Check key syntax and IDs for names already known to the enum.
+template <SchemaEnum Enum, class Id>
+void verifyNamedMapEntry(const std::string_view key, const Id id)
+{
+    verifyNamedMapKey(key);
 
     const auto* value = enum_detail::findByName<Enum>(key, EnumTraits<Enum>::kEntries);
     if (value && std::to_underlying(*value) != id)
@@ -133,6 +139,14 @@ void verifyNamedMapEntry(const std::string_view key, const Id id)
                                              std::to_underlying(*value),
                                              id));
     }
+}
+
+// Check key syntax and return the id the build generated for the key.
+template <SchemaEnum Enum>
+auto resolveNamedMapEntry(const std::string_view key) -> Enum
+{
+    verifyNamedMapKey(key);
+    return EnumTraits<Enum>::fromName(key);
 }
 
 } // namespace xi::data::yaml

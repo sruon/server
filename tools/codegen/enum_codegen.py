@@ -155,9 +155,10 @@ def emit_table_enums(yaml_path: Path) -> list[dict[str, Any]]:
     if not isinstance(core_doc, dict):
         return []
 
-    doc = copy.deepcopy(core_doc) if module_copies(yaml_path) else core_doc
-    for module_path in module_copies(yaml_path):
-        union_into(doc, load_yaml(module_path))
+    module_docs = [load_yaml(module_path) for module_path in module_copies(yaml_path)]
+    doc = copy.deepcopy(core_doc) if module_docs else core_doc
+    for module_doc in module_docs:
+        union_into(doc, module_doc)
 
     meta_enum = (doc.get("meta") or {}).get("enum")
     if not meta_enum:
@@ -171,13 +172,35 @@ def emit_table_enums(yaml_path: Path) -> list[dict[str, Any]]:
         if not sections:
             raise ValueError(f"{yaml_path}: section path '{path}' matched nothing")
 
+        cpp = block.get("cpp") or {}
+        generated = block.get("ids") == "generated"
+        # Generated ids count up from 1 when 0 means none, and from 0 otherwise.
+        next_id = 1 if cpp.get("none") or 0 in (block.get("values") or {}).values() else 0
+
         values: dict[str, int] = {}
-        for section in sections:
-            for key, value in derive_values(yaml_path, section, block.get("name_from")).items():
-                if key in values:
-                    raise ValueError(f"{yaml_path}: '{path}' yields duplicate key '{key}' "
-                                     f"(ids {values[key]} and {value}); keys must be unique across the tree")
-                values[key] = value
+        if generated:
+            # Core entries in file order, then each module's new entries in module path order.
+            for source in [core_doc, *module_docs]:
+                seen: set[str] = set()
+                for section in resolve_sections(source, path):
+                    for key, entry in section.items():
+                        if entry is None:
+                            continue
+                        if isinstance(entry, dict) and "id" in entry:
+                            raise ValueError(f"{yaml_path}: '{path}' entry '{key}' has an id: field, but its ids are generated")
+                        if str(key) in seen:
+                            raise ValueError(f"{yaml_path}: '{path}' yields duplicate key '{key}'; keys must be unique across the tree")
+                        seen.add(str(key))
+                        if str(key) not in values:
+                            values[str(key)] = next_id
+                            next_id += 1
+        else:
+            for section in sections:
+                for key, value in derive_values(yaml_path, section, block.get("name_from")).items():
+                    if key in values:
+                        raise ValueError(f"{yaml_path}: '{path}' yields duplicate key '{key}' "
+                                         f"(ids {values[key]} and {value}); keys must be unique across the tree")
+                    values[key] = value
 
         # Values the section cannot hold, e.g. `none: 0` for a table whose ids start at 1.
         for key, value in (block.get("values") or {}).items():
@@ -188,7 +211,10 @@ def emit_table_enums(yaml_path: Path) -> list[dict[str, Any]]:
         # Names this file defines, before any module is folded in.
         own: dict[str, int] = dict(block.get("values") or {})
         for section in resolve_sections(core_doc, path):
-            own.update(derive_values(yaml_path, section, block.get("name_from")))
+            if generated:
+                own.update({str(key): values[str(key)] for key in section})
+            else:
+                own.update(derive_values(yaml_path, section, block.get("name_from")))
 
         names_by_id: dict[int, list[str]] = {}
         for name, value in values.items():
@@ -203,7 +229,6 @@ def emit_table_enums(yaml_path: Path) -> list[dict[str, Any]]:
 
         values = dict(sorted(values.items(), key=lambda name_and_value: name_and_value[1]))
 
-        cpp = block.get("cpp") or {}
         cls_name = cpp["class"]
         out.append({
             "name": pascal_to_snake(cls_name),

@@ -2,7 +2,9 @@
 
 meta:
   enum:
-    - cpp:
+    # Ids are numbered in file order at build time: never store them in the DB, exdata or packets.
+    - ids: generated
+      cpp:
         underlying: uint16_t
         class:      WeatherPool
         none:       true
@@ -15,7 +17,6 @@ meta:
 weather:
   # west_ronfaure, east_ronfaure, horlais_peak, ghelsba_outpost, fort_ghelsba, yughott_grotto, bostaunieux_oubliette, king_ranperres_tomb, ship_bound_for_selbina_pirates, ship_bound_for_mhaura_pirates, southern_san_doria, northern_san_doria, port_san_doria, chateau_doraguille, unknown, residential_area_199, gm_home, residential_area_214, residential_area_219
   base_01:
-    id:              1
     rolls:           [0, 14656]
     initial_weather: clouds
     weathers:
@@ -87,7 +88,6 @@ weather:
 
   # la_theine_plateau, ordelles_caves
   base_02:
-    id:              2
     rolls:           [14657, 30340]
     initial_weather: none
     weathers:
@@ -192,7 +192,6 @@ weather:
 
   # phanauet_channel, carpenters_landing, jugner_forest, davoi, monastic_cavern
   base_03:
-    id:              3
     rolls:           [30341, 53848]
     initial_weather: clouds
     weathers:
@@ -370,7 +369,6 @@ weather:
 
   # batallia_downs, the_eldieme_necropolis
   base_04:
-    id:              4
     rolls:           [53849, 72078]
     initial_weather: fog
     weathers:
@@ -619,7 +617,6 @@ weather:
 
   # north_gustaberg, south_gustaberg, palborough_mines, waughroon_shrine, zeruhn_mines, dangruf_wadi, bastok_mines, bastok_markets, port_bastok, metalworks
   base_05:
-    id:              5
     rolls:           [72079, 88553]
     initial_weather: fog
     weathers:
@@ -738,7 +735,6 @@ weather:
 
   # oldton_movalpolos, newton_movalpolos, mine_shaft_2716, konschtat_highlands, gusgen_mines
   base_06:
-    id:              6
     rolls:           [88554, 108325]
     initial_weather: thunder
     weathers:
@@ -913,7 +909,6 @@ weather:
 
   # pashhow_marshlands, beadeaux, qulun_dome
   base_07:
-    id:              7
     rolls:           [108326, 126619]
     initial_weather: thunder
     weathers:
@@ -1377,7 +1372,6 @@ weather:
 
   # rolanberry_fields, crawlers_nest
   base_08:
-    id:              8
     rolls:           [126620, 141550]
     initial_weather: rain
     weathers:
@@ -1482,7 +1476,6 @@ weather:
 
   # manaclipper, bibiki_bay, west_sarutabaruta, east_sarutabaruta, giddeus, balgas_dais, toraimarai_canal, full_moon_fountain, inner_horutoto_ruins, outer_horutoto_ruins, windurst_waters, windurst_walls, port_windurst, windurst_woods, heavens_tower, kazham
   base_09:
-    id:              9
     rolls:           [141551, 152494]
     initial_weather: sunshine
     weathers:
@@ -1553,7 +1546,6 @@ weather:
 
   # attohwa_chasm, boneyard_gully, tahrongi_canyon, maze_of_shakhrami
   base_10:
-    id:              10
     rolls:           [152495, 169350]
     initial_weather: dust_storm
     weathers:
@@ -1730,7 +1722,6 @@ weather:
 
   # meriphataud_mountains, castle_oztroja, altar_room
   base_11:
-    id:              11
     rolls:           [169351, 185786]
     initial_weather: sunshine
     weathers:
@@ -1819,7 +1810,6 @@ weather:
 
   # sauromugue_champaign, garlaige_citadel
   base_12:
-    id:              12
     rolls:           [185787, 198948]
     initial_weather: sunshine
     weathers:
@@ -2026,7 +2016,6 @@ weather:
 
   # valkurm_dunes, gustav_tunnel, selbina
   base_13:
-    id:              13
     rolls:           [198949, 211753]
     initial_weather: none
     weathers:
@@ -2130,7 +2119,6 @@ weather:
 
   # psoxja, the_shrouded_maw, beaucedine_glacier, ranguemont_pass, feiyin, qubia_arena
   base_14:
-    id:              14
     rolls:           [211754, 222250]
     initial_weather: gloom
     weathers:
@@ -2201,7 +2189,6 @@ weather:
 
   # xarcabard, castle_zvahl_baileys, castle_zvahl_keep, throne_room
   base_15:
-    id:              15
     rolls:           [222251, 233917]
     initial_weather: snow
     weathers:
@@ -2289,7 +2276,6 @@ weather:
 
   # buburimu_peninsula, labyrinth_of_onzozo, mhaura
   base_16:
-    id:              16
     rolls:           [233918, 248581]
     initial_weather: rain
     weathers:
@@ -2392,7 +2378,6 @@ weather:
 
   # korroloka_tunnel, sea_serpent_grotto, ship_bound_for_selbina, ship_bound_for_mhaura, norg
   base_17:
-    id:              17
     rolls:           [248582, 261643]
     initial_weather: clouds
     weathers:
@@ -2495,7 +2480,6 @@ weather:
 
   # abyssea_konschtat, diorama_abdhaljs_ghelsba, abdhaljs_isle_purgonorgo, abyssea_tahrongi, mordion_gaol, abyssea_la_theine, maquette_abdhaljs_legion_a, abyssea_attohwa, abyssea_misareaux, abyssea_vunkerl, abyssea_altepa, provenance, san_doria_jeuno_airship, bastok_jeuno_airship, windurst_jeuno_airship, kazham_jeuno_airship, abyssea_uleguerand, abyssea_grauberg, abyssea_empyreal_paradox, leafallia, mount_kamihr, feretory, maquette_abdhaljs_legion_b
   base_18:
-    id:              18
     rolls:           [261644, 296340]
     initial_weather: sunshine
     weathers:
@@ -2507,7 +2491,6 @@ weather:
 
   # rulude_gardens, upper_jeuno, lower_jeuno, port_jeuno
   base_19:
-    id:              19
     rolls:           [296341, 309310]
     initial_weather: fog
     weathers:
@@ -2578,7 +2561,6 @@ weather:
 
   # qufim_island, behemoths_dominion, middle_delkfutts_tower, upper_delkfutts_tower, stellar_fulcrum, lower_delkfutts_tower
   base_20:
-    id:              20
     rolls:           [309311, 327124]
     initial_weather: sunshine
     weathers:
@@ -2783,7 +2765,6 @@ weather:
 
   # cloister_of_gales
   zilart_01:
-    id:              21
     rolls:           [0, 34748]
     initial_weather: gales
     weathers:
@@ -2795,7 +2776,6 @@ weather:
 
   # apollyon, dynamis_valkurm, dynamis_buburimu, dynamis_qufim, dynamis_tavnazia, the_ashu_talif, hazhalm_testing_grounds, dynamis_beaucedine, dynamis_xarcabard, walk_of_echoes, dynamis_san_doria, dynamis_bastok, dynamis_windurst, dynamis_jeuno, walk_of_echoes_p2, dynamis_san_doria_d, dynamis_bastok_d, dynamis_windurst_d, dynamis_jeuno_d, walk_of_echoes_p1
   zilart_02:
-    id:              22
     rolls:           [34749, 69516]
     initial_weather: darkness
     weathers:
@@ -2807,7 +2787,6 @@ weather:
 
   # cloister_of_storms
   zilart_03:
-    id:              23
     rolls:           [69517, 104241]
     initial_weather: thunderstorms
     weathers:
@@ -2819,7 +2798,6 @@ weather:
 
   # cloister_of_frost
   zilart_04:
-    id:              24
     rolls:           [104242, 139053]
     initial_weather: blizzards
     weathers:
@@ -2831,7 +2809,6 @@ weather:
 
   # cloister_of_flames
   zilart_05:
-    id:              25
     rolls:           [139054, 173826]
     initial_weather: heat_wave
     weathers:
@@ -2843,7 +2820,6 @@ weather:
 
   # cloister_of_tremors
   zilart_06:
-    id:              26
     rolls:           [173827, 208554]
     initial_weather: sand_storm
     weathers:
@@ -2855,7 +2831,6 @@ weather:
 
   # alzadaal_undersea_ruins, cloister_of_tides
   zilart_07:
-    id:              27
     rolls:           [208555, 243352]
     initial_weather: squall
     weathers:
@@ -2867,7 +2842,6 @@ weather:
 
   # cape_teriggan, valley_of_sorrows, kuftal_tunnel
   zilart_08:
-    id:              28
     rolls:           [317344, 331734]
     initial_weather: none
     weathers:
@@ -2989,7 +2963,6 @@ weather:
 
   # eastern_altepa_desert, western_altepa_desert, chamber_of_oracles, quicksand_caves, rabao
   zilart_09:
-    id:              29
     rolls:           [331735, 342252]
     initial_weather: sunshine
     weathers:
@@ -3094,7 +3067,6 @@ weather:
 
   # the_sanctuary_of_zitah, romaeve, the_boyahda_tree, dragons_aery, hall_of_the_gods
   zilart_10:
-    id:              30
     rolls:           [344283, 359220]
     initial_weather: sunshine
     weathers:
@@ -3634,7 +3606,6 @@ weather:
 
   # yuhtunga_jungle, yhoator_jungle, temple_of_uggalepih, den_of_rancor, sacrificial_chamber, ifrits_cauldron
   zilart_11:
-    id:              31
     rolls:           [359221, 372236]
     initial_weather: rain
     weathers:
@@ -3870,7 +3841,6 @@ weather:
 
   # ruaun_gardens, velugannon_palace, the_shrine_of_ruavitau, laloff_amphitheater, the_celestial_nexus
   zilart_12:
-    id:              32
     rolls:           [372237, 380888]
     initial_weather: auroras
     weathers:
@@ -3997,7 +3967,6 @@ weather:
 
   # uleguerand_range
   cop_01:
-    id:              33
     rolls:           [0, 17497]
     initial_weather: sunshine
     weathers:
@@ -4247,7 +4216,6 @@ weather:
 
   # promyvion_holla, spire_of_holla, promyvion_dem, spire_of_dem, promyvion_mea, spire_of_mea, promyvion_vahzl, spire_of_vahzl
   cop_02:
-    id:              34
     rolls:           [17498, 52295]
     initial_weather: fog
     weathers:
@@ -4274,7 +4242,6 @@ weather:
 
   # lufaise_meadows, misareaux_coast, tavnazian_safehold, phomiuna_aqueducts, sacrarium, sealions_den
   cop_03:
-    id:              35
     rolls:           [52296, 71322]
     initial_weather: gloom
     weathers:
@@ -4378,7 +4345,6 @@ weather:
 
   # riverne_site_b01, riverne_site_a01, monarch_linn
   cop_04:
-    id:              36
     rolls:           [71296, 87316]
     initial_weather: sunshine
     weathers:
@@ -4585,7 +4551,6 @@ weather:
 
   # altaieu, grand_palace_of_huxzoi, the_garden_of_ruhmet, empyreal_paradox
   cop_05:
-    id:              37
     rolls:           [87317, 102094]
     initial_weather: clouds
     weathers:
@@ -4612,7 +4577,6 @@ weather:
 
   # temenos
   cop_06:
-    id:              38
     rolls:           [102095, 136914]
     initial_weather: stellar_glare
     weathers:
@@ -4624,7 +4588,6 @@ weather:
 
   # hall_of_transference
   cop_07:
-    id:              39
     rolls:           [136915, 171682]
     initial_weather: sunshine
     weathers:
@@ -4636,7 +4599,6 @@ weather:
 
   # bearclaw_pinnacle
   cop_08:
-    id:              40
     rolls:           [171683, 186563]
     initial_weather: none
     weathers:
@@ -4699,7 +4661,6 @@ weather:
 
   # open_sea_route_to_al_zahbi, open_sea_route_to_mhaura
   toau_01:
-    id:              41
     rolls:           [0, 10876]
     initial_weather: clouds
     weathers:
@@ -5162,7 +5123,6 @@ weather:
 
   # al_zahbi, aht_urhgan_whitegate, wajaom_woodlands, bhaflau_thickets, mamook, mamool_ja_training_grounds, jade_sepulcher, aydeewa_subterrane, the_colosseum, bhaflau_remnants
   toau_02:
-    id:              42
     rolls:           [10877, 20736]
     initial_weather: clouds
     weathers:
@@ -5233,7 +5193,6 @@ weather:
 
   # silver_sea_route_to_nashmau, silver_sea_route_to_al_zahbi
   toau_03:
-    id:              43
     rolls:           [20737, 30400]
     initial_weather: sunshine
     weathers:
@@ -5620,7 +5579,6 @@ weather:
 
   # nyzul_isle
   toau_04:
-    id:              44
     rolls:           [30401, 65178]
     initial_weather: auroras
     weathers:
@@ -5632,7 +5590,6 @@ weather:
 
   # nashmau
   toau_05:
-    id:              45
     rolls:           [65179, 74945]
     initial_weather: sunshine
     weathers:
@@ -5654,7 +5611,6 @@ weather:
 
   # periqia, leujaoam_sanctum, arrapago_remnants, silver_sea_remnants, caedarva_mire
   toau_06:
-    id:              46
     rolls:           [74946, 85779]
     initial_weather: rain
     weathers:
@@ -5757,7 +5713,6 @@ weather:
 
   # arrapago_reef, ilrusi_atoll, talacca_cove
   toau_07:
-    id:              47
     rolls:           [85780, 94443]
     initial_weather: snow
     weathers:
@@ -5904,7 +5859,6 @@ weather:
 
   # mount_zhayolm, halvung, lebros_cavern, navukgo_execution_chamber, zhayolm_remnants
   toau_08:
-    id:              48
     rolls:           [94444, 107028]
     initial_weather: clouds
     weathers:
@@ -5992,7 +5946,6 @@ weather:
 
   # chocobo_circuit
   toau_09:
-    id:              49
     rolls:           [107029, 114511]
     initial_weather: sunshine
     weathers:
@@ -6196,7 +6149,6 @@ weather:
 
   # southern_san_doria_s, east_ronfaure_s, everbloom_hollow
   wotg_01:
-    id:              50
     rolls:           [0, 13710]
     initial_weather: sunshine
     weathers:
@@ -6316,7 +6268,6 @@ weather:
 
   # jugner_forest_s, la_vaule_s
   wotg_02:
-    id:              51
     rolls:           [13711, 35035]
     initial_weather: sunshine
     weathers:
@@ -6491,7 +6442,6 @@ weather:
 
   # batallia_downs_s, the_eldieme_necropolis_s
   wotg_03:
-    id:              52
     rolls:           [35036, 52582]
     initial_weather: clouds
     weathers:
@@ -6740,7 +6690,6 @@ weather:
 
   # bastok_markets_s, north_gustaberg_s, ruhotz_silvermines
   wotg_04:
-    id:              53
     rolls:           [52583, 69449]
     initial_weather: fog
     weathers:
@@ -6907,7 +6856,6 @@ weather:
 
   # pashhow_marshlands_s, beadeaux_s
   wotg_05:
-    id:              54
     rolls:           [69450, 91063]
     initial_weather: clouds
     weathers:
@@ -7371,7 +7319,6 @@ weather:
 
   # rolanberry_fields_s, crawlers_nest_s
   wotg_06:
-    id:              55
     rolls:           [91064, 105147]
     initial_weather: none
     weathers:
@@ -7834,7 +7781,6 @@ weather:
 
   # windurst_waters_s, west_sarutabaruta_s, ghoyus_reverie
   wotg_07:
-    id:              56
     rolls:           [105148, 116233]
     initial_weather: sunshine
     weathers:
@@ -8001,7 +7947,6 @@ weather:
 
   # meriphataud_mountains_s, castle_oztroja_s
   wotg_08:
-    id:              57
     rolls:           [116234, 131339]
     initial_weather: none
     weathers:
@@ -8210,7 +8155,6 @@ weather:
 
   # sauromugue_champaign_s, garlaige_citadel_s
   wotg_09:
-    id:              58
     rolls:           [131340, 144308]
     initial_weather: none
     weathers:
@@ -8417,7 +8361,6 @@ weather:
 
   # fort_karugo_narugo_s
   wotg_10:
-    id:              59
     rolls:           [144309, 157367]
     initial_weather: none
     weathers:
@@ -8664,7 +8607,6 @@ weather:
 
   # beaucedine_glacier_s
   wotg_11:
-    id:              60
     rolls:           [157368, 168340]
     initial_weather: gloom
     weathers:
@@ -8783,7 +8725,6 @@ weather:
 
   # xarcabard_s, castle_zvahl_baileys_s, castle_zvahl_keep_s, throne_room_s, throne_room_v
   wotg_12:
-    id:              61
     rolls:           [168341, 180115]
     initial_weather: gloom
     weathers:
@@ -8871,7 +8812,6 @@ weather:
 
   # vunkerl_inlet_s
   wotg_13:
-    id:              62
     rolls:           [180116, 195246]
     initial_weather: wind
     weathers:
@@ -9118,7 +9058,6 @@ weather:
 
   # grauberg_s
   wotg_14:
-    id:              63
     rolls:           [195247, 213290]
     initial_weather: sunshine
     weathers:
@@ -9365,7 +9304,6 @@ weather:
 
   # western_adoulin, eastern_adoulin, rala_waterways, rala_waterways_u, silver_knife, celennia_memorial_library
   adoulin_01:
-    id:              64
     rolls:           [0, 23714]
     initial_weather: none
     weathers:
@@ -9484,7 +9422,6 @@ weather:
 
   # yahse_hunting_grounds, ceizak_battlegrounds, moh_gates
   adoulin_02:
-    id:              65
     rolls:           [23715, 45573]
     initial_weather: wind
     weathers:
@@ -9692,7 +9629,6 @@ weather:
 
   # foret_de_hennetiel
   adoulin_03:
-    id:              66
     rolls:           [45574, 66258]
     initial_weather: rain
     weathers:
@@ -9900,7 +9836,6 @@ weather:
 
   # yorcia_weald, yorcia_weald_u, cirdas_caverns, cirdas_caverns_u
   adoulin_04:
-    id:              67
     rolls:           [66259, 85731]
     initial_weather: clouds
     weathers:
@@ -10067,7 +10002,6 @@ weather:
 
   # morimar_basalt_fields
   adoulin_05:
-    id:              68
     rolls:           [85732, 106914]
     initial_weather: clouds
     weathers:
@@ -10276,7 +10210,6 @@ weather:
 
   # sih_gates
   adoulin_06:
-    id:              69
     rolls:           [106915, 122430]
     initial_weather: wind
     weathers:
@@ -10395,7 +10328,6 @@ weather:
 
   # mog_garden, escha_zitah, escha_ruaun, desuetia_empyreal_paradox, gwora_corridor, gwora_throne_room
   adoulin_07:
-    id:              70
     rolls:           [122431, 157227]
     initial_weather: sunshine
     weathers:
@@ -10407,7 +10339,6 @@ weather:
 
   # marjami_ravine
   adoulin_08:
-    id:              71
     rolls:           [157228, 173574]
     initial_weather: thunder
     weathers:
@@ -10556,7 +10487,6 @@ weather:
 
   # dho_gates
   adoulin_09:
-    id:              72
     rolls:           [173575, 191591]
     initial_weather: clouds
     weathers:
@@ -10765,7 +10695,6 @@ weather:
 
   # kamihr_drifts, woh_gates
   adoulin_10:
-    id:              73
     rolls:           [191592, 209188]
     initial_weather: clouds
     weathers:
@@ -10886,7 +10815,6 @@ weather:
 
   # outer_rakaznar_u2, outer_rakaznar_u3, outer_rakaznar, outer_rakaznar_u1, rakaznar_inner_court, rakaznar_turris
   adoulin_11:
-    id:              74
     rolls:           [209189, 243980]
     initial_weather: gloom
     weathers:
@@ -10898,7 +10826,6 @@ weather:
 
   # reisenjima_sanctorium
   rov_01:
-    id:              75
     rolls:           [0, 182985]
     initial_weather: rain
     weathers:
@@ -11513,7 +11440,6 @@ weather:
 
   # reisenjima, reisenjima_henge
   rov_02:
-    id:              76
     rolls:           [182986, 212471]
     initial_weather: sunshine
     weathers:

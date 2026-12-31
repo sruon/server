@@ -61,7 +61,6 @@ auto poolWith(const std::string& from, const std::string& to) -> std::string
     std::string text = R"(
 weather:
   base_01:
-    id: 1
     rolls: [0, 10]
     initial_weather: none
     weathers:
@@ -155,10 +154,10 @@ TEST_CASE("weather: every pool ends its cycle on its last roll", "[data][weather
 
 TEST_CASE("weather: broken pools are rejected", "[data][weather]")
 {
-    CHECK_NOTHROW(WeatherDataset::decode(poolWith("id: 1", "id: 1")));
+    CHECK_NOTHROW(WeatherDataset::decode(poolWith("base_01:", "base_01:")));
 
-    CHECK_THROWS(WeatherDataset::decode(poolWith("id: 1", "id: 0")));
-    CHECK_THROWS(WeatherDataset::decode(poolWith("id: 1", "id: 2")));
+    CHECK_THROWS(WeatherDataset::decode(poolWith("base_01:", "base_99:")));
+    CHECK_THROWS(WeatherDataset::decode(poolWith("    rolls:", "    id: 1\n    rolls:")));
     CHECK_THROWS(WeatherDataset::decode(poolWith("[0, 10]", "[10, 0]")));
     CHECK_THROWS(WeatherDataset::decode(poolWith("initial_weather: none", "initial_weather: fog")));
     CHECK_THROWS(WeatherDataset::decode(poolWith("after: [none]", "after: [mist]")));

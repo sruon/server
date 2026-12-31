@@ -28,7 +28,6 @@
 
 #include <algorithm>
 #include <stdexcept>
-#include <unordered_set>
 
 namespace xi::data::datasets::weather
 {
@@ -114,7 +113,7 @@ auto convertPool(const std::string& name, const wire::Pool& source) -> WeatherPo
     }
 
     WeatherPoolData pool{
-        .Id             = static_cast<xi::WeatherPool>(source.id),
+        .Id             = yaml::resolveNamedMapEntry<xi::WeatherPool>(name),
         .Name           = name,
         .StartRoll      = source.rolls[0],
         .EndRoll        = source.rolls[1],
@@ -143,23 +142,9 @@ auto Dataset::decode(const std::string_view text) -> Records
 {
     const auto document = yaml::read<YamlDocument>(text);
 
-    Records                    records;
-    std::unordered_set<uint16> ids;
-
+    Records records;
     for (const auto& [name, source] : document.weather)
     {
-        yaml::verifyNamedMapEntry<xi::WeatherPool>(name, source.id);
-
-        if (source.id == 0)
-        {
-            throw std::runtime_error(fmt::format("{} uses id 0, which means no pool", name));
-        }
-
-        if (!ids.insert(source.id).second)
-        {
-            throw std::runtime_error(fmt::format("two weather pools use id {}", source.id));
-        }
-
         records.emplace_back(convertPool(name, source));
     }
 
