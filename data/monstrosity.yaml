@@ -2651,7 +2651,7 @@ monstrosity:
       size:         0
       look:         0x010C
       ecosystem:    beast
-      mob_species:  106
+      mob_species:  rabbit
       hp_scale:     220
       hitbox:       12
       tp_skills:
@@ -3384,7 +3384,7 @@ monstrosity:
       size:         0
       look:         0x012C
       ecosystem:    plantoid
-      mob_species:  350
+      mob_species:  mandragora
       hp_scale:     260
       hitbox:       8
       tp_skills:
@@ -3624,7 +3624,7 @@ monstrosity:
       size:         0
       look:         0x0110
       ecosystem:    vermin
-      mob_species:  428
+      mob_species:  yellow_bee
       hp_scale:     220
       hitbox:       10
       tp_skills:
@@ -4113,7 +4113,7 @@ monstrosity:
       size:         0
       look:         0x0148
       ecosystem:    lizard
-      mob_species:  307
+      mob_species:  hill_lizard
       hp_scale:     240
       hitbox:       16
       tp_skills:
@@ -5372,7 +5372,7 @@ monstrosity:
       size:         0
       look:         0x010D
       ecosystem:    beast
-      mob_species:  105
+      mob_species:  onyx_rabbit
       hp_scale:     220
       hitbox:       12
       tp_skills:
@@ -6391,7 +6391,7 @@ monstrosity:
       size:         0
       look:         0x012D
       ecosystem:    plantoid
-      mob_species:  348
+      mob_species:  korrigan
       hp_scale:     260
       hitbox:       8
       tp_skills:
@@ -6905,7 +6905,7 @@ monstrosity:
       size:         0
       look:         0x0111
       ecosystem:    vermin
-      mob_species:  427
+      mob_species:  red_bee
       hp_scale:     220
       hitbox:       10
       tp_skills:
@@ -7799,7 +7799,7 @@ monstrosity:
       size:         0
       look:         0x0149
       ecosystem:    lizard
-      mob_species:  306
+      mob_species:  ash_lizard
       hp_scale:     240
       hitbox:       16
       tp_skills:

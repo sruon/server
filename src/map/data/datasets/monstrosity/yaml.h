@@ -29,6 +29,7 @@
 #include "data/enums/mod.h"
 #include "data/enums/monstrosity_species.h"
 #include "data/enums/monstrosity_variant.h"
+#include "data/enums/species.h"
 #include "data/shared_types/mob_attributes/yaml.h"
 #include "data/yaml/enum_keyed_map.h"
 #include "data/yaml/enum_token.h"
@@ -67,7 +68,7 @@ struct Species
     uint8                                             size{};
     uint16                                            look{};
     yaml::EnumToken<xi::Ecosystem>                    ecosystem{};
-    std::optional<uint16>                             mob_species;
+    std::optional<yaml::EnumToken<xi::Species>>       mob_species;
     std::optional<xi::data::shared::StatRanks>        stat_ranks;
     std::optional<uint16>                             hp_scale;
     std::optional<uint8>                              speed;

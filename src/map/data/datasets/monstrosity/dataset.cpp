@@ -141,8 +141,12 @@ auto Dataset::decode(const std::string_view text) -> Records
             .size          = species.size,
             .look          = species.look,
             .ecosystem     = yaml::resolveEnum(species.ecosystem),
-            .mobSpecies    = species.mob_species,
-            .statRanks     = species.stat_ranks.transform(
+            .mobSpecies    = species.mob_species.transform(
+                [](const yaml::EnumToken<xi::Species>& token) -> xi::Species
+                {
+                    return yaml::resolveEnum(token);
+                }),
+            .statRanks = species.stat_ranks.transform(
                 [](const xi::data::shared::StatRanks& ranks) -> std::array<xi::StatRank, 7>
                 {
                     return {

@@ -1309,7 +1309,7 @@ void monstrosity::CalculateStats(CCharEntity* PChar)
             return *species->statRanks;
         }
 
-        const auto& ranks = mobutils::GetSpeciesData(*species->mobSpecies).MobAttributes.Stats;
+        const auto& ranks = mobutils::GetSpeciesData(std::to_underlying(*species->mobSpecies)).MobAttributes.Stats;
         return { ranks.Str, ranks.Dex, ranks.Vit, ranks.Agi, ranks.Int, ranks.Mnd, ranks.Chr };
     }();
 

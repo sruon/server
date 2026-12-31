@@ -31,6 +31,7 @@
 #include "data/enums/mod.h"
 #include "data/enums/monstrosity_species.h"
 #include "data/enums/monstrosity_variant.h"
+#include "data/enums/species.h"
 #include "data/enums/stat_rank.h"
 
 #include <array>
@@ -70,7 +71,7 @@ struct MonstrositySpecies
     uint8                              size{};
     uint16                             look{};
     xi::Ecosystem                      ecosystem{};
-    Maybe<uint16>                      mobSpecies{};
+    Maybe<xi::Species>                 mobSpecies{};
     Maybe<std::array<xi::StatRank, 7>> statRanks{};
     uint16                             hpScale{};
     Maybe<uint8>                       speed{};
