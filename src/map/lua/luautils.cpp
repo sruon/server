@@ -5201,7 +5201,7 @@ auto GetCachedInstanceScript(const xi::ZoneId zoneId, const std::string& name) -
     auto instanceScript = GetLuaObjectFromFilename(instanceutils::GetScriptPath(zoneId, name));
     if (!instanceScript.valid())
     {
-        ShowErrorFmt("GetCachedInstanceScript: Could not retrieve Lua object for instance '{}' in zone {}", name, static_cast<uint16>(zoneId));
+        ShowErrorFmt("GetCachedInstanceScript: Could not retrieve Lua object for instance '{}' in zone {}", name, zoneId);
         return sol::lua_nil;
     }
 
@@ -6340,7 +6340,7 @@ auto GenerateDynamicEntity(CZone* PZone, CInstance* PInstance, sol::table table)
         const auto* mobTemplate  = mobutils::GetTemplate(templateZone, templateName);
         if (!mobTemplate)
         {
-            ShowErrorFmt("insertDynamicEntity: zone {} has no mob template '{}'", static_cast<uint16>(templateZone), templateName);
+            ShowErrorFmt("insertDynamicEntity: zone {} has no mob template '{}'", templateZone, templateName);
             return nullptr;
         }
 

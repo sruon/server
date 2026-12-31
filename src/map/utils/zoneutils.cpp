@@ -168,7 +168,7 @@ void InsertMobs(CZone* PZone, CInstance* PInstance, const HashMap<std::string, m
         // A lost roll falls back on the members without a chance, so a slot without one comes up empty.
         if (std::ranges::count(slot.Members, uint8{ 0 }, &xi::data::MobSlotMemberData::Chance) == 0)
         {
-            ShowErrorFmt("InsertMobs: spawn slot {} in zone {} gives every member a chance", slot.Id, static_cast<uint16>(zoneId));
+            ShowErrorFmt("InsertMobs: spawn slot {} in zone {} gives every member a chance", slot.Id, zoneId);
         }
 
         for (const auto& member : slot.Members)
@@ -586,7 +586,7 @@ void LoadRoamRegions(CZone* PZone)
 
         if (!added->hasWalkableSurface(*PZone->navMesh()))
         {
-            ShowWarningFmt("LoadRoamRegions: {} does not sit on the navmesh of zone {}", region.Name, static_cast<uint16>(PZone->GetID()));
+            ShowWarningFmt("LoadRoamRegions: {} does not sit on the navmesh of zone {}", region.Name, PZone->GetID());
         }
     }
 }
@@ -827,7 +827,7 @@ auto LoadZones(Scheduler& scheduler, MapConfig config, const std::vector<xi::Zon
         }
         else if (std::filesystem::exists(xi::data::zoneFilePath(zoneId, "instances")))
         {
-            ShowCriticalFmt("{} is not valid: zone {} is not instanced", xi::data::zoneFilePath(zoneId, "instances"), static_cast<uint16>(zoneId));
+            ShowCriticalFmt("{} is not valid: zone {} is not instanced", xi::data::zoneFilePath(zoneId, "instances"), zoneId);
             std::exit(-1);
         }
     }

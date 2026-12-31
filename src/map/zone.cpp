@@ -739,7 +739,7 @@ void CZone::SetWeather(const xi::Weather weather)
 
     if (!magic_enum::enum_contains<xi::Weather>(weather))
     {
-        ShowWarningFmt("Weather value ({}) invalid.", static_cast<uint16_t>(weather));
+        ShowWarningFmt("Weather value ({}) invalid.", weather);
         return;
     }
 

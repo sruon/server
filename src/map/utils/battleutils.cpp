@@ -901,7 +901,7 @@ auto CalculateSpikeDamage(CBattleEntity* PAttacker, CBattleEntity* PDefender, ac
 
     if (static_cast<uint8>(Action->spikesEffect) > static_cast<uint8>(xi::Element::Dark))
     {
-        ShowWarningFmt("CalculateSpikeDamage: Spike Element from PDefender ({}, id {}) out of range, got {}. Setting to Fire.", PDefender->getName(), PDefender->id, static_cast<int32>(spikeElement));
+        ShowWarningFmt("CalculateSpikeDamage: Spike Element from PDefender ({}, id {}) out of range, got {}. Setting to Fire.", PDefender->getName(), PDefender->id, spikeElement);
         spikeElement = xi::Element::Fire;
     }
 

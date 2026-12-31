@@ -85,7 +85,7 @@ auto GetMobSpellList(const xi::MobSpellList mobSpellListId) -> CMobSpellList*
         return PMobSpellList[mobSpellListId].get();
     }
 
-    ShowErrorFmt("Mob spell list ID {} does not exist.", std::to_underlying(mobSpellListId));
+    ShowErrorFmt("Mob spell list ID {} does not exist.", mobSpellListId);
     return nullptr;
 }
 

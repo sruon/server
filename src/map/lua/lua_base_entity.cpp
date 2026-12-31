@@ -8073,7 +8073,7 @@ auto CLuaBaseEntity::getFame(const xi::FameArea area) const -> uint16
             points = fame.Adoulin;
             break;
         default:
-            ShowErrorFmt("Invalid fame area ({}).", static_cast<uint8>(area));
+            ShowErrorFmt("Invalid fame area ({}).", area);
             break;
     }
 
@@ -8113,7 +8113,7 @@ void CLuaBaseEntity::addFame(const xi::FameArea area, const uint16 fame)
             break;
         case xi::FameArea::Jeuno:
         case xi::FameArea::SelbinaRabao:
-            ShowWarningFmt("Fame area ({}) is derived from nation fame and cannot be awarded directly.", static_cast<uint8>(area));
+            ShowWarningFmt("Fame area ({}) is derived from nation fame and cannot be awarded directly.", area);
             return;
         case xi::FameArea::Norg:
             stored.Norg = std::min<uint16>(stored.Norg + fame, 2500);
@@ -8149,7 +8149,7 @@ void CLuaBaseEntity::addFame(const xi::FameArea area, const uint16 fame)
             stored.Adoulin = std::min<uint16>(stored.Adoulin + fame, 2500);
             break;
         default:
-            ShowErrorFmt("Invalid fame area ({}).", static_cast<uint8>(area));
+            ShowErrorFmt("Invalid fame area ({}).", area);
             return;
     }
 
@@ -8189,7 +8189,7 @@ void CLuaBaseEntity::setFame(const xi::FameArea area, const uint16 fame)
             break;
         case xi::FameArea::Jeuno:
         case xi::FameArea::SelbinaRabao:
-            ShowWarningFmt("Fame area ({}) is derived from nation fame and cannot be set directly.", static_cast<uint8>(area));
+            ShowWarningFmt("Fame area ({}) is derived from nation fame and cannot be set directly.", area);
             return;
         case xi::FameArea::Norg:
             stored.Norg = points;
@@ -8225,7 +8225,7 @@ void CLuaBaseEntity::setFame(const xi::FameArea area, const uint16 fame)
             stored.Adoulin = points;
             break;
         default:
-            ShowErrorFmt("Invalid fame area ({}).", static_cast<uint8>(area));
+            ShowErrorFmt("Invalid fame area ({}).", area);
             return;
     }
 

@@ -5864,7 +5864,7 @@ void SaveCharJob(const CCharEntity* PChar, const xi::Job job)
 
     if (job == xi::Job::NONE || static_cast<uint8>(job) >= MAX_JOBTYPE)
     {
-        ShowWarningFmt("Attempt to save Invalid Job with JOBTYPE {}.", static_cast<uint8>(job));
+        ShowWarningFmt("Attempt to save Invalid Job with JOBTYPE {}.", job);
         return;
     }
 
@@ -5937,7 +5937,7 @@ void SaveCharExp(const CCharEntity* PChar, const xi::Job job)
 
     if (job == xi::Job::NONE || static_cast<uint8>(job) >= MAX_JOBTYPE)
     {
-        ShowWarningFmt("Attempt to save Char XP with invalid JOBTYPE {}.", static_cast<uint8>(job));
+        ShowWarningFmt("Attempt to save Char XP with invalid JOBTYPE {}.", job);
         return;
     }
 

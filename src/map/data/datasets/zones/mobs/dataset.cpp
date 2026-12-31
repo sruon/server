@@ -423,7 +423,7 @@ void Dataset::verifyZone(const Records& records, const xi::ZoneId zoneId)
         const auto owner = (spawn.Id >> 12) & 0xFFF;
         if (owner != static_cast<uint32>(zoneId))
         {
-            throw std::runtime_error(fmt::format("spawn 0x{:08X} belongs to zone {}, not {}", spawn.Id, owner, static_cast<uint32>(zoneId)));
+            throw std::runtime_error(fmt::format("spawn 0x{:08X} belongs to zone {}, not {}", spawn.Id, owner, zoneId));
         }
     }
 }

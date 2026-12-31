@@ -79,7 +79,7 @@ auto buildDropList(const xi::ZoneId zoneId, const xi::data::MobTemplateData& mob
         const auto itemId = xi::items::lookupIdByName(name);
         if (!itemId)
         {
-            ShowCriticalFmt("buildDropList: template '{}' in zone {} names unknown or ambiguous item '{}'", mobTemplate.Name, static_cast<uint32>(zoneId), name);
+            ShowCriticalFmt("buildDropList: template '{}' in zone {} names unknown or ambiguous item '{}'", mobTemplate.Name, zoneId, name);
             std::exit(-1);
         }
 
@@ -1786,14 +1786,14 @@ auto InstantiateAlly(const xi::ZoneId zoneId, const std::string& name, CInstance
     const auto* mobTemplate = GetTemplate(zoneId, name);
     if (!mobTemplate || mobTemplate->Data.MaxLevel == 0)
     {
-        ShowErrorFmt("InstantiateAlly: zone {} has no template '{}', or it has no max level", static_cast<uint16>(zoneId), name);
+        ShowErrorFmt("InstantiateAlly: zone {} has no template '{}', or it has no max level", zoneId, name);
         return nullptr;
     }
 
     auto* PZone = zoneutils::GetZone(zoneId);
     if (!PZone)
     {
-        ShowErrorFmt("InstantiateAlly: zone {} is not loaded", static_cast<uint16>(zoneId));
+        ShowErrorFmt("InstantiateAlly: zone {} is not loaded", zoneId);
         return nullptr;
     }
 
