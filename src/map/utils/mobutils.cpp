@@ -26,8 +26,10 @@
 #include "action/action.h"
 #include "ai/ai_container.h"
 #include "battleutils.h"
+#include "data/enums/family.h"
 #include "data/enums/mob_mod.h"
 #include "data/enums/mob_skill_list.h"
+#include "data/enums/species.h"
 #include "data/loader.h"
 #include "grades.h"
 #include "instance.h"
@@ -1298,12 +1300,12 @@ void SetupJob(CMobEntity* PMob)
             }
             break;
         case xi::Job::RNG:
-            if (PMob->m_Family == 57) // Gigas
+            if (PMob->m_Family == std::to_underlying(xi::Family::Gigas))
             {
                 PMob->defaultMobMod(xi::MobMod::SpecialSkill, 658); // Catapult only used while at range
                 PMob->defaultMobMod(xi::MobMod::SpecialCool, 14);
             }
-            else if (PMob->m_Family == 72) // Trolls
+            else if (PMob->m_Family == std::to_underlying(xi::Family::Troll))
             {
                 PMob->defaultMobMod(xi::MobMod::SpecialSkill, 1747); // Zarraqa only used while at range
                 PMob->defaultMobMod(xi::MobMod::StandbackCool, 0);
@@ -1311,19 +1313,19 @@ void SetupJob(CMobEntity* PMob)
                 PMob->defaultMobMod(xi::MobMod::HpStandback, 70);
                 break;
             }
-            else if (PMob->m_Family == 131) // Aern
+            else if (PMob->m_Family == std::to_underlying(xi::Family::Aern))
             {
                 PMob->defaultMobMod(xi::MobMod::SpecialSkill, 1388);
             }
-            else if (PMob->m_Family == 67) // Quadav
+            else if (PMob->m_Family == std::to_underlying(xi::Family::Quadav))
             {
                 PMob->defaultMobMod(xi::MobMod::SpecialSkill, 1123); // Quadav
             }
-            else if (PMob->m_Family == 88) // Demon
+            else if (PMob->m_Family == std::to_underlying(xi::Family::Demon))
             {
                 PMob->defaultMobMod(xi::MobMod::SpecialSkill, 1152); // Hecatomb Wave
             }
-            else if (PMob->m_Family == 172) // Fomor Ranged use player ranged attack
+            else if (PMob->m_Family == std::to_underlying(xi::Family::Fomor)) // Fomor Ranged use player ranged attack
             {
                 SetupRangedAttack(PMob);
             }
@@ -1338,25 +1340,25 @@ void SetupJob(CMobEntity* PMob)
             PMob->defaultMobMod(xi::MobMod::HpStandback, 70);
             break;
         case xi::Job::NIN:
-            if (PMob->m_Family == 131) // Aern
+            if (PMob->m_Family == std::to_underlying(xi::Family::Aern))
             {
                 PMob->defaultMobMod(xi::MobMod::SpecialSkill, 1388);
                 PMob->defaultMobMod(xi::MobMod::SpecialCool, 12);
             }
-            else if (PMob->m_Family == 67) // Quadav
+            else if (PMob->m_Family == std::to_underlying(xi::Family::Quadav))
             {
                 PMob->defaultMobMod(xi::MobMod::SpecialSkill, 1123); // Quadav
             }
-            else if (PMob->m_Family == 88) // Demon
+            else if (PMob->m_Family == std::to_underlying(xi::Family::Demon))
             {
                 PMob->defaultMobMod(xi::MobMod::SpecialSkill, 1152); // Hecatomb Wave
             }
-            else if (PMob->m_Family == 172) // Fomor Ranged use player ranged attack
+            else if (PMob->m_Family == std::to_underlying(xi::Family::Fomor)) // Fomor Ranged use player ranged attack
             {
                 PMob->setMobMod(xi::MobMod::DualWield, 1);
                 SetupRangedAttack(PMob);
             }
-            else if (PMob->m_Family != 119) // exclude NIN Maat
+            else if (PMob->m_Family != std::to_underlying(xi::Family::Hume)) // exclude NIN Maat
             {
                 PMob->defaultMobMod(xi::MobMod::SpecialSkill, 272);
                 PMob->defaultMobMod(xi::MobMod::SpecialCool, 12);
@@ -1410,25 +1412,25 @@ void SetupPetSkills(CMobEntity* PMob)
     // can't set this from the database
     const auto skillList = [&]
     {
-        switch (PMob->m_Species)
+        switch (static_cast<xi::Species>(PMob->m_Species))
         {
-            case 248: // ifrit
+            case xi::Species::Ifrit:
                 return xi::MobSkillList::MobAvatarIfrit;
-            case 255: // titan
+            case xi::Species::Titan:
                 return xi::MobSkillList::MobAvatarTitan;
-            case 249: // levi
+            case xi::Species::Leviathan:
                 return xi::MobSkillList::MobAvatarLevi;
-            case 247: // garuda
+            case xi::Species::Garuda:
                 return xi::MobSkillList::MobAvatarGaruda;
-            case 253: // shiva
+            case xi::Species::Shiva:
                 return xi::MobSkillList::MobAvatarShiva;
-            case 252: // ramuh
+            case xi::Species::Ramuh:
                 return xi::MobSkillList::MobAvatarRamuh;
-            case 243: // carbuncle
+            case xi::Species::Carbuncle:
                 return xi::MobSkillList::MobAvatarCarbuncle;
+            default:
+                return xi::MobSkillList::None;
         }
-
-        return xi::MobSkillList::None;
     }();
 
     if (skillList != xi::MobSkillList::None)

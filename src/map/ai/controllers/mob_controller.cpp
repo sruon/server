@@ -31,6 +31,7 @@
 #include "battlefield.h"
 #include "common/utils.h"
 #include "data/enums/detects.h"
+#include "data/enums/family.h"
 #include "data/enums/mob_mod.h"
 #include "enmity_container.h"
 #include "entities/char_entity.h"
@@ -603,7 +604,7 @@ auto CMobController::CanAggroTarget(CBattleEntity* PTarget) const -> bool
     }
 
     // CoP Fomors only aggro players with sufficient FOMOR_HATE; NMs ignore this and always aggro.
-    const bool isCopFomorZone = PMob->m_Family == 172 &&
+    const bool isCopFomorZone = PMob->m_Family == std::to_underlying(xi::Family::Fomor) &&
                                 ((PMob->m_Type & xi::MobType::Notorious) == xi::MobType::Normal) &&
                                 PMob->getZone() >= xi::ZoneId::LufaiseMeadows &&
                                 PMob->getZone() <= xi::ZoneId::Sacrarium;
