@@ -89,10 +89,12 @@ TEST_CASE("mob_spell_lists: a plain list casts every spell at any level", "[data
     CHECK(defaultBuff.Spells.front().MaxLevel == 255);
 }
 
-TEST_CASE("mob_spell_lists: rejects reused ids, id 0, repeated spells and min_level above max_level", "[data][mobspelllist]")
+TEST_CASE("mob_spell_lists: rejects unknown lists, ids, repeated spells and min_level above max_level", "[data][mobspelllist]")
 {
-    CHECK_THROWS(MobSpellListsDataset::decode("mob_spell_lists:\n  a:\n    id: 7\n    spells: [stone]\n  b:\n    id: 7\n    spells: [stone]\n"));
-    CHECK_THROWS(MobSpellListsDataset::decode("mob_spell_lists:\n  a:\n    id: 0\n    spells: [stone]\n"));
-    CHECK_THROWS(MobSpellListsDataset::decode("mob_spell_lists:\n  a:\n    id: 7\n    spells: [stone, stone]\n"));
-    CHECK_THROWS(MobSpellListsDataset::decode("mob_spell_lists:\n  a:\n    id: 7\n    spells:\n      stone: {min_level: 20, max_level: 10}\n"));
+    CHECK_NOTHROW(MobSpellListsDataset::decode("mob_spell_lists:\n  default_buff:\n    spells: [stone]\n"));
+
+    CHECK_THROWS(MobSpellListsDataset::decode("mob_spell_lists:\n  not_a_list:\n    spells: [stone]\n"));
+    CHECK_THROWS(MobSpellListsDataset::decode("mob_spell_lists:\n  default_buff:\n    id: 1\n    spells: [stone]\n"));
+    CHECK_THROWS(MobSpellListsDataset::decode("mob_spell_lists:\n  default_buff:\n    spells: [stone, stone]\n"));
+    CHECK_THROWS(MobSpellListsDataset::decode("mob_spell_lists:\n  default_buff:\n    spells:\n      stone: {min_level: 20, max_level: 10}\n"));
 }

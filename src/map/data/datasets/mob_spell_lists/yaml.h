@@ -35,7 +35,6 @@ namespace xi::data::datasets::mob_spell_lists::wire
 
 struct MobSpellList
 {
-    uint16            id{};
     shared::MobSpells spells;
 };
 
@@ -51,7 +50,6 @@ struct Document
 template <>
 struct glz::json_schema<xi::data::datasets::mob_spell_lists::wire::MobSpellList>
 {
-    glz::schema id{ .description = "List ID.", .minimum = 1L, .maximum = 65535L };
     glz::schema spells{ .description = "Spells in the list. Use a plain list when no spell has level limits." };
 };
 

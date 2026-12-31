@@ -2,7 +2,9 @@
 
 meta:
   enum:
-    - cpp:
+    # Ids are numbered in file order at build time: never store them in the DB, exdata or packets.
+    - ids: generated
+      cpp:
         underlying: uint16_t
         class:      MobSpellList
       lua:
@@ -15,18 +17,15 @@ meta:
 mob_spell_lists:
   # Used for mobs with their cast logic defined in lua and buff out of combat.
   default_buff:
-    id: 1
     spells:
       - knights_minne # Placeholder entry. Needs to be a buff.
 
   # Used for mobs with their cast logic defined in lua but do not buff out of combat.
   default_no_buff:
-    id: 2
     spells:
       - foe_lullaby # Placeholder entry. Needs to be a debuff.
 
   beastmen_rdm:
-    id: 3
     spells:
       cure:         {min_level: 3, max_level: 13}
       cure_ii:      {min_level: 14, max_level: 25}
@@ -100,7 +99,6 @@ mob_spell_lists:
       dispel:       {min_level: 32}
 
   beastmen_pld:
-    id: 4
     spells:
       cure:        {min_level: 5, max_level: 16}
       cure_ii:     {min_level: 17, max_level: 29}
@@ -120,7 +118,6 @@ mob_spell_lists:
       flash:       {min_level: 37}
 
   beastmen_drk:
-    id: 5
     spells:
       fire:         {min_level: 23, max_level: 34}
       fire_ii:      {min_level: 60, max_level: 71}
@@ -162,7 +159,6 @@ mob_spell_lists:
       absorb_tp:    {min_level: 45}
 
   beastmen_brd:
-    id: 6
     spells:
       foe_requiem:       {min_level: 7, max_level: 16}
       foe_requiem_ii:    {min_level: 17, max_level: 36}
@@ -203,7 +199,6 @@ mob_spell_lists:
       foe_lullaby:       {min_level: 16}
 
   beastmen_nin:
-    id: 7
     spells:
       katon_ichi:    {min_level: 15, max_level: 39}
       katon_ni:      {min_level: 40, max_level: 72}
@@ -239,7 +234,6 @@ mob_spell_lists:
       dokumori_san:  {min_level: 76}
 
   beastmen_blu:
-    id: 8
     spells:
       metallic_body:    {min_level: 8}
       screwdriver:      {min_level: 26}
@@ -270,7 +264,6 @@ mob_spell_lists:
       hydro_shot:       {min_level: 63}
 
   worm:
-    id: 9
     spells:
       stoneskin:   {min_level: 28}
       stone:       {max_level: 25}
@@ -285,7 +278,6 @@ mob_spell_lists:
       bind:        {min_level: 7}
 
   hecteyes:
-    id: 10
     spells:
       fire:         {min_level: 13, max_level: 25}
       fire_ii:      {min_level: 38, max_level: 47}
@@ -329,7 +321,6 @@ mob_spell_lists:
       sleep_ii:     {min_level: 41, max_level: 55}
 
   ahriman:
-    id: 11
     spells:
       fire:         {min_level: 13, max_level: 22}
       fire_ii:      {min_level: 38, max_level: 47}
@@ -367,7 +358,6 @@ mob_spell_lists:
       sleepga_ii:   {min_level: 56}
 
   elemental_air:
-    id: 12
     spells:
       blink:      {min_level: 19}
       silence:    {min_level: 15}
@@ -385,7 +375,6 @@ mob_spell_lists:
       choke:      {min_level: 20, max_level: 50}
 
   elemental_earth:
-    id: 13
     spells:
       stoneskin:   {min_level: 28}
       slow:        {min_level: 13, max_level: 74}
@@ -403,7 +392,6 @@ mob_spell_lists:
       rasp:        {min_level: 18, max_level: 50}
 
   elemental_ice:
-    id: 14
     spells:
       paralyze:     {min_level: 4}
       enblizzard:   {min_level: 22}
@@ -421,7 +409,6 @@ mob_spell_lists:
       bind:         {min_level: 7}
 
   elemental_water:
-    id: 15
     spells:
       aquaveil:    {min_level: 10}
       enwater:     {min_level: 27}
@@ -440,7 +427,6 @@ mob_spell_lists:
       drown:       {min_level: 27, max_level: 50}
 
   elemental_thunder:
-    id: 16
     spells:
       enthunder:    {min_level: 16}
       thunder:      {min_level: 21, max_level: 45}
@@ -457,7 +443,6 @@ mob_spell_lists:
       stun:         {min_level: 37}
 
   elemental_fire:
-    id: 17
     spells:
       enfire:       {min_level: 24}
       fire:         {min_level: 13, max_level: 37}
@@ -473,7 +458,6 @@ mob_spell_lists:
       blaze_spikes: {min_level: 10}
 
   elemental_dark:
-    id: 18
     spells:
       bio:        {min_level: 10, max_level: 35}
       bio_ii:     {min_level: 36, max_level: 74}
@@ -495,7 +479,6 @@ mob_spell_lists:
       absorb_tp:  {min_level: 45}
 
   elemental_light:
-    id: 19
     spells:
       cure:         {max_level: 10}
       cure_ii:      {min_level: 11, max_level: 20}
@@ -532,7 +515,6 @@ mob_spell_lists:
       regen_iv:     {min_level: 86}
 
   beastmen_whm:
-    id: 20
     spells:
       cure:         {max_level: 10}
       cure_ii:      {min_level: 11, max_level: 20}
@@ -587,7 +569,6 @@ mob_spell_lists:
       regen_iv:     {min_level: 86}
 
   beastmen_blm:
-    id: 21
     spells:
       fire:         {min_level: 13, max_level: 22}
       fire_ii:      {min_level: 38, max_level: 47}
@@ -668,7 +649,6 @@ mob_spell_lists:
       sleepga_ii:   {min_level: 56}
 
   imp:
-    id: 22
     spells:
       blaze_spikes: {min_level: 10}
       aero_iii:     {min_level: 59}
@@ -695,23 +675,18 @@ mob_spell_lists:
       sleepga:      {min_level: 31}
 
   genbu:
-    id:     24
     spells: [water_iv, waterga_iii, flood, poisonga_iii, drown]
 
   seiryu:
-    id:     25
     spells: [blink, aero_iv, aeroga_iii, tornado, gravity, choke]
 
   byakko:
-    id:     26
     spells: [holy, dia_iii, banish_iv, diaga_iii, banishga_iii]
 
   suzaku:
-    id:     27
     spells: [fire_iv, firaga_iii, flare, burn]
 
   undead:
-    id: 28
     spells:
       fire:         {min_level: 13, max_level: 20}
       fire_ii:      {min_level: 38, max_level: 45}
@@ -784,15 +759,12 @@ mob_spell_lists:
       sleepga_ii:   {min_level: 56}
 
   kindred_smn:
-    id:     31
     spells: [ice_spirit, thunder_spirit, dark_spirit]
 
   lamiae_smn:
-    id:     33
     spells: [ice_spirit, water_spirit, dark_spirit]
 
   magicpot:
-    id: 36
     spells:
       fire:         {min_level: 13, max_level: 22}
       fire_ii:      {min_level: 38, max_level: 47}
@@ -863,7 +835,6 @@ mob_spell_lists:
       sleepga_ii:   {min_level: 56}
 
   evilweapon:
-    id: 42
     spells:
       cure:         {min_level: 3, max_level: 13}
       cure_ii:      {min_level: 14, max_level: 25}
@@ -929,27 +900,21 @@ mob_spell_lists:
       dispel:       {min_level: 32}
 
   roc_brd:
-    id:     45
     spells: [horde_lullaby, massacre_elegy, magic_finale]
 
   serket:
-    id:     46
     spells: [bindga]
 
   waraxe_beak:
-    id:     55
     spells: [stone_iii, stone_iv, stonega_iii, stonega_iv, dispelga, breakga, graviga]
 
   lumber_jack:
-    id:     56
     spells: [enstone, stonega_iv, break]
 
   king_arthro:
-    id:     79
     spells: [enwater, waterga_iv, poisonga_ii, drown]
 
   taisaijin:
-    id: 81
     spells:
       refresh:      {min_level: 10}
       fire_iii:     {min_level: 62, max_level: 72}
@@ -970,44 +935,34 @@ mob_spell_lists:
       bind:         {min_level: 7}
 
   death_clan_destroyer:
-    id: 84
     spells:
       curaga_ii: {min_level: 10}
 
   stubborn_dredvodd:
-    id:     97
     spells: [stoneskin]
 
   demonic_tiphia:
-    id:     98
     spells: [erase, sleepga_ii, paralyga]
 
   mycophile:
-    id:     99
     spells: [poison, bio, blind, virus, paralyga]
 
   boreal_hound:
-    id:     100
     spells: [blizzaga_ii, freeze, ice_spikes]
 
   cwn_cyrff:
-    id:     104
     spells: [drain, aspir, curse, sleepga_ii, paralyga, blindga]
 
   prishe:
-    id:     129
     spells: [cure_iv, cure_v, holy, banish_iii, banishga_iii]
 
   ajido_marujido:
-    id:     134
     spells: [burst, flood]
 
   yali:
-    id:     135
     spells: [slowga, dispelga]
 
   sekhmet:
-    id: 137
     spells:
       - diaga_ii
       - slow
@@ -1022,39 +977,30 @@ mob_spell_lists:
       - dispel
 
   jailer_of_hope:
-    id:     140
     spells: [thundaga_iii, burst_ii]
 
   wake_warder_wanda:
-    id:     151
     spells: [drown]
 
   lord_of_onzozo:
-    id:     152
     spells: [waterga_iii, flood, blindga]
 
   iratham_hp_50to100:
-    id:     153
     spells: [firaga_iii, firaga_iv, flare, sleep_ii]
 
   iratham_hp_under_50:
-    id:     154
     spells: [blizzaga_iii, blizzaga_iv, freeze, sleep_ii]
 
   iratham_hp_under_20:
-    id:     155
     spells: [blizzaga_iii, blizzaga_iv, freeze, comet, sleep_ii]
 
   sippoy_hp_50to100:
-    id:     158
     spells: [blizzard_v, water_v, stun, paralyga, blindga, bindga]
 
   sippoy_hp_under_50:
-    id:     159
     spells: [blizzard_v, water_v, blizzaga_iv, waterga_iv, stun, paralyga, blindga, bindga]
 
   rani_hp_75to100:
-    id: 160
     spells:
       - flash
       - firaga_iii
@@ -1072,7 +1018,6 @@ mob_spell_lists:
       - silencega
 
   rani_hp_50to75:
-    id: 161
     spells:
       - flash
       - firaga_iii
@@ -1096,7 +1041,6 @@ mob_spell_lists:
       - silencega
 
   rani_hp_under_50:
-    id: 162
     spells:
       - flash
       - firaga_iv
@@ -1115,11 +1059,9 @@ mob_spell_lists:
       - silencega
 
   turul:
-    id:     174
     spells: [aero_iv, thunder_iv, thunder_v, aeroga_iii, thundaga_iii, thundaga_iv, silencega]
 
   turul_low_hp:
-    id: 175
     spells:
       - aero_iv
       - aero_v
@@ -1135,31 +1077,24 @@ mob_spell_lists:
       - silencega
 
   lachrymater_fireday:
-    id:     188
     spells: [fire_iv, firaga_iii, flare, burn, blaze_spikes]
 
   lachrymater_iceday:
-    id:     189
     spells: [blizzard_iv, blizzaga_iii, freeze, frost, ice_spikes]
 
   lachrymater_earthday:
-    id:     190
     spells: [stone_iv, stonega_iii, quake, rasp]
 
   lachrymater_thunderday:
-    id:     191
     spells: [thunder_iv, thundaga_iii, burst, shock_spikes]
 
   lachrymater_waterday:
-    id:     192
     spells: [water_iv, waterga_iii, flood, drown]
 
   lachrymater_windday:
-    id:     193
     spells: [aero_iv, aeroga_iii, tornado, choke]
 
   lachrymater_darkday:
-    id: 194
     spells:
       - bio_ii
       - absorb_acc
@@ -1175,11 +1110,9 @@ mob_spell_lists:
       - sleepga
 
   lachrymater_lightday:
-    id:     195
     spells: [holy, dia_iii, banish_iv, banishga_iii]
 
   ophanim:
-    id: 200
     spells:
       - firaga_iii
       - blizzaga_iii
@@ -1192,11 +1125,9 @@ mob_spell_lists:
       - blaze_spikes
 
   eldertaur:
-    id:     203
     spells: [cure_v, protect_iv, shell_iii]
 
   firespirit:
-    id: 204
     spells:
       fire:     {min_level: 13, max_level: 37}
       fire_ii:  {min_level: 38, max_level: 61}
@@ -1207,7 +1138,6 @@ mob_spell_lists:
       burn:     {min_level: 24}
 
   icespirit:
-    id: 205
     spells:
       paralyze:     {min_level: 4}
       blizzard:     {min_level: 17, max_level: 41}
@@ -1220,7 +1150,6 @@ mob_spell_lists:
       bind:         {min_level: 7}
 
   airspirit:
-    id: 206
     spells:
       silence:  {min_level: 15}
       aero:     {min_level: 9, max_level: 33}
@@ -1232,7 +1161,6 @@ mob_spell_lists:
       choke:    {min_level: 20}
 
   earthspirit:
-    id: 207
     spells:
       slow:      {min_level: 13}
       stone:     {max_level: 25}
@@ -1244,7 +1172,6 @@ mob_spell_lists:
       rasp:      {min_level: 18}
 
   thunderspirit:
-    id: 208
     spells:
       thunder:     {min_level: 21, max_level: 45}
       thunder_ii:  {min_level: 46, max_level: 65}
@@ -1255,7 +1182,6 @@ mob_spell_lists:
       shock:       {min_level: 16}
 
   waterspirit:
-    id: 209
     spells:
       water:     {min_level: 5, max_level: 29}
       water_ii:  {min_level: 30, max_level: 54}
@@ -1268,7 +1194,6 @@ mob_spell_lists:
       drown:     {min_level: 27}
 
   lightspirit:
-    id: 210
     spells:
       cure:        {max_level: 10}
       cure_ii:     {min_level: 11, max_level: 20}
@@ -1302,7 +1227,6 @@ mob_spell_lists:
       flash:       {min_level: 37}
 
   darkspirit:
-    id: 211
     spells:
       bio:        {min_level: 10, max_level: 34}
       bio_ii:     {min_level: 35}
@@ -1325,43 +1249,33 @@ mob_spell_lists:
       absorb_tp:  {min_level: 45}
 
   amnaf_blu:
-    id:     212
     spells: [tail_slap, hysteric_barrage]
 
   alexander_np:
-    id:     214
     spells: [holy_ii, dia_iii, banish_iv, diaga_iii, banishga_iii]
 
   heqet:
-    id:     233
     spells: [slow, waterga, waterga_ii, waterga_iv, addle, slowga, waterja]
 
   dee_zelko_85:
-    id:     239
     spells: [aero, aeroga, bio_iii, stun, sleepga_ii]
 
   dee_zelko_70:
-    id:     240
     spells: [aero_ii, aeroga, bio_iii, stun, sleepga_ii]
 
   dee_zelko_55:
-    id:     241
     spells: [aero_iii, aeroga_ii, bio_iii, stun, sleepga_ii]
 
   dee_zelko_40:
-    id:     242
     spells: [aero_iv, aeroga_ii, bio_iii, stun, sleepga_ii]
 
   dee_zelko_25:
-    id:     243
     spells: [aeroga_iii, tornado, bio_iii, stun, sleepga_ii]
 
   dee_zelko_0:
-    id:     244
     spells: [aeroga_iii, tornado_ii, bio_iii, stun, sleepga_ii]
 
   gotoh_zha_the_redolent_blm:
-    id: 296
     spells:
       - fire_iv
       - blizzard_iv
@@ -1380,7 +1294,6 @@ mob_spell_lists:
       - sleepga_ii
 
   gotoh_zha_the_redolent_whm:
-    id: 297
     spells:
       - cure_v
       - curaga_iv
@@ -1402,15 +1315,12 @@ mob_spell_lists:
       - flash
 
   chamrosh:
-    id:     302
     spells: [aero_iv, aeroga_ii, aeroga_iii, tornado, silencega]
 
   lizardtrap:
-    id:     303
     spells: [blizzard_iv, blizzaga_iii, paralyga]
 
   trust_zeid:
-    id: 318
     spells:
       absorb_acc: {min_level: 61}
       drain:      {min_level: 10}
@@ -1428,7 +1338,6 @@ mob_spell_lists:
       absorb_tp:  {min_level: 45}
 
   trust_balamor:
-    id: 396
     spells:
       absorb_str: {min_level: 43}
       absorb_dex: {min_level: 41}
@@ -1439,7 +1348,6 @@ mob_spell_lists:
       absorb_chr: {min_level: 33}
 
   trust_august:
-    id: 397
     spells:
       cure:     {min_level:  5}
       cure_ii:  {min_level: 17}
@@ -1451,7 +1359,6 @@ mob_spell_lists:
       flash:    {min_level: 37}
 
   trust_teodor:
-    id: 399
     spells:
       firaga:       {min_level: 28}
       firaga_ii:    {min_level: 53}
@@ -1479,7 +1386,6 @@ mob_spell_lists:
       waterja:      {min_level: 84}
 
   ebony_pudding:
-    id: 430
     spells:
       fire_iv:      {min_level: 24}
       blizzard_iv:  {min_level: 24}
@@ -1516,11 +1422,9 @@ mob_spell_lists:
       sleepga_ii:   {min_level: 56}
 
   sapphirine_quadav_litd:
-    id:     455
     spells: [protect_iii, shell_iii, blink, aquaveil, haste]
 
   the_keeper:
-    id: 456
     spells:
       - fire_iii
       - blizzard_iii
@@ -1534,19 +1438,15 @@ mob_spell_lists:
       - waterga_ii
 
   mistdagger:
-    id:     457
     spells: [utsusemi_ni, yurin_ichi, kakka_ichi]
 
   the_briars_elv:
-    id:     458
     spells: [diaga_ii, protect_v, shell_v, haste, slow_ii, paralyze_ii]
 
   cernunnos:
-    id:     459
     spells: [cure_iii, cure_iv, cure_v, protect_iv, shell_iv, stoneskin, stone_iv, stonega_iii, break]
 
   ghrah_dark:
-    id: 477
     spells:
       - bio_iii
       - drain
@@ -1561,77 +1461,59 @@ mob_spell_lists:
       - sleepga_ii
 
   ghrah_light:
-    id:     478
     spells: [holy, dia_ii, banish_iii, diaga_ii, shell_iv, blink, regen, flash]
 
   ghrah_ice:
-    id:     479
     spells: [paralyze, enblizzard, blizzaga_iii, freeze, frost, ice_spikes, bind]
 
   ghrah_wind:
-    id:     480
     spells: [blink, silence, enaero, aero_iv, aeroga_iii, tornado, gravity, choke]
 
   ghrah_earth:
-    id:     481
     spells: [stoneskin, enstone, stone_v, stonega_iii, rasp]
 
   ghrah_lightning:
-    id:     482
     spells: [enthunder, thunder_iv, thundaga_iii, burst, shock, shock_spikes]
 
   ghrah_water:
-    id:     483
     spells: [aquaveil, water_v, waterga_iii, flood, poisonga_ii, drown]
 
   ghrah_fire:
-    id:     484
     spells: [fire_iv, firaga_iii, flare, burn]
 
   # Poroggo with Providence
   providence:
-    id:     506
     spells: [haste, breakga, bindga, blindga, graviga, slowga, death]
 
   jailer_of_love_fire:
-    id:     513
     spells: [fire_iv, firaga_iii]
 
   jailer_of_love_ice:
-    id:     514
     spells: [blizzard_iv, blizzaga_iii, bindga, paralyga]
 
   jailer_of_love_wind:
-    id:     515
     spells: [aero_iv, aeroga_iii, silencega, graviga]
 
   jailer_of_love_earth:
-    id:     516
     spells: [stone_iv, stonega_iii, slowga, breakga]
 
   # Jailer of Love (Thunder)
   jailer_of_love_lightning:
-    id:     517
     spells: [thunder_iv, thundaga_iii]
 
   jailer_of_love_water:
-    id:     518
     spells: [water_iv, waterga_iii, poisonga_ii]
 
   jailer_of_love_light:
-    id:     519
     spells: [holy, banish_iii, diaga_iii, banishga_iii]
 
   jailer_of_love_dark:
-    id:     520
     spells: [bio_iii, sleepga_ii, dispelga, blindga]
 
   balrahn:
-    id:     538
     spells: [firaga_iii, blizzaga_iii, thundaga_iii]
 
   ariri_samariri:
-    id: 540
     spells:
       - firaga_iii
       - blizzaga_iii
@@ -1647,7 +1529,6 @@ mob_spell_lists:
       - graviga
 
   alexander_wtc:
-    id: 546
     spells:
       - holy_ii
       - dia_iii
@@ -1660,12 +1541,10 @@ mob_spell_lists:
       - shellra_iv
 
   alexander_image:
-    id:     547
     spells: [holy, banish_iii, diaga_ii, banishga_iii, flash]
 
   # Pandemonium Warden/Lamp (BLM)
   pandemoniumx_blm:
-    id: 560
     spells:
       - fire_iv
       - blizzard_iv
@@ -1682,7 +1561,6 @@ mob_spell_lists:
       - sleepga_ii
 
   pandemoniumlamp_rdm:
-    id: 561
     spells:
       - cure_iv
       - dia_iii
@@ -1712,7 +1590,6 @@ mob_spell_lists:
       - dispel
 
   pandemoniumlamp_whm:
-    id: 562
     spells:
       - cure_v
       - poisona
@@ -1739,7 +1616,6 @@ mob_spell_lists:
       - erase
 
   pandemoniumlamp_nin:
-    id: 563
     spells:
       - katon_san
       - hyoton_san
@@ -1754,7 +1630,6 @@ mob_spell_lists:
       - dokumori_san
 
   stormwalker_frame:
-    id: 566
     spells:
       - aero
       - bio_ii
@@ -1777,11 +1652,9 @@ mob_spell_lists:
       - aquaveil
 
   harlequin_frame:
-    id:     567
     spells: [dia]
 
   einherjar_blm:
-    id: 568
     spells:
       - fire_iv
       - blizzard_iv
@@ -1809,7 +1682,6 @@ mob_spell_lists:
       - bind
 
   einherjar_drk:
-    id: 569
     spells:
       - aero_ii
       - blizzard_ii

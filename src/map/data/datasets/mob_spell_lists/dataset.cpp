@@ -24,11 +24,7 @@
 #include "data/datasets/mob_spell_lists/yaml.h"
 #include "data/yaml/read.h"
 
-#include <fmt/format.h>
-
 #include <algorithm>
-#include <stdexcept>
-#include <unordered_set>
 
 namespace xi::data::datasets::mob_spell_lists
 {
@@ -37,25 +33,11 @@ auto Dataset::decode(const std::string_view text) -> Records
 {
     const auto document = yaml::read<YamlDocument>(text);
 
-    Records                    records;
-    std::unordered_set<uint16> ids;
-
+    Records records;
     for (const auto& [name, source] : document.mob_spell_lists)
     {
-        yaml::verifyNamedMapEntry<xi::MobSpellList>(name, source.id);
-
-        if (source.id == 0)
-        {
-            throw std::runtime_error(fmt::format("{} uses id 0, which means no list", name));
-        }
-
-        if (!ids.insert(source.id).second)
-        {
-            throw std::runtime_error(fmt::format("two lists use id {}", source.id));
-        }
-
         records.push_back({
-            .Id     = static_cast<xi::MobSpellList>(source.id),
+            .Id     = yaml::resolveNamedMapEntry<xi::MobSpellList>(name),
             .Name   = name,
             .Spells = shared::toMobSpells(source.spells, name),
         });
