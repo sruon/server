@@ -603,7 +603,7 @@ xi.aftermath.addStatusEffect = function(player, tp, weaponSlot, aftermathType)
         [xi.aftermath.type.RELIC] = function(x)
             -- Gungnir's AM overwrites and prevents all Spikes spells from landing. Core handles the latter
             if id == 8 or id == 22 then -- Gungnir Shock Spikes
-                player:delStatusEffectsByType(xi.effectType.SPIKES)
+                player:delStatusEffectsByType(xi.effect.BLAZE_SPIKES)
             end
 
             player:addStatusEffect(xi.effect.AFTERMATH, { power = id, duration = aftermath.duration(tp), origin = player, subPower = tp, tier = aftermathType })

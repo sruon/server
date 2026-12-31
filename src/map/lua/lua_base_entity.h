@@ -742,7 +742,7 @@ public:
     auto getStatusEffect(xi::StatusEffect StatusID, const sol::object& SubType, const sol::object& SourceType, const sol::object& SourceTypeParam) -> CStatusEffect*;
     auto getStatusEffectBySource(xi::StatusEffect StatusID, EffectSourceType SourceType, uint16 SourceTypeParam) -> CStatusEffect*;
     auto getStatusEffects() -> sol::table;
-    auto getStatusEffectElement(uint16 statusId) -> int16;
+    auto getStatusEffectElement(xi::StatusEffect statusId) -> xi::Element;
     auto canGainStatusEffect(xi::StatusEffect effect, const sol::object& powerObj) -> bool;
     auto hasStatusEffect(xi::StatusEffect StatusID, const sol::object& SubType) -> bool;
     auto hasStatusEffectByFlag(xi::StatusEffectFlag flag) -> bool;
@@ -751,7 +751,7 @@ public:
 
     auto delStatusEffect(xi::StatusEffect StatusID, const sol::object& SubType, const sol::object& SourceType, const sol::object& SourceTypeParam) -> bool;
     void delStatusEffectsByFlag(xi::StatusEffectFlag flag, const sol::object& silent);
-    void delStatusEffectsByType(uint16 type);
+    void delStatusEffectsByType(xi::StatusEffect type);
     auto delStatusEffectSilent(xi::StatusEffect StatusID) -> bool; // Removes Status Effect, suppresses message
     auto eraseStatusEffect() -> uint16;
     auto eraseAllStatusEffect() -> uint8;

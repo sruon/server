@@ -41,19 +41,29 @@ auto Dataset::decode(const std::string_view text) -> Records
     {
         yaml::verifyNamedMapEntry<xi::StatusEffect>(name, source.id);
         StatusEffectData record{
-            .Id               = source.id,
-            .Name             = source.name.value_or(name),
-            .Flags            = yaml::resolveFlags(source.flags),
-            .ExclusionGroup   = yaml::resolveEnum(source.exclusion_group),
-            .Negative         = yaml::resolveEnum(source.negative),
-            .Overwrite        = yaml::resolveEnum(source.overwrite),
-            .Block            = yaml::resolveEnum(source.block),
-            .Remove           = yaml::resolveEnum(source.remove),
-            .Element          = yaml::resolveEnum(source.element),
-            .MinDuration      = source.min_duration.value_or(0),
-            .SortKey          = source.sort_key.value_or(0),
-            .WearOffMessageId = source.wear_off_message_id.value_or(0),
+            .Id             = static_cast<xi::StatusEffect>(source.id),
+            .Name           = source.name.value_or(name),
+            .Flags          = yaml::resolveFlags(source.flags),
+            .ExclusionGroup = yaml::resolveEnum(source.exclusion_group),
+            .Negative       = yaml::resolveEnum(source.negative),
+            .Overwrite      = yaml::resolveEnum(source.overwrite),
+            .Block          = yaml::resolveEnum(source.block),
+            .Remove         = yaml::resolveEnum(source.remove),
+            .Element        = yaml::resolveEnum(source.element),
+            .MinDuration    = std::chrono::seconds(source.min_duration.value_or(0)),
+            .SortKey        = source.sort_key.value_or(0),
         };
+
+        // A sort key of 0 sorts after every keyed effect.
+        if (record.SortKey == 0)
+        {
+            record.SortKey = 10000;
+        }
+
+        if (const auto wearOffMessageId = source.wear_off_message_id.value_or(0); wearOffMessageId != 0)
+        {
+            record.WearOffMessageId = static_cast<MsgStd>(wearOffMessageId);
+        }
 
         if (!records.try_emplace(record.Id, std::move(record)).second)
         {

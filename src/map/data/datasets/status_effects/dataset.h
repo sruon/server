@@ -22,11 +22,13 @@
 #pragma once
 
 #include "common/cbasetypes.h"
+#include "common/timer.h"
 #include "common/types/hash_map.h"
 #include "data/enums/effect_overwrite.h"
 #include "data/enums/element.h"
 #include "data/enums/status_effect.h"
 #include "data/enums/status_effect_flag.h"
+#include "enums/msg_std.h"
 
 #include <string>
 #include <string_view>
@@ -34,23 +36,24 @@
 namespace xi::data
 {
 
+// Defaults are the values an effect id with no YAML entry gets.
 struct StatusEffectData
 {
-    uint16               Id{};
+    xi::StatusEffect     Id{};
     std::string          Name{};
     xi::StatusEffectFlag Flags{};
-    xi::StatusEffect     ExclusionGroup{};
-    xi::StatusEffect     Negative{};
-    xi::EffectOverwrite  Overwrite{};
-    xi::StatusEffect     Block{};
-    xi::StatusEffect     Remove{};
+    xi::StatusEffect     ExclusionGroup{}; // Landing removes every other effect in the same group. Examples: En- spells, Spikes.
+    xi::StatusEffect     Negative{};       // The new effect can only land if this one is weaker. Example: Haste, Slow
+    xi::EffectOverwrite  Overwrite{ xi::EffectOverwrite::EqualHigher };
+    xi::StatusEffect     Block{};  // If this effect is on the target, the new one does not land. Example: Lullaby with Sleep I
+    xi::StatusEffect     Remove{}; // Always removed when the new effect lands
     xi::Element          Element{};
-    uint16               MinDuration{};
-    uint16               SortKey{};
-    uint16               WearOffMessageId{};
+    timer::duration      MinDuration{}; // Example: Stun cannot last less than 1 second
+    uint16               SortKey{};     // Display order for the player
+    MsgStd               WearOffMessageId{ MsgStd::EffectWearsOff };
 };
 
-using StatusEffects = HashMap<uint16, StatusEffectData>;
+using StatusEffects = HashMap<xi::StatusEffect, StatusEffectData>;
 
 } // namespace xi::data
 

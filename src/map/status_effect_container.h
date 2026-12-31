@@ -23,6 +23,7 @@
 
 #include "common/cbasetypes.h"
 #include "common/macros.h"
+#include "data/enums/element.h"
 
 #include <memory>
 #include <set>
@@ -71,7 +72,7 @@ public:
     auto DelStatusEffectBySource(xi::StatusEffect StatusID, EffectSourceType EffectSourceType, uint16 SourceTypeParam) -> bool;
     void DelStatusEffectsByFlag(xi::StatusEffectFlag flag, EffectNotice notice = EffectNotice::ShowMessage); // Remove all the status effects with the specified type
     void DelStatusEffectsByIcon(uint16 BuffNo);                                                              // Remove all effects with the specified icon
-    void DelStatusEffectsByType(uint16 Type);
+    void DelStatusEffectsByType(xi::StatusEffect Type);
     void DelStatusEffectsForLevelSync();
     auto DelStatusEffectByTier(xi::StatusEffect StatusID, uint16 power) -> bool;
     void KillAllStatusEffect();
@@ -206,8 +207,7 @@ namespace effects
 {
 
 void LoadEffectsParameters();
-auto GetEffectElement(uint16 effect) -> uint16;
-auto GetEffectName(uint16 effect) -> std::string;
+auto GetEffectElement(xi::StatusEffect effect) -> xi::Element;
 
 void SaveEffectRows(const std::vector<uint32>& replaceFor, const std::vector<PersistedEffect>& rows);
 

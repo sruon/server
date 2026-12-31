@@ -80,66 +80,25 @@ using StatusEffectsDataset = xi::data::datasets::status_effects::Dataset;
 namespace
 {
 
-// Default effect of statuses are overwrite if equal or higher
-struct EffectParams_t
-{
-    xi::StatusEffectFlag Flag{ xi::StatusEffectFlag::None };
-    std::string          Name{};
-    uint16               Type{ 0 };                                     // type will erase all other effects that match. Examples: En- spells, Spikes.
-    xi::StatusEffect     NegativeId{ 0 };                               // Negative means the new effect can only land if the negative id is weaker. Example: Haste, Slow
-    xi::EffectOverwrite  Overwrite{ xi::EffectOverwrite::EqualHigher }; // only overwrite its self if the new effect is equal or higher / higher than current. Example: Protect, Blind
-    xi::StatusEffect     BlockId{ 0 };                                  // If this status effect is on the user, it will not take effect. Example: lullaby will not take effect with sleep I
-    xi::StatusEffect     RemoveId{ 0 };                                 // Will always remove this effect when landing
-    uint8                Element{ 0 };                                  // status effect element, used in resistances
-    timer::duration      MinDuration{ 0s };                             // minimum duration. IE: stun cannot last less than 1 second
-    uint16               SortKey{ 0 };                                  // Order in which the status effect should be displayed for the player
-    MsgStd               WearOffMessageId{ MsgStd::EffectWearsOff };    // Message ID for when effect wears off
-};
-
-std::array<EffectParams_t, MAX_EFFECTID> EffectsParams;
+xi::data::EnumArray<xi::StatusEffect, xi::data::StatusEffectData> EffectsParams;
 
 } // namespace
 
 void LoadEffectsParameters()
 {
-    for (uint16 i = 0; i < MAX_EFFECTID; ++i)
-    {
-        EffectsParams[static_cast<uint16>(i)].Flag = xi::StatusEffectFlag::None;
-    }
-
     for (const auto& [id, data] : xi::data::loadDataset<StatusEffectsDataset>())
     {
-        if (id >= MAX_EFFECTID)
-        {
-            continue;
-        }
+        EffectsParams[id] = data;
 
-        EffectsParams[static_cast<uint16>(id)].Name             = data.Name;
-        EffectsParams[static_cast<uint16>(id)].Flag             = data.Flags;
-        EffectsParams[static_cast<uint16>(id)].Type             = static_cast<uint16>(data.ExclusionGroup);
-        EffectsParams[static_cast<uint16>(id)].NegativeId       = static_cast<xi::StatusEffect>(data.Negative);
-        EffectsParams[static_cast<uint16>(id)].Overwrite        = data.Overwrite;
-        EffectsParams[static_cast<uint16>(id)].BlockId          = static_cast<xi::StatusEffect>(data.Block);
-        EffectsParams[static_cast<uint16>(id)].RemoveId         = static_cast<xi::StatusEffect>(data.Remove);
-        EffectsParams[static_cast<uint16>(id)].Element          = static_cast<uint8>(data.Element);
-        EffectsParams[static_cast<uint16>(id)].MinDuration      = std::chrono::seconds(data.MinDuration);
-        EffectsParams[static_cast<uint16>(id)].SortKey          = data.SortKey == 0 ? 10000 : data.SortKey;
-        EffectsParams[static_cast<uint16>(id)].WearOffMessageId = data.WearOffMessageId == 0 ? MsgStd::EffectWearsOff : static_cast<MsgStd>(data.WearOffMessageId);
-
-        auto filename = fmt::format("./scripts/effects/{}.lua", EffectsParams[static_cast<uint16>(id)].Name);
+        auto filename = fmt::format("./scripts/effects/{}.lua", data.Name);
         luautils::LoadLuaObjectFromFile(filename);
     }
 }
 
 // hacky way to get element from status effect
-auto GetEffectElement(uint16 effect) -> uint16
+auto GetEffectElement(const xi::StatusEffect effect) -> xi::Element
 {
-    return EffectsParams[static_cast<uint16>(effect)].Element;
-}
-
-auto GetEffectName(uint16 effect) -> std::string
-{
-    return EffectsParams[static_cast<uint16>(effect)].Name;
+    return EffectsParams[effect].Element;
 }
 
 } // namespace effects
@@ -157,16 +116,16 @@ constexpr std::initializer_list<xi::StatusEffect> levelSyncRestrictions = {
     xi::StatusEffect::Besieged,
 };
 
-auto isSortedByStartTime(uint16 effectId) -> bool
+auto isSortedByStartTime(const xi::StatusEffect effectId) -> bool
 {
-    return static_cast<uint16>(effectId) >= static_cast<uint16>(xi::StatusEffect::FireManeuver) && static_cast<uint16>(effectId) <= static_cast<uint16>(xi::StatusEffect::DarkManeuver);
+    return effectId >= xi::StatusEffect::FireManeuver && effectId <= xi::StatusEffect::DarkManeuver;
 }
 
 auto statusOrdering(const std::unique_ptr<CStatusEffect>& AStatus, const std::unique_ptr<CStatusEffect>& BStatus) -> bool
 {
     // Sort by overall status effect ordering, if they have different sort keys
-    uint16 ASortKey = effects::EffectsParams[static_cast<uint16>(AStatus->GetStatusID())].SortKey;
-    uint16 BSortKey = effects::EffectsParams[static_cast<uint16>(BStatus->GetStatusID())].SortKey;
+    uint16 ASortKey = effects::EffectsParams[AStatus->GetStatusID()].SortKey;
+    uint16 BSortKey = effects::EffectsParams[BStatus->GetStatusID()].SortKey;
     if (ASortKey != BSortKey)
     {
         return ASortKey < BSortKey;
@@ -179,7 +138,7 @@ auto statusOrdering(const std::unique_ptr<CStatusEffect>& AStatus, const std::un
     }
 
     // Sort by start time
-    if (isSortedByStartTime(static_cast<uint16>(AStatus->GetStatusID())) && isSortedByStartTime(static_cast<uint16>(BStatus->GetStatusID())))
+    if (isSortedByStartTime(AStatus->GetStatusID()) && isSortedByStartTime(BStatus->GetStatusID()))
     {
         auto diff = timer::count_milliseconds(AStatus->GetStartTime() - BStatus->GetStartTime());
         if (diff != 0)
@@ -376,14 +335,14 @@ auto CStatusEffectContainer::CanGainStatusEffect(CStatusEffect* PStatusEffect) -
     }
 
     // check if a status effect blocks this
-    xi::StatusEffect blockId = effects::EffectsParams[static_cast<uint16>(statusEffect)].BlockId;
+    xi::StatusEffect blockId = effects::EffectsParams[statusEffect].Block;
     if (static_cast<uint16>(blockId) != 0 && HasStatusEffect(blockId))
     {
         return false;
     }
 
     // check if negative is strong enough to stop this
-    xi::StatusEffect negativeId = effects::EffectsParams[static_cast<uint16>(statusEffect)].NegativeId;
+    xi::StatusEffect negativeId = effects::EffectsParams[statusEffect].Negative;
     if (static_cast<uint16>(negativeId) != 0)
     {
         CStatusEffect* negativeEffect = GetStatusEffect(negativeId);
@@ -411,7 +370,7 @@ auto CStatusEffectContainer::CanGainStatusEffect(CStatusEffect* PStatusEffect) -
     // check overwrite
     if (existingEffect != nullptr)
     {
-        auto overwrite = effects::EffectsParams[static_cast<uint16>(statusEffect)].Overwrite;
+        auto overwrite = effects::EffectsParams[statusEffect].Overwrite;
 
         if (overwrite == xi::EffectOverwrite::Always || overwrite == xi::EffectOverwrite::IgnoreDuplicate)
         {
@@ -457,21 +416,21 @@ void CStatusEffectContainer::OverwriteStatusEffect(CStatusEffect* StatusEffect)
 
     xi::StatusEffect statusEffect = StatusEffect->GetStatusID();
     // remove effect
-    xi::EffectOverwrite overwrite = effects::EffectsParams[static_cast<uint16>(statusEffect)].Overwrite;
+    xi::EffectOverwrite overwrite = effects::EffectsParams[statusEffect].Overwrite;
     if (overwrite != xi::EffectOverwrite::IgnoreDuplicate)
     {
         DelStatusEffectSilent(statusEffect);
     }
 
     // remove effect by id
-    xi::StatusEffect removeId = effects::EffectsParams[static_cast<uint16>(statusEffect)].RemoveId;
+    xi::StatusEffect removeId = effects::EffectsParams[statusEffect].Remove;
     if (removeId > xi::StatusEffect::Ko)
     {
         DelStatusEffectSilent(removeId);
     }
 
     // remove negative effect
-    xi::StatusEffect negativeId = effects::EffectsParams[static_cast<uint16>(statusEffect)].NegativeId;
+    xi::StatusEffect negativeId = effects::EffectsParams[statusEffect].Negative;
     if (negativeId > xi::StatusEffect::Ko)
     {
         DelStatusEffectSilent(negativeId);
@@ -499,20 +458,20 @@ auto CStatusEffectContainer::AddStatusEffect(std::unique_ptr<CStatusEffect> PSta
     // If the effect is not gained, PStatusEffectPtr frees it when this function returns.
     CStatusEffect* PStatusEffect = PStatusEffectPtr.get();
 
-    uint16 statusId = static_cast<uint16>(PStatusEffect->GetStatusID());
+    const auto statusId = PStatusEffect->GetStatusID();
 
-    if (statusId >= MAX_EFFECTID)
+    if (std::to_underlying(statusId) >= MAX_EFFECTID)
     {
-        ShowWarning("status_effect_container::AddStatusEffect statusId given is OVER limit %d", statusId);
+        ShowWarningFmt("status_effect_container::AddStatusEffect statusId given is OVER limit {}", statusId);
         return false;
     }
 
     if (CanGainStatusEffect(PStatusEffect))
     {
         // check for minimum duration
-        if (PStatusEffect->GetDuration() < effects::EffectsParams[static_cast<uint16>(statusId)].MinDuration)
+        if (PStatusEffect->GetDuration() < effects::EffectsParams[statusId].MinDuration)
         {
-            PStatusEffect->SetDuration(effects::EffectsParams[static_cast<uint16>(statusId)].MinDuration);
+            PStatusEffect->SetDuration(effects::EffectsParams[statusId].MinDuration);
         }
 
         // remove clean up other effects
@@ -644,7 +603,7 @@ void CStatusEffectContainer::RemoveStatusEffect(CStatusEffect* PStatusEffect, co
             if (notice != EffectNotice::Silent && PStatusEffect->GetIcon() != 0 && !(PStatusEffect->HasEffectFlag(xi::StatusEffectFlag::NoLossMessage)))
             {
                 const auto effectId  = PStatusEffect->GetStatusID();
-                const auto messageId = static_cast<uint16>(effectId) < MAX_EFFECTID ? effects::EffectsParams[static_cast<uint16>(effectId)].WearOffMessageId : MsgStd::EffectWearsOff;
+                const auto messageId = std::to_underlying(effectId) < MAX_EFFECTID ? effects::EffectsParams[effectId].WearOffMessageId : MsgStd::EffectWearsOff;
 
                 // Notify owner that they lost their buff.
                 PChar->pushPacket<GP_SERV_COMMAND_BATTLE_MESSAGE>(PChar, PChar, PStatusEffect->GetIcon(), 0, messageId);
@@ -671,7 +630,7 @@ void CStatusEffectContainer::RemoveStatusEffect(CStatusEffect* PStatusEffect, co
             if (notice != EffectNotice::Silent && PStatusEffect->GetIcon() != 0 && !(PStatusEffect->HasEffectFlag(xi::StatusEffectFlag::NoLossMessage)) && !m_POwner->isDead())
             {
                 const auto effectId  = PStatusEffect->GetStatusID();
-                const auto messageId = static_cast<uint16>(effectId) < MAX_EFFECTID ? effects::EffectsParams[static_cast<uint16>(effectId)].WearOffMessageId : MsgStd::EffectWearsOff;
+                const auto messageId = std::to_underlying(effectId) < MAX_EFFECTID ? effects::EffectsParams[effectId].WearOffMessageId : MsgStd::EffectWearsOff;
 
                 // Notify origin entity if they are in the same zone, and we are in their spawn list.
                 const auto originId = PStatusEffect->GetOriginID();
@@ -846,9 +805,10 @@ void CStatusEffectContainer::DelStatusEffectsByIcon(const uint16 BuffNo)
     }
 }
 
-void CStatusEffectContainer::DelStatusEffectsByType(uint16 Type)
+void CStatusEffectContainer::DelStatusEffectsByType(const xi::StatusEffect Type)
 {
-    if (Type <= 0)
+    // No exclusion group
+    if (Type == xi::StatusEffect{})
     {
         return;
     }
@@ -1532,7 +1492,7 @@ auto CStatusEffectContainer::SetEffectParams(CStatusEffect* StatusEffect) -> voi
          (effect == xi::StatusEffect::Food && effectSourceTypeParam == 0))) // Food effects from FoV/Gov Books have a subType of 0 and are handled in the scripts/effects/food.lua
     {
         name.insert(0, "effects/");
-        name.insert(name.size(), effects::EffectsParams[static_cast<uint16>(effect)].Name);
+        name.insert(name.size(), effects::EffectsParams[effect].Name);
     }
 
     // Is an effect from a usable item not caught above.
@@ -1548,8 +1508,8 @@ auto CStatusEffectContainer::SetEffectParams(CStatusEffect* StatusEffect) -> voi
     }
 
     StatusEffect->SetEffectName(name);
-    StatusEffect->AddEffectFlag(effects::EffectsParams[static_cast<uint16>(effect)].Flag);
-    StatusEffect->SetEffectType(effects::EffectsParams[static_cast<uint16>(effect)].Type);
+    StatusEffect->AddEffectFlag(effects::EffectsParams[effect].Flags);
+    StatusEffect->SetEffectType(effects::EffectsParams[effect].ExclusionGroup);
 }
 
 /************************************************************************

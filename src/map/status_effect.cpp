@@ -114,7 +114,7 @@ auto CStatusEffect::GetOriginID() const -> uint32
     return originID_;
 }
 
-auto CStatusEffect::GetEffectType() const -> uint16
+auto CStatusEffect::GetEffectType() const -> xi::StatusEffect
 {
     return type_;
 }
@@ -234,7 +234,7 @@ auto CStatusEffect::SetOriginID(uint32 originID) -> void
     MarkPersistDirty();
 }
 
-auto CStatusEffect::SetEffectType(uint16 type) -> void
+auto CStatusEffect::SetEffectType(const xi::StatusEffect type) -> void
 {
     type_ = type;
 }

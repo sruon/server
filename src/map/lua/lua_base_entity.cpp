@@ -14483,12 +14483,12 @@ auto CLuaBaseEntity::getStatusEffects() -> sol::table
  *  Notes   : For instnace, Bind = Ice, Slow = Earth
  ************************************************************************/
 
-auto CLuaBaseEntity::getStatusEffectElement(uint16 statusId) -> int16
+auto CLuaBaseEntity::getStatusEffectElement(xi::StatusEffect statusId) -> xi::Element
 {
     if (m_PBaseEntity->objtype == TYPE_NPC)
     {
         ShowWarning("Invalid Entity (NPC: %s) calling function.", m_PBaseEntity->getName());
-        return 0;
+        return xi::Element::None;
     }
 
     return effects::GetEffectElement(statusId);
@@ -14681,11 +14681,11 @@ void CLuaBaseEntity::delStatusEffectsByFlag(xi::StatusEffectFlag flag, const sol
 /************************************************************************
  *  Function: delStatusEffectsByType()
  *  Purpose : Removes all Status Effects of a specified type
- *  Example : target:delStatusEffectsByType(xi.effectType.SPIKES)
+ *  Example : target:delStatusEffectsByType(xi.effect.BLAZE_SPIKES)
  *  Notes   : Used for removal of multiple effects with matching type
  ************************************************************************/
 
-void CLuaBaseEntity::delStatusEffectsByType(uint16 type)
+void CLuaBaseEntity::delStatusEffectsByType(xi::StatusEffect type)
 {
     if (m_PBaseEntity->objtype == TYPE_NPC)
     {

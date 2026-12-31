@@ -62,8 +62,8 @@ status_effects:
 )" };
 
     const auto  decoded = StatusEffectDataset::decode(xi::data::mergeYaml(core, modules));
-    const auto& sample  = decoded.at(42);
-    CHECK(sample.MinDuration == 5);
+    const auto& sample  = decoded.at(static_cast<xi::StatusEffect>(42));
+    CHECK(sample.MinDuration == 5s);
     CHECK(sample.Flags == xi::StatusEffectFlag::NoCancel);
 
     const std::string              ecosystemsCore = R"(
@@ -192,8 +192,8 @@ status_effects:
     min_duration: null
 )",
                                                                       {}));
-    CHECK(base.at(42).Name == "sample");
-    CHECK(base.at(42).MinDuration == 0);
+    CHECK(base.at(static_cast<xi::StatusEffect>(42)).Name == "sample");
+    CHECK(base.at(static_cast<xi::StatusEffect>(42)).MinDuration == 0s);
 
     const std::vector<std::string> modules{ R"(
 status_effects:
@@ -207,7 +207,7 @@ status_effects:
     min_duration: 5
 )",
                                                                                               modules));
-    CHECK(overlaid.at(42).MinDuration == 0);
+    CHECK(overlaid.at(static_cast<xi::StatusEffect>(42)).MinDuration == 0s);
 
     const std::vector<std::string> ecosystemsModules{ R"(
 ecosystems:

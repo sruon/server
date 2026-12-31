@@ -3057,8 +3057,8 @@ function CBaseEntity:getStatusEffects()
 end
 
 ---@nodiscard
----@param statusId integer
----@return integer
+---@param statusId xi.effect
+---@return xi.element
 function CBaseEntity:getStatusEffectElement(statusId)
 end
 
@@ -3107,7 +3107,7 @@ end
 function CBaseEntity:delStatusEffectsByFlag(flag, silent)
 end
 
----@param type xi.effectType
+---@param type xi.effect
 ---@return nil
 function CBaseEntity:delStatusEffectsByType(type)
 end

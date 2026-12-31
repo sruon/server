@@ -70,7 +70,7 @@ public:
     auto GetSubIcon() const -> uint16;
     auto GetTier() const -> uint16;
     auto GetEffectFlags() const -> xi::StatusEffectFlag;
-    auto GetEffectType() const -> uint16;
+    auto GetEffectType() const -> xi::StatusEffect;
     auto GetEffectSlot() const -> uint8;
 
     auto GetTickTime() const -> timer::duration;
@@ -83,7 +83,7 @@ public:
     auto AddEffectFlag(xi::StatusEffectFlag flag) -> void;
     auto DelEffectFlag(xi::StatusEffectFlag flag) -> void;
     auto HasEffectFlag(xi::StatusEffectFlag flag) const -> bool;
-    auto SetEffectType(uint16 type) -> void;
+    auto SetEffectType(xi::StatusEffect type) -> void;
     auto SetEffectSlot(uint8 slot) -> void;
     auto SetIcon(uint16 icon) -> void;
     auto SetSource(uint16 sourceType, uint32 sourceTypeParam) -> void;
@@ -130,7 +130,7 @@ private:
     uint32               originID_{ 0 };                       // The effect's origin ID. (This is usually the ID of the entity that created the effect)
     uint16               sourceType_{ 0 };                     // The effect's source type
     uint32               sourceTypeParam_{ 0 };                // The effect's source ID
-    uint16               type_{ 0 };                           // Used to enforce only one
+    xi::StatusEffect     type_{};                              // Exclusion group, used to enforce only one
     uint8                slot_{ 0 };                           // Used to determine slot order for songs/rolls
 
     timer::duration   tickTime_{ 0ms }; // Effect repetition time
