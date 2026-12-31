@@ -40,6 +40,7 @@
 #include "data/enums/pet_type.h"
 #include "data/enums/quest_log.h"
 #include "data/enums/roam_flag.h"
+#include "data/enums/status_effect_flag.h"
 #include "data/enums/terrain_type.h"
 #include "data/enums/title.h"
 #include "data/enums/trait.h"
@@ -733,19 +734,19 @@ public:
     auto getStatusEffectElement(uint16 statusId) -> int16;
     auto canGainStatusEffect(xi::StatusEffect effect, const sol::object& powerObj) -> bool;
     auto hasStatusEffect(xi::StatusEffect StatusID, const sol::object& SubType) -> bool;
-    auto hasStatusEffectByFlag(uint16 StatusID) -> bool;
-    auto countEffect(xi::StatusEffect StatusID) -> uint8; // Gets the number of effects of a specific type on the entity
-    auto countEffectWithFlag(uint32 flag) -> uint8;       // Gets the number of effects with a flag on the entity
+    auto hasStatusEffectByFlag(xi::StatusEffectFlag flag) -> bool;
+    auto countEffect(xi::StatusEffect StatusID) -> uint8;         // Gets the number of effects of a specific type on the entity
+    auto countEffectWithFlag(xi::StatusEffectFlag flag) -> uint8; // Gets the number of effects with a flag on the entity
 
     auto delStatusEffect(xi::StatusEffect StatusID, const sol::object& SubType, const sol::object& SourceType, const sol::object& SourceTypeParam) -> bool;
-    void delStatusEffectsByFlag(uint32 flag, const sol::object& silent);
+    void delStatusEffectsByFlag(xi::StatusEffectFlag flag, const sol::object& silent);
     void delStatusEffectsByType(uint16 type);
     auto delStatusEffectSilent(xi::StatusEffect StatusID) -> bool; // Removes Status Effect, suppresses message
     auto eraseStatusEffect() -> uint16;
     auto eraseAllStatusEffect() -> uint8;
-    auto dispelStatusEffect(const sol::object& flagObj) -> int32;
-    auto dispelAllStatusEffect(const sol::object& flagObj) -> uint8;
-    auto stealStatusEffect(CLuaBaseEntity* PTargetEntity, const sol::object& flagObj, const sol::object& silentObj) -> uint16;
+    auto dispelStatusEffect(sol::optional<xi::StatusEffectFlag> flag) -> int32;
+    auto dispelAllStatusEffect(sol::optional<xi::StatusEffectFlag> flag) -> uint8;
+    auto stealStatusEffect(CLuaBaseEntity* PTargetEntity, sol::optional<xi::StatusEffectFlag> flag, const sol::object& silentObj) -> uint16;
 
     void addMod(xi::Mod type, int16 amount);
     auto getMod(xi::Mod modID) -> int16;

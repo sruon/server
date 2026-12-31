@@ -14568,7 +14568,7 @@ auto CLuaBaseEntity::hasStatusEffect(xi::StatusEffect StatusID, const sol::objec
  *  Notes   : More broad in scope than hasStatusEffect()
  ************************************************************************/
 
-auto CLuaBaseEntity::hasStatusEffectByFlag(uint16 StatusID) -> bool
+auto CLuaBaseEntity::hasStatusEffectByFlag(xi::StatusEffectFlag flag) -> bool
 {
     if (m_PBaseEntity->objtype == TYPE_NPC)
     {
@@ -14578,7 +14578,7 @@ auto CLuaBaseEntity::hasStatusEffectByFlag(uint16 StatusID) -> bool
 
     auto* PBattleEntity = static_cast<CBattleEntity*>(m_PBaseEntity);
 
-    return PBattleEntity->StatusEffectContainer->HasStatusEffectByFlag(static_cast<xi::StatusEffectFlag>(StatusID));
+    return PBattleEntity->StatusEffectContainer->HasStatusEffectByFlag(flag);
 }
 
 /************************************************************************
@@ -14609,7 +14609,7 @@ auto CLuaBaseEntity::countEffect(xi::StatusEffect StatusID) -> uint8
  *  Notes   :
  ************************************************************************/
 
-auto CLuaBaseEntity::countEffectWithFlag(uint32 flag) -> uint8
+auto CLuaBaseEntity::countEffectWithFlag(xi::StatusEffectFlag flag) -> uint8
 {
     if (m_PBaseEntity->objtype == TYPE_NPC)
     {
@@ -14619,8 +14619,7 @@ auto CLuaBaseEntity::countEffectWithFlag(uint32 flag) -> uint8
 
     auto* PBattleEntity = static_cast<CBattleEntity*>(m_PBaseEntity);
 
-    auto effectFlag = static_cast<xi::StatusEffectFlag>(flag);
-    return PBattleEntity->StatusEffectContainer->GetEffectsCountWithFlag(effectFlag);
+    return PBattleEntity->StatusEffectContainer->GetEffectsCountWithFlag(flag);
 }
 
 /************************************************************************
@@ -14675,7 +14674,7 @@ auto CLuaBaseEntity::delStatusEffect(xi::StatusEffect StatusID, const sol::objec
  *  Notes   : Used for removal of multiple effects with matching flag
  ************************************************************************/
 
-void CLuaBaseEntity::delStatusEffectsByFlag(uint32 flag, const sol::object& silent)
+void CLuaBaseEntity::delStatusEffectsByFlag(xi::StatusEffectFlag flag, const sol::object& silent)
 {
     if (m_PBaseEntity->objtype == TYPE_NPC)
     {
@@ -14687,7 +14686,7 @@ void CLuaBaseEntity::delStatusEffectsByFlag(uint32 flag, const sol::object& sile
 
     auto removalNotice = (silent.is<bool>() && silent.as<bool>()) ? EffectNotice::Silent : EffectNotice::ShowMessage;
 
-    PBattleEntity->StatusEffectContainer->DelStatusEffectsByFlag(static_cast<xi::StatusEffectFlag>(flag), removalNotice);
+    PBattleEntity->StatusEffectContainer->DelStatusEffectsByFlag(flag, removalNotice);
 }
 
 /************************************************************************
@@ -14779,7 +14778,7 @@ auto CLuaBaseEntity::eraseAllStatusEffect() -> uint8
  *  Notes   : Can specify which type to remove, if Dispelable
  ************************************************************************/
 
-auto CLuaBaseEntity::dispelStatusEffect(const sol::object& flagObj) -> int32
+auto CLuaBaseEntity::dispelStatusEffect(sol::optional<xi::StatusEffectFlag> flag) -> int32
 {
     if (m_PBaseEntity->objtype == TYPE_NPC)
     {
@@ -14789,9 +14788,7 @@ auto CLuaBaseEntity::dispelStatusEffect(const sol::object& flagObj) -> int32
 
     auto* PBattleEntity = static_cast<CBattleEntity*>(m_PBaseEntity);
 
-    uint32 flag = flagObj.is<uint32>() ? flagObj.as<uint32>() : (uint32)xi::StatusEffectFlag::Dispelable;
-
-    return static_cast<int32>(PBattleEntity->StatusEffectContainer->DispelStatusEffect(static_cast<xi::StatusEffectFlag>(flag)));
+    return static_cast<int32>(PBattleEntity->StatusEffectContainer->DispelStatusEffect(flag.value_or(xi::StatusEffectFlag::Dispelable)));
 }
 
 /************************************************************************
@@ -14801,7 +14798,7 @@ auto CLuaBaseEntity::dispelStatusEffect(const sol::object& flagObj) -> int32
  *  Notes   : Can specify which types to remove, if Dispelable
  ************************************************************************/
 
-auto CLuaBaseEntity::dispelAllStatusEffect(const sol::object& flagObj) -> uint8
+auto CLuaBaseEntity::dispelAllStatusEffect(sol::optional<xi::StatusEffectFlag> flag) -> uint8
 {
     if (m_PBaseEntity->objtype == TYPE_NPC)
     {
@@ -14811,9 +14808,7 @@ auto CLuaBaseEntity::dispelAllStatusEffect(const sol::object& flagObj) -> uint8
 
     auto* PBattleEntity = static_cast<CBattleEntity*>(m_PBaseEntity);
 
-    uint32 flag = flagObj.is<uint32>() ? flagObj.as<uint32>() : (uint32)xi::StatusEffectFlag::Dispelable;
-
-    return PBattleEntity->StatusEffectContainer->DispelAllStatusEffect(static_cast<xi::StatusEffectFlag>(flag));
+    return PBattleEntity->StatusEffectContainer->DispelAllStatusEffect(flag.value_or(xi::StatusEffectFlag::Dispelable));
 }
 
 /************************************************************************
@@ -14823,7 +14818,7 @@ auto CLuaBaseEntity::dispelAllStatusEffect(const sol::object& flagObj) -> uint8
  *  Notes   :
  ************************************************************************/
 
-auto CLuaBaseEntity::stealStatusEffect(CLuaBaseEntity* PTargetEntity, const sol::object& flagObj, const sol::object& silentObj) -> uint16
+auto CLuaBaseEntity::stealStatusEffect(CLuaBaseEntity* PTargetEntity, sol::optional<xi::StatusEffectFlag> flag, const sol::object& silentObj) -> uint16
 {
     if (m_PBaseEntity->objtype == TYPE_NPC)
     {
@@ -14839,10 +14834,9 @@ auto CLuaBaseEntity::stealStatusEffect(CLuaBaseEntity* PTargetEntity, const sol:
         return 0;
     }
 
-    uint32 flag          = flagObj.is<uint32>() ? flagObj.as<uint32>() : (uint32)xi::StatusEffectFlag::Dispelable;
-    auto   removalNotice = (silentObj.is<bool>() && silentObj.as<bool>()) ? EffectNotice::Silent : EffectNotice::ShowMessage;
+    auto removalNotice = (silentObj.is<bool>() && silentObj.as<bool>()) ? EffectNotice::Silent : EffectNotice::ShowMessage;
 
-    if (auto PStatusEffect = PTargetBattleEntity->StatusEffectContainer->StealStatusEffect(static_cast<xi::StatusEffectFlag>(flag), removalNotice))
+    if (auto PStatusEffect = PTargetBattleEntity->StatusEffectContainer->StealStatusEffect(flag.value_or(xi::StatusEffectFlag::Dispelable), removalNotice))
     {
         const auto stolenId = static_cast<uint16>(PStatusEffect->GetStatusID());
 

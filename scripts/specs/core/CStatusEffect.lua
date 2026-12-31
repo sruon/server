@@ -114,23 +114,23 @@ end
 function CStatusEffect:getEffectFlags()
 end
 
----@param flags integer
+---@param flags xi.effectFlag|integer
 ---@return nil
 function CStatusEffect:setEffectFlags(flags)
 end
 
----@param flag integer
+---@param flag xi.effectFlag|integer
 ---@return nil
 function CStatusEffect:addEffectFlag(flag)
 end
 
----@param flag integer
+---@param flag xi.effectFlag|integer
 ---@return nil
 function CStatusEffect:delEffectFlag(flag)
 end
 
 ---@nodiscard
----@param flag integer
+---@param flag xi.effectFlag|integer
 ---@return boolean
 function CStatusEffect:hasEffectFlag(flag)
 end

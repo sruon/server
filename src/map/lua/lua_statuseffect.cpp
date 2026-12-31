@@ -231,29 +231,29 @@ void CLuaStatusEffect::addMod(xi::Mod mod, int16 amount)
 
 //======================================================//
 
-auto CLuaStatusEffect::getEffectFlags() -> uint32
+auto CLuaStatusEffect::getEffectFlags() -> xi::StatusEffectFlag
 {
-    return static_cast<uint32>(m_PLuaStatusEffect->GetEffectFlags());
+    return m_PLuaStatusEffect->GetEffectFlags();
 }
 
-void CLuaStatusEffect::setEffectFlags(uint32 flags)
+void CLuaStatusEffect::setEffectFlags(xi::StatusEffectFlag flags)
 {
-    m_PLuaStatusEffect->SetEffectFlags(static_cast<xi::StatusEffectFlag>(flags));
+    m_PLuaStatusEffect->SetEffectFlags(flags);
 }
 
-void CLuaStatusEffect::addEffectFlag(uint32 flag)
+void CLuaStatusEffect::addEffectFlag(xi::StatusEffectFlag flag)
 {
-    m_PLuaStatusEffect->AddEffectFlag(static_cast<xi::StatusEffectFlag>(flag));
+    m_PLuaStatusEffect->AddEffectFlag(flag);
 }
 
-void CLuaStatusEffect::delEffectFlag(uint32 flag)
+void CLuaStatusEffect::delEffectFlag(xi::StatusEffectFlag flag)
 {
-    m_PLuaStatusEffect->DelEffectFlag(static_cast<xi::StatusEffectFlag>(flag));
+    m_PLuaStatusEffect->DelEffectFlag(flag);
 }
 
-auto CLuaStatusEffect::hasEffectFlag(uint32 flag) -> bool
+auto CLuaStatusEffect::hasEffectFlag(xi::StatusEffectFlag flag) -> bool
 {
-    return m_PLuaStatusEffect->HasEffectFlag(static_cast<xi::StatusEffectFlag>(flag));
+    return m_PLuaStatusEffect->HasEffectFlag(flag);
 }
 
 auto CLuaStatusEffect::getIcon() -> uint16

@@ -3076,9 +3076,9 @@ function CBaseEntity:hasStatusEffect(StatusID, SubType)
 end
 
 ---@nodiscard
----@param StatusID integer
+---@param flag xi.effectFlag|integer
 ---@return boolean
-function CBaseEntity:hasStatusEffectByFlag(StatusID)
+function CBaseEntity:hasStatusEffectByFlag(flag)
 end
 
 ---@nodiscard
@@ -3088,7 +3088,7 @@ function CBaseEntity:countEffect(StatusID)
 end
 
 ---@nodiscard
----@param flag integer
+---@param flag xi.effectFlag|integer
 ---@return integer
 function CBaseEntity:countEffectWithFlag(flag)
 end
@@ -3101,7 +3101,7 @@ end
 function CBaseEntity:delStatusEffect(StatusID, SubType, SourceType, SourceTypeParam)
 end
 
----@param flag integer
+---@param flag xi.effectFlag|integer
 ---@param silent boolean?
 ---@return nil
 function CBaseEntity:delStatusEffectsByFlag(flag, silent)
@@ -3125,21 +3125,21 @@ end
 function CBaseEntity:eraseAllStatusEffect()
 end
 
----@param flagObj integer?
+---@param flag xi.effectFlag|integer?
 ---@return integer
-function CBaseEntity:dispelStatusEffect(flagObj)
+function CBaseEntity:dispelStatusEffect(flag)
 end
 
----@param flagObj integer?
+---@param flag xi.effectFlag|integer?
 ---@return integer
-function CBaseEntity:dispelAllStatusEffect(flagObj)
+function CBaseEntity:dispelAllStatusEffect(flag)
 end
 
 ---@param PTargetEntity CBaseEntity
----@param flagObj integer?
+---@param flag xi.effectFlag|integer?
 ---@param silentObj boolean?
 ---@return integer
-function CBaseEntity:stealStatusEffect(PTargetEntity, flagObj, silentObj)
+function CBaseEntity:stealStatusEffect(PTargetEntity, flag, silentObj)
 end
 
 ---@param type xi.mod

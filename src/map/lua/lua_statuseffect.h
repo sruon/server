@@ -75,11 +75,11 @@ public:
     void resetStartTime();
 
     void addMod(xi::Mod mod, int16 amount);
-    auto getEffectFlags() -> uint32;
-    void setEffectFlags(uint32 flags);
-    void addEffectFlag(uint32 flag);
-    void delEffectFlag(uint32 flag);
-    auto hasEffectFlag(uint32 flag) -> bool;
+    auto getEffectFlags() -> xi::StatusEffectFlag;
+    void setEffectFlags(xi::StatusEffectFlag flags);
+    void addEffectFlag(xi::StatusEffectFlag flag);
+    void delEffectFlag(xi::StatusEffectFlag flag);
+    auto hasEffectFlag(xi::StatusEffectFlag flag) -> bool;
 
     auto operator==(const CLuaStatusEffect& other) const -> bool
     {
