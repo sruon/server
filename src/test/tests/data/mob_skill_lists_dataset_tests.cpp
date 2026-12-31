@@ -59,7 +59,6 @@ TEST_CASE("mob_skill_lists: reads the lists in data/mob_skill_lists.yaml", "[dat
     CHECK(std::ranges::is_sorted(lists.Lists, {}, &xi::data::MobSkillListData::Id));
 
     const auto& adamantoise = findList(lists, xi::MobSkillList::Adamantoise);
-    CHECK(std::to_underlying(adamantoise.Id) == 2);
     CHECK(adamantoise.Skills == std::vector{
                                     xi::MobSkill::TortoiseSong1,
                                     xi::MobSkill::HeadButtTurtle1,

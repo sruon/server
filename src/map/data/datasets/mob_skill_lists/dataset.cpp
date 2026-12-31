@@ -38,19 +38,11 @@ auto Dataset::decode(const std::string_view text) -> Records
 {
     const auto document = yaml::read<YamlDocument>(text);
 
-    Records                    records;
-    std::unordered_set<uint16> listIds;
-
+    Records records;
     for (const auto& [key, source] : document.mob_skill_lists)
     {
-        yaml::verifyNamedMapEntry<xi::MobSkillList>(key, source.id);
-        if (!listIds.insert(source.id).second)
-        {
-            throw std::runtime_error(fmt::format("mob skill list ID {} is used twice", source.id));
-        }
-
         MobSkillListData record{
-            .Id = static_cast<xi::MobSkillList>(source.id),
+            .Id = yaml::resolveNamedMapEntry<xi::MobSkillList>(key),
         };
 
         std::unordered_set<xi::MobSkill> skills;

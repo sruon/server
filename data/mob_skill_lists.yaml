@@ -2,7 +2,9 @@
 
 meta:
   enum:
-    - cpp:
+    # Ids are numbered in file order at build time: never store them in the DB, exdata or packets.
+    - ids: generated
+      cpp:
         underlying: uint16_t
         class:      MobSkillList
       lua:
@@ -14,9 +16,7 @@ meta:
 # A mob with ATTACK_SKILL_LIST takes its attack range from the first skill.
 # Trusts set up their TP moves in this order.
 mob_skill_lists:
-  # 1: Acrolith
   adamantoise:
-    id: 2
     skills:
       - tortoise_song_1
       - head_butt_turtle_1
@@ -26,7 +26,6 @@ mob_skill_lists:
       - aqua_breath_1
 
   aern:
-    id: 3
     skills:
       - wing_thrust
       - auroral_wind
@@ -36,7 +35,6 @@ mob_skill_lists:
       - sideswipe
 
   ahriman:
-    id: 4
     skills:
       - blindeye_1
       - eyes_on_me_1
@@ -48,14 +46,12 @@ mob_skill_lists:
       - level_5_petrify_1
 
   amoeban:
-    id: 5
     skills:
       - osmosis
       - vacuole_discharge
       # - 2633 # mob skill 2633 is not defined
 
   amphiptere:
-    id: 6
     skills:
       - tail_lash
       - bloody_beak
@@ -65,83 +61,66 @@ mob_skill_lists:
       - calamitous_wind
 
   animated_weapon_archery:
-    id: 7
     skills:
       - namas_arrow_1200
 
   animated_weapon_axe:
-    id: 8
     skills:
       - onslaught_1192
 
   animated_weapon_club:
-    id: 9
     skills:
       - randgrith
 
   animated_weapon_dagger:
-    id: 11
     skills:
       - mercy_stroke_1189
 
   animated_weapon_greataxe:
-    id: 12
     skills:
       - metatron_torment_1193
 
   animated_weapon_greatkatana:
-    id: 13
     skills:
       - tachi_kaiten_1197
 
   animated_weapon_greatsword:
-    id: 14
     skills:
       - scourge_1191
 
   animated_weapon_handtohand:
-    id: 15
     skills:
       - final_heaven_1188
 
-  # 16: Animated Horn
   animated_weapon_katana:
-    id: 17
     skills:
       - blade_metsu_1196
 
   animated_weapon_marksmanship:
-    id: 18
     skills:
       - coronach_1201
 
   animated_weapon_polearm:
-    id: 19
     skills:
       - geirskogul_1195
 
   animated_weapon_scythe:
-    id: 20
     skills:
       - catastrophe_1194
 
   demoiselle_desolee:
-    id: 21
     skills:
       - cursed_sphere_1
 
   animated_weapon_staff:
-    id: 23
     skills:
       - gate_of_tartarus_1199
 
   animated_weapon_sword:
-    id: 24
     skills:
       - knights_of_round_1190
 
   antica:
-    id: 25
     skills:
       - spikeball
       - shoulder_slam
@@ -153,7 +132,6 @@ mob_skill_lists:
       - jamming_wave
 
   antlion:
-    id: 26
     skills:
       - sandblast_1
       - sandpit_1
@@ -161,7 +139,6 @@ mob_skill_lists:
       - mandibular_bite_1
 
   apkallu:
-    id: 27
     skills:
       - yawn
       - wing_slap
@@ -171,17 +148,14 @@ mob_skill_lists:
 
   # 28 - 31: Automaton
   acolnahuacatl:
-    id: 32
     skills:
       - chaotic_eye_1
 
   splacknuck:
-    id: 33
     skills:
       - nimble_snap
 
   avatar_carbuncle:
-    id: 34
     skills:
       - healing_ruby
       - poison_nails
@@ -192,7 +166,6 @@ mob_skill_lists:
       - searing_light_1
 
   # avatar_diabolos:
-  #   id: 35
   #   skills:
   #     - camisado
   #     - noctoshield
@@ -200,7 +173,6 @@ mob_skill_lists:
   #     - nightmare
 
   avatar_ifrit_misc:
-    id: 38
     skills:
       - punch
       - fire_ii
@@ -212,14 +184,12 @@ mob_skill_lists:
       - meteor_strike
 
   ixion_melee:
-    id: 39
     skills:
       - di_horn_attack
       - di_bite_attack
       - di_kick_attack
 
   # avatar_odin:
-  #   id: 41
   #   skills:
   #     - zantetsuken
   #     - 2556 # mob skill 2556 is not defined
@@ -229,9 +199,7 @@ mob_skill_lists:
   #     - 2560 # mob skill 2560 is not defined
   #     - 2561 # mob skill 2561 is not defined
 
-  # 42: Dark Rider
   avatar_shiva_misc:
-    id: 44
     skills:
       - axe_kick
       - blizzard_ii
@@ -243,26 +211,22 @@ mob_skill_lists:
       - heavenly_strike
 
   bat:
-    id: 46
     skills:
       - ultrasonics_1
       - blood_drain_1
 
   bats:
-    id: 47
     skills:
       - sonic_boom_1
       - jet_stream_1
 
   bee:
-    id: 48
     skills:
       - sharp_sting
       - pollen
       - final_sting
 
   beetle:
-    id: 49
     skills:
       - power_attack_1
       - hi_freq_field_1
@@ -271,13 +235,11 @@ mob_skill_lists:
       - spoil_1
 
   gloom_eye:
-    id: 50
     skills:
       - blindeye_1
       - eyes_on_me_1
 
   behemoth:
-    id: 51
     skills:
       - wild_horn
       - thunderbolt_behemoth
@@ -288,7 +250,6 @@ mob_skill_lists:
       # - final_meteor
 
   bhoot:
-    id: 52
     skills:
       - grave_reel
       - ectosmash
@@ -299,7 +260,6 @@ mob_skill_lists:
       - perdition
 
   omega:
-    id: 54
     skills:
       - pile_pitch # hyper pulse
       - hyper_pulse # guided missle
@@ -308,19 +268,16 @@ mob_skill_lists:
       - rear_lasers
 
   bird:
-    id: 55
     skills:
       - helldive_1
       - wing_cutter_1
 
   bomb:
-    id: 56
     skills:
       - self_destruct_bomb
       - berserk_bomb
 
   buffalo:
-    id: 57
     skills:
       - rampant_gnaw
       - big_horn
@@ -329,7 +286,6 @@ mob_skill_lists:
       - lowing
 
   bugard:
-    id: 58
     skills:
       - tail_roll
       - tusk
@@ -339,7 +295,6 @@ mob_skill_lists:
       - heavy_bellow
 
   bugbear:
-    id: 59
     skills:
       - heavy_blow
       - heavy_whisk
@@ -348,7 +303,6 @@ mob_skill_lists:
       - earth_shock
 
   cait_sith:
-    id: 60
     skills:
       - regal_scratch
       - mewing_lullaby
@@ -362,7 +316,6 @@ mob_skill_lists:
       - levelm6_holy
 
   cardian:
-    id: 61
     skills:
       - shuffle
       - double_down
@@ -370,7 +323,6 @@ mob_skill_lists:
       - deal_out
 
   cerberus:
-    id: 62
     skills:
       - lava_spit
       - sulfurous_breath
@@ -380,29 +332,23 @@ mob_skill_lists:
       - gates_of_hades
 
   chariot:
-    id: 63
     skills:
       - diffusion_ray
       - inertia_stream
       - discharge
 
-  # 64: Chigoe
   clionid:
-    id: 65
     skills:
       - acrid_stream
       - rime_spray
 
   clot:
-    id: 66
     skills:
       - fluid_spread
       - fluid_toss
       - digest
 
-  # 67: Clot
   cluster_1:
-    id: 68
     skills:
       - sling_bomb_1
       - formation_attack_1
@@ -415,7 +361,6 @@ mob_skill_lists:
       # - self_destruct_cluster_1_death
 
   cockatrice:
-    id: 70
     skills:
       - hammer_beak
       - poison_pick
@@ -424,20 +369,17 @@ mob_skill_lists:
       - baleful_gaze_cockatrice
 
   coeurl:
-    id: 71
     skills:
       - blaster
       - chaotic_eye_1
 
   colibri:
-    id: 72
     skills:
       - pecking_flurry
       - snatch_morsel
       - feather_tickle
 
   corse:
-    id: 74
     skills:
       - memento_mori
       - silence_seal
@@ -445,7 +387,6 @@ mob_skill_lists:
       - danse_macabre
 
   crab_3:
-    id: 77
     skills:
       - bubble_shower_1
       - bubble_curtain_1
@@ -454,7 +395,6 @@ mob_skill_lists:
       - metallic_body_1
 
   craver:
-    id: 78
     skills:
       - brain_spike
       - empty_thrash_1230
@@ -463,14 +403,12 @@ mob_skill_lists:
       - material_fend
 
   crawler:
-    id: 79
     skills:
       - sticky_thread
       - poison_breath_crawler
       - cocoon
 
   dhalmel:
-    id: 80
     skills:
       - sonic_wave
       - stomping
@@ -480,7 +418,6 @@ mob_skill_lists:
       - healing_breeze
 
   diremite:
-    id: 81
     skills:
       - double_claw_1
       - grapple
@@ -488,7 +425,6 @@ mob_skill_lists:
       - spinning_top_1
 
   djinn:
-    id: 82
     skills:
       - nocturnal_combustion
       - berserk_2217
@@ -496,7 +432,6 @@ mob_skill_lists:
       - dark_wave
 
   doll_1:
-    id: 83
     skills:
       - kartstrahl
       - blitzstrahl
@@ -508,7 +443,6 @@ mob_skill_lists:
       - meltdown
 
   doll_2:
-    id: 84
     skills:
       - kartstrahl
       - blitzstrahl
@@ -520,7 +454,6 @@ mob_skill_lists:
       - meltdown
 
   doll_3:
-    id: 85
     skills:
       - kartstrahl
       - blitzstrahl
@@ -532,7 +465,6 @@ mob_skill_lists:
       - meltdown
 
   doomed:
-    id: 86
     skills:
       - whip_tongue
       - acid_breath
@@ -542,7 +474,6 @@ mob_skill_lists:
       - abyss_blast
 
   dragon:
-    id: 87
     skills:
       - flame_breath
       - poison_breath_dragon_1 # Poison Breath
@@ -556,7 +487,6 @@ mob_skill_lists:
       - lodesong_1
 
   bloody_bones_1:
-    id: 88
     skills:
       - horror_cloud
       - black_cloud
@@ -564,7 +494,6 @@ mob_skill_lists:
       - malediction
 
   bloody_bones_2:
-    id: 89
     skills:
       - horror_cloud
       - black_cloud
@@ -572,7 +501,6 @@ mob_skill_lists:
       - malediction
 
   dvergr:
-    id: 90
     skills:
       - hellsnap
       - hellclap
@@ -583,7 +511,6 @@ mob_skill_lists:
       - thundris_shriek
 
   pandemonium_lamp:
-    id: 91
     skills:
       - hellsnap
       - hellclap
@@ -593,31 +520,26 @@ mob_skill_lists:
       - thundris_shriek
 
   dynamis_statue_goblin:
-    id: 92
     skills:
       - seismostomp_1114
       - torpid_glare
 
   dynamis_statue_orc:
-    id: 93
     skills:
       - seismostomp
       - numbing_glare
 
   dynamis_statue_quadav:
-    id: 94
     skills:
       - seismostomp_1116
       - lead_breath
 
   dynamis_statue_yagudo:
-    id: 95
     skills:
       - seismostomp_1112
       - tormentful_glare
 
   ice_lizard:
-    id: 97
     skills:
       - tail_blow_1
       - blockhead_1
@@ -629,7 +551,6 @@ mob_skill_lists:
       - snowball
 
   eft:
-    id: 98
     skills:
       - toxic_spit
       - geist_wall
@@ -637,23 +558,19 @@ mob_skill_lists:
       - nimble_snap
       - cyclotail
 
-  # 99 to 106: Elementals
   eruca_1:
-    id: 107
     skills:
       - sticky_thread
       - cocoon
       - incinerate
 
   eruca_2:
-    id: 108
     skills:
       - sticky_thread
       - cocoon
       - incinerate
 
   euvhi:
-    id: 109
     skills:
       - vertical_cleave
       - efflorescent_foetor
@@ -664,13 +581,11 @@ mob_skill_lists:
       - nutrient_absorption
 
   evil_weapon:
-    id: 110
     skills:
       - smite_of_rage
       - whirl_of_rage
 
   flan:
-    id: 112
     skills:
       - amplification
       - boiling_point
@@ -678,20 +593,17 @@ mob_skill_lists:
       - synergism
 
   fly_1:
-    id: 113
     skills:
       - cursed_sphere_1
       - venom_1
 
   flytrap:
-    id: 114
     skills:
       - soporific
       - palsy_pollen
       - gloeosuccus
 
   fomor_1:
-    id: 115
     skills:
       - shackled_fists
       - foxfire
@@ -703,7 +615,6 @@ mob_skill_lists:
       - barbed_crescent
 
   funguar:
-    id: 116
     skills:
       - frogkick_1
       - spore_1
@@ -713,22 +624,18 @@ mob_skill_lists:
       - silence_gas_1
       - dark_spore_1
 
-  # 117: Gruesome Gargouille
   gargoyle_1:
-    id: 117
     skills:
       - dark_orb
       - dark_mist
 
   gargoyle_2:
-    id: 118
     skills:
       - triumphant_roar
       - terror_eye
       - bloody_claw
 
   gear:
-    id: 120
     skills:
       - artificial_gravity
       - antigravity
@@ -736,7 +643,6 @@ mob_skill_lists:
       - restoral
 
   ghost:
-    id: 121
     skills:
       - grave_reel
       - ectosmash
@@ -746,7 +652,6 @@ mob_skill_lists:
       - dark_sphere
 
   ghrah_1:
-    id: 122
     skills:
       - actinic_burst
       - core_meltdown
@@ -756,13 +661,11 @@ mob_skill_lists:
       - sickle_slash
 
   ghrah_3:
-    id: 124
     skills:
       - actinic_burst
       - vorpal_blade_ghrah
 
   giant_bird:
-    id: 125
     skills:
       - blind_vortex
       - giga_scream # Triple Attack
@@ -771,7 +674,6 @@ mob_skill_lists:
       - stormwind_403
 
   gigas_armed_lightning:
-    id: 126
     skills:
       - lightning_roar
       - impact_roar_1
@@ -779,7 +681,6 @@ mob_skill_lists:
       - power_attack_armed_1
 
   gigas_unarmed_lightning:
-    id: 127
     skills:
       - lightning_roar
       - impact_roar_1
@@ -787,7 +688,6 @@ mob_skill_lists:
       - power_attack_unarmed
 
   gigas_armed_ice:
-    id: 128
     skills:
       - ice_roar_1
       - impact_roar_1
@@ -795,7 +695,6 @@ mob_skill_lists:
       - power_attack_armed_1
 
   gigas_unarmed_ice:
-    id: 129
     skills:
       - ice_roar_1
       - impact_roar_1
@@ -803,7 +702,6 @@ mob_skill_lists:
       - power_attack_unarmed
 
   gnat:
-    id: 131
     skills:
       - insipid_nip
       - pandemic_nip
@@ -811,7 +709,6 @@ mob_skill_lists:
       - cimicine_discharge
 
   gnole:
-    id: 132
     skills:
       - fevered_pitch
       - call_of_the_moon_up
@@ -822,14 +719,12 @@ mob_skill_lists:
       - asuran_claws
 
   goblin:
-    id: 133
     skills:
       - goblin_rush
       - bomb_toss_1
       - bomb_toss_suicide
 
   golem:
-    id: 135
     skills:
       - crystal_shield
       - heavy_strike
@@ -842,7 +737,6 @@ mob_skill_lists:
       - crystal_weapon_wind_1
 
   goobbue:
-    id: 136
     skills:
       - blow
       - beatdown
@@ -851,7 +745,6 @@ mob_skill_lists:
       - antiphase
 
   gorger:
-    id: 137
     skills:
       - quadratic_continuum
       - spirit_absorption_gorger
@@ -860,7 +753,6 @@ mob_skill_lists:
       - promyvion_barrier
 
   gorger_nm:
-    id: 138
     skills:
       - quadratic_continuum_2
       - spirit_absorption_gorger_2
@@ -870,14 +762,12 @@ mob_skill_lists:
       - fission
 
   hecteyes:
-    id: 139
     skills:
       - death_ray
       - hex_eye
       - catharsis
 
   hippogryph:
-    id: 140
     skills:
       - back_heel_1
       - jettatura_1
@@ -886,7 +776,6 @@ mob_skill_lists:
       - fantod_1
 
   hippogryph_nm:
-    id: 141
     skills:
       - back_heel_1
       - jettatura_1
@@ -896,7 +785,6 @@ mob_skill_lists:
       - hoof_volley
 
   hound_1:
-    id: 142
     skills:
       - howling
       - poison_breath_hound
@@ -906,7 +794,6 @@ mob_skill_lists:
       - methane_breath
 
   hound_2:
-    id: 143
     skills:
       - howling
       - poison_breath_hound
@@ -916,7 +803,6 @@ mob_skill_lists:
       - methane_breath
 
   hpemde:
-    id: 144
     skills:
       - tail_thrust
       - temporal_shift
@@ -924,9 +810,7 @@ mob_skill_lists:
       - rapid_molt
       - ichor_stream
 
-  # 145: Humanoid
   gowam:
-    id: 146
     skills:
       - burning_blade_1
       - flat_blade_1 # flat balde
@@ -935,10 +819,7 @@ mob_skill_lists:
       - circle_blade_1
       - vorpal_blade_1
 
-  # 147: Humanoid-Galka
-
   humanoid_hume:
-    id: 149
     skills:
       - amatsu_torimai
       - amatsu_kazakiri
@@ -949,7 +830,6 @@ mob_skill_lists:
       - oisoya
 
   gears3:
-    id: 150
     skills:
       - artificial_gravity_3
       - antigravity_3
@@ -958,7 +838,6 @@ mob_skill_lists:
       - heavy_armature
 
   gears2:
-    id: 151
     skills:
       - artificial_gravity_2
       - antigravity_2
@@ -967,7 +846,6 @@ mob_skill_lists:
       - restoral_2061
 
   gears1:
-    id: 152
     skills:
       - artificial_gravity_1
       - antigravity_1
@@ -975,15 +853,12 @@ mob_skill_lists:
       - heavy_armature
       - restoral_2062
 
-  # 153 to 154: taken by random mobs?
   asterion_50:
-    id: 155
     skills:
       - back_swish_1
       - frightful_roar_1
 
   asterion_0:
-    id: 156
     skills:
       - back_swish_1
       - mow_1
@@ -991,7 +866,6 @@ mob_skill_lists:
       - mortal_ray_1
 
   coeurl_cop:
-    id: 161
     skills:
       - petrifactive_breath
       - pounce
@@ -1001,14 +875,12 @@ mob_skill_lists:
       - frenzied_rage_1
 
   coeurl_wotg:
-    id: 162
     skills:
       - charged_whisker
       - blaster
       - chaotic_eye_1
 
   hydra:
-    id: 164
     skills:
       - pyric_blast
       - pyric_bulwark
@@ -1020,14 +892,12 @@ mob_skill_lists:
       - nerve_gas
 
   imp:
-    id: 165
     skills:
       - abrasive_tantara
       - deafening_tantara
       - frenetic_rip
 
   karakul:
-    id: 167
     skills:
       - lamb_chop_1
       - rage_1
@@ -1036,7 +906,6 @@ mob_skill_lists:
       - feeble_bleat
 
   khimaira:
-    id: 168
     skills:
       - tenebrous_mist
       - thunderstrike
@@ -1048,14 +917,12 @@ mob_skill_lists:
       # - 2698 # mob skill 2698 is not defined
 
   kindred_1:
-    id: 169
     skills:
       - soul_drain
       - hecatomb_wave
       - demonic_howl
 
   ladybug_day:
-    id: 170
     skills:
       - sudden_lunge
       - noisome_powder
@@ -1063,7 +930,6 @@ mob_skill_lists:
       - spiral_spin
 
   lamiae:
-    id: 171
     skills:
       - gusting_gouge
       - hysteric_barrage
@@ -1083,7 +949,6 @@ mob_skill_lists:
       # - tidal_slash
 
   leech_1:
-    id: 172
     skills:
       - suction
       - acid_mist
@@ -1095,13 +960,11 @@ mob_skill_lists:
       - brain_drain
 
   limule:
-    id: 173
     skills:
       - blazing_bound
       - molting_burst
 
   lizard:
-    id: 174
     skills:
       - tail_blow_1
       - fireball_1
@@ -1113,7 +976,6 @@ mob_skill_lists:
       - secretion_1
 
   magic_pot:
-    id: 175
     skills:
       - double_ray
       - spinning_attack_pot
@@ -1123,7 +985,6 @@ mob_skill_lists:
       - battery_charge
 
   mamool_ja:
-    id: 176
     skills:
       - forceful_blow
       - somersault_kick_1
@@ -1136,7 +997,6 @@ mob_skill_lists:
       - rushing_stab
 
   mamool_ja_mage:
-    id: 177
     skills:
       - rushing_drub
       - forceful_blow_2
@@ -1146,7 +1006,6 @@ mob_skill_lists:
       - stave_toss_1
 
   mandragora:
-    id: 178
     skills:
       - head_butt_1
       - dream_flower_1
@@ -1156,7 +1015,6 @@ mob_skill_lists:
       - scream_1
 
   manticore:
-    id: 179
     skills:
       - deadly_hold_1
       - tail_swing_1
@@ -1167,7 +1025,6 @@ mob_skill_lists:
       - great_whirlwind_1
 
   marid_1:
-    id: 180
     skills:
       - barrier_tusk
       - onrush
@@ -1177,12 +1034,10 @@ mob_skill_lists:
       # - proboscis_shower
 
   memory_receptacle:
-    id: 181
     skills:
       - empty_seed
 
   merrow:
-    id: 182
     skills:
       - gusting_gouge_1765
       - hysteric_barrage_1766
@@ -1195,12 +1050,10 @@ mob_skill_lists:
       - tidal_slash
 
   mimic:
-    id: 183
     skills:
       - death_trap_588
 
   moblin:
-    id: 184
     skills:
       - frypan_1
       - smokebomb_1
@@ -1211,9 +1064,7 @@ mob_skill_lists:
       - paralysis_shower_2
       - goblin_rush_2
 
-  # 185: Moogle
   morbol:
-    id: 186
     skills:
       - impale_bind # Impale
       - vampiric_lash
@@ -1221,13 +1072,11 @@ mob_skill_lists:
       - sweet_breath
 
   murex:
-    id: 187
     skills:
       - benthic_typhoon
       # - 2630 # mob skill 2630 is not defined
 
   opo_opo:
-    id: 188
     skills:
       - vicious_claw
       - stone_throw
@@ -1238,7 +1087,6 @@ mob_skill_lists:
       - magic_fruit
 
   orc:
-    id: 189
     skills:
       - aerial_wheel
       - shoulder_tackle_2
@@ -1248,7 +1096,6 @@ mob_skill_lists:
       - howl_766
 
   orcish_warmachine:
-    id: 190
     skills:
       - burst
       - flame_arrow
@@ -1257,7 +1104,6 @@ mob_skill_lists:
       - fountain
 
   orobon:
-    id: 191
     skills:
       - gnash
       - vile_belch
@@ -1266,7 +1112,6 @@ mob_skill_lists:
       - seaspray
 
   peiste:
-    id: 192
     skills:
       - aqua_fortis
       - regurgitation
@@ -1275,7 +1120,6 @@ mob_skill_lists:
       - grim_glower
 
   pet_wyvern:
-    id: 193
     skills:
       - healing_breath_i
       - healing_breath_ii
@@ -1291,7 +1135,6 @@ mob_skill_lists:
       - pet_hydro_breath
 
   phuabo:
-    id: 194
     skills:
       - aerial_collision
       - vapor_spray
@@ -1301,7 +1144,6 @@ mob_skill_lists:
       - plasma_charge
 
   pixie:
-    id: 195
     skills:
       - zephyr_arrow
       - lethe_arrows
@@ -1313,7 +1155,6 @@ mob_skill_lists:
       - cyclonic_torrent
 
   poroggo:
-    id: 196
     skills:
       - frog_song
       - magic_hammer
@@ -1322,7 +1163,6 @@ mob_skill_lists:
       - providence
 
   pugil:
-    id: 197
     skills:
       - intimidate
       - aqua_ball
@@ -1332,7 +1172,6 @@ mob_skill_lists:
       - water_shield
 
   puk:
-    id: 198
     skills:
       - crosswind
       - wind_shear
@@ -1340,7 +1179,6 @@ mob_skill_lists:
       - zephyr_mantle
 
   qiqirn:
-    id: 199
     skills:
       - kibosh
       - cutpurse
@@ -1348,7 +1186,6 @@ mob_skill_lists:
       - faze
 
   quadav_1:
-    id: 200
     skills:
       - ore_toss
       - head_butt_quadav
@@ -1357,7 +1194,6 @@ mob_skill_lists:
       - howl_762
 
   quadav_2:
-    id: 201
     skills:
       - ore_toss
       - head_butt_quadav
@@ -1366,7 +1202,6 @@ mob_skill_lists:
       - howl_762
 
   quadav_3:
-    id: 202
     skills:
       - ore_toss
       - head_butt_quadav
@@ -1375,7 +1210,6 @@ mob_skill_lists:
       - howl_762
 
   qutrub_1:
-    id: 203
     skills:
       - spinal_cleave
       - mangle
@@ -1385,7 +1219,6 @@ mob_skill_lists:
       - fortifying_wail
 
   qutrub_3:
-    id: 205
     skills:
       - spinal_cleave
       - mangle
@@ -1395,14 +1228,12 @@ mob_skill_lists:
       - fortifying_wail
 
   rabbit:
-    id: 206
     skills:
       - foot_kick_1
       - dust_cloud_1
       - whirl_claws_1
 
   rafflesia:
-    id: 207
     skills:
       - seedspray
       - viscid_emission
@@ -1411,7 +1242,6 @@ mob_skill_lists:
       - bloody_caress
 
   ram:
-    id: 208
     skills:
       - rage_2
       - ram_charge
@@ -1420,7 +1250,6 @@ mob_skill_lists:
       - petribreath
 
   rampart:
-    id: 209
     skills:
       - roller_chain
       - choke_chain
@@ -1429,7 +1258,6 @@ mob_skill_lists:
       - astral_gate
 
   raptor_1:
-    id: 210
     skills:
       - ripper_fang
       - foul_breath_1
@@ -1437,7 +1265,6 @@ mob_skill_lists:
       - scythe_tail_1
 
   ruszor:
-    id: 211
     skills:
       - severing_fang
       - sub_zero_smash
@@ -1446,14 +1273,12 @@ mob_skill_lists:
       - hydro_wave
 
   sabotender:
-    id: 212
     skills:
       - needleshot_1
       - thousand_needles_1
       - photosynthesis_sabotender
 
   sahagin:
-    id: 213
     skills:
       - hydro_ball
       - bubble_armor
@@ -1461,28 +1286,24 @@ mob_skill_lists:
       - spinning_fin
 
   sandworm_1:
-    id: 214
     skills:
       - extreme_purgation
       - desiccation
       - doomvoid
 
   sandworm_2:
-    id: 215
     skills:
       - dustvoid
       - slaverous_gale
       - aeolian_void
 
   sapling:
-    id: 216
     skills:
       - sprout_spin
       - slumber_powder
       - sprout_smack
 
   scorpion:
-    id: 217
     skills:
       - numbing_breath
       - cold_breath
@@ -1494,7 +1315,6 @@ mob_skill_lists:
       - sharp_strike
 
   sea_monk:
-    id: 218
     skills:
       - tentacle
       - ink_jet_1
@@ -1505,7 +1325,6 @@ mob_skill_lists:
       - whirlwind
 
   seether:
-    id: 220
     skills:
       - vanity_strike
       - wanion
@@ -1514,17 +1333,14 @@ mob_skill_lists:
       - lamentation
 
   shadow_1:
-    id: 221
     skills:
       - dimensional_death
 
   shadow_3:
-    id: 223
     skills:
       - dimensional_death
 
   bat_cop:
-    id: 224
     skills:
       - ultrasonics_1
       - blood_drain_1
@@ -1532,12 +1348,10 @@ mob_skill_lists:
       - marrow_drain_1
 
   geush_urvan_1:
-    id: 225
     skills:
       - auto_attack_geush
 
   sheep:
-    id: 226
     skills:
       - lamb_chop_1
       - rage_1
@@ -1545,7 +1359,6 @@ mob_skill_lists:
       - sheep_song_1
 
   skeleton:
-    id: 227
     skills:
       - hell_slash
       - horror_cloud
@@ -1553,28 +1366,24 @@ mob_skill_lists:
       - blood_saber
 
   slime_1:
-    id: 228
     skills:
       - fluid_spread
       - fluid_toss
       - digest
 
   slime_2:
-    id: 229
     skills:
       - fluid_spread
       - fluid_toss
       - digest
 
   slug:
-    id: 231
     skills:
       - fuscous_ooze
       - purulent_ooze
       - corrosive_ooze
 
   snoll:
-    id: 232
     skills:
       - berserk_snoll
       - freeze_rush_1
@@ -1582,7 +1391,6 @@ mob_skill_lists:
       - hypothermal_combustion_1
 
   soulflayer:
-    id: 233
     skills:
       - mind_blast
       - immortal_mind
@@ -1592,7 +1400,6 @@ mob_skill_lists:
       - immortal_anathema
 
   soulflayer_nm:
-    id: 234
     skills:
       - mind_blast
       - immortal_mind
@@ -1603,27 +1410,21 @@ mob_skill_lists:
       - reprobation
 
   spheroid:
-    id: 235
     skills:
       - electromagnetic_field
       - electrocharge
 
   spider:
-    id: 236
     skills:
       - sickle_slash_810
       - acid_spray
       - spider_web
 
-  # Spare ID: 237
-
   thunderclaw_thuban:
-    id: 239
     skills:
       - thunderbolt_raptor # thunderbolt
 
   tauri:
-    id: 240
     skills:
       - triclip_1
       - back_swish_1
@@ -1633,7 +1434,6 @@ mob_skill_lists:
       - unblessed_armor
 
   thinker:
-    id: 241
     skills:
       - empty_cutter_thinker
       - negative_whirl_1
@@ -1646,7 +1446,6 @@ mob_skill_lists:
       - binary_tap
 
   tiger:
-    id: 242
     skills:
       - roar_1
       - razor_fang_1
@@ -1654,7 +1453,6 @@ mob_skill_lists:
       # - disorienting_waul
 
   tonberry:
-    id: 243
     skills:
       - words_of_bane
       - sigh
@@ -1666,7 +1464,6 @@ mob_skill_lists:
       - everyones_rancor
 
   treant:
-    id: 245
     skills:
       - drill_branch
       - pinecone_bomb
@@ -1674,7 +1471,6 @@ mob_skill_lists:
       - entangle
 
   troll:
-    id: 246
     skills:
       - potent_lunge
       - overthrow
@@ -1685,7 +1481,6 @@ mob_skill_lists:
       - zarbzan
 
   armored_troll:
-    id: 247
     skills:
       - potent_lunge_1894
       - overthrow_1895
@@ -1695,22 +1490,18 @@ mob_skill_lists:
       - quake_stomp_1899
 
   pyuu_the_spatemaker:
-    id: 248
     skills:
       - jumping_thrust
 
   bayawak:
-    id: 249
     skills:
       - fireball_1
 
   uragnite_shell:
-    id: 250
     skills:
       - venom_shell_1
 
   uragnite:
-    id: 251
     skills:
       - gas_shell_1
       - palsynyxis_1
@@ -1718,7 +1509,6 @@ mob_skill_lists:
       - suctorial_tentacle_1
 
   vampyr:
-    id: 252
     skills:
       - bloodrake
       - decollation
@@ -1731,7 +1521,6 @@ mob_skill_lists:
       # - minax_glare
 
   wamoura:
-    id: 253
     skills:
       - magma_fan
       - erratic_flutter
@@ -1740,7 +1529,6 @@ mob_skill_lists:
       - exuviation
 
   wamouracampa_strech:
-    id: 254
     skills:
       - amber_scutum
       - vitriolic_spray
@@ -1749,13 +1537,11 @@ mob_skill_lists:
       - vitriolic_shower
 
   wamouracampa_curl:
-    id: 1162
     skills:
       - cannonball
       - heat_barrier
 
   wanderer:
-    id: 255
     skills:
       - vanity_dive
       - empty_beleaguer
@@ -1763,7 +1549,6 @@ mob_skill_lists:
       - aura_of_persistence
 
   weeper:
-    id: 256
     skills:
       - empty_cutter_1217
       - vacuous_osculation
@@ -1779,7 +1564,6 @@ mob_skill_lists:
       - memory_of_dark
 
   wivre:
-    id: 257
     skills:
       - batterhorn_2099
       - clobber_2100
@@ -1788,7 +1572,6 @@ mob_skill_lists:
       - granite_skin_2103
 
   worm:
-    id: 258
     skills:
       - full_force_blow
       - gastric_bomb
@@ -1799,7 +1582,6 @@ mob_skill_lists:
       # - 1889 # mob skill 1889 is not defined
 
   ouryu_wyrm:
-    id: 259
     skills:
       # - 1297 # mob skill 1297 is not defined
       - typhoon_wing
@@ -1812,7 +1594,6 @@ mob_skill_lists:
       - horrid_roar_3_1306
 
   fafnir_wyrm:
-    id: 260
     skills:
       - hurricane_wing_1
       - spike_flail_1 # Alliance only targeting version of Spike Flail
@@ -1821,7 +1602,6 @@ mob_skill_lists:
       - horrid_roar_1
 
   nidhogg_wyrm:
-    id: 263
     skills:
       - absolute_terror_1
       - hurricane_wing # Outside alliance targeting version of Hurricane Wing
@@ -1830,7 +1610,6 @@ mob_skill_lists:
       - horrid_roar_2
 
   wyvern:
-    id: 266
     skills:
       - dispelling_wind
       - deadly_drive
@@ -1841,7 +1620,6 @@ mob_skill_lists:
       - radiant_breath
 
   guivre_wyvern:
-    id: 267
     skills:
       - dispelling_wind
       - deadly_drive
@@ -1851,9 +1629,7 @@ mob_skill_lists:
       - tail_crush
       - radiant_breath
 
-  # 268: Ajattara type Wyvern?
   xzomit:
-    id: 269
     skills:
       - dual_strike
       - siphon_discharge
@@ -1863,7 +1639,6 @@ mob_skill_lists:
       - saline_coat
 
   yagudo:
-    id: 270
     skills:
       - feather_storm
       - double_kick
@@ -1872,7 +1647,6 @@ mob_skill_lists:
       - howl_764
 
   yovra:
-    id: 271
     skills:
       - vitriolic_barrage
       - primal_drill
@@ -1884,7 +1658,6 @@ mob_skill_lists:
       - fluorescence
 
   zdei:
-    id: 272
     skills:
       - reactor_cool
       - optic_induration_charge
@@ -1895,7 +1668,6 @@ mob_skill_lists:
       - reactor_overload
 
   serket:
-    id: 273
     skills:
       - venom_breath_1
       - critical_bite
@@ -1905,10 +1677,7 @@ mob_skill_lists:
       - earthbreaker_1
       - evasion
 
-  # 275: Matamata
-  # 276: Crepuscular Worm
   genbu:
-    id: 277
     skills:
       - head_butt_turtle_1
       - tortoise_stomp_1
@@ -1917,7 +1686,6 @@ mob_skill_lists:
       - aqua_breath_1
 
   seiryu:
-    id: 278
     skills:
       - dispelling_wind
       - deadly_drive
@@ -1928,14 +1696,12 @@ mob_skill_lists:
       - radiant_breath
 
   byakko:
-    id: 279
     skills:
       - roar_1
       - razor_fang_1
       - claw_cyclone_1
 
   suzaku:
-    id: 280
     skills:
       - blind_vortex
       - giga_scream
@@ -1944,7 +1710,6 @@ mob_skill_lists:
       - stormwind_403
 
   kirin:
-    id: 281
     skills:
       - deadly_hold_1
       - tail_swing_1
@@ -1953,9 +1718,7 @@ mob_skill_lists:
       - great_sandstorm_1
       - great_whirlwind_1
 
-  # 284: Oupire
   gulool:
-    id: 285
     skills:
       - rushing_slash
       - decussate
@@ -1964,18 +1727,12 @@ mob_skill_lists:
       - vorpal_wheel
 
   chamrosh:
-    id: 287
     skills:
       - pecking_flurry
       - snatch_morsel
       - feather_tickle
 
-  # 291: Ob
-
-  # 293: Chigre
-
   dextrose:
-    id: 299
     skills:
       - amplification
       - boiling_point
@@ -1984,13 +1741,11 @@ mob_skill_lists:
       - synergism
 
   reacton:
-    id: 300
     skills:
       - self_destruct_bomb
       - berserk_bomb
 
   wulgaru:
-    id: 302
     skills:
       - dismemberment
       - dire_straight
@@ -1998,11 +1753,7 @@ mob_skill_lists:
       - sinker_drill
       - detonating_grip
 
-  # 306: Dea
-  # 307: Kalos_Eunomia
-
   nosferatu:
-    id: 309
     skills:
       - bloodrake
       # - decollation
@@ -2013,7 +1764,6 @@ mob_skill_lists:
       # - nocturnal_servitude
 
   # nuhn:
-  #   id: 312
   #   skills:
   #     - gnash
   #     - vile_belch
@@ -2025,7 +1775,6 @@ mob_skill_lists:
   #     - abominable_belch
 
   pandemonium:
-    id: 316
     skills:
       - hellsnap
       - hellclap
@@ -2036,7 +1785,6 @@ mob_skill_lists:
       - thundris_shriek
 
   avatar_shiva_tbi:
-    id: 319
     skills:
       - sleepga # Trial By Ice, sleepga
       - double_slap # Trial By Ice, double_slap
@@ -2045,7 +1793,6 @@ mob_skill_lists:
       - heavenly_strike # Trial By Ice, heavenly_strike
 
   avatar_ramuh_tbl:
-    id: 320
     skills:
       - thunderspark # Trial By Lightning, thunderspark
       - lightning_armor # Trial By Lightning, lightning_armor
@@ -2054,7 +1801,6 @@ mob_skill_lists:
       - thunderstorm # Trial By Lightning, thunderstorm
 
   avatar_titan_tbe:
-    id: 321
     skills:
       - megalith_throw # Trial By Earth, megalith_throw
       - earthen_ward # Trial By Earth, earthern_ward
@@ -2063,7 +1809,6 @@ mob_skill_lists:
       - geocrush # Trial By Earth, geocrush
 
   avatar_ifrit_tbf:
-    id: 322
     skills:
       - burning_strike # Trial By Fire, burning_strike
       - crimson_howl # Trial By Fire, crimson_howl
@@ -2072,7 +1817,6 @@ mob_skill_lists:
       - meteor_strike # Trial By Fire, meteor_strike
 
   avatar_leviathan_tbw:
-    id: 323
     skills:
       - spring_water # Trial By Water, spring_water
       - slowga # Trial By Water, slowga
@@ -2081,7 +1825,6 @@ mob_skill_lists:
       - grand_fall # Trial By Water, grand_fall
 
   avatar_garuda_tbw:
-    id: 324
     skills:
       - whispering_wind # Trial By Wind, whispering_wind
       - aerial_armor # Trial By Wind, aerial_armor
@@ -2090,7 +1833,6 @@ mob_skill_lists:
       - wind_blade # Trial By Wind, wind_blade
 
   troll_gurfurlur:
-    id: 326
     skills:
       - sledgehammer
       - head_snatch
@@ -2099,9 +1841,7 @@ mob_skill_lists:
       - arcane_stomp
       - pleiades_ray
 
-  # 328: Cottus
   absolute_virtue:
-    id: 329
     skills:
       - wing_thrust
       - auroral_wind
@@ -2113,14 +1853,12 @@ mob_skill_lists:
       - medusa_javelin
 
   maat:
-    id: 335
     skills:
       - tackle_maat
       - dragon_kick_maat
       - asuran_fists_maat
 
   zm4_tonberry:
-    id: 336
     skills:
       - words_of_bane
       - sigh
@@ -2131,7 +1869,6 @@ mob_skill_lists:
       - everyones_grudge
 
   quadav_nm:
-    id: 337
     skills:
       - ore_toss
       - head_butt_quadav
@@ -2140,14 +1877,12 @@ mob_skill_lists:
       - howl_762
 
   twitherym:
-    id: 338
     skills:
       - tempestuous_upheaval
       - slice_n_dice
       - blackout
 
   chapuli:
-    id: 339
     skills:
       - natures_meditation
       - sensilla_blades
@@ -2156,7 +1891,6 @@ mob_skill_lists:
       - orthopterror
 
   mantis:
-    id: 340
     skills:
       - slicing_sickle
       - raptorial_claw
@@ -2165,9 +1899,7 @@ mob_skill_lists:
       - preying_posture
       - dead_prophet
 
-  # 341: Numbing_Blossom
   velkk:
-    id: 342
     skills:
       - glutinous_dart
       - death_spin
@@ -2176,7 +1908,6 @@ mob_skill_lists:
       - jungle_wallop
 
   heartwing:
-    id: 343
     skills:
       - ancestral_banishment
       - heartfelt_aura
@@ -2184,7 +1915,6 @@ mob_skill_lists:
       - crippling_gleam
 
   cracklaw:
-    id: 344
     skills:
       - impenetrable_carapace
       - rending_deluge
@@ -2193,14 +1923,12 @@ mob_skill_lists:
       - riptide_eupnea
 
   bloated_acuex:
-    id: 345
     skills:
       - foul_waters
       - pestilent_plume
       - deadening_haze
 
   marolith:
-    id: 347
     skills:
       - metamorphic_blast
       - enervating_grasp
@@ -2208,12 +1936,10 @@ mob_skill_lists:
       - subduction
 
   geyser:
-    id: 349
     skills:
       - hane_fubuki_3256
 
   iron_giant:
-    id: 350
     skills:
       - turbine_cyclone
       - seismic_impact
@@ -2226,20 +1952,17 @@ mob_skill_lists:
       - area_bombardment
 
   kamlanaut_return_to_delkfutt_tower:
-    id: 351
     skills:
       - great_wheel_1
       - light_blade_1
 
   ark_angel_ev:
-    id: 352
     skills:
       - dominion_slash_1
       - spirits_within
       - vorpal_blade
 
   ark_angel_gk:
-    id: 353
     skills:
       - dragonfall
       - tachi_yukikaze
@@ -2247,28 +1970,24 @@ mob_skill_lists:
       - tachi_kasha
 
   ark_angel_hm:
-    id: 354
     skills:
       - cross_reaver_1
       - circle_blade
       - swift_blade_939
 
   ark_angel_mr:
-    id: 355
     skills:
       - havoc_spiral
       - rampage
       - calamity_941
 
   ark_angel_tt:
-    id: 356
     skills:
       - amon_drive
       - spinning_scythe
       - guillotine
 
   ambush_antlion:
-    id: 357
     skills:
       - sandblast_1
       - sandpit_1
@@ -2285,7 +2004,6 @@ mob_skill_lists:
       # - 2349 # mob skill 2349 is not defined
 
   kindred_2:
-    id: 358
     skills:
       - soul_drain
       - hecatomb_wave
@@ -2294,7 +2012,6 @@ mob_skill_lists:
       - quadrastrike
 
   fomor_2:
-    id: 359
     skills:
       - shackled_fists
       - foxfire
@@ -2306,7 +2023,6 @@ mob_skill_lists:
       - barbed_crescent
 
   yagudo_nm:
-    id: 360
     skills:
       - feather_storm
       - double_kick
@@ -2315,7 +2031,6 @@ mob_skill_lists:
       - howl_764
 
   dynamis_lord:
-    id: 361
     skills:
       - dynamic_implosion
       - transfusion
@@ -2328,7 +2043,6 @@ mob_skill_lists:
       - tera_slash_2
 
   automaton_harlequin:
-    id: 363
     skills:
       - slapstick_automaton
       # - provoke_automaton
@@ -2351,12 +2065,10 @@ mob_skill_lists:
       # - manafont_automaton
 
   marid_2:
-    id: 371
     skills:
       - stampede
 
   crab_4:
-    id: 372
     skills:
       - bubble_shower_1
       - bubble_curtain_1
@@ -2365,7 +2077,6 @@ mob_skill_lists:
       - metallic_body_1
 
   dynamis_goblin_nm:
-    id: 373
     skills:
       - goblin_dice_heal
       - dice_gravity
@@ -2380,7 +2091,6 @@ mob_skill_lists:
       - goblin_dice_reset
 
   raptor_2:
-    id: 376
     skills:
       - ripper_fang
       - thunderbolt_raptor
@@ -2388,12 +2098,10 @@ mob_skill_lists:
       - scythe_tail_1
 
   diabolos:
-    id: 378
     skills:
       - noctoshield_1
 
   pet_carbuncle:
-    id: 379
     skills:
       - healing_ruby
       - poison_nails
@@ -2404,7 +2112,6 @@ mob_skill_lists:
       - searing_light_1
 
   pet_diabolos:
-    id: 380
     skills:
       - camisado
       - somnolence
@@ -2416,7 +2123,6 @@ mob_skill_lists:
       - ruinous_omen
 
   pet_fenrir:
-    id: 381
     skills:
       - moonlit_charge
       - crescent_fang
@@ -2428,7 +2134,6 @@ mob_skill_lists:
       - howling_moon_1
 
   pet_garuda:
-    id: 382
     skills:
       - claw
       - aero_ii
@@ -2441,7 +2146,6 @@ mob_skill_lists:
       - aerial_blast_1
 
   pet_ifrit:
-    id: 383
     skills:
       - punch
       - fire_ii
@@ -2454,7 +2158,6 @@ mob_skill_lists:
       - inferno_1
 
   pet_leviathan:
-    id: 384
     skills:
       - barracuda_dive
       - water_ii
@@ -2467,12 +2170,10 @@ mob_skill_lists:
       - tidal_wave_1
 
   pet_odin:
-    id: 385
     skills:
       - zantetsuken
 
   pet_ramuh:
-    id: 386
     skills:
       - shock_strike
       - thunder_ii
@@ -2485,7 +2186,6 @@ mob_skill_lists:
       - judgment_bolt_1
 
   pet_shiva:
-    id: 387
     skills:
       - axe_kick
       - blizzard_ii
@@ -2498,7 +2198,6 @@ mob_skill_lists:
       - diamond_dust_1
 
   pet_titan:
-    id: 388
     skills:
       - rock_throw
       - stone_ii
@@ -2511,12 +2210,10 @@ mob_skill_lists:
       - earthen_fury_1
 
   pet_alexander:
-    id: 389
     skills:
       - perfect_defense
 
   ladybug:
-    id: 390
     skills:
       - sudden_lunge
       - noisome_powder
@@ -2525,7 +2222,6 @@ mob_skill_lists:
       - spiral_burst
 
   vrtra_wyrm:
-    id: 391
     skills:
       - cyclone_wing_1
       - spike_flail_6
@@ -2534,7 +2230,6 @@ mob_skill_lists:
       - horrid_roar_6
 
   jormungand_wyrm:
-    id: 392
     skills:
       - gregale_wing_1
       - spike_flail_4
@@ -2545,7 +2240,6 @@ mob_skill_lists:
       - horrid_roar_4
 
   tiamat_wyrm:
-    id: 393
     skills:
       - tebbad_wing_1
       - spike_flail_3
@@ -2556,22 +2250,16 @@ mob_skill_lists:
       - horrid_roar_3
 
   ealdnarche_celestial_nexus_phase_2:
-    id: 394
     skills:
       - stellar_burst
       - stellar_burst_1
       - omega_javelin_1
 
-  # 396: Bedrock_Barry
-
   slumbering_samwell:
-    id: 398
     skills:
       - sheep_song_1
 
-  # 403: Autarch
   cure_rabbit:
-    id: 404
     skills:
       - foot_kick_1
       - dust_cloud_1
@@ -2579,7 +2267,6 @@ mob_skill_lists:
       - wild_carrot_1
 
   snow_rabbit:
-    id: 405
     skills:
       - foot_kick_1
       - whirl_claws_1
@@ -2587,7 +2274,6 @@ mob_skill_lists:
       - snow_cloud_1
 
   capricious_cassie:
-    id: 411
     skills:
       - impale
       - drain_whip
@@ -2595,22 +2281,18 @@ mob_skill_lists:
       - sweet_breath_728
 
   rogue_receptacle:
-    id: 421
     skills:
       - double_ray
 
   ouryu_cometh:
-    id: 425
     skills:
       - ocher_blast_attack_2 # Ouryu Flying Attack
 
   ghillie_dhu:
-    id: 437
     skills:
       - sprout_spin
 
   aern_staff:
-    id: 439
     skills:
       - wing_thrust
       - auroral_wind
@@ -2619,7 +2301,6 @@ mob_skill_lists:
       - crystaline_cocoon
 
   aern_polearm:
-    id: 440
     skills:
       - wing_thrust
       - auroral_wind
@@ -2629,7 +2310,6 @@ mob_skill_lists:
       - medusa_javelin
 
   aern_sword:
-    id: 441
     skills:
       - wing_thrust
       - auroral_wind
@@ -2639,7 +2319,6 @@ mob_skill_lists:
       - glacier_splitter
 
   aern_dagger:
-    id: 442
     skills:
       - wing_thrust
       - auroral_wind
@@ -2649,7 +2328,6 @@ mob_skill_lists:
       - disseverment
 
   aern_axe:
-    id: 443
     skills:
       - wing_thrust
       - auroral_wind
@@ -2658,11 +2336,7 @@ mob_skill_lists:
       - crystaline_cocoon
       - biotic_boomerang
 
-  # 444: Larzos
-  # 445: Portia
-  # 446: Ragelise
   dullahan:
-    id: 447
     skills:
       - villainous_rebuke
       - stygian_release
@@ -2670,7 +2344,6 @@ mob_skill_lists:
       - atramentous_libations
 
   fluturini:
-    id: 448
     skills:
       - shining_salvo
       - palling_salvo
@@ -2679,7 +2352,6 @@ mob_skill_lists:
       - flight_of_the_fluttyries
 
   caturae:
-    id: 450
     skills:
       - diabolic_claw
       - stygian_cyclone
@@ -2697,7 +2369,6 @@ mob_skill_lists:
       # - 2700 # mob skill 2700 is not defined
 
   pteraketos:
-    id: 451
     skills:
       - echolocation
       - deep_sea_dirge
@@ -2710,7 +2381,6 @@ mob_skill_lists:
       - thar_she_blows
 
   belladona:
-    id: 453
     skills:
       - night_stalker
       - atropine_spore
@@ -2720,7 +2390,6 @@ mob_skill_lists:
       - beautiful_death
 
   tulfaire:
-    id: 454
     skills:
       - molting_plumage
       - pentapeck
@@ -2728,7 +2397,6 @@ mob_skill_lists:
       - from_the_skies
 
   leafkin:
-    id: 455
     skills:
       - consecration
       - sacred_caper
@@ -2737,7 +2405,6 @@ mob_skill_lists:
       - deific_gambol
 
   colkhab:
-    id: 456
     skills:
       - mandibular_lashing
       - vespine_hurricane
@@ -2747,7 +2414,6 @@ mob_skill_lists:
       - incisive_apotheosis
 
   kumhau:
-    id: 457
     skills:
       - polar_roar
       - brain_freeze
@@ -2757,7 +2423,6 @@ mob_skill_lists:
       - glassy_nova
 
   raaz:
-    id: 458
     skills:
       - noname
       - dazing_discord
@@ -2765,7 +2430,6 @@ mob_skill_lists:
       - noname_3151
 
   yztarg:
-    id: 459
     skills:
       - soulshattering_roar
       - calcifying_claw
@@ -2774,7 +2438,6 @@ mob_skill_lists:
       - beastruction
 
   hurkan:
-    id: 460
     skills:
       - reverberating_cry
       - brownout
@@ -2783,7 +2446,6 @@ mob_skill_lists:
       - static_prison
 
   achuka:
-    id: 461
     skills:
       - blistering_roar
       - searing_serration
@@ -2794,7 +2456,6 @@ mob_skill_lists:
       - incinerating_lahar
 
   snapweed:
-    id: 464
     skills:
       - tickling_tendrils
       - stink_bomb
@@ -2802,7 +2463,6 @@ mob_skill_lists:
       - infaunal_flop
 
   yumcax:
-    id: 465
     skills:
       - root_of_the_problem
       - potted_plant
@@ -2812,7 +2472,6 @@ mob_skill_lists:
       - tiiimbeeer
 
   gallu:
-    id: 467
     skills:
       - diluvial_wakes
       - kurugi_collapse
@@ -2823,14 +2482,12 @@ mob_skill_lists:
       - oblivions_mantle
 
   umbril:
-    id: 468
     skills:
       - paralyzing_triad
       - crepuscular_grasp
       - necrotic_brume
 
   yilbegan:
-    id: 470
     skills:
       - dexter_wing
       - sinister_wing
@@ -2846,7 +2503,6 @@ mob_skill_lists:
       - dark_starv2
 
   harpeia:
-    id: 471
     skills:
       - rending_talons
       - shrieking_gale
@@ -2857,7 +2513,6 @@ mob_skill_lists:
       # - 2758 # mob skill 2758 is not defined
 
   naraka:
-    id: 472
     skills:
       # - 2501 # mob skill 2501 is not defined
       # - 2555 # mob skill 2555 is not defined
@@ -2878,9 +2533,7 @@ mob_skill_lists:
       - raksha_illusion
       - raksha_vengeance
 
-  # 474: Lilith_Ascendant
   shinryu:
-    id: 475
     skills:
       - shinryu_attack_right
       - shinryu_attack_left
@@ -2908,7 +2561,6 @@ mob_skill_lists:
       - cataclysmic_vortex_2709
 
   prishe:
-    id: 476
     skills:
       - item_1_prishe
       - item_2_prishe
@@ -2916,14 +2568,12 @@ mob_skill_lists:
       - auroral_uppercut_1
 
   selhteus:
-    id: 477
     skills:
       - luminous_lance_1
       - rejuvenation_1
       - revelation_1
 
   god_2:
-    id: 478
     skills:
       - malevolent_blessing_2
       - pestilent_penance_2
@@ -2935,7 +2585,6 @@ mob_skill_lists:
       - seal_of_quiescence
 
   king_behemoth:
-    id: 479
     skills:
       - wild_horn
       - thunderbolt_behemoth
@@ -2945,7 +2594,6 @@ mob_skill_lists:
       - howl_behemoth
 
   zeid:
-    id: 480
     skills:
       - power_slash
       - freeze_bite
@@ -2955,13 +2603,11 @@ mob_skill_lists:
       - vortex_1
 
   ajido_marujido:
-    id: 481
     skills:
       - warp_in_ealdnarche # Warp In (Works the same as Ealdnarche's)
       - warp_out_ealdnarche # Warp Out (Works the same as Ealdnarche's)
 
   volker:
-    id: 482
     skills:
       - volker_red_lotus_blade
       - volker_spirits_within
@@ -2969,7 +2615,6 @@ mob_skill_lists:
       - berserk_volker # Berserk-Ruf
 
   trion:
-    id: 483
     skills:
       - trion_red_lotus_blade
       - trion_flat_blade
@@ -2978,7 +2623,6 @@ mob_skill_lists:
       - royal_savior
 
   lilisette:
-    id: 484
     skills:
       - thorned_stance
       - sensual_dance
@@ -2988,12 +2632,10 @@ mob_skill_lists:
       - vivifying_waltz
 
   # arciela:
-  #   id: 486
   #   skills:
   #     - 3081 # mob skill 3081 is not defined
 
   darrcuiln:
-    id: 489
     skills:
       - aurous_charge
       - howling_gust
@@ -3002,7 +2644,6 @@ mob_skill_lists:
       - stalking_prey
 
   morimar:
-    id: 491
     skills:
       - vehement_resolution
       - camaraderie_of_the_crevasse
@@ -3011,7 +2652,6 @@ mob_skill_lists:
       - i_12_blades_of_remorse
 
   sobbing_eyes:
-    id: 492
     skills:
       - death_ray
       - hex_eye
@@ -3019,12 +2659,10 @@ mob_skill_lists:
       - catharsis
 
   sekhmet:
-    id: 494
     skills:
       - charged_whisker
 
   bomb_cop:
-    id: 499
     skills:
       - vulcanian_impact_1
       - self_destruct_bomb # Self-destruct
@@ -3032,7 +2670,6 @@ mob_skill_lists:
       - heat_wave_1
 
   cryptonberry_cop:
-    id: 500
     skills:
       - words_of_bane
       - sigh
@@ -3043,7 +2680,6 @@ mob_skill_lists:
 
   # 502 free
   mammet:
-    id: 503
     skills:
       - velocious_blade
       - scission_thrust
@@ -3058,19 +2694,16 @@ mob_skill_lists:
 
   # 504 - 699 free
   demonic_tiphia:
-    id: 700
     skills:
       - sharp_sting
       - pollen
       - final_sting
 
   fighting_sheep_auto_attack:
-    id: 701
     skills:
       - sheep_charge_2 # sheep_charge_hostile_herbivore
 
   cactrot_rapido:
-    id: 703
     skills:
       - needleshot_1
       - thousand_needles_1
@@ -3078,12 +2711,10 @@ mob_skill_lists:
       - i_10000_needles
 
   fee_special_attack:
-    id: 704
     skills:
       - ink_jet_attack # Fee Ink Jet Attack
 
   dynamis_quadav_nm:
-    id: 705
     skills:
       - ore_toss_1075
       - head_butt_quadav_1076
@@ -3093,7 +2724,6 @@ mob_skill_lists:
       - the_wrath_of_gudha_1080
 
   thinker_nm:
-    id: 706
     skills:
       - negative_whirl_1
       - stygian_vapor
@@ -3104,7 +2734,6 @@ mob_skill_lists:
       - empty_cutter
 
   craver_nm:
-    id: 707
     skills:
       - murk
       - material_fend
@@ -3113,9 +2742,7 @@ mob_skill_lists:
       - empty_thrash
       - promyvion_brume_2
 
-  # 708: free
   jagil:
-    id: 709
     skills:
       - intimidate
       - aqua_ball
@@ -3125,7 +2752,6 @@ mob_skill_lists:
       - recoil_dive_1
 
   dynamis_yagudo_nm:
-    id: 710
     skills:
       - doom
       - feather_storm_1068
@@ -3134,9 +2760,7 @@ mob_skill_lists:
       - sweep_1071
       - howl_dynamis
 
-  # 711: free
   sahagin_drg:
-    id: 712
     skills:
       - jumping_thrust
       - hydro_ball
@@ -3145,7 +2769,6 @@ mob_skill_lists:
       - spinning_fin
 
   orc_drg:
-    id: 713
     skills:
       - aerial_wheel
       - shoulder_tackle_2
@@ -3156,7 +2779,6 @@ mob_skill_lists:
       - howl_766
 
   mob_wyvern:
-    id: 714
     skills:
       - pet_flame_breath
       - pet_frost_breath
@@ -3166,56 +2788,48 @@ mob_skill_lists:
       - pet_hydro_breath
 
   mob_avatar_ifrit:
-    id: 715
     skills:
       - double_punch
       - crimson_howl
       - flaming_crush
 
   mob_avatar_titan:
-    id: 716
     skills:
       - megalith_throw
       - earthen_ward
       - mountain_buster
 
   mob_avatar_levi:
-    id: 717
     skills:
       - tail_whip
       - spring_water
       - spinning_dive
 
   mob_avatar_garuda:
-    id: 718
     skills:
       - whispering_wind
       - aerial_armor
       - predator_claws
 
   mob_avatar_shiva:
-    id: 719
     skills:
       - frost_armor
       - double_slap
       - rush
 
   mob_avatar_ramuh:
-    id: 720
     skills:
       - thunderspark
       - lightning_armor
       - chaotic_strike
 
   mob_avatar_carbuncle:
-    id: 721
     skills:
       - glittering_ruby
       - meteorite
       - healing_ruby_ii
 
   medusa:
-    id: 725
     skills:
       - petrifaction
       - shadow_thrust
@@ -3225,7 +2839,6 @@ mob_skill_lists:
       - gorgon_dance
 
   bahamut:
-    id: 726
     skills:
       - trample_bahamut
       - tempest_wing
@@ -3240,56 +2853,46 @@ mob_skill_lists:
       - teraflare
 
   ultima_phase1:
-    id: 728
     skills:
       - wire_cutter
       - chemical_bomb
       - particle_shield
 
   tiamat_flying_attack:
-    id: 730
     skills:
       - inferno_blast_attack
 
   ouryu_flying_attack:
-    id: 731
     skills:
       - ocher_blast_alt
 
   jormungand_flying_attack:
-    id: 732
     skills:
       - sleet_blast_attack
 
   lamina_hyakinthos:
-    id: 767
     skills:
       - pedal_pirouette
 
   hippomaritimus:
-    id: 770
     skills:
       - intimidate
       - screwdriver
 
   rambukk:
-    id: 771
     skills:
       - rumble
 
   koropkkur:
-    id: 772
     skills:
       - wild_oats_1
 
   wake_warder_wanda:
-    id: 775
     skills:
       - bubble_shower_1
       - scissor_guard_1
 
   ashu_talif_captain:
-    id: 776
     skills:
       - fast_blade_1 # (assumed)
       - burning_blade_1 # (assumed)
@@ -3304,7 +2907,6 @@ mob_skill_lists:
   # Ashu Talif Crew use standard Fomor skills tied to their job.
   # Gessho v1 (Aht Urhgan Mission 15: The Black Coffin)
   gessho_i:
-    id: 777
     skills:
       - shibaraku # 500-2000 AoE damage and knockback, blockable by shadows
       - hane_fubuki # Feather Storm; ranged attack and Poison
@@ -3314,7 +2916,6 @@ mob_skill_lists:
       - rinpyotosha # Warcry effect
 
   lancelord_gaheel_ja:
-    id: 780
     skills:
       - fire_angon # Flame Angon - AoE fire damage (50-100)
       - batterhorn # 2-hit frontal AOE, absorbed by Utsusemi.
@@ -3323,7 +2924,6 @@ mob_skill_lists:
       - blazing_angon # AoE fire damage (150-300)
 
   naja_salaheem:
-    id: 781
     skills:
       - skullbreaker_1 # (Mission version uses skull
       - hexa_strike
@@ -3337,21 +2937,18 @@ mob_skill_lists:
   # INSERT INTO `mob_skill_lists` VALUES ('UnityLeader_NajaSalaheem',?,168); -- Hexa Strike
   # INSERT INTO `mob_skill_lists` VALUES ('UnityLeader_NajaSalaheem',?,169); -- Black Halo
   amnaf_blu:
-    id: 782
     skills:
       - circle_blade_1
 
   # Flayer version of Amnaf uses standard soulflayer skills.
   # While I never once saw any other WS from Raubahn, he may have others.
   raubahn:
-    id: 783
     skills:
       - seraph_blade_1
       - circle_blade_1
 
   # Razfahd uses only Perfect Defense, which is forced by mobscript at 50% HP so he needs no list.
   alexander:
-    id: 784
     skills:
       - radiant_sacrament # Radiant Sacrament  "Offer thy worship..."
       - mega_holy # Mega Holy          "My radiance...shall guide thee..."
@@ -3363,7 +2960,6 @@ mob_skill_lists:
   # Per wiki, Alexander may use Perfect Defense (2143) as a regular skill at 10%
   # From info on both wiki's, I am assuming this is also the case for Divine Judgment.
   alexander_low_hp:
-    id: 785
     skills:
       - radiant_sacrament # Radiant Sacrament  "Offer thy worship..."
       - mega_holy # Mega Holy          "My radiance...shall guide thee..."
@@ -3373,20 +2969,16 @@ mob_skill_lists:
       - void_of_repentance # Void of Repentance "Repent thy irreverence..."
       - divine_judgment # Divine Judgment    "Accept thy destruction..."
 
-  # 787: free
   bakka_low_hp:
-    id: 788
     skills:
       - frenetic_rip # frentic rip
 
   balaur_pre_50:
-    id: 790
     skills:
       - blizzard_breath
       - thunder_breath
 
   balaur_post_50:
-    id: 791
     skills:
       - blizzard_breath # blizzard breath -- chance of ice spikes effect
       - thunder_breath # thunder breath -- chance of shock spikes effect
@@ -3395,7 +2987,6 @@ mob_skill_lists:
       # - 2222 # hurricane breath (mob skill 2222 is not defined)
 
   kukulkan:
-    id: 803
     skills:
       - aqua_fortis
       - regurgitation
@@ -3406,13 +2997,11 @@ mob_skill_lists:
       # - 2392 # oppressive gaze -- augments additional effect poison 100 hp/tic while under effect (mob skill 2392 is not defined)
 
   carabosse:
-    id: 812
     skills:
       - zephyr_arrow
       - lethe_arrows
 
   adze:
-    id: 831
     skills:
       - insipid_nip
       - pandemic_nip
@@ -3421,44 +3010,35 @@ mob_skill_lists:
       - emetic_discharge
 
   nm_corpselights:
-    id: 834
     # - 2511 # corpse breath (mob skill 2511 is not defined)
     skills: []
 
   chukwa:
-    id: 836
     skills:
       - tortoise_stomp_1
 
   # siranpa_kamuy:
-  #   id: 853
   #   skills:
   #     - arbor_storm
 
   # The incinerate script needs adjustment.. Max HP of NM (30k) and regular mob (way less), and is breath dmg..
   # blazing_eruca:
-  #   id: 858
   #   skills:
   #     - incinerate
 
   nightshade:
-    id: 871
     skills:
       - pedal_pirouette
       # - petalback_spin
 
   abyssic_cluster:
-    id: 883
     skills:
       - formation_attack_1
       - refueling_1 # refuling
       - circle_of_flames_1
       # - self_destruct_cluster_3 # self destruct
 
-  # 886 to 887: free
-
   cirein_croin_pre50:
-    id: 889
     skills:
       - gnash
       - vile_belch
@@ -3469,7 +3049,6 @@ mob_skill_lists:
       # - 2639 # mayhem_lantern (mob skill 2639 is not defined)
 
   brothers_daurphe:
-    id: 898
     skills:
       - shackled_fists
       - foxfire
@@ -3481,20 +3060,7 @@ mob_skill_lists:
       - barbed_crescent
       - dimensional_death
 
-  # 907: free
-
-  # 915: free
-
-  # 918: free
-
-  # 924: free
-
-  # 931: free
-
-  # 935: free
-
   ironclad_smiter:
-    id: 942
     skills:
       - turbine_cyclone
       - seismic_impact
@@ -3502,38 +3068,21 @@ mob_skill_lists:
       - ballistic_kick
       - scapula_beam
 
-  # 946: free
-
-  # 949: free
-
-  # 960: free
-
-  # 971: free
-
   # amphitrite:
-  #   id: 977
   #   skills:
   #     - palsynyxis_1
   #     - painful_whip_1
   #     - virulent_haze
 
   # bomblix_flamefinger:
-  #   id: 980
   #   skills:
   #     - 1119 # Frag_Bomb (mob skill 1119 is not defined)
 
   burstrox_powderpate:
-    id: 981
     skills:
       - bomb_toss_1
 
-  # 985: free
-
-  # 993 to 994: free
-
-  # 996: free
   flame_skimmer:
-    id: 997
     skills:
       - somersault_1
       - cursed_sphere_1 # cuirsed_sphere
@@ -3541,23 +3090,18 @@ mob_skill_lists:
       # - debilitating_drone_2
 
   hovering_hotpot:
-    id: 998
     skills:
       - spinning_attack_pot # spinning attack
 
-  # 999: free
   chariot_armed:
-    id: 1000
     skills:
       - brainjack
 
   chariot_battle:
-    id: 1001
     skills:
       - discoid
 
   chariot_armored:
-    id: 1002
     skills:
       - diffusion_ray
       - inertia_stream
@@ -3565,12 +3109,10 @@ mob_skill_lists:
       - mortal_revolution
 
   chariot_bowed:
-    id: 1003
     skills:
       - homing_missile # homing missle
 
   nm_rocs:
-    id: 1004
     skills:
       - feather_barrier
       - blind_vortex_922
@@ -3581,7 +3123,6 @@ mob_skill_lists:
 
   # Trusts
   trust_august:
-    id: 1099
     skills:
       - tartaric_sigil_trust
       - null_field_trust
@@ -3592,24 +3133,14 @@ mob_skill_lists:
 
   # TODO: Verify these
 
-  # Reserved for future Trust 6000 (ID: 1115)
-  # Reserved for future Trust 6001 (ID: 1116)
-  # Reserved for future Trust 6002 (ID: 1117)
-  # Reserved for future Trust 6003 (ID: 1118) (Formerly Cornelia)
   trust_lion_ii:
-    id: 1124
     skills:
       - grapeshot_3491
       - pirate_pummel_3492
       - powder_keg_3493
       - walk_the_plank_3494
 
-  # Reserved for future Trust 6020 (ID: 1135)
-  # Reserved for future Trust 6021 (ID: 1136)
-  # Reserved for future Trust 6022 (ID: 1137)
-
   blizzard_wyvern:
-    id: 1140
     skills:
       - dispelling_wind
       - deadly_drive
@@ -3620,7 +3151,6 @@ mob_skill_lists:
       - blizzard_breath
 
   atori_tutori_qm:
-    id: 1145
     skills:
       - howling_fist_1
       - asuran_fists
@@ -3629,13 +3159,11 @@ mob_skill_lists:
       - victory_smite
 
   ks99_wyrm_flying_attack:
-    id: 1146
     skills:
       - flame_blast_attack
 
   # Voidwalker
   capricornus:
-    id: 1149
     skills:
       - intimidate
       - aqua_ball
@@ -3645,7 +3173,6 @@ mob_skill_lists:
       - recoil_dive_1
 
   krabkatoa:
-    id: 1150
     skills:
       - bubble_shower_1
       - bubble_curtain_1
@@ -3655,12 +3182,10 @@ mob_skill_lists:
       - mega_scissors # Mega Scissor
 
   lamprey_lord:
-    id: 1151
     skills:
       - acid_mist
 
   blobdingnag:
-    id: 1152
     skills:
       - fluid_spread
       - digest
@@ -3669,14 +3194,12 @@ mob_skill_lists:
       - cytokinesis
 
   fly_cop:
-    id: 1153
     skills:
       - somersault_1
       - cursed_sphere_1
       - venom_1
 
   lord_ruthen:
-    id: 1155
     skills:
       - bloodrake
       - decollation
@@ -3688,39 +3211,33 @@ mob_skill_lists:
       - minax_glare
 
   the_keeper:
-    id: 1158
     skills:
       - gust_slash
       - aeolian_edge
 
   mistdagger:
-    id: 1159
     skills:
       - blade_to
       - blade_jin
       - blade_ku
 
   the_briars_elv:
-    id: 1160
     skills:
       - red_lotus_blade_1
       - vorpal_blade_1
       - savage_blade_1
 
   the_briars_gal:
-    id: 1161
     skills:
       - raging_rush
       - fell_cleave
 
   # 1162 -> Wamouracampa_curl
   trust_shantotto_ii_melee:
-    id: 1163
     skills:
       - auto_attack_shantotto_ii # shantotto_ii_melee (no name)
 
   shikaree_x:
-    id: 1165
     skills:
       - shadowstitch
       - dancing_edge
@@ -3728,14 +3245,12 @@ mob_skill_lists:
       - evisceration
 
   shikaree_y:
-    id: 1166
     skills:
       - vorpal_scythe
       - guillotine_1
       - spiral_hell
 
   shikaree_z:
-    id: 1167
     skills:
       - penta_thrust
       - skewer
@@ -3743,19 +3258,15 @@ mob_skill_lists:
       - impulse_drive
 
   teporingo:
-    id: 1168
     skills:
       - dust_cloud_1
 
   cop_wardens:
-    id: 1170
     skills:
       - electromagnetic_field
       - reactive_armor
 
-  # SPARE ID: 1171
   goblin_nm:
-    id: 1172
     skills:
       - goblin_rush
       - bomb_toss_1
@@ -3765,12 +3276,10 @@ mob_skill_lists:
       - paralysis_shower_1
 
   ladybug_night:
-    id: 1173
     skills:
       - sudden_lunge
 
   puk_m:
-    id: 1175
     skills:
       - crosswind
       - wind_shear
@@ -3779,18 +3288,15 @@ mob_skill_lists:
       - ill_wind
 
   swamfisk:
-    id: 1185
     skills:
       - screwdriver
       - water_wall
 
   barbastelle:
-    id: 1186
     skills:
       - ultrasonics_1
 
   trust_august_melee:
-    id: 1197
     skills:
       - august_melee_sword
       - august_melee_axe
@@ -3798,7 +3304,6 @@ mob_skill_lists:
       - august_melee_bow
 
   dahak:
-    id: 2007
     skills:
       - flame_breath
       - body_slam
@@ -3807,12 +3312,10 @@ mob_skill_lists:
       - nullsong
 
   fairy_ring_attack:
-    id: 2008
     skills:
       - mephitic_spore
 
   cirrate_christelle:
-    id: 2010
     skills:
       - miasmic_breath_2
       - fragrant_breath_1607
@@ -3820,17 +3323,14 @@ mob_skill_lists:
       - vampiric_lash_1611
 
   nantina:
-    id: 2011
     skills:
       - blow_1617
 
   stcemqestcint:
-    id: 2012
     skills:
       - gouging_branch
 
   avatar_ifrit_wtb:
-    id: 2013
     skills:
       - double_punch # Waking the Beast, double_punch
       - crimson_howl # Waking the Beast, crimson_howl
@@ -3839,7 +3339,6 @@ mob_skill_lists:
       - meteor_strike # Waking the Beast, meteor_strike
 
   bats_cop:
-    id: 2015
     skills:
       - sonic_boom_1
       - jet_stream_1
@@ -3847,25 +3346,21 @@ mob_skill_lists:
       - turbulence_1
 
   unfettered_twitherym:
-    id: 2017
     skills:
       - tempestuous_upheaval
       - blackout
 
   unfettered_twitherym_low_50:
-    id: 2018
     skills:
       - smouldering_swarm
 
   transcendent_scorpion:
-    id: 2020
     skills:
       - death_scissors
       - wild_rage
       - sharp_strike
 
   transcendent_scorpion_low_50:
-    id: 2021
     skills:
       - death_scissors # (Below 50%)
       - wild_rage # (Below 50%)
@@ -3875,7 +3370,6 @@ mob_skill_lists:
       - hell_scissors # (Below 50%)
 
   avatar_shiva_wtb:
-    id: 2025
     skills:
       - frost_armor # Waking the Beast, frost_armor
       - sleepga # Waking the Beast, sleepga
@@ -3885,7 +3379,6 @@ mob_skill_lists:
 
   # Note garuda prime did not use predator_claws in over 100+ mobskills in retail captures
   avatar_garuda_wtb:
-    id: 2026
     skills:
       - whispering_wind # Waking the Beast, whispering_wind
       - hastega # Waking the Beast, hastega
@@ -3894,7 +3387,6 @@ mob_skill_lists:
       - wind_blade # Waking the Beast, wind_blade
 
   avatar_ramuh_wtb:
-    id: 2027
     skills:
       - thunderspark # Waking the Beast, thunderspark
       - lightning_armor # Waking the Beast, lightning_armor
@@ -3903,7 +3395,6 @@ mob_skill_lists:
       - thunderstorm # Waking the Beast, thunderstorm
 
   avatar_leviathan_wtb:
-    id: 2028
     skills:
       - spring_water # Waking the Beast, spring_water
       - slowga # Waking the Beast, slowga
@@ -3912,7 +3403,6 @@ mob_skill_lists:
       - grand_fall # Waking the Beast, grand_fall
 
   avatar_titan_wtb:
-    id: 2029
     skills:
       - megalith_throw # Waking the Beast, megalith_throw
       - earthen_ward # Waking the Beast, earthen_ward
@@ -3921,7 +3411,6 @@ mob_skill_lists:
       - geocrush # Waking the Beast, geocrush
 
   rotting_huskarl:
-    id: 2033
     skills:
       - hell_slash
       - horror_cloud
@@ -3930,7 +3419,6 @@ mob_skill_lists:
       - malediction
 
   logi:
-    id: 2039
     skills:
       - berserk_bomb
       - vulcanian_impact_2
@@ -3939,12 +3427,10 @@ mob_skill_lists:
 
   # Himinrjot auto-attacks
   himinrjot_aa:
-    id: 2043
     skills:
       - snort_2127
 
   morbol_toau:
-    id: 2044
     skills:
       - impale_bind # Impale
       - vampiric_lash
@@ -3953,7 +3439,6 @@ mob_skill_lists:
       - vampiric_root
 
   nihhus:
-    id: 2045
     skills:
       - batterhorn_2099
       - clobber_2100
@@ -3963,7 +3448,6 @@ mob_skill_lists:
       - crippling_slam
 
   andhrimnir:
-    id: 2046
     skills:
       - memento_mori
       - silence_seal
@@ -3971,7 +3455,6 @@ mob_skill_lists:
       - final_retribution
 
   hrungnir:
-    id: 2047
     skills:
       - crystal_shield_2
       - heavy_strike_2
@@ -3983,7 +3466,6 @@ mob_skill_lists:
       - ice_break_2128
 
   tanngrisnir:
-    id: 2049
     skills:
       - flame_breath
       - body_slam
@@ -3994,7 +3476,6 @@ mob_skill_lists:
       - nullsong
 
   gorgimera:
-    id: 2050
     skills:
       - tenebrous_mist
       - thunderstrike
@@ -4005,7 +3486,6 @@ mob_skill_lists:
       - fulmination
 
   freke:
-    id: 2051
     skills:
       - lava_spit
       - sulfurous_breath
@@ -4014,7 +3494,6 @@ mob_skill_lists:
       - magma_hoplon
 
   mokkuralfi:
-    id: 2052
     skills:
       - amplification
       - boiling_point
@@ -4022,7 +3501,6 @@ mob_skill_lists:
       - amorphic_scythe
 
   ariri_samariri:
-    id: 2053
     skills:
       - frog_song
       - magic_hammer
@@ -4032,7 +3510,6 @@ mob_skill_lists:
       - frog_chorus
 
   vampyr_jarl:
-    id: 2054
     skills:
       - bloodrake
       - decollation
@@ -4043,50 +3520,42 @@ mob_skill_lists:
       - nocturnal_servitude
 
   tenzen_ranged_high:
-    id: 2055
     skills:
       - ranged_attack_tenzen_1 # Tenzen Ranged Attack
 
   tenzen_ranged_low:
-    id: 2056
     skills:
       - ranged_attack_tenzen_2 # Tenzen Ranged Attack
 
   exoplate_phase_1:
-    id: 2057
     skills:
       - gaea_stream_eta
       - uranos_cascade_eta
       - cronos_sling_eta
 
   exoplate_phase_2:
-    id: 2058
     skills:
       - gaea_stream_theta
       - uranos_cascade_theta
       - cronos_sling_theta
 
   exoplate_phase_3:
-    id: 2059
     skills:
       - gaea_stream_lambda
       - uranos_cascade_lambda
       - cronos_sling_lambda
 
   infernal_swarm:
-    id: 2060
     skills:
       - sharp_sting
       - pollen
 
   dark_ixion:
-    id: 2061
     skills:
       - di_glow # di_glow, to telegraph next mobskill
       - damsel_memento
 
   prehistoric_pigeons:
-    id: 2064
     skills:
       - feather_barrier
       - stormwind_403
@@ -4095,7 +3564,6 @@ mob_skill_lists:
       - dread_dive_1
 
   celery:
-    id: 2065
     skills:
       - grave_reel
       - ectosmash
@@ -4105,7 +3573,6 @@ mob_skill_lists:
       - bane
 
   flame_dragon:
-    id: 2069
     skills:
       - flame_breath
       - body_slam
@@ -4113,7 +3580,6 @@ mob_skill_lists:
       - voidsong_1
 
   wind_dragon:
-    id: 2071
     skills:
       - wind_breath
       - heavy_stomp
@@ -4121,38 +3587,32 @@ mob_skill_lists:
       - thornsong_1
 
   alklha:
-    id: 2081
     skills:
       - chaos_blade
       - petro_eyes
 
   aitvaras:
-    id: 2082
     skills:
       - voidsong_1
       - thornsong_1
       - lodesong_1
 
   barong:
-    id: 2083
     skills:
       - body_slam
       - heavy_stomp
 
   stihi:
-    id: 2084
     skills:
       - flame_breath
       - poison_breath_dragon_1 # Poison Breath
       - wind_breath
 
   shooting_fish:
-    id: 2088
     skills:
       - counterspore_1
 
   bird_expansion:
-    id: 2089
     skills:
       - helldive_1
       - wing_cutter_1
@@ -4161,7 +3621,6 @@ mob_skill_lists:
       - damnation_dive_1
 
   bomb_grow:
-    id: 2090
     skills:
       - berserk_bomb_big # Berserk
       - vulcanian_impact_2
@@ -4170,7 +3629,6 @@ mob_skill_lists:
       - self_destruct_bomb_big # Self-destruct
 
   hecteyes_expansion:
-    id: 2091
     skills:
       - death_ray
       - hex_eye
@@ -4178,13 +3636,11 @@ mob_skill_lists:
       - catharsis # Petro Gaze
 
   pet_atomos:
-    id: 2092
     skills:
       - kick_back # Deconstruction
       - implosion # Chronoshift
 
   fomor_one_handed:
-    id: 2098
     skills:
       - foxfire
       - netherspikes
@@ -4194,7 +3650,6 @@ mob_skill_lists:
       - barbed_crescent
 
   shadow_lord:
-    id: 2101
     skills:
       - kick_back
       - umbra_smash
@@ -4202,7 +3657,6 @@ mob_skill_lists:
       - dark_nova
 
   dynamis_orc:
-    id: 2102
     skills:
       - aerial_wheel_1057
       - shoulder_attack
@@ -4212,7 +3666,6 @@ mob_skill_lists:
       - howl
 
   dynamis_orc_drg:
-    id: 2103
     skills:
       - aerial_wheel_1057
       - shoulder_attack
@@ -4223,7 +3676,6 @@ mob_skill_lists:
       - jump_1064
 
   dynamis_orc_nm:
-    id: 2104
     skills:
       - aerial_wheel_1057
       - shoulder_attack
@@ -4234,7 +3686,6 @@ mob_skill_lists:
       - fanatic_dance
 
   dynamis_orc_drg_nm:
-    id: 2105
     skills:
       - aerial_wheel_1057
       - shoulder_attack
@@ -4246,7 +3697,6 @@ mob_skill_lists:
       - fanatic_dance
 
   dynamis_yagudo:
-    id: 2106
     skills:
       - feather_storm_1068
       - double_kick_1069
@@ -4255,7 +3705,6 @@ mob_skill_lists:
       - howl_dynamis
 
   dynamis_quadav:
-    id: 2107
     skills:
       - ore_toss_1075
       - head_butt_quadav_1076
@@ -4264,7 +3713,6 @@ mob_skill_lists:
       - howl_dynamis_1079
 
   dynamis_goblin:
-    id: 2108
     skills:
       - goblin_rush_2
       - bomb_toss
@@ -4274,13 +3722,11 @@ mob_skill_lists:
       - paralysis_shower
 
   jack_cardian:
-    id: 2109
     skills:
       - bludgeon
       - deal_out
 
   dynamis_eye:
-    id: 2110
     skills:
       - blindeye
       - eyes_on_me
@@ -4292,7 +3738,6 @@ mob_skill_lists:
       - level_5_petrify
 
   dynamis_demon:
-    id: 2111
     skills:
       - soul_drain_1145
       - hecatomb_wave_1146
@@ -4301,12 +3746,10 @@ mob_skill_lists:
       - quadrastrike_1150
 
   dynamis_uragnite_shell:
-    id: 2112
     skills:
       - venom_shell_2
 
   dynamis_uragnite:
-    id: 2113
     skills:
       - gas_shell_2
       - palsynyxis_2
@@ -4314,14 +3757,12 @@ mob_skill_lists:
       - suctorial_tentacle_2
 
   chest_o_plenty:
-    id: 2114
     skills:
       - death_trap_588 # (Capture needed)
       - double_whammy
       - gilded_torpor
 
   einherjar_demon:
-    id: 2115
     skills:
       - soul_drain_1145
       - hecatomb_wave_1146
@@ -4330,7 +3771,6 @@ mob_skill_lists:
       - quadrastrike_1150
 
   einherjar_eye:
-    id: 2116
     skills:
       - blindeye
       - eyes_on_me
@@ -4339,5 +3779,3 @@ mob_skill_lists:
       - binding_wave
       - airy_shield
       - level_5_petrify
-
-  # Next ID : 2117

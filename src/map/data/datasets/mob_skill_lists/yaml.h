@@ -38,7 +38,6 @@ namespace xi::data::datasets::mob_skill_lists::wire
 
 struct MobSkillList
 {
-    uint16                                                    id{};
     std::optional<std::vector<yaml::EnumToken<xi::MobSkill>>> skills;
 };
 
@@ -54,7 +53,6 @@ struct Document
 template <>
 struct glz::json_schema<xi::data::datasets::mob_skill_lists::wire::MobSkillList>
 {
-    glz::schema id{ .description = "Skill list ID. Mob templates and the SKILL_LIST mob mod use this ID.", .minimum = 1L, .maximum = 65535L };
     glz::schema skills{ .description = "Mob skills in the list.", .uniqueItems = true };
 };
 

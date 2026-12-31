@@ -26,8 +26,11 @@
 #include "data/enums/mob_skill_list.h"
 #include "data/enums/mob_spell_list.h"
 #include "data/enums/spell.h"
+#include "map/data/datasets/mob_skill_lists/dataset.h"
+#include "map/data/datasets/mob_spell_lists/dataset.h"
 #include "map/data/datasets/zones/mobs/dataset.h"
 #include "map/data/loader.h"
+#include "map/data/yaml/merge.h"
 
 #include <catch2/catch_test_macros.hpp>
 
@@ -42,7 +45,9 @@
 namespace
 {
 
-using MobsDataset = xi::data::datasets::zones::mobs::Dataset;
+using MobsDataset          = xi::data::datasets::zones::mobs::Dataset;
+using MobSkillListsDataset = xi::data::datasets::mob_skill_lists::Dataset;
+using MobSpellListsDataset = xi::data::datasets::mob_spell_lists::Dataset;
 
 auto westRonfaure() -> const xi::data::Mobs&
 {
@@ -126,6 +131,29 @@ TEST_CASE("mobs: a template keeps its pool id and respawn", "[data][mob]")
 
     REQUIRE(rabbit.Id == 4343);
     REQUIRE(rabbit.Attributes.Respawn.value_or(0) == 60);
+}
+
+// List ids are generated at build time, so the id a template resolves its list name to must lead back to that list.
+TEST_CASE("mobs: a template reaches its skill, spell and pet spell lists by name", "[data][mob]")
+{
+    const auto skillLists = MobSkillListsDataset::decode(xi::data::loadMergedYaml("data/mob_skill_lists.yaml", {}));
+    const auto spellLists = MobSpellListsDataset::decode(xi::data::loadMergedYaml("data/mob_spell_lists.yaml", {}));
+
+    const auto& weaver    = templateNamed("Goblin_Weaver");
+    const auto  skillList = std::ranges::find(skillLists.Lists, static_cast<xi::MobSkillList>(weaver.SkillList), &xi::data::MobSkillListData::Id);
+    REQUIRE(skillList != skillLists.Lists.end());
+    CHECK(skillList->Skills.front() == xi::MobSkill::GoblinRush);
+
+    const auto spellList = std::ranges::find(spellLists, weaver.SpellList, &xi::data::MobSpellListData::Id);
+    REQUIRE(spellList != spellLists.end());
+    CHECK(spellList->Name == "beastmen_rdm");
+
+    const auto phanauet = xi::data::loadZoneFile<MobsDataset>(xi::ZoneId::PhanauetChannel);
+    REQUIRE(phanauet.has_value());
+
+    const auto petList = std::ranges::find(spellLists, phanauet->Templates.at("Stubborn_Dredvodd").PetSpellList, &xi::data::MobSpellListData::Id);
+    REQUIRE(petList != spellLists.end());
+    CHECK(petList->Name == "stubborn_dredvodd");
 }
 
 TEST_CASE("mobs: loot is named inline on the template", "[data][mob]")
