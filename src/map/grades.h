@@ -28,10 +28,24 @@
 namespace grade
 {
 
+// Index into a job's or race's grades, in data/grades.yaml order.
+enum class Attribute : uint8
+{
+    Hp,
+    Mp,
+    Str,
+    Dex,
+    Vit,
+    Agi,
+    Int,
+    Mnd,
+    Chr,
+};
+
 void LoadGrades();
 
-auto GetJobGrade(xi::Job job, uint8 stat) -> uint8;
-auto GetRaceGrades(uint8 race, uint8 stat) -> uint8;
+auto GetJobGrade(xi::Job job, Attribute stat) -> uint8;
+auto GetRaceGrades(uint8 race, Attribute stat) -> uint8;
 auto GetHPScale(uint8 rank, uint8 scale) -> float;
 auto GetMPScale(uint8 rank, uint8 scale) -> float;
 auto GetBaseStat(uint8 raceRank, uint8 jobRank, uint8 level, uint8 subJobRank, uint8 subLevel) -> uint16;

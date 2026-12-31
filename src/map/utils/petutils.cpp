@@ -418,22 +418,22 @@ void LoadJugStats(CPetEntity* PPet, Pet_t* petStats)
     uint16 fCHR = mobutils::GetBaseToRank(petStats->chrRank, PPet->GetMLevel());
 
     // Stat ranks from mob main job
-    uint16 mSTR = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetMJob(), 2), PPet->GetMLevel());
-    uint16 mDEX = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetMJob(), 3), PPet->GetMLevel());
-    uint16 mVIT = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetMJob(), 4), PPet->GetMLevel());
-    uint16 mAGI = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetMJob(), 5), PPet->GetMLevel());
-    uint16 mINT = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetMJob(), 6), PPet->GetMLevel());
-    uint16 mMND = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetMJob(), 7), PPet->GetMLevel());
-    uint16 mCHR = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetMJob(), 8), PPet->GetMLevel());
+    uint16 mSTR = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetMJob(), grade::Attribute::Str), PPet->GetMLevel());
+    uint16 mDEX = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetMJob(), grade::Attribute::Dex), PPet->GetMLevel());
+    uint16 mVIT = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetMJob(), grade::Attribute::Vit), PPet->GetMLevel());
+    uint16 mAGI = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetMJob(), grade::Attribute::Agi), PPet->GetMLevel());
+    uint16 mINT = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetMJob(), grade::Attribute::Int), PPet->GetMLevel());
+    uint16 mMND = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetMJob(), grade::Attribute::Mnd), PPet->GetMLevel());
+    uint16 mCHR = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetMJob(), grade::Attribute::Chr), PPet->GetMLevel());
 
     // Jugs don't seem to have sub jobs but will still handle it here incase that ever changes in future.
-    uint16 sSTR = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetSJob(), 2), sLvl);
-    uint16 sDEX = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetSJob(), 3), sLvl);
-    uint16 sVIT = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetSJob(), 4), sLvl);
-    uint16 sAGI = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetSJob(), 5), sLvl);
-    uint16 sINT = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetSJob(), 6), sLvl);
-    uint16 sMND = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetSJob(), 7), sLvl);
-    uint16 sCHR = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetSJob(), 8), sLvl);
+    uint16 sSTR = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetSJob(), grade::Attribute::Str), sLvl);
+    uint16 sDEX = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetSJob(), grade::Attribute::Dex), sLvl);
+    uint16 sVIT = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetSJob(), grade::Attribute::Vit), sLvl);
+    uint16 sAGI = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetSJob(), grade::Attribute::Agi), sLvl);
+    uint16 sINT = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetSJob(), grade::Attribute::Int), sLvl);
+    uint16 sMND = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetSJob(), grade::Attribute::Mnd), sLvl);
+    uint16 sCHR = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetSJob(), grade::Attribute::Chr), sLvl);
 
     sSTR /= 2;
     sDEX /= 2;
@@ -764,7 +764,7 @@ auto CalculatePetHPMP(CBattleEntity* PMaster, CPetEntity* PPet) -> void
     // Calculate raceStat jobStat bonusStat sJobStat
     // Calculate by race
 
-    grade = grade::GetRaceGrades(race, 0);
+    grade = grade::GetRaceGrades(race, grade::Attribute::Hp);
 
     raceStat = grade::GetHPScale(grade, baseValueColumn) + (grade::GetHPScale(grade, scaleTo60Column) * mainLevelUpTo60) +
                (grade::GetHPScale(grade, scaleOver30Column) * mainLevelOver30) + (grade::GetHPScale(grade, scaleOver60Column) * mainLevelOver60To75) +
@@ -773,7 +773,7 @@ auto CalculatePetHPMP(CBattleEntity* PMaster, CPetEntity* PPet) -> void
     // raceStat = (int32)(statScale[grade][baseValueColumn] + statScale[grade][scaleTo60Column] * (mlvl - 1));
 
     // Bonus HP calculation
-    grade = grade::GetJobGrade(mjob, 0);
+    grade = grade::GetJobGrade(mjob, grade::Attribute::Hp);
 
     jobStat = grade::GetHPScale(grade, baseValueColumn) + (grade::GetHPScale(grade, scaleTo60Column) * mainLevelUpTo60) +
               (grade::GetHPScale(grade, scaleOver30Column) * mainLevelOver30) + (grade::GetHPScale(grade, scaleOver60Column) * mainLevelOver60To75) +
@@ -792,17 +792,17 @@ auto CalculatePetHPMP(CBattleEntity* PMaster, CPetEntity* PPet) -> void
     raceStat = 0;
     jobStat  = 0;
     sJobStat = 0;
-    grade    = grade::GetRaceGrades(race, 1);
+    grade    = grade::GetRaceGrades(race, grade::Attribute::Mp);
 
     // If the main job does not have an MP rating, calculate the racial bonus based on the level of the subjob's level (assuming it has an MP rating)
-    if (grade::GetJobGrade(mjob, 1) != 0)
+    if (grade::GetJobGrade(mjob, grade::Attribute::Mp) != 0)
     {
         raceStat = grade::GetMPScale(grade, 0) + grade::GetMPScale(grade, scaleTo60Column) * mainLevelUpTo60 +
                    grade::GetMPScale(grade, scaleOver60) * mainLevelOver60;
     }
 
     // For mainjob
-    grade = grade::GetJobGrade(mjob, 1);
+    grade = grade::GetJobGrade(mjob, grade::Attribute::Mp);
     if (grade > 0)
     {
         jobStat = grade::GetMPScale(grade, 0) + grade::GetMPScale(grade, scaleTo60Column) * mainLevelUpTo60 +
@@ -876,21 +876,21 @@ void CalculateAvatarStats(CBattleEntity* PMaster, CPetEntity* PPet)
     uint16 fCHR = mobutils::GetBaseToRank(PPetData->chrRank, PPet->GetMLevel());
 
     // Stat ranks from mob main job
-    uint16 mSTR = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetMJob(), 2), PPet->GetMLevel());
-    uint16 mDEX = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetMJob(), 3), PPet->GetMLevel());
-    uint16 mVIT = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetMJob(), 4), PPet->GetMLevel());
-    uint16 mAGI = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetMJob(), 5), PPet->GetMLevel());
-    uint16 mINT = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetMJob(), 6), PPet->GetMLevel());
-    uint16 mMND = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetMJob(), 7), PPet->GetMLevel());
-    uint16 mCHR = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetMJob(), 8), PPet->GetMLevel());
+    uint16 mSTR = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetMJob(), grade::Attribute::Str), PPet->GetMLevel());
+    uint16 mDEX = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetMJob(), grade::Attribute::Dex), PPet->GetMLevel());
+    uint16 mVIT = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetMJob(), grade::Attribute::Vit), PPet->GetMLevel());
+    uint16 mAGI = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetMJob(), grade::Attribute::Agi), PPet->GetMLevel());
+    uint16 mINT = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetMJob(), grade::Attribute::Int), PPet->GetMLevel());
+    uint16 mMND = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetMJob(), grade::Attribute::Mnd), PPet->GetMLevel());
+    uint16 mCHR = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetMJob(), grade::Attribute::Chr), PPet->GetMLevel());
 
-    uint16 sSTR = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetSJob(), 2), sLvl);
-    uint16 sDEX = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetSJob(), 3), sLvl);
-    uint16 sVIT = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetSJob(), 4), sLvl);
-    uint16 sAGI = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetSJob(), 5), sLvl);
-    uint16 sINT = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetSJob(), 6), sLvl);
-    uint16 sMND = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetSJob(), 7), sLvl);
-    uint16 sCHR = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetSJob(), 8), sLvl);
+    uint16 sSTR = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetSJob(), grade::Attribute::Str), sLvl);
+    uint16 sDEX = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetSJob(), grade::Attribute::Dex), sLvl);
+    uint16 sVIT = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetSJob(), grade::Attribute::Vit), sLvl);
+    uint16 sAGI = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetSJob(), grade::Attribute::Agi), sLvl);
+    uint16 sINT = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetSJob(), grade::Attribute::Int), sLvl);
+    uint16 sMND = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetSJob(), grade::Attribute::Mnd), sLvl);
+    uint16 sCHR = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetSJob(), grade::Attribute::Chr), sLvl);
 
     sSTR /= 2;
     sDEX /= 2;
@@ -1012,21 +1012,21 @@ void CalculateWyvernStats(CBattleEntity* PMaster, CPetEntity* PPet)
     uint16 fCHR = mobutils::GetBaseToRank(PPetData->chrRank, PPet->GetMLevel());
 
     // Stat ranks from mob main job
-    uint16 mSTR = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetMJob(), 2), PPet->GetMLevel());
-    uint16 mDEX = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetMJob(), 3), PPet->GetMLevel());
-    uint16 mVIT = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetMJob(), 4), PPet->GetMLevel());
-    uint16 mAGI = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetMJob(), 5), PPet->GetMLevel());
-    uint16 mINT = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetMJob(), 6), PPet->GetMLevel());
-    uint16 mMND = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetMJob(), 7), PPet->GetMLevel());
-    uint16 mCHR = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetMJob(), 8), PPet->GetMLevel());
+    uint16 mSTR = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetMJob(), grade::Attribute::Str), PPet->GetMLevel());
+    uint16 mDEX = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetMJob(), grade::Attribute::Dex), PPet->GetMLevel());
+    uint16 mVIT = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetMJob(), grade::Attribute::Vit), PPet->GetMLevel());
+    uint16 mAGI = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetMJob(), grade::Attribute::Agi), PPet->GetMLevel());
+    uint16 mINT = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetMJob(), grade::Attribute::Int), PPet->GetMLevel());
+    uint16 mMND = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetMJob(), grade::Attribute::Mnd), PPet->GetMLevel());
+    uint16 mCHR = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetMJob(), grade::Attribute::Chr), PPet->GetMLevel());
 
-    uint16 sSTR = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetSJob(), 2), sLvl);
-    uint16 sDEX = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetSJob(), 3), sLvl);
-    uint16 sVIT = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetSJob(), 4), sLvl);
-    uint16 sAGI = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetSJob(), 5), sLvl);
-    uint16 sINT = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetSJob(), 6), sLvl);
-    uint16 sMND = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetSJob(), 7), sLvl);
-    uint16 sCHR = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetSJob(), 8), sLvl);
+    uint16 sSTR = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetSJob(), grade::Attribute::Str), sLvl);
+    uint16 sDEX = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetSJob(), grade::Attribute::Dex), sLvl);
+    uint16 sVIT = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetSJob(), grade::Attribute::Vit), sLvl);
+    uint16 sAGI = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetSJob(), grade::Attribute::Agi), sLvl);
+    uint16 sINT = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetSJob(), grade::Attribute::Int), sLvl);
+    uint16 sMND = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetSJob(), grade::Attribute::Mnd), sLvl);
+    uint16 sCHR = mobutils::GetBaseToRank(grade::GetJobGrade(PPet->GetSJob(), grade::Attribute::Chr), sLvl);
 
     sSTR /= 2;
     sDEX /= 2;

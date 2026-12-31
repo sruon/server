@@ -839,8 +839,8 @@ auto CalculateSubjobHP(uint8 mLvl, uint8 sjJobScale, uint8 sjScaleXHP) -> uint32
  ************************************************************************/
 auto MonipulatorBaseHP(const xi::Job mjob, const xi::Job sjob, const uint8 level) -> uint32
 {
-    const auto mJobGrade = grade::GetJobGrade(mjob, 0);
-    const auto sJobGrade = grade::GetJobGrade(sjob, 0);
+    const auto mJobGrade = grade::GetJobGrade(mjob, grade::Attribute::Hp);
+    const auto sJobGrade = grade::GetJobGrade(sjob, grade::Attribute::Hp);
     // Retail Spriggans weight the level 1 base two to one between the main and sub job.
     const auto baseHP = static_cast<uint8>((2 * grade::GetMobHPScale(mJobGrade, 0) + grade::GetMobHPScale(sJobGrade, 0)) / 3);
     const auto mainHP = CalculateBaseMobHP(level, baseHP, grade::GetMobHPScale(mJobGrade, 1), grade::GetMobHPScale(mJobGrade, 2));
@@ -880,8 +880,8 @@ void CalculateMobStats(CMobEntity* PMob, bool recover)
         if (PMob->HPmodifier == 0)
         {
             // HP Calculations
-            mJobGrade = grade::GetJobGrade(mJob, 0);
-            sJobGrade = grade::GetJobGrade(sJob, 0);
+            mJobGrade = grade::GetJobGrade(mJob, grade::Attribute::Hp);
+            sJobGrade = grade::GetJobGrade(sJob, grade::Attribute::Hp);
 
             // 1. Retrieve HP scaling values from job grades
             // Index 0: Base HP
@@ -1019,21 +1019,21 @@ void CalculateMobStats(CMobEntity* PMob, bool recover)
     uint16 fMND = GetBaseToRank(PMob->mndRank, mLvl);
     uint16 fCHR = GetBaseToRank(PMob->chrRank, mLvl);
 
-    uint16 mSTR = GetBaseToRank(grade::GetJobGrade(PMob->GetMJob(), 2), mLvl);
-    uint16 mDEX = GetBaseToRank(grade::GetJobGrade(PMob->GetMJob(), 3), mLvl);
-    uint16 mVIT = GetBaseToRank(grade::GetJobGrade(PMob->GetMJob(), 4), mLvl);
-    uint16 mAGI = GetBaseToRank(grade::GetJobGrade(PMob->GetMJob(), 5), mLvl);
-    uint16 mINT = GetBaseToRank(grade::GetJobGrade(PMob->GetMJob(), 6), mLvl);
-    uint16 mMND = GetBaseToRank(grade::GetJobGrade(PMob->GetMJob(), 7), mLvl);
-    uint16 mCHR = GetBaseToRank(grade::GetJobGrade(PMob->GetMJob(), 8), mLvl);
+    uint16 mSTR = GetBaseToRank(grade::GetJobGrade(PMob->GetMJob(), grade::Attribute::Str), mLvl);
+    uint16 mDEX = GetBaseToRank(grade::GetJobGrade(PMob->GetMJob(), grade::Attribute::Dex), mLvl);
+    uint16 mVIT = GetBaseToRank(grade::GetJobGrade(PMob->GetMJob(), grade::Attribute::Vit), mLvl);
+    uint16 mAGI = GetBaseToRank(grade::GetJobGrade(PMob->GetMJob(), grade::Attribute::Agi), mLvl);
+    uint16 mINT = GetBaseToRank(grade::GetJobGrade(PMob->GetMJob(), grade::Attribute::Int), mLvl);
+    uint16 mMND = GetBaseToRank(grade::GetJobGrade(PMob->GetMJob(), grade::Attribute::Mnd), mLvl);
+    uint16 mCHR = GetBaseToRank(grade::GetJobGrade(PMob->GetMJob(), grade::Attribute::Chr), mLvl);
 
-    uint16 sSTR = GetBaseToRank(grade::GetJobGrade(PMob->GetSJob(), 2), sLvl);
-    uint16 sDEX = GetBaseToRank(grade::GetJobGrade(PMob->GetSJob(), 3), sLvl);
-    uint16 sVIT = GetBaseToRank(grade::GetJobGrade(PMob->GetSJob(), 4), sLvl);
-    uint16 sAGI = GetBaseToRank(grade::GetJobGrade(PMob->GetSJob(), 5), sLvl);
-    uint16 sINT = GetBaseToRank(grade::GetJobGrade(PMob->GetSJob(), 6), sLvl);
-    uint16 sMND = GetBaseToRank(grade::GetJobGrade(PMob->GetSJob(), 7), sLvl);
-    uint16 sCHR = GetBaseToRank(grade::GetJobGrade(PMob->GetSJob(), 8), sLvl);
+    uint16 sSTR = GetBaseToRank(grade::GetJobGrade(PMob->GetSJob(), grade::Attribute::Str), sLvl);
+    uint16 sDEX = GetBaseToRank(grade::GetJobGrade(PMob->GetSJob(), grade::Attribute::Dex), sLvl);
+    uint16 sVIT = GetBaseToRank(grade::GetJobGrade(PMob->GetSJob(), grade::Attribute::Vit), sLvl);
+    uint16 sAGI = GetBaseToRank(grade::GetJobGrade(PMob->GetSJob(), grade::Attribute::Agi), sLvl);
+    uint16 sINT = GetBaseToRank(grade::GetJobGrade(PMob->GetSJob(), grade::Attribute::Int), sLvl);
+    uint16 sMND = GetBaseToRank(grade::GetJobGrade(PMob->GetSJob(), grade::Attribute::Mnd), sLvl);
+    uint16 sCHR = GetBaseToRank(grade::GetJobGrade(PMob->GetSJob(), grade::Attribute::Chr), sLvl);
 
     // Each subjob stat is determined by where the mob is located and what level the mob is.
     // Each rank has their own formula as shown in GetSubJobStats
@@ -1041,13 +1041,13 @@ void CalculateMobStats(CMobEntity* PMob, bool recover)
     // Note: Subjob Level will ALWAYS = Main Job Level but we use sLvl so it makes it easier to know what stat we are calculating
     if (CheckSubJobZone(PMob) && (sLvl < 50))
     {
-        sSTR = GetSubJobStats(grade::GetJobGrade(PMob->GetSJob(), 2), sLvl, sSTR);
-        sDEX = GetSubJobStats(grade::GetJobGrade(PMob->GetSJob(), 3), sLvl, sDEX);
-        sVIT = GetSubJobStats(grade::GetJobGrade(PMob->GetSJob(), 4), sLvl, sVIT);
-        sAGI = GetSubJobStats(grade::GetJobGrade(PMob->GetSJob(), 5), sLvl, sAGI);
-        sINT = GetSubJobStats(grade::GetJobGrade(PMob->GetSJob(), 6), sLvl, sINT);
-        sMND = GetSubJobStats(grade::GetJobGrade(PMob->GetSJob(), 7), sLvl, sMND);
-        sCHR = GetSubJobStats(grade::GetJobGrade(PMob->GetSJob(), 8), sLvl, sCHR);
+        sSTR = GetSubJobStats(grade::GetJobGrade(PMob->GetSJob(), grade::Attribute::Str), sLvl, sSTR);
+        sDEX = GetSubJobStats(grade::GetJobGrade(PMob->GetSJob(), grade::Attribute::Dex), sLvl, sDEX);
+        sVIT = GetSubJobStats(grade::GetJobGrade(PMob->GetSJob(), grade::Attribute::Vit), sLvl, sVIT);
+        sAGI = GetSubJobStats(grade::GetJobGrade(PMob->GetSJob(), grade::Attribute::Agi), sLvl, sAGI);
+        sINT = GetSubJobStats(grade::GetJobGrade(PMob->GetSJob(), grade::Attribute::Int), sLvl, sINT);
+        sMND = GetSubJobStats(grade::GetJobGrade(PMob->GetSJob(), grade::Attribute::Mnd), sLvl, sMND);
+        sCHR = GetSubJobStats(grade::GetJobGrade(PMob->GetSJob(), grade::Attribute::Chr), sLvl, sCHR);
     }
     else
     {
@@ -1252,7 +1252,7 @@ void SetupJob(CMobEntity* PMob)
     xi::Job sJob = PMob->GetSJob();
     xi::Job job{};
 
-    if (grade::GetJobGrade(mJob, 1) > 0 || mJob == xi::Job::NIN || mJob == xi::Job::BRD) // Check if main job is a caster.
+    if (grade::GetJobGrade(mJob, grade::Attribute::Mp) > 0 || mJob == xi::Job::NIN || mJob == xi::Job::BRD) // Check if main job is a caster.
     {
         job = mJob;
     }

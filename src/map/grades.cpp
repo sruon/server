@@ -114,14 +114,14 @@ void LoadGrades()
     stats();
 }
 
-auto GetJobGrade(const xi::Job job, const uint8 stat) -> uint8
+auto GetJobGrade(const xi::Job job, const Attribute stat) -> uint8
 {
-    return grades().Jobs[static_cast<std::size_t>(job)][stat];
+    return grades().Jobs[static_cast<std::size_t>(job)][std::to_underlying(stat)];
 }
 
-auto GetRaceGrades(const uint8 race, const uint8 stat) -> uint8
+auto GetRaceGrades(const uint8 race, const Attribute stat) -> uint8
 {
-    return grades().Races[race][stat];
+    return grades().Races[race][std::to_underlying(stat)];
 }
 
 auto GetHPScale(const uint8 rank, const uint8 scale) -> float

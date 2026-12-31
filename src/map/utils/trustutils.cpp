@@ -382,7 +382,7 @@ void LoadTrustStatsAndSkills(CTrustEntity* PTrust)
                (grade::GetHPScale(grade, scaleOver30Column) * mainLevelOver30) + (grade::GetHPScale(grade, scaleOver60Column) * mainLevelOver60To75) +
                (grade::GetHPScale(grade, scaleOver75Column) * mainLevelOver75);
 
-    grade = grade::GetJobGrade(mJob, 0);
+    grade = grade::GetJobGrade(mJob, grade::Attribute::Hp);
 
     jobStat = grade::GetHPScale(grade, baseValueColumn) + (grade::GetHPScale(grade, scaleTo60Column) * mainLevelUpTo60) +
               (grade::GetHPScale(grade, scaleOver30Column) * mainLevelOver30) + (grade::GetHPScale(grade, scaleOver60Column) * mainLevelOver60To75) +
@@ -392,7 +392,7 @@ void LoadTrustStatsAndSkills(CTrustEntity* PTrust)
 
     if (sLvl > 0)
     {
-        grade = grade::GetJobGrade(sJob, 0);
+        grade = grade::GetJobGrade(sJob, grade::Attribute::Hp);
 
         sJobStat = grade::GetHPScale(grade, baseValueColumn) + (grade::GetHPScale(grade, scaleTo60Column) * (sLvl - 1)) +
                    (grade::GetHPScale(grade, scaleOver30Column) * subLevelOver30) + subLevelOver30 + subLevelOver10;
@@ -409,9 +409,9 @@ void LoadTrustStatsAndSkills(CTrustEntity* PTrust)
 
     grade = scaleToGrade(PTrust->MPscale);
 
-    if (grade::GetJobGrade(mJob, 1) == 0)
+    if (grade::GetJobGrade(mJob, grade::Attribute::Mp) == 0)
     {
-        if (grade::GetJobGrade(sJob, 1) != 0 && sLvl > 0)
+        if (grade::GetJobGrade(sJob, grade::Attribute::Mp) != 0 && sLvl > 0)
         {
             raceStat = (grade::GetMPScale(grade, 0) + grade::GetMPScale(grade, scaleTo60Column) * (sLvl - 1)) / settings::get<uint8>("map.SJ_MP_DIVISOR");
         }
@@ -422,7 +422,7 @@ void LoadTrustStatsAndSkills(CTrustEntity* PTrust)
                    grade::GetMPScale(grade, scaleOver60) * mainLevelOver60;
     }
 
-    grade = grade::GetJobGrade(mJob, 1);
+    grade = grade::GetJobGrade(mJob, grade::Attribute::Mp);
 
     if (grade > 0)
     {
@@ -432,7 +432,7 @@ void LoadTrustStatsAndSkills(CTrustEntity* PTrust)
 
     if (sLvl > 0)
     {
-        grade    = grade::GetJobGrade(sJob, 1);
+        grade    = grade::GetJobGrade(sJob, grade::Attribute::Mp);
         sJobStat = grade::GetMPScale(grade, 0) + grade::GetMPScale(grade, scaleTo60Column);
     }
 
@@ -454,21 +454,21 @@ void LoadTrustStatsAndSkills(CTrustEntity* PTrust)
     uint16 fMND = mobutils::GetBaseToRank(PTrust->mndRank, mLvl);
     uint16 fCHR = mobutils::GetBaseToRank(PTrust->chrRank, mLvl);
 
-    uint16 mSTR = mobutils::GetBaseToRank(grade::GetJobGrade(PTrust->GetMJob(), 2), mLvl);
-    uint16 mDEX = mobutils::GetBaseToRank(grade::GetJobGrade(PTrust->GetMJob(), 3), mLvl);
-    uint16 mVIT = mobutils::GetBaseToRank(grade::GetJobGrade(PTrust->GetMJob(), 4), mLvl);
-    uint16 mAGI = mobutils::GetBaseToRank(grade::GetJobGrade(PTrust->GetMJob(), 5), mLvl);
-    uint16 mINT = mobutils::GetBaseToRank(grade::GetJobGrade(PTrust->GetMJob(), 6), mLvl);
-    uint16 mMND = mobutils::GetBaseToRank(grade::GetJobGrade(PTrust->GetMJob(), 7), mLvl);
-    uint16 mCHR = mobutils::GetBaseToRank(grade::GetJobGrade(PTrust->GetMJob(), 8), mLvl);
+    uint16 mSTR = mobutils::GetBaseToRank(grade::GetJobGrade(PTrust->GetMJob(), grade::Attribute::Str), mLvl);
+    uint16 mDEX = mobutils::GetBaseToRank(grade::GetJobGrade(PTrust->GetMJob(), grade::Attribute::Dex), mLvl);
+    uint16 mVIT = mobutils::GetBaseToRank(grade::GetJobGrade(PTrust->GetMJob(), grade::Attribute::Vit), mLvl);
+    uint16 mAGI = mobutils::GetBaseToRank(grade::GetJobGrade(PTrust->GetMJob(), grade::Attribute::Agi), mLvl);
+    uint16 mINT = mobutils::GetBaseToRank(grade::GetJobGrade(PTrust->GetMJob(), grade::Attribute::Int), mLvl);
+    uint16 mMND = mobutils::GetBaseToRank(grade::GetJobGrade(PTrust->GetMJob(), grade::Attribute::Mnd), mLvl);
+    uint16 mCHR = mobutils::GetBaseToRank(grade::GetJobGrade(PTrust->GetMJob(), grade::Attribute::Chr), mLvl);
 
-    uint16 sSTR = mobutils::GetBaseToRank(grade::GetJobGrade(PTrust->GetSJob(), 2), sLvl);
-    uint16 sDEX = mobutils::GetBaseToRank(grade::GetJobGrade(PTrust->GetSJob(), 3), sLvl);
-    uint16 sVIT = mobutils::GetBaseToRank(grade::GetJobGrade(PTrust->GetSJob(), 4), sLvl);
-    uint16 sAGI = mobutils::GetBaseToRank(grade::GetJobGrade(PTrust->GetSJob(), 5), sLvl);
-    uint16 sINT = mobutils::GetBaseToRank(grade::GetJobGrade(PTrust->GetSJob(), 6), sLvl);
-    uint16 sMND = mobutils::GetBaseToRank(grade::GetJobGrade(PTrust->GetSJob(), 7), sLvl);
-    uint16 sCHR = mobutils::GetBaseToRank(grade::GetJobGrade(PTrust->GetSJob(), 8), sLvl);
+    uint16 sSTR = mobutils::GetBaseToRank(grade::GetJobGrade(PTrust->GetSJob(), grade::Attribute::Str), sLvl);
+    uint16 sDEX = mobutils::GetBaseToRank(grade::GetJobGrade(PTrust->GetSJob(), grade::Attribute::Dex), sLvl);
+    uint16 sVIT = mobutils::GetBaseToRank(grade::GetJobGrade(PTrust->GetSJob(), grade::Attribute::Vit), sLvl);
+    uint16 sAGI = mobutils::GetBaseToRank(grade::GetJobGrade(PTrust->GetSJob(), grade::Attribute::Agi), sLvl);
+    uint16 sINT = mobutils::GetBaseToRank(grade::GetJobGrade(PTrust->GetSJob(), grade::Attribute::Int), sLvl);
+    uint16 sMND = mobutils::GetBaseToRank(grade::GetJobGrade(PTrust->GetSJob(), grade::Attribute::Mnd), sLvl);
+    uint16 sCHR = mobutils::GetBaseToRank(grade::GetJobGrade(PTrust->GetSJob(), grade::Attribute::Chr), sLvl);
 
     if (sLvl > 15)
     {

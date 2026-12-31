@@ -1314,11 +1314,12 @@ void monstrosity::CalculateStats(CCharEntity* PChar)
     }();
 
     constexpr auto statMerits = std::array{ xi::Merit::Str, xi::Merit::Dex, xi::Merit::Vit, xi::Merit::Agi, xi::Merit::Int, xi::Merit::Mnd, xi::Merit::Chr };
+    constexpr auto statGrades = std::array{ grade::Attribute::Str, grade::Attribute::Dex, grade::Attribute::Vit, grade::Attribute::Agi, grade::Attribute::Int, grade::Attribute::Mnd, grade::Attribute::Chr };
     auto           values     = std::array<uint16, 7>{};
 
     for (std::size_t idx = 0; idx < values.size(); ++idx)
     {
-        const auto gradeIndex = static_cast<uint8>(idx + 2);
+        const auto gradeIndex = statGrades[idx];
         const auto family     = mobutils::GetBaseToRank(static_cast<uint8>(familyRanks[idx]), level);
         const auto main       = mobutils::GetBaseToRank(grade::GetJobGrade(data.MainJob, gradeIndex), level);
         const auto sub        = mobutils::GetBaseToRank(grade::GetJobGrade(data.SubJob, gradeIndex), level) / 2;

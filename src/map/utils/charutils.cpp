@@ -288,8 +288,8 @@ void CalculateStats(CCharEntity* PChar)
     const auto hpMerits = PChar->PMeritPoints->GetMeritValue(xi::Merit::MaxHp, PChar);
     const auto mpMerits = PChar->PMeritPoints->GetMeritValue(xi::Merit::MaxMp, PChar);
 
-    PChar->health.maxhp = static_cast<int16>(grade::GetBaseHP(race, grade::GetJobGrade(mjob, 0), mlvl, grade::GetJobGrade(sjob, 0), slvl) + hpMerits);
-    PChar->health.maxmp = static_cast<int16>(grade::GetBaseMP(race, grade::GetJobGrade(mjob, 1), mlvl, grade::GetJobGrade(sjob, 1), slvl) + mpMerits);
+    PChar->health.maxhp = static_cast<int16>(grade::GetBaseHP(race, grade::GetJobGrade(mjob, grade::Attribute::Hp), mlvl, grade::GetJobGrade(sjob, grade::Attribute::Hp), slvl) + hpMerits);
+    PChar->health.maxmp = static_cast<int16>(grade::GetBaseMP(race, grade::GetJobGrade(mjob, grade::Attribute::Mp), mlvl, grade::GetJobGrade(sjob, grade::Attribute::Mp), slvl) + mpMerits);
 
     // Start calculating Stats
 
@@ -297,7 +297,8 @@ void CalculateStats(CCharEntity* PChar)
 
     for (uint8 StatIndex = 2; StatIndex <= 8; ++StatIndex)
     {
-        const auto baseStat = grade::GetBaseStat(grade::GetRaceGrades(race, StatIndex), grade::GetJobGrade(mjob, StatIndex), mlvl, grade::GetJobGrade(sjob, StatIndex), slvl);
+        const auto stat     = static_cast<grade::Attribute>(StatIndex);
+        const auto baseStat = grade::GetBaseStat(grade::GetRaceGrades(race, stat), grade::GetJobGrade(mjob, stat), mlvl, grade::GetJobGrade(sjob, stat), slvl);
 
         // get each merit bonus stat, str,dex,vit and so on...
         const auto meritBonus = PChar->PMeritPoints->GetMeritValue(statMerit[StatIndex - 2], PChar);
