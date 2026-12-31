@@ -6,7 +6,7 @@
 local mobskillObject = {}
 
 mobskillObject.onMobSkillCheck = function(target, mob, skill)
-    if mob:getPool() == xi.mobPool.ARMED_GEARS then
+    if mob:getTemplateName() == 'Armed_Gears' then
         return 0
     else
         return 1

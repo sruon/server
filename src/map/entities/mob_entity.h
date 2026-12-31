@@ -25,6 +25,7 @@
 #include <common/macros.h>
 
 #include <array>
+#include <string>
 
 #include <common/types/flat_hash_map.h>
 #include <common/types/hash_map.h>
@@ -230,7 +231,8 @@ public:
     uint16 m_Species;
     uint16 m_Family;
     uint16 m_MobSkillList; // Mob skill list from the template
-    uint32 m_Pool;         // pool the mob came from
+
+    std::string m_TemplateName; // template the mob came from, empty for anything else
 
     CMobSpellList*                 m_SpellListContainer; // The spells list container for this mob
     std::map<xi::MobSkill, uint16> m_UsedSkillIds;       // mob skill ids used (key) along with mob level (value)

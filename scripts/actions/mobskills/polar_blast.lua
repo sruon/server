@@ -32,7 +32,7 @@ mobskillObject.onMobWeaponSkill = function(mob, target, skill, action)
     end
 
     if
-        mob:getPool() == xi.mobPool.TINNIN and
+        mob:getTemplateName() == 'Tinnin' and
         bit.band(mob:getBehavior(), xi.behavior.NO_TURN) == 0 and
         mob:getAnimationSub() == 1
     then

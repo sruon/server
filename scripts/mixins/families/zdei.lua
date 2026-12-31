@@ -17,15 +17,15 @@ g_mixins = g_mixins or {}
 g_mixins.families = g_mixins.families or {}
 
 g_mixins.families.zdei = function(zdeiMob)
-    -- Assign rotation speed and direction based off of pools
-    local rotationPools =
+    -- Assign rotation speed and direction based off of templates
+    local rotationOffsets =
     {
-        [xi.mobPool.EOZDEI_LEFT]   = -16,
-        [xi.mobPool.EOZDEI_RIGHT]  =  16,
-        [xi.mobPool.AWZDEI_LEFT]   = -16,
-        [xi.mobPool.AWZDEI_RIGHT]  =  16,
-        [xi.mobPool.AWZDEI_FAST_L] = -32,
-        [xi.mobPool.AWZDEI_FAST_R] =  32,
+        Eozdei_Left     = -16,
+        Eozdei          =  16,
+        Awzdei_Left     = -16,
+        Awzdei          =  16,
+        Awzdei_LeftFast = -32,
+        Awzdei_Fast     =  32,
     }
 
     zdeiMob:addListener('SPAWN', 'ZDEI_SPAWN', function(mob)
@@ -33,9 +33,8 @@ g_mixins.families.zdei = function(zdeiMob)
         mob:addMod(xi.mod.MDEF, 20) -- Zdei have innate +20 MDEF
 
         -- Store the rotation offset for use in onPath
-        local poolId = mob:getPool()
-        if rotationPools[poolId] then
-            local rotOffset = rotationPools[poolId]
+        local rotOffset = rotationOffsets[mob:getTemplateName()]
+        if rotOffset then
             mob:setLocalVar('zdeiRotationOffset', rotOffset)
         end
     end)

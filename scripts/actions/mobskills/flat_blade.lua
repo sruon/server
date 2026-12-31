@@ -7,7 +7,7 @@
 local mobskillObject = {}
 
 mobskillObject.onMobSkillCheck = function(target, mob, skill)
-    if mob:getPool() ~= xi.mobPool.QUBIA_ARENA_TRION then
+    if mob:getTemplateName() ~= 'Trion' then
         mob:messageBasic(xi.msg.basic.READIES_WS, 0, 35)
     end
 
@@ -33,7 +33,7 @@ mobskillObject.onMobWeaponSkill = function(mob, target, skill, action)
         xi.mobskills.mobStatusEffectMove(mob, target, xi.effect.STUN, 1, 0, 4)
     end
 
-    if mob:getPool() == xi.mobPool.QUBIA_ARENA_TRION then
+    if mob:getTemplateName() == 'Trion' then
         target:showText(mob, zones[xi.zone.QUBIA_ARENA].text.FLAT_LAND)
     end
 

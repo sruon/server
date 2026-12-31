@@ -28,7 +28,7 @@ mobskillObject.onMobWeaponSkill = function(mob, target, skill, action)
 
         xi.mobskills.mobStatusEffectMove(mob, target, xi.effect.BIND, 1, 0, 60)
 
-        if mob:getPool() == xi.mobPool.FAHRAFAHR_THE_BLOODIED then
+        if mob:getTemplateName() == 'Fahrafahr_the_Bloodied' then
             mob:resetEnmity(target)
         end
     end

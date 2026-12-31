@@ -19797,21 +19797,20 @@ void CLuaBaseEntity::tryHitInterrupt(CLuaBaseEntity* attacker)
 }
 
 /************************************************************************
- *  Function: getPool()
- *  Purpose : Returns a Mob's Pool ID integer
- *  Example : if mob:getPool() = 4006 then
- *  Notes   :
+ *  Function: getTemplateName()
+ *  Purpose : Returns the name of the mobs.yaml template a mob spawned from
+ *  Example : if mob:getTemplateName() == 'Volker' then
+ *  Notes   : Empty for an entity that no template made, such as a trust
  ************************************************************************/
 
-auto CLuaBaseEntity::getPool() -> uint32
+auto CLuaBaseEntity::getTemplateName() const -> std::string
 {
-    if (m_PBaseEntity->objtype == TYPE_MOB || m_PBaseEntity->objtype == TYPE_TRUST)
+    if (const auto* PMob = dynamic_cast<CMobEntity*>(m_PBaseEntity))
     {
-        CMobEntity* PMob = static_cast<CMobEntity*>(m_PBaseEntity);
-        return PMob->m_Pool;
+        return PMob->m_TemplateName;
     }
 
-    return 0;
+    return {};
 }
 
 /************************************************************************
@@ -21500,7 +21499,7 @@ void CLuaBaseEntity::Register()
     SOL_REGISTER("untargetableAndUnactionable", CLuaBaseEntity::untargetableAndUnactionable);
     SOL_REGISTER("tryHitInterrupt", CLuaBaseEntity::tryHitInterrupt);
 
-    SOL_REGISTER("getPool", CLuaBaseEntity::getPool);
+    SOL_REGISTER("getTemplateName", CLuaBaseEntity::getTemplateName);
     SOL_REGISTER("addTreasure", CLuaBaseEntity::addTreasure);
     SOL_REGISTER("getTreasurePool", CLuaBaseEntity::getTreasurePool);
     SOL_REGISTER("getStealItem", CLuaBaseEntity::getStealItem);

@@ -35,7 +35,7 @@ mobskillObject.onMobWeaponSkill = function(mob, target, skill, action)
 
         local power = 100
 
-        if mob:getPool() == xi.mobPool.NIDHOGG then
+        if mob:getTemplateName() == 'Nidhogg' then
             power = 160
         end
 

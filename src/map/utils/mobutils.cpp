@@ -1613,7 +1613,7 @@ void InitializeMob(CMobEntity* PMob)
     {
         if (const auto mobZone = static_cast<uint16>(PMob->getZone()); mobZone >= 1 && mobZone <= 252)
         {
-            ShowError("Mob %s level is 0! zoneid %d, poolid %d", PMob->getName(), PMob->getZone(), PMob->m_Pool);
+            ShowError("Mob %s level is 0! zoneid %d", PMob->getName(), PMob->getZone());
         }
     }
 }
@@ -1677,8 +1677,8 @@ void ApplyTemplate(CMobEntity* PMob, const MobTemplate& mobTemplate, const xi::d
         PMob->m_SpellListContainer = mobSpellList::GetMobSpellList(data.SpellList);
     }
 
-    PMob->m_Pool  = data.Id;
-    PMob->m_Title = data.Title;
+    PMob->m_TemplateName = data.Name;
+    PMob->m_Title        = data.Title;
 
     PMob->allegiance      = data.Allegiance;
     PMob->namevis         = static_cast<xi::NameVis>(attributes.NameVis.value_or(0));

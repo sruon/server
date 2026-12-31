@@ -17,7 +17,7 @@ mobskillObject.onMobSkillCheck = function(target, mob, skill)
         else
             return 1
         end
-    elseif mob:getPool() ~= xi.mobPool.THRONE_ROOM_VOLKER then
+    elseif mob:getTemplateName() ~= 'Volker' then
         mob:messageBasic(xi.msg.basic.READIES_WS, 0, xi.weaponskill.VORPAL_BLADE)
     end
 
@@ -43,7 +43,7 @@ mobskillObject.onMobWeaponSkill = function(mob, target, skill, action)
         target:takeDamage(info.damage, mob, info.attackType, info.damageType)
     end
 
-    if mob:getPool() == xi.mobPool.THRONE_ROOM_VOLKER then -- Volker@Throne_Room only
+    if mob:getTemplateName() == 'Volker' then -- Volker@Throne_Room only
         target:showText(mob, zones[xi.zone.THRONE_ROOM].text.BLADE_ANSWER)
     end
 

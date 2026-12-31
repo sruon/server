@@ -110,7 +110,7 @@ content.groups =
                 if ally:isMob() then
                     ally:resetLocalVars()
 
-                    if ally:getPool() == xi.mobPool.PRISHE_DAWN then
+                    if ally:getTemplateName() == 'Prishe' then
                         local prishePos = prisheCoords[battlefieldArea]
                         ally:setPos(prishePos.x, prishePos.y, prishePos.z, prishePos.r)
 
@@ -118,7 +118,7 @@ content.groups =
                         ally:setLocalVar('[helperNpc]engageWaitTime', 180)
                         ally:setLocalVar('engageWait', GetSystemTime() + 180)
 
-                    elseif ally:getPool() == xi.mobPool.SELHTEUS_DAWN then
+                    elseif ally:getTemplateName() == 'Selhteus' then
                         local selhteusPos = selhteusCoords[battlefieldArea]
                         ally:setPos(selhteusPos.x, selhteusPos.y, selhteusPos.z, selhteusPos.r)
                     end

@@ -23,7 +23,7 @@ mobskillObject.onMobWeaponSkill = function(mob, target, skill, action)
     end
 
     -- Cyranuce M Cutauleon
-    if mob:getPool() == xi.mobPool.CYRANUCE_M_CUTAULEON then
+    if mob:getTemplateName() == 'Cyranuce_M_Cutauleon' then
         power = 100 -- yes, really
     end
 

@@ -20,7 +20,7 @@ mobskillObject.onMobWeaponSkill = function(mob, target, skill, action)
     params.damageType     = xi.damageType.EARTH
     params.shadowBehavior = xi.mobskills.shadowBehavior.WIPE_SHADOWS
 
-    if mob:getPool() == xi.mobPool.PLATOON_SCORPION then
+    if mob:getTemplateName() == 'Platoon_Scorpion' then
         local battlefield = mob:getBattlefield()
         local ftpPower = 0
 

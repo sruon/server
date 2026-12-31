@@ -980,7 +980,7 @@ public:
     void untargetableAndUnactionable(uint32 milliseconds);
     void tryHitInterrupt(CLuaBaseEntity* attacker);
 
-    auto getPool() -> uint32; // Returns a mobs pool ID. If entity is not a mob, returns nil.
+    auto getTemplateName() const -> std::string; // Template a mob spawned from, empty for anything else
     void addTreasure(uint16 itemID, const sol::object& arg1, const sol::object& arg2);
     auto getTreasurePool() -> CTreasurePool*;
     auto getStealItem() -> uint16;

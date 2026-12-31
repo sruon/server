@@ -339,7 +339,6 @@ describe('Soultrapper', function()
 
             local plateData = plate:getExData()
             assert(plateData.zoneId == euvhi:getZoneID(), 'expected the zone of the mob')
-            assert(plateData.templateId == euvhi:getPool(), 'expected the template of the mob')
             assert(plateData.speciesId == euvhi:getSpecies(), 'expected the species of the mob')
             assert(plateData.familyId == euvhi:getFamily(), 'expected the family of the mob')
             assert(plateData.ecosystem == euvhi:getEcosystem(), 'expected the ecosystem of the mob')

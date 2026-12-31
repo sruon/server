@@ -116,7 +116,6 @@
 ---@field speciesId?   xi.mobSpecies
 ---@field familyId?    xi.mobFamily                            # Read only, from speciesId
 ---@field ecosystem?   xi.ecosystem                            # Read only, from speciesId
----@field templateId?  integer                                 # Template id in the mobs.yaml of zoneId
 ---@field level?       integer
 ---@field feralSkill?  xi.pankration.feralSkill
 ---@field feralPoints? integer
@@ -129,7 +128,7 @@
 ---@class ExdataSoulReflector
 ---@field nameFirst?      xi.pankration.firstName
 ---@field nameLast?       xi.pankration.secondName
----@field poolId?         xi.mobPool|integer
+---@field poolId?         integer                                # Retail monster kind id
 ---@field exp?            integer                                # Experience points [0-200]
 ---@field discipline?     integer                                # Discipline accumulator [0-255]. /16 = xi.pankration.discipline
 ---@field temperament?    integer                                # Tame/wild axis [0-15]. /2 = xi.pankration.temperament

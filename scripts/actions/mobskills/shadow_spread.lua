@@ -15,8 +15,8 @@ mobskillObject.onMobWeaponSkill = function(mob, target, skill, action)
 
     local sleepDuration = 60
     if
-        mob:getPool() == xi.mobPool.WREAKER or
-        mob:getPool() == xi.mobPool.AGONIZER
+        mob:getTemplateName() == 'Wreaker' or
+        mob:getTemplateName() == 'Agonizer'
     then
         sleepDuration = 120
     end

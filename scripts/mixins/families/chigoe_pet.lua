@@ -8,8 +8,8 @@ g_mixins.families = g_mixins.families or {}
 -- Hosts spawn one chigoe per TP move unless listed here.
 local chigoesPerUse =
 {
-    [xi.mobPool.MOSSHORN]  = 2, -- Rams shed two at a time.
-    [xi.mobPool.PEALLAIDH] = 2,
+    Mosshorn  = 2, -- Rams shed two at a time.
+    Peallaidh = 2,
 }
 
 g_mixins.families.chigoe_pet = function(hostMob)
@@ -45,7 +45,7 @@ g_mixins.families.chigoe_pet = function(hostMob)
         end
 
         -- Retail caps each host at 5 of its own chigoes.
-        local numChigoesToSpawn = math.min(chigoesPerUse[mob:getPool()] or 1, 5 - aliveChigoes)
+        local numChigoesToSpawn = math.min(chigoesPerUse[mob:getTemplateName()] or 1, 5 - aliveChigoes)
         if numChigoesToSpawn <= 0 then
             return
         end

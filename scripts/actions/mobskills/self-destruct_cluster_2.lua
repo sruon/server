@@ -22,7 +22,7 @@ mobskillObject.onMobWeaponSkill = function(mob, target, skill, action)
     params.skipMagicBonusDiff = true
     params.shadowBehavior     = xi.mobskills.shadowBehavior.IGNORE_SHADOWS
 
-    if mob:getPool() == xi.mobPool.RAZON then
+    if mob:getTemplateName() == 'Razon' then
         params.baseDamage = mob:getMaxHP()
         params.fTP        = { 0.50, 0.50, 0.50 }
 

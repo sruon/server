@@ -20,7 +20,7 @@ mobskillObject.onMobWeaponSkill = function(mob, target, skill, action)
     params.damageType     = xi.damageType.SLASHING
     params.shadowBehavior = xi.mobskills.shadowBehavior.NUMSHADOWS_1
 
-    if mob:getPool() == xi.mobPool.ZIZZY_ZILLAH then
+    if mob:getTemplateName() == 'Zizzy_Zillah' then
         params.fTP = { 3.25, 3.25, 3.25 }
     end
 

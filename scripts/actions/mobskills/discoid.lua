@@ -21,7 +21,7 @@ mobskillObject.onMobWeaponSkill = function(mob, target, skill, action)
     params.shadowBehavior = xi.mobskills.shadowBehavior.WIPE_SHADOWS
     -- TODO: Affected by MDB, Shell?
 
-    -- TODO: getPool() or skill:getID() might be better here once captured.
+    -- TODO: skill:getID() might be better here once captured.
     -- TODO: These values are pulled from online sources. Need official captures from each mob as they likely use different values.
     if mob:getName() == 'Pandemonium_Warden' then
         params.baseDamage = 10000 / skill:getTotalTargets()

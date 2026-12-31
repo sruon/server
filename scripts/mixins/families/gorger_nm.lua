@@ -21,12 +21,12 @@ g_mixins.families = g_mixins.families or {}
 
 local fissionData =
 {
-    [xi.mobPool.HADAL_SATIATOR] = { count = 3, offset = 0 },
-    [xi.mobPool.INGESTER      ] = { count = 4, offset = 0 },
-    [xi.mobPool.INGURGITATOR  ] = { count = 2, offset = 1 },
-    [xi.mobPool.PROCREATOR    ] = { count = 4, offset = 0 },
-    [xi.mobPool.PROGENERATOR  ] = { count = 4, offset = 0 },
-    [xi.mobPool.PROPAGATOR    ] = { count = 2, offset = 0 },
+    Hadal_Satiator = { count = 3, offset = 0 },
+    Ingester       = { count = 4, offset = 0 },
+    Ingurgitator   = { count = 2, offset = 1 },
+    Procreator     = { count = 4, offset = 0 },
+    Progenerator   = { count = 4, offset = 0 },
+    Propagator     = { count = 2, offset = 0 },
 }
 
 xi.mix.gorger.canUseFission = function(mob)
@@ -52,7 +52,7 @@ end
 g_mixins.families.gorger_nm = function(gorgerMob)
     gorgerMob:addListener('SPAWN', 'GORGER_NM_SPAWN', function(mob)
         -- Store the number of adds and ID offset for this mob pool
-        local data = fissionData[mob:getPool()]
+        local data = fissionData[mob:getTemplateName()]
         if data then
             mob:setLocalVar('fissionAdds', data.count)
             mob:setLocalVar('fissionOffset', data.offset)

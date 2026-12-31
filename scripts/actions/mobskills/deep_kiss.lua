@@ -11,7 +11,7 @@ end
 
 mobskillObject.onMobWeaponSkill = function(mob, target, skill, action)
     -- https://docs.google.com/spreadsheets/d/1TnrBzUAQ0hyuFVIjf5OLviIfhGw4vxN1x_4zv9gG4N4/edit?gid=368168805#gid=368168805&range=H32
-    if mob:getPool() == xi.mobPool.PHOEDME then
+    if mob:getTemplateName() == 'Phoedme' then
         local numEffectsStolen = 0
 
         -- Steal all statuses until none are left

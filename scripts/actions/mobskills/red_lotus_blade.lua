@@ -8,8 +8,8 @@ local mobskillObject = {}
 
 mobskillObject.onMobSkillCheck = function(target, mob, skill)
     if
-        mob:getPool() ~= xi.mobPool.QUBIA_ARENA_TRION and
-        mob:getPool() ~= xi.mobPool.THRONE_ROOM_VOLKER
+        mob:getTemplateName() ~= 'Trion' and
+        mob:getTemplateName() ~= 'Volker'
     then
         mob:messageBasic(xi.msg.basic.READIES_WS, 0, 34)
     end
@@ -38,9 +38,9 @@ mobskillObject.onMobWeaponSkill = function(mob, target, skill, action)
         target:takeDamage(info.damage, mob, info.attackType, info.damageType)
     end
 
-    if mob:getPool() == xi.mobPool.QUBIA_ARENA_TRION then -- Trion: QuBia_Arena only
+    if mob:getTemplateName() == 'Trion' then -- Trion: QuBia_Arena only
         target:showText(mob, zones[xi.zone.QUBIA_ARENA].text.RLB_LAND)
-    elseif mob:getPool() == xi.mobPool.THRONE_ROOM_VOLKER then -- Volker: Throne_Room only
+    elseif mob:getTemplateName() == 'Volker' then -- Volker: Throne_Room only
         target:showText(mob, zones[xi.zone.THRONE_ROOM].text.FEEL_MY_PAIN)
     end
 

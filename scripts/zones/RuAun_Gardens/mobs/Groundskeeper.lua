@@ -11,7 +11,7 @@ local entity = {}
 entity.onMobInitialize = function(mob)
     -- Force wall groundskeepers to aggro
     -- We can't set this in the DB because they are still doll species but not "special" in any way other than this
-    if mob:getPool() == xi.mobPool.GROUNDSKEEPER_WALL then
+    if mob:getTemplateName() == 'Groundskeeper_5128' then
         mob:setMobMod(xi.mobMod.DETECTION, bit.bor(xi.detects.MAGIC, xi.detects.SIGHT))
     end
 end

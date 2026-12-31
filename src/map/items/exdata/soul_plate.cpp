@@ -29,7 +29,6 @@ void Exdata::SoulPlate::toTable(sol::table& table) const
     table["signature"]   = UnpackSoultrapperName(this->Signature);
     table["zoneId"]      = this->ZoneId;
     table["speciesId"]   = this->SpeciesId;
-    table["templateId"]  = this->TemplateId;
     table["level"]       = this->Level;
     table["feralSkill"]  = this->FeralSkill;
     table["feralPoints"] = this->FeralPoints;
@@ -52,7 +51,6 @@ void Exdata::SoulPlate::fromTable(const sol::table& data)
 
     this->ZoneId      = Exdata::get_or<uint16_t>(data, "zoneId", this->ZoneId);
     this->SpeciesId   = Exdata::get_or<uint16_t>(data, "speciesId", this->SpeciesId);
-    this->TemplateId  = Exdata::get_or<uint16_t>(data, "templateId", this->TemplateId);
     this->Level       = Exdata::get_or<uint32_t>(data, "level", this->Level);
     this->FeralSkill  = Exdata::get_or<uint32_t>(data, "feralSkill", this->FeralSkill);
     this->FeralPoints = Exdata::get_or<uint32_t>(data, "feralPoints", this->FeralPoints);

@@ -34,7 +34,7 @@ struct SoulPlate
     uint8_t  Signature[14]; // Retail: 18 bytes
     uint16_t ZoneId;        // Retail: does not exist
     uint16_t SpeciesId;     // Retail: does not exist
-    uint16_t TemplateId;    // Retail: Stores a similar ID
+    uint16_t PoolId;        // Retail: the monster kind id a reflector keeps. No server source yet, so 0
     uint32_t Level : 7;
     uint32_t FeralSkill : 12;
     uint32_t FeralPoints : 7;

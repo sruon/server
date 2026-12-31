@@ -25,7 +25,7 @@ mobskillObject.onMobWeaponSkill = function(mob, target, skill, action)
     -- Check 2334
 
     -- Asanbosam (Pool ID 256) uses a modified Blood Drain that ignores shadows
-    if mob:getPool() == xi.mobPool.ASANBOSAM then
+    if mob:getTemplateName() == 'Asanbosam' then
         params.shadowBehavior = xi.mobskills.shadowBehavior.IGNORE_SHADOWS
     end
 

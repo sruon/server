@@ -21,7 +21,7 @@ mobskillObject.onMobWeaponSkill = function(mob, target, skill, action)
     params.damageType     = xi.damageType.SLASHING
     params.shadowBehavior = xi.mobskills.shadowBehavior.NUMSHADOWS_3 -- TODO: Capture shadowBehavior
 
-    if mob:getPool() == xi.mobPool.PLATOON_SCORPION then
+    if mob:getTemplateName() == 'Platoon_Scorpion' then
         local battlefield = mob:getBattlefield()
 
         if battlefield then
@@ -37,7 +37,7 @@ mobskillObject.onMobWeaponSkill = function(mob, target, skill, action)
     if xi.mobskills.processDamage(mob, target, skill, action, info) then
         target:takeDamage(info.damage, mob, info.attackType, info.damageType)
 
-        if mob:getPool() == xi.mobPool.KING_VINEGARROON then
+        if mob:getTemplateName() == 'King_Vinegarroon' then
             xi.mobskills.mobStatusEffectMove(mob, target, xi.effect.POISON, 25, 3, 60)
         end
     end

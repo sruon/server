@@ -5,16 +5,23 @@
 -----------------------------------
 local ID = zones[xi.zone.BONEYARD_GULLY]
 -----------------------------------
+-- Accept messages by siredon count, for each template the Shikaree spawn from
+local messageOffsets =
+{
+    Shikaree_X   = { ID.text.SHIKAREE_X_OFFSET + 5, ID.text.SHIKAREE_X_OFFSET + 6 },
+    Shikaree_X_2 = { ID.text.SHIKAREE_X_OFFSET + 5, ID.text.SHIKAREE_X_OFFSET + 6 },
+    Shikaree_Y   = { ID.text.SHIKAREE_Y_OFFSET + 5, ID.text.SHIKAREE_Y_OFFSET + 6 },
+    Shikaree_Y_2 = { ID.text.SHIKAREE_Y_OFFSET + 5, ID.text.SHIKAREE_Y_OFFSET + 6 },
+    Shikaree_Z   = { ID.text.SHIKAREE_Z_OFFSET + 5 },
+    Shikaree_Z_2 = { ID.text.SHIKAREE_Z_OFFSET + 5 },
+}
+
 local itemObject = {}
 
 itemObject.onItemCheck = function(target, item, player)
     local result = 0
 
-    if
-        target:getPool() ~= xi.mobPool.SHIKAREE_X and
-        target:getPool() ~= xi.mobPool.SHIKAREE_Y and
-        target:getPool() ~= xi.mobPool.SHIKAREE_Z
-    then
+    if not messageOffsets[target:getTemplateName()] then
         result = xi.msg.basic.ITEM_UNABLE_TO_USE
     elseif target:checkDistance(player) > 10 then
         result = xi.msg.basic.TOO_FAR_AWAY
@@ -24,24 +31,17 @@ itemObject.onItemCheck = function(target, item, player)
 end
 
 itemObject.onItemUse = function(target, player)
-    local pool = target:getPool()
+    local name         = target:getTemplateName()
     local siredonCount = target:getLocalVar('siredonCount')
 
     -- Shikaree Z rejects the second siredon
-    if pool == xi.mobPool.SHIKAREE_Z and siredonCount >= 1 then
+    if (name == 'Shikaree_Z' or name == 'Shikaree_Z_2') and siredonCount >= 1 then
         target:messageText(target, ID.text.SHIKAREE_Z_OFFSET + 6) -- SIREDON_REJECT
         return
     end
 
-    -- Determine which accept message to use based on pool and count
-    local messageOffsets =
-    {
-        [xi.mobPool.SHIKAREE_X] = { ID.text.SHIKAREE_X_OFFSET + 5, ID.text.SHIKAREE_X_OFFSET + 6 },
-        [xi.mobPool.SHIKAREE_Y] = { ID.text.SHIKAREE_Y_OFFSET + 5, ID.text.SHIKAREE_Y_OFFSET + 6 },
-        [xi.mobPool.SHIKAREE_Z] = { ID.text.SHIKAREE_Z_OFFSET + 5 },
-    }
-
-    local messages = messageOffsets[pool]
+    -- Determine which accept message to use based on count
+    local messages = messageOffsets[name]
     local messageIndex = math.min(siredonCount + 1, #messages)
     local messageOffset = messages[messageIndex]
 

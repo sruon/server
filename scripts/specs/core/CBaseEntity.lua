@@ -4237,8 +4237,8 @@ function CBaseEntity:tryHitInterrupt(attacker)
 end
 
 ---@nodiscard
----@return integer
-function CBaseEntity:getPool()
+---@return string
+function CBaseEntity:getTemplateName()
 end
 
 ---@param itemID integer

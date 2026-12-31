@@ -22,7 +22,7 @@ mobskillObject.onMobWeaponSkill = function(mob, target, skill, action)
         { tp = 3000, modifier = 1.00 },
     }
 
-    if mob:getPool() == xi.mobPool.ARMED_GEARS then
+    if mob:getTemplateName() == 'Armed_Gears' then
         params.fTP =
         {
             { tp = 1000, modifier = 2.50 },

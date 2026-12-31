@@ -199,7 +199,6 @@ xi.znm.soultrapper.onItemUse = function(target, player, item)
                 signature   = target:getName(),
                 zoneId      = target:getZoneID(),
                 speciesId   = target:getSpecies(),
-                templateId  = target:getPool(),
                 level       = target:getMainLvl(),
                 quality     = quality,
                 feralSkill  = skillIndex,

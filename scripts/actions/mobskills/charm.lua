@@ -17,7 +17,7 @@ mobskillObject.onMobWeaponSkill = function(mob, target, skill, action)
         return xi.effect.CHARM_I
     end
 
-    if mob:getPool() == xi.mobPool.OSSCHAART then
+    if mob:getTemplateName() == 'Osschaart' then
         duration = 30
     end
 
