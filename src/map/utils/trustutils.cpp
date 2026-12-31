@@ -66,7 +66,7 @@ struct TrustEntry
     xi::data::TrustData         record;
     xi::data::MobAttributesData attributes;
     CMobSpellList*              spellList{};
-    uint16                      skillList{};
+    xi::MobSkillList            skillList{};
 };
 
 HashMap<uint32, TrustEntry> g_PTrustData;
@@ -77,7 +77,7 @@ void trustutils::LoadTrustList()
 {
     for (const auto& trust : xi::data::loadDataset<xi::data::datasets::trusts::Dataset>())
     {
-        auto attributes = mobutils::GetSpeciesData(std::to_underlying(trust.Species)).MobAttributes;
+        auto attributes = mobutils::GetSpeciesData(trust.Species).MobAttributes;
         xi::data::applyOverrides(attributes, trust.Attributes);
 
         auto* spellList = [&]() -> CMobSpellList*
@@ -90,11 +90,11 @@ void trustutils::LoadTrustList()
             return mobSpellList::AddMobSpellList(trust.Spells);
         }();
 
-        const auto skillList = [&]() -> uint16
+        const auto skillList = [&]
         {
             if (trust.Skills.empty())
             {
-                return 0;
+                return xi::MobSkillList::None;
             }
 
             return battleutils::AddMobSkillList(trust.Skills);
@@ -186,7 +186,7 @@ auto LoadTrust(CCharEntity* PMaster, uint32 TrustID) -> CTrustEntity*
 
     PTrust->packetName     = record.DisplayName;
     PTrust->m_name_prefix  = attributes.NamePrefix.value_or(0);
-    PTrust->m_Species      = std::to_underlying(record.Species);
+    PTrust->m_Species      = record.Species;
     PTrust->m_MobSkillList = skillList;
     PTrust->baseSpeed      = record.Attributes.Speed.value_or(kTrustSpeed);
     PTrust->animationSpeed = record.Attributes.AnimationSpeed.value_or(kTrustAnimationSpeed);
@@ -196,7 +196,7 @@ auto LoadTrust(CCharEntity* PMaster, uint32 TrustID) -> CTrustEntity*
     PTrust->status          = xi::Status::Normal;
     PTrust->modelSize       = attributes.ModelSize.value_or(0);
     PTrust->modelHitboxSize = attributes.Hitbox.value_or(0) / 10.0f;
-    PTrust->m_EcoSystem     = mobutils::GetSpeciesData(std::to_underlying(record.Species)).Ecosystem;
+    PTrust->m_EcoSystem     = mobutils::GetSpeciesData(record.Species).Ecosystem;
 
     PTrust->SetMJob(std::to_underlying(attributes.MainJob.value_or(xi::Job::NONE)));
     PTrust->SetSJob(std::to_underlying(attributes.SubJob.value_or(xi::Job::NONE)));

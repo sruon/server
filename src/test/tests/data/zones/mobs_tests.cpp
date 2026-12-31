@@ -324,7 +324,7 @@ spawns:
     const auto& hare    = records.Templates.at("Forest_Hare");
 
     REQUIRE(hare.Skills == std::vector{ xi::MobSkill::WhirlClaws1, xi::MobSkill::FootKick1, xi::MobSkill::DustCloud1 });
-    REQUIRE(hare.SkillList == 0);
+    REQUIRE(hare.SkillList == xi::MobSkillList::None);
 }
 
 TEST_CASE("mobs: a template names skills or a skill list, never both", "[data][mob]")
@@ -365,7 +365,7 @@ spawns:
   17186822: { template: Forest_Hare }
 )";
 
-    REQUIRE(MobsDataset::decode(named).Templates.at("Forest_Hare").SkillList == std::to_underlying(xi::MobSkillList::Rabbit));
+    REQUIRE(MobsDataset::decode(named).Templates.at("Forest_Hare").SkillList == xi::MobSkillList::Rabbit);
     REQUIRE_THROWS(MobsDataset::decode(unknown));
 }
 

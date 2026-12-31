@@ -34,6 +34,7 @@ enum class ActionProcSkillChain : uint8_t;
 #include "data/enums/action_category.h"
 #include "data/enums/element.h"
 #include "data/enums/mob_skill.h"
+#include "data/enums/mob_skill_list.h"
 #include "data/enums/weather.h"
 class CMobEntity;
 class CAbility;
@@ -117,8 +118,8 @@ auto GetMobSkill(xi::MobSkill skillId) -> CMobSkill*;
 auto GetPetSkill(uint16 SkillID) -> CPetSkill*;
 
 auto GetWeaponSkills(uint8 skill) -> const std::list<CWeaponSkill*>&;
-auto GetMobSkillList(uint16 listId) -> const std::vector<xi::MobSkill>&;
-auto AddMobSkillList(std::vector<xi::MobSkill> skills) -> uint16;
+auto GetMobSkillList(xi::MobSkillList listId) -> const std::vector<xi::MobSkill>&;
+auto AddMobSkillList(std::vector<xi::MobSkill> skills) -> xi::MobSkillList;
 auto GetAnimationLock(xi::ActionCategory category, uint16 animation) -> Maybe<timer::duration>;
 
 void FreeWeaponSkillsList();

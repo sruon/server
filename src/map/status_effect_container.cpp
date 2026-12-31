@@ -2071,7 +2071,7 @@ void CStatusEffectContainer::TickRegen(timer::time_point tick)
             if (m_POwner->PPet != nullptr && PChar != nullptr)
             {
                 CPetEntity* PPet          = static_cast<CPetEntity*>(m_POwner->PPet);
-                xi::Element petElement    = static_cast<xi::Element>(PPet->m_Element);
+                xi::Element petElement    = PPet->m_Element;
                 bool        elementValid  = petElement >= xi::Element::Fire && petElement <= xi::Element::Dark; // Check if the element is not 0 (None) or out of bounds
                 uint8       petElementIdx = 0;
                 xi::Element dayElement    = battleutils::GetDayElement();
@@ -2082,7 +2082,7 @@ void CStatusEffectContainer::TickRegen(timer::time_point tick)
                     ShowWarning("CStatusEffectContainer::TickRegen() - Pet %s (PetID %u) has invalid element %u for avatar perpetuation. Check data/pets.yaml.",
                                 PPet->getName(),
                                 std::to_underlying(PPet->petID()),
-                                PPet->m_Element);
+                                std::to_underlying(PPet->m_Element));
                 }
                 else
                 {

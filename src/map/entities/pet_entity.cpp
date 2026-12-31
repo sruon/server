@@ -57,7 +57,7 @@ CPetEntity::CPetEntity(xi::PetType petType, xi::PetId petID)
     objtype                     = TYPE_PET;
     m_EcoSystem                 = xi::Ecosystem::Unclassified;
     allegiance                  = xi::Allegiance::Player;
-    m_MobSkillList              = 0;
+    m_MobSkillList              = xi::MobSkillList::None;
     m_bReleaseTargIDOnDisappear = true;
     spawnAnimation              = xi::SpawnAnimation::Special; // Initial spawn has the special spawn-in animation
 

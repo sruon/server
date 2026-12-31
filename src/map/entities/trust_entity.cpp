@@ -56,7 +56,7 @@ CTrustEntity::CTrustEntity(CCharEntity* PChar, uint32 trustId, IsPassiveTrust is
     objtype                     = TYPE_TRUST;
     m_EcoSystem                 = xi::Ecosystem::Unclassified;
     allegiance                  = xi::Allegiance::Player;
-    m_MobSkillList              = 0;
+    m_MobSkillList              = xi::MobSkillList::None;
     PMaster                     = PChar;
     m_bReleaseTargIDOnDisappear = true;
     spawnAnimation              = xi::SpawnAnimation::Special; // Initial spawn has the special spawn-in animation

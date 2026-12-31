@@ -31,11 +31,15 @@
 #include <common/types/maybe.h>
 
 #include "data/enums/behavior.h"
+#include "data/enums/element.h"
+#include "data/enums/family.h"
 #include "data/enums/mob_mod.h"
 #include "data/enums/mob_skill.h"
+#include "data/enums/mob_skill_list.h"
 #include "data/enums/mob_type.h"
 #include "data/enums/roam_flag.h"
 #include "data/enums/spawn_type.h"
+#include "data/enums/species.h"
 #include "data/enums/title.h"
 
 namespace xi
@@ -220,17 +224,17 @@ public:
 
     xi::Title m_Title{}; // granted to the killer's alliance on death
 
-    uint8  m_Element;
-    uint8  m_HiPCLvl;        // Highest Level of Player Character that hit the Monster
-    uint8  m_HiPartySize;    // Largest party size that hit the Monster
-    int16  m_THLvl;          // Highest Level of Treasure Hunter that apply to drops
-    int16  m_GilfinderLevel; // Highest Level of Gilfinderthat apply to drops
-    bool   m_ItemStolen;     // if true, mob has already been robbed. reset on respawn. also used for thf maat fight
-    bool   m_ItemDespoiled;  // if true, mob has already been despoiled. reset on respawn.
-    uint16 m_Species;
-    uint16 m_Family;
-    uint16 m_MobSkillList; // Mob skill list from the template
-    uint32 m_Pool;         // pool the mob came from
+    xi::Element      m_Element{};
+    uint8            m_HiPCLvl;        // Highest Level of Player Character that hit the Monster
+    uint8            m_HiPartySize;    // Largest party size that hit the Monster
+    int16            m_THLvl;          // Highest Level of Treasure Hunter that apply to drops
+    int16            m_GilfinderLevel; // Highest Level of Gilfinderthat apply to drops
+    bool             m_ItemStolen;     // if true, mob has already been robbed. reset on respawn. also used for thf maat fight
+    bool             m_ItemDespoiled;  // if true, mob has already been despoiled. reset on respawn.
+    xi::Species      m_Species{};
+    xi::Family       m_Family{};
+    xi::MobSkillList m_MobSkillList{}; // Mob skill list from the template
+    uint32           m_Pool;           // pool the mob came from
 
     CMobSpellList*                 m_SpellListContainer; // The spells list container for this mob
     std::map<xi::MobSkill, uint16> m_UsedSkillIds;       // mob skill ids used (key) along with mob level (value)

@@ -105,12 +105,12 @@ std::array<CWeaponSkill*, MAX_WEAPONSKILL_ID> g_PWeaponSkillList; // Holds all W
 std::array<CMobSkill*, MAX_MOBSKILL_ID>       g_PMobSkillList;    // List of mob skills
 HashMap<uint32, CPetSkill*>                   g_PPetSkillList;    // List of pet skills
 
-std::array<std::list<CWeaponSkill*>, MAX_SKILLTYPE> g_PWeaponSkillsList;
-HashMap<uint16, xi::data::MobSkillListData>         g_MobSkillLists;        // Mob skill lists from data/mob_skill_lists.yaml, then templates with their own skills
-uint16                                              g_NextMobSkillListId{}; // ID for the next template list, above every list in the file
-xi::data::AnimationLocks                            g_AnimationLocks;       // Caster lock per animation, for mob skills resolved when they finish
+std::array<std::list<CWeaponSkill*>, MAX_SKILLTYPE>   g_PWeaponSkillsList;
+HashMap<xi::MobSkillList, xi::data::MobSkillListData> g_MobSkillLists;        // Mob skill lists from data/mob_skill_lists.yaml, then templates with their own skills
+uint16                                                g_NextMobSkillListId{}; // ID for the next template list, above every list in the file
+xi::data::AnimationLocks                              g_AnimationLocks;       // Caster lock per animation, for mob skills resolved when they finish
 
-auto findMobSkillList(const uint16 listId) -> const xi::data::MobSkillListData&
+auto findMobSkillList(const xi::MobSkillList listId) -> const xi::data::MobSkillListData&
 {
     static const xi::data::MobSkillListData empty{};
 
@@ -299,9 +299,8 @@ void LoadMobSkillsList()
 
     for (auto& list : xi::data::loadDataset<xi::data::datasets::mob_skill_lists::Dataset>().Lists)
     {
-        const auto listId = std::to_underlying(list.Id);
-        g_MobSkillLists.emplace(listId, std::move(list));
-        g_NextMobSkillListId = std::max<uint16>(g_NextMobSkillListId, listId + 1);
+        g_NextMobSkillListId = std::max<uint16>(g_NextMobSkillListId, std::to_underlying(list.Id) + 1);
+        g_MobSkillLists.emplace(list.Id, std::move(list));
     }
 }
 
@@ -553,14 +552,14 @@ auto GetPetSkill(uint16 SkillID) -> CPetSkill*
  *                                                                       *
  ************************************************************************/
 
-auto GetMobSkillList(const uint16 listId) -> const std::vector<xi::MobSkill>&
+auto GetMobSkillList(const xi::MobSkillList listId) -> const std::vector<xi::MobSkill>&
 {
     return findMobSkillList(listId).Skills;
 }
 
 // Gives a template's own skills a list ID, so the SKILL_LIST mob mod can point at them.
 // Only the main thread may call this: the main thread also reads the lists.
-auto AddMobSkillList(std::vector<xi::MobSkill> skills) -> uint16
+auto AddMobSkillList(std::vector<xi::MobSkill> skills) -> xi::MobSkillList
 {
     if (g_NextMobSkillListId == std::numeric_limits<uint16>::max())
     {
@@ -568,9 +567,9 @@ auto AddMobSkillList(std::vector<xi::MobSkill> skills) -> uint16
         std::exit(-1);
     }
 
-    const auto listId = g_NextMobSkillListId++;
+    const auto listId = static_cast<xi::MobSkillList>(g_NextMobSkillListId++);
     g_MobSkillLists.emplace(listId, xi::data::MobSkillListData{
-                                        .Id     = static_cast<xi::MobSkillList>(listId),
+                                        .Id     = listId,
                                         .Skills = std::move(skills),
                                     });
     return listId;

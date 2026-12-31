@@ -53,7 +53,7 @@ namespace
 
 using EcosystemsDataset = xi::data::datasets::ecosystems::Dataset;
 
-HashMap<uint16, SpeciesInfo> speciesData;
+HashMap<xi::Species, SpeciesInfo> speciesData;
 
 HashMap<xi::ZoneId, HashMap<std::string, MobTemplate>> templates;
 
@@ -138,10 +138,9 @@ void LoadSpeciesData()
                 SpeciesInfo info{ ecosystemId, familyId, familyAttributes };
                 xi::data::applyOverrides(info.MobAttributes, species.MobAttributes);
 
-                const auto id = static_cast<uint16>(speciesId);
-                if (!speciesData.try_emplace(id, info).second)
+                if (!speciesData.try_emplace(speciesId, info).second)
                 {
-                    throw std::runtime_error(fmt::format("data/ecosystems.yaml: duplicate species id {}", id));
+                    throw std::runtime_error(fmt::format("data/ecosystems.yaml: duplicate species id {}", speciesId));
                 }
             }
         }
@@ -154,8 +153,8 @@ void ApplySpecies(CMobEntity* PMob, const xi::data::MobAttributesData& attribute
     const auto& species = GetSpeciesData(PMob->m_Species);
 
     PMob->m_EcoSystem = species.Ecosystem;
-    PMob->m_Family    = static_cast<uint16>(species.Family);
-    PMob->m_Element   = static_cast<uint8>(attributes.Element);
+    PMob->m_Family    = species.Family;
+    PMob->m_Element   = attributes.Element;
 
     PMob->baseSpeed      = attributes.Speed;
     PMob->animationSpeed = attributes.AnimationSpeed.value_or(attributes.Speed);
@@ -203,7 +202,7 @@ void ApplySpecies(CMobEntity* PMob, const xi::data::MobAttributesData& attribute
     PMob->m_TrueDetection = attributes.TrueDetection;
 }
 
-auto FindSpeciesData(const uint16 speciesId) -> const SpeciesInfo*
+auto FindSpeciesData(const xi::Species speciesId) -> const SpeciesInfo*
 {
     const auto it = speciesData.find(speciesId);
     if (it == speciesData.end())
@@ -214,7 +213,7 @@ auto FindSpeciesData(const uint16 speciesId) -> const SpeciesInfo*
     return &it->second;
 }
 
-auto GetSpeciesData(const uint16 speciesId) -> const SpeciesInfo&
+auto GetSpeciesData(const xi::Species speciesId) -> const SpeciesInfo&
 {
     const auto* species = FindSpeciesData(speciesId);
     if (!species)
@@ -1317,12 +1316,12 @@ void SetupJob(CMobEntity* PMob)
             }
             break;
         case xi::Job::RNG:
-            if (PMob->m_Family == 57) // Gigas
+            if (PMob->m_Family == xi::Family::Gigas)
             {
                 PMob->defaultMobMod(xi::MobMod::SpecialSkill, 658); // Catapult only used while at range
                 PMob->defaultMobMod(xi::MobMod::SpecialCool, 14);
             }
-            else if (PMob->m_Family == 72) // Trolls
+            else if (PMob->m_Family == xi::Family::Troll)
             {
                 PMob->defaultMobMod(xi::MobMod::SpecialSkill, 1747); // Zarraqa only used while at range
                 PMob->defaultMobMod(xi::MobMod::StandbackCool, 0);
@@ -1330,19 +1329,19 @@ void SetupJob(CMobEntity* PMob)
                 PMob->defaultMobMod(xi::MobMod::HpStandback, 70);
                 break;
             }
-            else if (PMob->m_Family == 131) // Aern
+            else if (PMob->m_Family == xi::Family::Aern)
             {
                 PMob->defaultMobMod(xi::MobMod::SpecialSkill, 1388);
             }
-            else if (PMob->m_Family == 67) // Quadav
+            else if (PMob->m_Family == xi::Family::Quadav)
             {
                 PMob->defaultMobMod(xi::MobMod::SpecialSkill, 1123); // Quadav
             }
-            else if (PMob->m_Family == 88) // Demon
+            else if (PMob->m_Family == xi::Family::Demon)
             {
                 PMob->defaultMobMod(xi::MobMod::SpecialSkill, 1152); // Hecatomb Wave
             }
-            else if (PMob->m_Family == 172) // Fomor Ranged use player ranged attack
+            else if (PMob->m_Family == xi::Family::Fomor) // Fomor Ranged use player ranged attack
             {
                 SetupRangedAttack(PMob);
             }
@@ -1357,25 +1356,25 @@ void SetupJob(CMobEntity* PMob)
             PMob->defaultMobMod(xi::MobMod::HpStandback, 70);
             break;
         case xi::Job::NIN:
-            if (PMob->m_Family == 131) // Aern
+            if (PMob->m_Family == xi::Family::Aern)
             {
                 PMob->defaultMobMod(xi::MobMod::SpecialSkill, 1388);
                 PMob->defaultMobMod(xi::MobMod::SpecialCool, 12);
             }
-            else if (PMob->m_Family == 67) // Quadav
+            else if (PMob->m_Family == xi::Family::Quadav)
             {
                 PMob->defaultMobMod(xi::MobMod::SpecialSkill, 1123); // Quadav
             }
-            else if (PMob->m_Family == 88) // Demon
+            else if (PMob->m_Family == xi::Family::Demon)
             {
                 PMob->defaultMobMod(xi::MobMod::SpecialSkill, 1152); // Hecatomb Wave
             }
-            else if (PMob->m_Family == 172) // Fomor Ranged use player ranged attack
+            else if (PMob->m_Family == xi::Family::Fomor) // Fomor Ranged use player ranged attack
             {
                 PMob->setMobMod(xi::MobMod::DualWield, 1);
                 SetupRangedAttack(PMob);
             }
-            else if (PMob->m_Family != 119) // exclude NIN Maat
+            else if (PMob->m_Family != xi::Family::Hume) // exclude NIN Maat
             {
                 PMob->defaultMobMod(xi::MobMod::SpecialSkill, 272);
                 PMob->defaultMobMod(xi::MobMod::SpecialCool, 12);
@@ -1431,20 +1430,22 @@ void SetupPetSkills(CMobEntity* PMob)
     {
         switch (PMob->m_Species)
         {
-            case 248: // ifrit
+            case xi::Species::Ifrit:
                 return xi::MobSkillList::MobAvatarIfrit;
-            case 255: // titan
+            case xi::Species::Titan:
                 return xi::MobSkillList::MobAvatarTitan;
-            case 249: // levi
+            case xi::Species::Leviathan:
                 return xi::MobSkillList::MobAvatarLevi;
-            case 247: // garuda
+            case xi::Species::Garuda:
                 return xi::MobSkillList::MobAvatarGaruda;
-            case 253: // shiva
+            case xi::Species::Shiva:
                 return xi::MobSkillList::MobAvatarShiva;
-            case 252: // ramuh
+            case xi::Species::Ramuh:
                 return xi::MobSkillList::MobAvatarRamuh;
-            case 243: // carbuncle
+            case xi::Species::Carbuncle:
                 return xi::MobSkillList::MobAvatarCarbuncle;
+            default:
+                break;
         }
 
         return xi::MobSkillList::None;
@@ -1618,7 +1619,7 @@ void SetSpellList(CMobEntity* PMob, CMobSpellList* PSpellList)
 void InitializeMob(CMobEntity* PMob)
 {
     // add special mob mods
-    PMob->defaultMobMod(xi::MobMod::SkillList, PMob->m_MobSkillList);
+    PMob->defaultMobMod(xi::MobMod::SkillList, std::to_underlying(PMob->m_MobSkillList));
     PMob->defaultMobMod(xi::MobMod::LinkRadius, 10);
     PMob->defaultMobMod(xi::MobMod::SightRange, (int16)CMobEntity::sight_range);
     PMob->defaultMobMod(xi::MobMod::SoundRange, (int16)CMobEntity::sound_range);
@@ -1641,7 +1642,7 @@ void ApplyTemplate(CMobEntity* PMob, const MobTemplate& mobTemplate, const xi::d
 
     PMob->packetName = data.DisplayName;
     PMob->m_Type     = data.Type;
-    PMob->m_Species  = static_cast<uint16>(data.Species);
+    PMob->m_Species  = data.Species;
 
     // Merge the whole chain of attributes:
     // Ecosystem -> Family -> Species -> Templates -> Spawn

@@ -31,6 +31,7 @@
 #include "data/enums/emote_mode.h"
 #include "data/enums/entity_flags.h"
 #include "data/enums/fame_area.h"
+#include "data/enums/family.h"
 #include "data/enums/job.h"
 #include "data/enums/job_point.h"
 #include "data/enums/latent.h"
@@ -50,6 +51,7 @@
 #include "data/enums/recast_type.h"
 #include "data/enums/roam_flag.h"
 #include "data/enums/skill_type.h"
+#include "data/enums/species.h"
 #include "data/enums/status_effect.h"
 #include "data/enums/status_effect_flag.h"
 #include "data/enums/terrain_type.h"
@@ -850,7 +852,7 @@ public:
     auto isAvatar() -> bool;
     auto isJugPet() -> bool;
     auto getMaster() -> CBaseEntity*;
-    auto getPetElement() -> uint8;
+    auto getPetElement() -> xi::Element;
     void setPet(const sol::object& petObj);
     void setPetStats(xi::PetId petId);
     auto getMinimumPetLevel() -> uint8; // Returns the minimum level of the pet, such as level 23 for Courier Carrie or 0 if non applicable.
@@ -901,8 +903,8 @@ public:
     auto getStatRank(uint8 statType) -> uint8;
     void setStatRank(uint8 statType, uint8 rank);
     auto getEcosystem() -> uint8;
-    auto getFamily() -> uint16;
-    auto getSpecies() -> uint16;
+    auto getFamily() -> xi::Family;
+    auto getSpecies() -> xi::Species;
     auto isMobType(xi::MobType mobType) const -> bool; // True if mob is of type passed to function
     auto isUndead() -> bool;
     auto isNM() -> bool;

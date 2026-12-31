@@ -27,11 +27,14 @@
 #include "common/types/hash_map.h"
 #include "data/enums/damage_type.h"
 #include "data/enums/ecosystem.h"
+#include "data/enums/element.h"
+#include "data/enums/mob_skill_list.h"
 #include "data/enums/mob_spell_list.h"
 #include "data/enums/pet_id.h"
 #include "data/enums/pet_skill.h"
 #include "data/enums/pet_type.h"
 #include "data/enums/skill_type.h"
+#include "data/enums/species.h"
 #include "modifier.h"
 
 #include <map>
@@ -52,14 +55,14 @@ struct Pet_t
     uint8           name_prefix;
     uint8           modelSize{ 0 };
     float           modelHitboxSize{ 0.0f };
-    uint16          m_Species;
+    xi::Species     m_Species{};
     timer::duration time; // Duration of pet's "life span" before despawning
 
-    uint8 mJob;
-    uint8 sJob;
-    uint8 m_Element;
-    float HPscale; // HP boost percentage
-    float MPscale; // MP boost percentage
+    uint8       mJob;
+    uint8       sJob;
+    xi::Element m_Element{};
+    float       HPscale; // HP boost percentage
+    float       MPscale; // MP boost percentage
 
     xi::SkillType  cmbSkill;
     uint16         cmbDelay;
@@ -78,7 +81,7 @@ struct Pet_t
     uint8 evaRank;
     uint8 accRank;
 
-    uint16                        m_MobSkillList;
+    xi::MobSkillList              m_MobSkillList{};
     std::vector<xi::PetSkill>     skills;
     std::map<uint16, std::string> names; // names a player can give it, keyed by the client name id
 
@@ -95,11 +98,9 @@ struct Pet_t
     , minLevel(-1)
     , maxLevel(99)
     , name_prefix(0)
-    , m_Species(0)
     , time(0s)
     , mJob(0)
     , sJob(0)
-    , m_Element(0)
     , HPscale(1.f)
     , MPscale(1.f)
     , cmbSkill(xi::SkillType::None)
@@ -117,7 +118,6 @@ struct Pet_t
     , defRank(0)
     , evaRank(0)
     , accRank(0)
-    , m_MobSkillList(0)
     , spellList(xi::MobSpellList::None)
     {
     }

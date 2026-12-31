@@ -132,16 +132,12 @@ CMobEntity::CMobEntity()
 , m_bcnmID(0)
 , m_giveExp(false)
 , m_neutral(false)
-, m_Element(0)
 , m_HiPCLvl(0)
 , m_HiPartySize(0)
 , m_THLvl(0)
 , m_GilfinderLevel(0)
 , m_ItemStolen(false)
 , m_ItemDespoiled(false)
-, m_Species(0)
-, m_Family(0)
-, m_MobSkillList(0)
 , m_Pool(0)
 , m_SpellListContainer(nullptr)
 , m_flags(xi::EntityFlags::None)
@@ -517,7 +513,7 @@ auto CMobEntity::IsFarFromHome() const -> bool
 
 auto CMobEntity::shouldUseTPMove(uint16 tpThreshold) -> bool
 {
-    const auto& MobSkillList = battleutils::GetMobSkillList(getMobMod(xi::MobMod::SkillList));
+    const auto& MobSkillList = battleutils::GetMobSkillList(static_cast<xi::MobSkillList>(getMobMod(xi::MobMod::SkillList)));
 
     if (health.tp < 1000 || MobSkillList.empty() || !static_cast<CMobController*>(PAI->GetController())->IsWeaponSkillEnabled())
     {
@@ -1217,7 +1213,7 @@ void CMobEntity::DropItems(CCharEntity* PChar)
         }
 
         // Begin Adding Crystals
-        if (m_Element > 0)
+        if (m_Element != xi::Element::None)
         {
             xi::Region       regionID       = PChar->loc.zone->GetRegionID();
             xi::StatusEffect requiredEffect = xi::StatusEffect::None;
@@ -1303,7 +1299,7 @@ void CMobEntity::DropItems(CCharEntity* PChar)
             {
                 if (xirand::GetRandomNumber(100) < crystalRate)
                 {
-                    AddItemToPool(4095 + m_Element);
+                    AddItemToPool(4095 + std::to_underlying(m_Element));
                 }
             }
         }
@@ -1338,7 +1334,7 @@ auto CMobEntity::CanAttack(CBattleEntity* PTarget, std::unique_ptr<CBasicPacket>
         if (skill_list_id)
         {
             auto attack_range{ GetMeleeRange(PTarget) };
-            auto skillList{ battleutils::GetMobSkillList(skill_list_id) };
+            auto skillList{ battleutils::GetMobSkillList(static_cast<xi::MobSkillList>(skill_list_id)) };
 
             if (!skillList.empty())
             {

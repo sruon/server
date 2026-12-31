@@ -244,7 +244,7 @@ auto convertTemplate(const std::string& key, const wire::Template& source) -> Mo
         .Type        = yaml::resolveFlags(source.type),
         .RoamFlags   = yaml::resolveFlags(source.roam),
         .SpellList   = yaml::resolveEnum(source.spell_list),
-        .SkillList   = std::to_underlying(yaml::resolveEnum(source.skill_list)),
+        .SkillList   = yaml::resolveEnum(source.skill_list),
         .MinLevel    = level[0],
         .MaxLevel    = level[1],
         .Spells      = spells,

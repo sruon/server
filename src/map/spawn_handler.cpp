@@ -278,7 +278,7 @@ void SpawnHandler::onWeatherChange(xi::Weather weather) const
         {
             if (PMob->m_EcoSystem == xi::Ecosystem::Elemental && PMob->PMaster == nullptr && (PMob->m_SpawnType & xi::SpawnType::Weather) != xi::SpawnType::Normal)
             {
-                if (PMob->m_Element != element)
+                if (std::to_underlying(PMob->m_Element) != element)
                 {
                     PMob->SetDespawnTime(1s);
                 }
@@ -324,7 +324,7 @@ auto SpawnHandler::canSpawnNow(const CMobEntity* PMob) const -> bool
         // Only for elementals without a master
         if (PMob->m_EcoSystem == xi::Ecosystem::Elemental && PMob->PMaster == nullptr)
         {
-            if (PMob->m_Element != zoneutils::GetWeatherElement(zone_->weather().current()))
+            if (std::to_underlying(PMob->m_Element) != zoneutils::GetWeatherElement(zone_->weather().current()))
             {
                 return false;
             }

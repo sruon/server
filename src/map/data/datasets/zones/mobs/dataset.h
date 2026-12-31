@@ -28,6 +28,7 @@
 #include "data/enums/allegiance.h"
 #include "data/enums/content.h"
 #include "data/enums/mob_skill.h"
+#include "data/enums/mob_skill_list.h"
 #include "data/enums/mob_spell_list.h"
 #include "data/enums/mob_type.h"
 #include "data/enums/roam_flag.h"
@@ -74,7 +75,7 @@ struct MobTemplateData
     xi::MobType      Type{};
     xi::RoamFlag     RoamFlags{};
     xi::MobSpellList SpellList{};
-    uint16           SkillList{}; // the zone loader fills this in for a template with its own Skills
+    xi::MobSkillList SkillList{}; // the zone loader fills this in for a template with its own Skills
     uint8            MinLevel{};  // only for an ally a script spawns
     uint8            MaxLevel{};
 

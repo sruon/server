@@ -6479,7 +6479,7 @@ auto GenerateDynamicEntity(CZone* PZone, CInstance* PInstance, sol::table table)
         const auto skillList = table["skillList"].get_or<uint16>(0);
         if (skillList > 0)
         {
-            PMob->m_MobSkillList = skillList;
+            PMob->m_MobSkillList = static_cast<xi::MobSkillList>(skillList);
             PMob->setMobMod(xi::MobMod::SkillList, skillList);
         }
 

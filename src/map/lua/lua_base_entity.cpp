@@ -16702,13 +16702,13 @@ auto CLuaBaseEntity::isJugPet() -> bool
  *  Notes   :
  ************************************************************************/
 
-auto CLuaBaseEntity::getPetElement() -> uint8
+auto CLuaBaseEntity::getPetElement() -> xi::Element
 {
     auto* PBattle = dynamic_cast<CBattleEntity*>(m_PBaseEntity);
     if (!PBattle)
     {
         ShowWarning("Invalid Entity (%s) calling function.", m_PBaseEntity->getName());
-        return 0;
+        return xi::Element::None;
     }
 
     if (PBattle->PPet)
@@ -16716,7 +16716,7 @@ auto CLuaBaseEntity::getPetElement() -> uint8
         return static_cast<CPetEntity*>(PBattle->PPet)->m_Element;
     }
 
-    return 0;
+    return xi::Element::None;
 }
 
 /************************************************************************
@@ -17872,14 +17872,14 @@ auto CLuaBaseEntity::getEcosystem() -> uint8
  *  Notes   : To Do: Enumerate Mob Families in global script
  ************************************************************************/
 
-auto CLuaBaseEntity::getFamily() -> uint16
+auto CLuaBaseEntity::getFamily() -> xi::Family
 {
     auto* entity = dynamic_cast<CMobEntity*>(m_PBaseEntity);
 
     if (!entity)
     {
         ShowWarning("CLuaBaseEntity::getFamily() -  m_pBaseEntity is not a Mob.");
-        return 0;
+        return xi::Family{};
     }
 
     return entity->m_Family;
@@ -17892,14 +17892,14 @@ auto CLuaBaseEntity::getFamily() -> uint16
  *  Notes   : To Do: Enumerate Mob Species in global script
  ************************************************************************/
 
-auto CLuaBaseEntity::getSpecies() -> uint16
+auto CLuaBaseEntity::getSpecies() -> xi::Species
 {
     auto* entity = dynamic_cast<CMobEntity*>(m_PBaseEntity);
 
     if (!entity)
     {
         ShowWarning("CLuaBaseEntity::getSpecies() -  m_pBaseEntity is not a Mob.");
-        return 0;
+        return xi::Species{};
     }
 
     return entity->m_Species;
@@ -18998,7 +18998,7 @@ auto CLuaBaseEntity::getCrystalElement() const -> xi::Element
         return xi::Element::None;
     }
 
-    return static_cast<xi::Element>(PMob->m_Element);
+    return PMob->m_Element;
 }
 
 /************************************************************************
@@ -19017,7 +19017,7 @@ void CLuaBaseEntity::setCrystalElement(xi::Element crystalElement)
         return;
     }
 
-    PMob->m_Element = std::to_underlying(crystalElement);
+    PMob->m_Element = crystalElement;
 }
 
 /************************************************************************
@@ -19549,8 +19549,8 @@ auto CLuaBaseEntity::hasTPMoves() -> bool
         return false;
     }
 
-    uint16 skillListID = static_cast<uint16>(PMob->getMobMod(xi::MobMod::SkillList));
-    if (skillListID == 0)
+    auto skillListID = static_cast<xi::MobSkillList>(PMob->getMobMod(xi::MobMod::SkillList));
+    if (skillListID == xi::MobSkillList::None)
     {
         skillListID = PMob->m_MobSkillList;
     }

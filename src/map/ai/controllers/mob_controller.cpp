@@ -286,14 +286,14 @@ auto CMobController::MobSkill(int listId) -> bool
     }
 
     // Fall back to the mob's default skill list if the caller didn't pick one.
-    const auto resolvedListId = [&]() -> int
+    const auto resolvedListId = [&]
     {
         if (listId != 0)
         {
-            return listId;
+            return static_cast<xi::MobSkillList>(listId);
         }
 
-        return PMob->getMobMod(xi::MobMod::SkillList);
+        return static_cast<xi::MobSkillList>(PMob->getMobMod(xi::MobMod::SkillList));
     }();
 
     auto skillList = battleutils::GetMobSkillList(resolvedListId);
@@ -603,7 +603,7 @@ auto CMobController::CanAggroTarget(CBattleEntity* PTarget) const -> bool
     }
 
     // CoP Fomors only aggro players with sufficient FOMOR_HATE; NMs ignore this and always aggro.
-    const bool isCopFomorZone = PMob->m_Family == 172 &&
+    const bool isCopFomorZone = PMob->m_Family == xi::Family::Fomor &&
                                 ((PMob->m_Type & xi::MobType::Notorious) == xi::MobType::Normal) &&
                                 PMob->getZone() >= xi::ZoneId::LufaiseMeadows &&
                                 PMob->getZone() <= xi::ZoneId::Sacrarium;
@@ -1229,7 +1229,7 @@ void CMobController::Move()
 
         if (PMob->getMobMod(xi::MobMod::AttackSkillList) > 0)
         {
-            const auto& skillList = battleutils::GetMobSkillList(PMob->getMobMod(xi::MobMod::AttackSkillList));
+            const auto& skillList = battleutils::GetMobSkillList(static_cast<xi::MobSkillList>(PMob->getMobMod(xi::MobMod::AttackSkillList)));
             if (!skillList.empty())
             {
                 if (const auto* skill = battleutils::GetMobSkill(skillList.front()))

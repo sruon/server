@@ -136,8 +136,7 @@ void LoadPetList()
     const auto pets = xi::data::loadDataset<xi::data::datasets::pets::Dataset>();
     for (const auto& entry : pets.List)
     {
-        const auto  speciesId = std::to_underlying(entry.Species);
-        const auto& species   = mobutils::GetSpeciesData(speciesId);
+        const auto& species = mobutils::GetSpeciesData(entry.Species);
 
         auto attributes = species.MobAttributes;
         xi::data::applyOverrides(attributes, entry.GroupAttributes);
@@ -168,10 +167,10 @@ void LoadPetList()
         Pet->time            = entry.Duration;
         Pet->modelSize       = attributes.ModelSize.value_or(0);
         Pet->modelHitboxSize = attributes.Hitbox.value_or(0) / 10.0f;
-        Pet->m_Species       = speciesId;
+        Pet->m_Species       = entry.Species;
         Pet->mJob            = std::to_underlying(attributes.MainJob.value_or(xi::Job::NONE));
         Pet->sJob            = std::to_underlying(attributes.SubJob.value_or(xi::Job::NONE));
-        Pet->m_Element       = std::to_underlying(entry.Element);
+        Pet->m_Element       = entry.Element;
 
         Pet->EcoSystem = species.Ecosystem;
         Pet->speed     = attributes.Speed;
@@ -1115,7 +1114,7 @@ void CalculateJugPetStats(CBattleEntity* PMaster, CPetEntity* PPet)
     LoadJugStats(PPet, PPetData); // follow monster calcs (w/o SJ)
 
     // Sic picks its move from this list.
-    PPet->setMobMod(xi::MobMod::SkillList, PPet->m_MobSkillList);
+    PPet->setMobMod(xi::MobMod::SkillList, std::to_underlying(PPet->m_MobSkillList));
 
     luautils::callGlobal<void>("xi.pets.jug.onPetStatCalculate", PMaster, PPet);
 

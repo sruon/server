@@ -35,7 +35,7 @@ void Exdata::SoulPlate::toTable(sol::table& table) const
     table["feralPoints"] = this->FeralPoints;
     table["quality"]     = this->Quality;
 
-    if (const auto* species = mobutils::FindSpeciesData(this->SpeciesId))
+    if (const auto* species = mobutils::FindSpeciesData(static_cast<xi::Species>(this->SpeciesId)))
     {
         table["familyId"]  = static_cast<uint16>(species->Family);
         table["ecosystem"] = static_cast<uint8>(species->Ecosystem);

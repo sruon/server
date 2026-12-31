@@ -46,7 +46,7 @@ auto species()
             {
                 for (const auto& [speciesId, _] : family.Species)
                 {
-                    flat.try_emplace(speciesId, mobutils::GetSpeciesData(static_cast<uint16>(speciesId)));
+                    flat.try_emplace(speciesId, mobutils::GetSpeciesData(speciesId));
                 }
             }
         }
