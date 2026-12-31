@@ -44,7 +44,7 @@ entity.onTrigger = function(player, npc)
         npcUtil.popFromQM(player, npc, ID.mob.AROMA_LEECH, { claim = true, hide = math.randomInt(600, 1800), look = true, radius = 1 })
     then
         GetMobByID(ID.mob.AROMA_LEECH):addListener('ITEM_DROPS', 'ITEM_DROPS_RSE', function(mob, loot)
-            loot:addItem(sachet, xi.drop_rate.UNCOMMON)
+            loot:addItem(sachet, xi.dropRate.UNCOMMON)
         end)
 
         -- Move the ??? to a new spawn point for the next pop

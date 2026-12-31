@@ -22,20 +22,6 @@
 #include "lua_loot.h"
 #include "luautils.h"
 
-// Converts known TH rarity rates to their respective percentages
-// Once the new TH logic has been applied to mobentity.cpp then this can be removed
-static const std::array<uint16, 9> RATE_PERCENTAGES = {
-    0,    // NEVER         0.00%
-    1,    // ULTRA_RARE    0.10%
-    5,    // SUPER_RARE    0.50%
-    10,   // VERY_RARE     1.00%
-    50,   // RARE          5.00%
-    100,  // UNCOMMON     10.00%
-    150,  // COMMON       15.00%
-    240,  // VERY_COMMON  24.00%
-    1000, // GUARANTEED  100.00%
-};
-
 CLuaLootContainer::CLuaLootContainer(LootContainer* loot)
 : m_PLootContainer(loot)
 {
@@ -48,25 +34,25 @@ CLuaLootContainer::CLuaLootContainer(LootContainer* loot)
 /************************************************************************
  *  Function: addItem()
  *  Purpose : Adds an item to the loot container
- *  Example : loot:addItem(xi.items.ANCIENT_BEASTCOIN, xi.loot.rate.GUARENTEED, 2);
+ *  Example : loot:addItem(xi.item.ANCIENT_BEASTCOIN, xi.dropRate.ALWAYS, 2);
  *  Notes   : Last parameter, quantity, is optional and defaults to 1
  ************************************************************************/
 
-void CLuaLootContainer::addItem(uint16 item, uint16 rate, sol::variadic_args va)
+void CLuaLootContainer::addItem(uint16 item, xi::DropRate rate, sol::variadic_args va)
 {
-    addItemToContainer(item, RATE_PERCENTAGES[rate], va, false);
+    addItemToContainer(item, std::to_underlying(rate), va, false);
 }
 
 /************************************************************************
  *  Function: addGroup()
  *  Purpose : Adds a group of items to the loot container
- *  Example : loot:addGroup(xi.loot.rate.COMMON, { { item = xi.items.ANCIENT_BEASTCOIN, weight = 100 } });
+ *  Example : loot:addGroup(xi.dropRate.COMMON, { { item = xi.item.ANCIENT_BEASTCOIN, weight = 100 } });
  *  Notes   : Item table is a list of tables with "item" key and an optional "weight" which defaults to 1
  ************************************************************************/
 
-void CLuaLootContainer::addGroup(uint16 groupRate, const sol::table& items)
+void CLuaLootContainer::addGroup(xi::DropRate groupRate, const sol::table& items)
 {
-    addGroupToContainer(RATE_PERCENTAGES[groupRate], items, false);
+    addGroupToContainer(std::to_underlying(groupRate), items, false);
 }
 
 /************************************************************************

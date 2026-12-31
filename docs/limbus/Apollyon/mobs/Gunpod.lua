@@ -68,12 +68,12 @@ entity.onMobInitialize = function(mob)
             }
         else
             -- Ancient Beastcoins
-            loot:addItem(xi.item.ANCIENT_BEASTCOIN, xi.drop_rate.GUARANTEED, 5)
-            loot:addItem(xi.item.ANCIENT_BEASTCOIN, xi.drop_rate.COMMON)
+            loot:addItem(xi.item.ANCIENT_BEASTCOIN, xi.dropRate.ALWAYS, 5)
+            loot:addItem(xi.item.ANCIENT_BEASTCOIN, xi.dropRate.COMMON)
             return
         end
 
-        loot:addGroup(xi.drop_rate.GUARANTEED, group)
+        loot:addGroup(xi.dropRate.ALWAYS, group)
     end)
 end
 

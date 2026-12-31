@@ -12,12 +12,12 @@ entity.onMobSpawn = function(mob)
     mob:addListener('ITEM_DROPS', 'BIFRONS_ITEM_DROPS', function(mobArg, loot)
         local cell1, cell2, cell3 = xi.zoneUtil.pickList(mobArg)
 
-        loot:addItem(cell1, xi.drop_rate.VERY_COMMON)
-        loot:addItem(cell1, xi.drop_rate.VERY_COMMON)
-        loot:addItem(cell2, xi.drop_rate.VERY_COMMON)
-        loot:addItem(cell2, xi.drop_rate.VERY_COMMON)
-        loot:addItem(cell3, xi.drop_rate.VERY_COMMON)
-        loot:addItem(cell3, xi.drop_rate.VERY_COMMON)
+        loot:addItem(cell1, xi.dropRate.VERY_COMMON)
+        loot:addItem(cell1, xi.dropRate.VERY_COMMON)
+        loot:addItem(cell2, xi.dropRate.VERY_COMMON)
+        loot:addItem(cell2, xi.dropRate.VERY_COMMON)
+        loot:addItem(cell3, xi.dropRate.VERY_COMMON)
+        loot:addItem(cell3, xi.dropRate.VERY_COMMON)
     end)
 
     -- only appear on floor 1, and damage and delay are altered

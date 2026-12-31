@@ -22,19 +22,19 @@ entity.onMobSpawn = function(mob)
             if floor > 1 then
                 local cell1, cell2, cell3, cell4 = xi.zoneUtil.pickList(mobArg)
 
-                loot:addItem(cell1, xi.drop_rate.VERY_COMMON)
-                loot:addItem(cell1, xi.drop_rate.VERY_COMMON)
+                loot:addItem(cell1, xi.dropRate.VERY_COMMON)
+                loot:addItem(cell1, xi.dropRate.VERY_COMMON)
 
-                loot:addItem(cell2, xi.drop_rate.VERY_COMMON)
-                loot:addItem(cell2, xi.drop_rate.VERY_COMMON)
+                loot:addItem(cell2, xi.dropRate.VERY_COMMON)
+                loot:addItem(cell2, xi.dropRate.VERY_COMMON)
 
-                loot:addItem(cell3, xi.drop_rate.GUARANTEED)
-                loot:addItem(cell3, xi.drop_rate.GUARANTEED)
-                loot:addItem(cell3, xi.drop_rate.GUARANTEED)
+                loot:addItem(cell3, xi.dropRate.ALWAYS)
+                loot:addItem(cell3, xi.dropRate.ALWAYS)
+                loot:addItem(cell3, xi.dropRate.ALWAYS)
 
-                loot:addItem(cell4, xi.drop_rate.VERY_COMMON)
-                loot:addItem(cell4, xi.drop_rate.VERY_COMMON)
-                loot:addItem(cell4, xi.drop_rate.VERY_COMMON)
+                loot:addItem(cell4, xi.dropRate.VERY_COMMON)
+                loot:addItem(cell4, xi.dropRate.VERY_COMMON)
+                loot:addItem(cell4, xi.dropRate.VERY_COMMON)
             end
         end
     end)

@@ -25,7 +25,7 @@ g_mixins.nyzul_boss_drop = function(nyzulMob)
         end
 
         -- FFXIDB: 109 pieces in 443 kills without Treasure Hunter, 1613 in 2613 with level 3 or more, 40% of them Askar
-        loot:addGroup(xi.drop_rate.VERY_COMMON,
+        loot:addGroup(xi.dropRate.VERY_COMMON,
         {
             { item = armor[1], weight = 40 },
             { item = armor[2], weight = 30 },

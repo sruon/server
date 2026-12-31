@@ -3,8 +3,11 @@
 meta:
   cpp:
     underlying: uint16_t
+  lua:
+    table: xi.dropRate
 
 values:
+  never:          0 # 0.00%
   ultra_rare:     1 # 0.10%
   super_rare:     5 # 0.50%
   very_rare:     10 # 1.00%

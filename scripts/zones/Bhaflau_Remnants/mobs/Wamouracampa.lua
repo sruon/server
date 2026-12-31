@@ -76,17 +76,17 @@ entity.onMobSpawn = function(mob)
         -- 1st Cell always 3, 2nd set 2-3, 3rd set 0-3
         local cell1, cell2, cell3 = xi.zoneUtil.pickList(mobArg)
 
-        loot:addItem(cell1, xi.drop_rate.GUARANTEED)
-        loot:addItem(cell1, xi.drop_rate.GUARANTEED)
-        loot:addItem(cell1, xi.drop_rate.GUARANTEED)
+        loot:addItem(cell1, xi.dropRate.ALWAYS)
+        loot:addItem(cell1, xi.dropRate.ALWAYS)
+        loot:addItem(cell1, xi.dropRate.ALWAYS)
 
-        loot:addItem(cell2, xi.drop_rate.GUARANTEED)
-        loot:addItem(cell2, xi.drop_rate.VERY_COMMON)
-        loot:addItem(cell2, xi.drop_rate.VERY_COMMON)
+        loot:addItem(cell2, xi.dropRate.ALWAYS)
+        loot:addItem(cell2, xi.dropRate.VERY_COMMON)
+        loot:addItem(cell2, xi.dropRate.VERY_COMMON)
 
-        loot:addItem(cell3, xi.drop_rate.VERY_COMMON)
-        loot:addItem(cell3, xi.drop_rate.VERY_COMMON)
-        loot:addItem(cell3, xi.drop_rate.VERY_COMMON)
+        loot:addItem(cell3, xi.dropRate.VERY_COMMON)
+        loot:addItem(cell3, xi.dropRate.VERY_COMMON)
+        loot:addItem(cell3, xi.dropRate.VERY_COMMON)
     end)
 
     -- only appear on floor 1, and damage and delay are altered

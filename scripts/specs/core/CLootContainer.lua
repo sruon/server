@@ -5,13 +5,13 @@
 local CLootContainer = {}
 
 ---@param item integer
----@param rate integer
+---@param rate xi.dropRate
 ---@param quantity integer?
 ---@return nil
 function CLootContainer:addItem(item, rate, quantity)
 end
 
----@param groupRate integer
+---@param groupRate xi.dropRate
 ---@param items table
 ---@return nil
 function CLootContainer:addGroup(groupRate, items)

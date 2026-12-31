@@ -103,7 +103,7 @@ g_mixins.families.marid = function(maridMob)
         local brokenTusks = mob:getAnimationSub()
 
         for _ = 1, brokenTusks do
-            loot:addItem(xi.item.MARID_TUSK, xi.drop_rate.GUARANTEED)
+            loot:addItem(xi.item.MARID_TUSK, xi.dropRate.ALWAYS)
         end
     end)
 end

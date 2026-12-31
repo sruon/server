@@ -19,34 +19,34 @@ entity.onMobSpawn = function(mob)
 
             if floor == 1 then
                 local cell1, cell2, cell3 = xi.zoneUtil.pickList(mobArg)
-                loot:addItem(cell1, xi.drop_rate.VERY_COMMON)
-                loot:addItem(cell1, xi.drop_rate.VERY_COMMON)
+                loot:addItem(cell1, xi.dropRate.VERY_COMMON)
+                loot:addItem(cell1, xi.dropRate.VERY_COMMON)
 
-                loot:addItem(cell2, xi.drop_rate.VERY_COMMON)
-                loot:addItem(cell2, xi.drop_rate.VERY_COMMON)
+                loot:addItem(cell2, xi.dropRate.VERY_COMMON)
+                loot:addItem(cell2, xi.dropRate.VERY_COMMON)
 
-                loot:addItem(cell3, xi.drop_rate.VERY_COMMON)
-                loot:addItem(cell3, xi.drop_rate.VERY_COMMON)
+                loot:addItem(cell3, xi.dropRate.VERY_COMMON)
+                loot:addItem(cell3, xi.dropRate.VERY_COMMON)
             else
                 local cell1, cell2, cell3, cell4 = xi.zoneUtil.pickList(mobArg)
                 local mobID = mobArg:getID()
                 if utils.contains(mobID, utils.slice(ID.mob.TROLL_SMELTER, 9, 10)) then
-                    loot:addItem(xi.item.INCUS_CELL, xi.drop_rate.VERY_COMMON)
+                    loot:addItem(xi.item.INCUS_CELL, xi.dropRate.VERY_COMMON)
                 end
 
-                loot:addItem(cell1, xi.drop_rate.VERY_COMMON)
-                loot:addItem(cell1, xi.drop_rate.VERY_COMMON)
+                loot:addItem(cell1, xi.dropRate.VERY_COMMON)
+                loot:addItem(cell1, xi.dropRate.VERY_COMMON)
 
-                loot:addItem(cell2, xi.drop_rate.VERY_COMMON)
-                loot:addItem(cell2, xi.drop_rate.VERY_COMMON)
+                loot:addItem(cell2, xi.dropRate.VERY_COMMON)
+                loot:addItem(cell2, xi.dropRate.VERY_COMMON)
 
-                loot:addItem(cell3, xi.drop_rate.GUARANTEED)
-                loot:addItem(cell3, xi.drop_rate.GUARANTEED)
-                loot:addItem(cell3, xi.drop_rate.GUARANTEED)
+                loot:addItem(cell3, xi.dropRate.ALWAYS)
+                loot:addItem(cell3, xi.dropRate.ALWAYS)
+                loot:addItem(cell3, xi.dropRate.ALWAYS)
 
-                loot:addItem(cell4, xi.drop_rate.VERY_COMMON)
-                loot:addItem(cell4, xi.drop_rate.VERY_COMMON)
-                loot:addItem(cell4, xi.drop_rate.VERY_COMMON)
+                loot:addItem(cell4, xi.dropRate.VERY_COMMON)
+                loot:addItem(cell4, xi.dropRate.VERY_COMMON)
+                loot:addItem(cell4, xi.dropRate.VERY_COMMON)
             end
         end
     end)

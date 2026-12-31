@@ -21,14 +21,14 @@ entity.onMobInitialize = function(mob)
 
     mob:addListener('ITEM_DROPS', 'ITEM_DROPS_PADFOOT', function(mobArg, loot)
         if mob:getID() == ID.mob.PADFOOT[GetServerVariable('realPadfoot')] then
-            loot:addGroup(xi.drop_rate.GUARANTEED,
+            loot:addGroup(xi.dropRate.ALWAYS,
             {
                 { item = xi.item.ASSAILANTS_RING, weight = 750 },
                 { item = xi.item.ASTRAL_EARRING, weight = 250 },
             })
         else
-            loot:addItem(xi.item.SHEEPSKIN, xi.drop_rate.VERY_COMMON)
-            loot:addItem(xi.item.LANOLIN_CUBE, xi.drop_rate.GUARANTEED)
+            loot:addItem(xi.item.SHEEPSKIN, xi.dropRate.VERY_COMMON)
+            loot:addItem(xi.item.LANOLIN_CUBE, xi.dropRate.ALWAYS)
         end
     end)
 end

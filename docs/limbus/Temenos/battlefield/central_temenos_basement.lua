@@ -56,7 +56,7 @@ content.groups =
                 mob:addListener('ITEM_DROPS', 'ITEM_DROPS_AERN', function(mobArg, loot)
                     local quantity = math.min(3, mob:getLocalVar('AERN_RERAISES'))
 
-                    loot:addItem(xi.item.ANCIENT_BEASTCOIN, xi.drop_rate.GUARANTEED, quantity)
+                    loot:addItem(xi.item.ANCIENT_BEASTCOIN, xi.dropRate.ALWAYS, quantity)
                 end)
             end
 

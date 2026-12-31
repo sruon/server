@@ -33,27 +33,27 @@ entity.onMobSpawn = function(mob)
             local id = mobArg:getID()
 
             if utils.contains(id, utils.slice(ID.mob.BLACK_PUDDING, 15, 34)) then
-                loot:addItem(cell1, xi.drop_rate.GUARANTEED)
+                loot:addItem(cell1, xi.dropRate.ALWAYS)
 
-                loot:addItem(cell2, xi.drop_rate.VERY_COMMON)
-                loot:addItem(cell2, xi.drop_rate.VERY_COMMON)
+                loot:addItem(cell2, xi.dropRate.VERY_COMMON)
+                loot:addItem(cell2, xi.dropRate.VERY_COMMON)
 
-                loot:addItem(cell3, xi.drop_rate.VERY_COMMON)
-                loot:addItem(cell3, xi.drop_rate.VERY_COMMON)
+                loot:addItem(cell3, xi.dropRate.VERY_COMMON)
+                loot:addItem(cell3, xi.dropRate.VERY_COMMON)
             else
-                loot:addItem(cell1, xi.drop_rate.VERY_COMMON)
-                loot:addItem(cell1, xi.drop_rate.VERY_COMMON)
+                loot:addItem(cell1, xi.dropRate.VERY_COMMON)
+                loot:addItem(cell1, xi.dropRate.VERY_COMMON)
 
-                loot:addItem(cell2, xi.drop_rate.VERY_COMMON)
-                loot:addItem(cell2, xi.drop_rate.VERY_COMMON)
+                loot:addItem(cell2, xi.dropRate.VERY_COMMON)
+                loot:addItem(cell2, xi.dropRate.VERY_COMMON)
 
-                loot:addItem(cell3, xi.drop_rate.GUARANTEED)
-                loot:addItem(cell3, xi.drop_rate.GUARANTEED)
-                loot:addItem(cell3, xi.drop_rate.GUARANTEED)
+                loot:addItem(cell3, xi.dropRate.ALWAYS)
+                loot:addItem(cell3, xi.dropRate.ALWAYS)
+                loot:addItem(cell3, xi.dropRate.ALWAYS)
 
                 if utils.contains(id, utils.slice(ID.mob.BLACK_PUDDING, 1, 7)) then -- Southeast
-                    loot:addItem(xi.item.INCUS_CELL, xi.drop_rate.VERY_COMMON)
-                    loot:addItem(xi.item.INCUS_CELL, xi.drop_rate.VERY_COMMON)
+                    loot:addItem(xi.item.INCUS_CELL, xi.dropRate.VERY_COMMON)
+                    loot:addItem(xi.item.INCUS_CELL, xi.dropRate.VERY_COMMON)
                 end
             end
         end)

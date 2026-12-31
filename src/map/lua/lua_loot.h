@@ -21,6 +21,7 @@
 
 #pragma once
 
+#include "data/enums/drop_rate.h"
 #include "utils/itemutils.h"
 
 #include <sol/forward.hpp>
@@ -37,8 +38,8 @@ public:
 
     friend auto operator<<(std::ostream& out, const CLuaLootContainer& action) -> std::ostream&;
 
-    void addItem(uint16 item, uint16 rate, sol::variadic_args va);
-    void addGroup(uint16 groupRate, const sol::table& items);
+    void addItem(uint16 item, xi::DropRate rate, sol::variadic_args va);
+    void addGroup(xi::DropRate groupRate, const sol::table& items);
 
     void addItemFixed(uint16 item, uint16 rate, sol::variadic_args va);
     void addGroupFixed(uint16 groupRate, const sol::table& items);

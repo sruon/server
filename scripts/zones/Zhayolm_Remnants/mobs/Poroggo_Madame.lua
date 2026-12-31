@@ -29,11 +29,11 @@ entity.onMobSpawn = function(mob)
     if mob:getID() == ID.mob.POROGGO_MADAME[3] then
         mob:addListener('ITEM_DROPS', 'THIRD_FLOOR_LOOT', function(mobArg, loot)
             if mobArg:getLocalVar('dropsCells') == 1 then
-                loot:addItem(xi.item.HUMILUS_CELL, xi.drop_rate.GUARANTEED, 5)
-                loot:addItem(xi.item.SPISSATUS_CELL, xi.drop_rate.GUARANTEED, 5)
+                loot:addItem(xi.item.HUMILUS_CELL, xi.dropRate.ALWAYS, 5)
+                loot:addItem(xi.item.SPISSATUS_CELL, xi.dropRate.ALWAYS, 5)
             else
-                loot:addItem(xi.item.ENYOS_GAUNTLETS, xi.drop_rate.GUARANTEED)
-                loot:addItem(xi.item.NEMAINS_CUFFS, xi.drop_rate.GUARANTEED)
+                loot:addItem(xi.item.ENYOS_GAUNTLETS, xi.dropRate.ALWAYS)
+                loot:addItem(xi.item.NEMAINS_CUFFS, xi.dropRate.ALWAYS)
             end
         end)
     end

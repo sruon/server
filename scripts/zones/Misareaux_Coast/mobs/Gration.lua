@@ -23,9 +23,9 @@ entity.onMobInitialize = function(mob)
     -- If Gration spawned with a Picaroon's Shield, Tatami Shield is guaranteed drop, otherwise common drop.
     mob:addListener('ITEM_DROPS', 'ITEM_DROPS_GRATION', function(mobArg, loot)
         if mob:getLocalVar('shieldType') == xi.item.PICAROONS_SHIELD then
-            loot:addItem(xi.item.TATAMI_SHIELD, xi.drop_rate.GUARANTEED)
+            loot:addItem(xi.item.TATAMI_SHIELD, xi.dropRate.ALWAYS)
         else
-            loot:addItem(xi.item.TATAMI_SHIELD, xi.drop_rate.COMMON)
+            loot:addItem(xi.item.TATAMI_SHIELD, xi.dropRate.COMMON)
         end
     end)
 end
