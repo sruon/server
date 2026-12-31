@@ -60,54 +60,16 @@ void LoadTrustStatsAndSkills(CTrustEntity* PTrust);
 constexpr uint8 kTrustSpeed          = 62;
 constexpr uint8 kTrustAnimationSpeed = 50;
 
-struct TrustData
+// A trust's dataset record, with its attributes merged over the species and its lists built.
+struct TrustEntry
 {
-    uint32        trustID{};
-    bool          isPassiveTrust{};
-    uint8         messagePage{};
-    look_t        look;        // appearance data
-    std::string   name;        // script name string
-    std::string   packet_name; // packet name string
-    xi::Ecosystem EcoSystem{}; // ecosystem
-
-    uint8  name_prefix{};
-    uint8  modelSize{ 0 };
-    float  modelHitboxSize{ 0.0f };
-    uint16 m_Species{};
-
-    uint8 mJob{};
-    uint8 sJob{};
-    float HPscale{ 1.f };
-    float MPscale{ 1.f };
-
-    uint8  cmbSkill{};
-    uint16 cmbDmgMult{};
-    uint16 cmbDelay{};
-    uint8  baseSpeed{};
-    uint8  animationSpeed{};
-
-    // stat ranks
-    uint8 strRank{};
-    uint8 dexRank{};
-    uint8 vitRank{};
-    uint8 agiRank{};
-    uint8 intRank{};
-    uint8 mndRank{};
-    uint8 chrRank{};
-    uint8 attRank{};
-    uint8 defRank{};
-    uint8 evaRank{};
-    uint8 accRank{};
-
-    uint16 m_MobSkillList{};
-
-    CMobSpellList*             spellList{};
-    HashMap<xi::Mod, int16>    resists;
-    HashMap<xi::Mod, int16>    mods;
-    HashMap<xi::MobMod, int16> mobMods;
+    xi::data::TrustData         record;
+    xi::data::MobAttributesData attributes;
+    CMobSpellList*              spellList{};
+    uint16                      skillList{};
 };
 
-HashMap<uint16, std::unique_ptr<TrustData>> g_PTrustData;
+HashMap<uint32, TrustEntry> g_PTrustData;
 
 } // namespace
 
@@ -115,29 +77,10 @@ void trustutils::LoadTrustList()
 {
     for (const auto& trust : xi::data::loadDataset<xi::data::datasets::trusts::Dataset>())
     {
-        const auto  speciesId = std::to_underlying(trust.Species);
-        const auto& species   = mobutils::GetSpeciesData(speciesId);
-
-        auto attributes = species.MobAttributes;
+        auto attributes = mobutils::GetSpeciesData(std::to_underlying(trust.Species)).MobAttributes;
         xi::data::applyOverrides(attributes, trust.Attributes);
 
-        auto data = std::make_unique<TrustData>();
-
-        data->trustID        = std::to_underlying(trust.Id);
-        data->isPassiveTrust = trust.Passive;
-        data->messagePage    = trust.MessagePage;
-        data->name           = trust.Name;
-        data->packet_name    = trust.DisplayName;
-
-        if (attributes.Look)
-        {
-            data->look = look_t(attributes.Look->data());
-        }
-
-        data->m_Species = speciesId;
-        data->mJob      = std::to_underlying(attributes.MainJob.value_or(xi::Job::NONE));
-        data->sJob      = std::to_underlying(attributes.SubJob.value_or(xi::Job::NONE));
-        data->spellList = [&]() -> CMobSpellList*
+        auto* spellList = [&]() -> CMobSpellList*
         {
             if (trust.Spells.empty())
             {
@@ -147,12 +90,7 @@ void trustutils::LoadTrustList()
             return mobSpellList::AddMobSpellList(trust.Spells);
         }();
 
-        data->cmbSkill   = std::to_underlying(attributes.CombatSkill.value_or(xi::SkillType::None));
-        data->cmbDelay   = attributes.Delay.value_or(mobutils::kDefaultMobDelay);
-        data->cmbDmgMult = attributes.DamageMultiplier.value_or(mobutils::kDefaultMobDamageMultiplier);
-
-        data->name_prefix    = attributes.NamePrefix.value_or(0);
-        data->m_MobSkillList = [&]() -> uint16
+        const auto skillList = [&]() -> uint16
         {
             if (trust.Skills.empty())
             {
@@ -162,21 +100,12 @@ void trustutils::LoadTrustList()
             return battleutils::AddMobSkillList(trust.Skills);
         }();
 
-        data->modelSize       = attributes.ModelSize.value_or(0);
-        data->modelHitboxSize = attributes.Hitbox.value_or(0) / 10.0f;
-
-        data->EcoSystem = species.Ecosystem;
-
-        data->baseSpeed      = trust.Attributes.Speed.value_or(kTrustSpeed);
-        data->animationSpeed = trust.Attributes.AnimationSpeed.value_or(kTrustAnimationSpeed);
-
-        mobutils::ApplyStatRanks(*data, attributes.Stats);
-
-        data->resists = attributes.Resists;
-        data->mods    = attributes.Mods;
-        data->mobMods = attributes.MobMods;
-
-        g_PTrustData[data->trustID] = std::move(data);
+        g_PTrustData[std::to_underlying(trust.Id)] = TrustEntry{
+            .record     = trust,
+            .attributes = std::move(attributes),
+            .spellList  = spellList,
+            .skillList  = skillList,
+        };
     }
 }
 
@@ -188,7 +117,7 @@ auto trustutils::GetMessagePage(const uint32 TrustID) -> std::optional<uint8>
         return std::nullopt;
     }
 
-    return itr->second->messagePage;
+    return itr->second.record.MessagePage;
 }
 
 auto trustutils::SpawnTrust(CCharEntity* PMaster, uint32 TrustID) -> CTrustEntity*
@@ -239,52 +168,54 @@ auto LoadTrust(CCharEntity* PMaster, uint32 TrustID) -> CTrustEntity*
         return nullptr;
     }
 
-    auto* trustData = itr->second.get();
+    const auto& [record, attributes, spellList, skillList] = itr->second;
 
-    auto* PTrust = new CTrustEntity(PMaster, trustData->trustID, IsPassiveTrust{ trustData->isPassiveTrust });
+    auto* PTrust = new CTrustEntity(PMaster, std::to_underlying(record.Id), IsPassiveTrust{ record.Passive });
 
     PTrust->loc       = PMaster->loc;
     PTrust->m_OwnerID = EntityId(PMaster);
 
     // spawn me randomly around master
     PTrust->loc.p = nearPosition(PMaster->loc.p, CTrustController::SpawnDistance + (PMaster->PTrusts.size() * CTrustController::SpawnDistance), (float)M_PI);
-    PTrust->look  = trustData->look;
-    PTrust->name  = trustData->name;
+    if (attributes.Look)
+    {
+        PTrust->look = look_t(attributes.Look->data());
+    }
 
-    PTrust->packetName     = trustData->packet_name;
-    PTrust->m_name_prefix  = trustData->name_prefix;
-    PTrust->m_Species      = trustData->m_Species;
-    PTrust->m_MobSkillList = trustData->m_MobSkillList;
-    PTrust->HPscale        = trustData->HPscale;
-    PTrust->MPscale        = trustData->MPscale;
-    PTrust->baseSpeed      = trustData->baseSpeed;
-    PTrust->animationSpeed = trustData->animationSpeed;
+    PTrust->name = record.Name;
+
+    PTrust->packetName     = record.DisplayName;
+    PTrust->m_name_prefix  = attributes.NamePrefix.value_or(0);
+    PTrust->m_Species      = std::to_underlying(record.Species);
+    PTrust->m_MobSkillList = skillList;
+    PTrust->baseSpeed      = record.Attributes.Speed.value_or(kTrustSpeed);
+    PTrust->animationSpeed = record.Attributes.AnimationSpeed.value_or(kTrustAnimationSpeed);
 
     PTrust->UpdateSpeed();
 
     PTrust->status          = xi::Status::Normal;
-    PTrust->modelSize       = trustData->modelSize;
-    PTrust->modelHitboxSize = trustData->modelHitboxSize;
-    PTrust->m_EcoSystem     = trustData->EcoSystem;
+    PTrust->modelSize       = attributes.ModelSize.value_or(0);
+    PTrust->modelHitboxSize = attributes.Hitbox.value_or(0) / 10.0f;
+    PTrust->m_EcoSystem     = mobutils::GetSpeciesData(std::to_underlying(record.Species)).Ecosystem;
 
-    PTrust->SetMJob(trustData->mJob);
-    PTrust->SetSJob(trustData->sJob);
+    PTrust->SetMJob(std::to_underlying(attributes.MainJob.value_or(xi::Job::NONE)));
+    PTrust->SetSJob(std::to_underlying(attributes.SubJob.value_or(xi::Job::NONE)));
 
     // assume level matches master
     PTrust->SetMLevel(PMaster->GetMLevel());
     PTrust->SetSLevel(std::floor(PMaster->GetMLevel() / 2));
 
-    for (const auto& [id, value] : trustData->resists)
+    for (const auto& [id, value] : attributes.Resists)
     {
         PTrust->setModifier(id, value);
     }
 
-    for (const auto& [id, value] : trustData->mods)
+    for (const auto& [id, value] : attributes.Mods)
     {
         PTrust->addModifier(id, value);
     }
 
-    for (const auto& [id, value] : trustData->mobMods)
+    for (const auto& [id, value] : attributes.MobMods)
     {
         PTrust->setMobMod(id, value);
     }
@@ -295,20 +226,22 @@ auto LoadTrust(CCharEntity* PMaster, uint32 TrustID) -> CTrustEntity*
     // TODO: Verify trust base damage.
     const float  mobStyleDamage   = static_cast<float>(mobutils::GetBaseWeaponDamage(PTrust, SLOT_MAIN));
     const float  baseDamage       = mobStyleDamage * 0.5f;
-    const float  damageMultiplier = static_cast<float>(trustData->cmbDmgMult) / 100.0f;
+    const float  damageMultiplier = static_cast<float>(attributes.DamageMultiplier.value_or(mobutils::kDefaultMobDamageMultiplier)) / 100.0f;
     const float  adjustedDamage   = baseDamage * damageMultiplier;
     const uint16 finalDamage      = static_cast<uint16>(std::max(adjustedDamage, 1.0f));
+    const auto   combatSkill      = attributes.CombatSkill.value_or(xi::SkillType::None);
+    const auto   combatDelay      = attributes.Delay.value_or(mobutils::kDefaultMobDelay);
 
     // Trust do not really have weapons, but they are modelled internally as
     // if they do.
     if (auto* mainWeapon = dynamic_cast<CItemWeapon*>(PTrust->m_Weapons[SLOT_MAIN]))
     {
         mainWeapon->setMaxHit(1);
-        mainWeapon->setSkillType(static_cast<xi::SkillType>(trustData->cmbSkill));
+        mainWeapon->setSkillType(combatSkill);
 
         mainWeapon->setDamage(finalDamage);
-        mainWeapon->setDelay(trustData->cmbDelay);
-        mainWeapon->setBaseDelay(trustData->cmbDelay);
+        mainWeapon->setDelay(combatDelay);
+        mainWeapon->setBaseDelay(combatDelay);
 
         // Compute DPS so rune/enchantment calculations that rely on getDPS() return meaningful values for trusts.
         // Use damage per second: damage / (delay_seconds). Delay is stored in ms.
@@ -322,8 +255,8 @@ auto LoadTrust(CCharEntity* PMaster, uint32 TrustID) -> CTrustEntity*
     if (auto* subWeapon = dynamic_cast<CItemWeapon*>(PTrust->m_Weapons[SLOT_SUB]))
     {
         subWeapon->setDamage(finalDamage);
-        subWeapon->setDelay(trustData->cmbDelay);
-        subWeapon->setBaseDelay(trustData->cmbDelay);
+        subWeapon->setDelay(combatDelay);
+        subWeapon->setBaseDelay(combatDelay);
 
         if (subWeapon->getDelay() > 0)
         {
@@ -335,8 +268,8 @@ auto LoadTrust(CCharEntity* PMaster, uint32 TrustID) -> CTrustEntity*
     if (auto* rangedWeapon = dynamic_cast<CItemWeapon*>(PTrust->m_Weapons[SLOT_RANGED]))
     {
         rangedWeapon->setDamage(finalDamage);
-        rangedWeapon->setDelay(trustData->cmbDelay);
-        rangedWeapon->setBaseDelay(trustData->cmbDelay);
+        rangedWeapon->setDelay(combatDelay);
+        rangedWeapon->setBaseDelay(combatDelay);
 
         if (rangedWeapon->getDelay() > 0)
         {
@@ -348,8 +281,8 @@ auto LoadTrust(CCharEntity* PMaster, uint32 TrustID) -> CTrustEntity*
     if (auto* ammoWeapon = dynamic_cast<CItemWeapon*>(PTrust->m_Weapons[SLOT_AMMO]))
     {
         ammoWeapon->setDamage(finalDamage);
-        ammoWeapon->setDelay(trustData->cmbDelay);
-        ammoWeapon->setBaseDelay(trustData->cmbDelay);
+        ammoWeapon->setDelay(combatDelay);
+        ammoWeapon->setBaseDelay(combatDelay);
 
         if (ammoWeapon->getDelay() > 0)
         {
@@ -361,14 +294,14 @@ auto LoadTrust(CCharEntity* PMaster, uint32 TrustID) -> CTrustEntity*
     // NOTE: Trusts don't really have weapons, and they don't really have combat skills. They only have
     // a damage type, and whether or not they are multi-hit. We handle this wrong everywhere.
     // To give any Trust multi-hit, you need to give them cmbSkill == xi::SkillType::HandToHand (1).
-    if (trustData->cmbSkill == static_cast<uint8>(xi::SkillType::HandToHand))
+    if (combatSkill == xi::SkillType::HandToHand)
     {
         PTrust->m_dualWield = true;
     }
 
-    if (trustData->spellList)
+    if (spellList)
     {
-        mobutils::SetSpellList(PTrust, trustData->spellList);
+        mobutils::SetSpellList(PTrust, spellList);
     }
 
     return PTrust;
