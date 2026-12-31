@@ -207,7 +207,7 @@ void LoadWeaponSkillsList()
         std::ranges::copy(entry.Skillchain, skillchains.begin());
         PWeaponSkill->setSkillchains(skillchains);
         PWeaponSkill->setMainOnly(entry.MainJobOnly);
-        PWeaponSkill->setUnlockId(std::to_underlying(entry.Unlock));
+        PWeaponSkill->setUnlockId(entry.Unlock);
 
         g_PWeaponSkillList[PWeaponSkill->getID()] = PWeaponSkill;
         g_PWeaponSkillsList[PWeaponSkill->getType()].emplace_back(PWeaponSkill);
@@ -423,8 +423,8 @@ auto isValidSelfTargetWeaponskill(int wsid) -> bool
 auto CanUseWeaponskill(CCharEntity* PChar, CWeaponSkill* PSkill) -> bool
 {
     return ((PSkill->getSkillLevel() > 0 && PChar->GetSkill(PSkill->getType()) >= PSkill->getSkillLevel() &&
-             (PSkill->getUnlockId() == 0 || charutils::hasLearnedWeaponskill(PChar, PSkill->getUnlockId()))) ||
-            (PSkill->getSkillLevel() == 0 && (PSkill->getUnlockId() == 0 ||
+             (PSkill->getUnlockId() == xi::WsUnlock::None || charutils::hasLearnedWeaponskill(PChar, PSkill->getUnlockId()))) ||
+            (PSkill->getSkillLevel() == 0 && (PSkill->getUnlockId() == xi::WsUnlock::None ||
                                               (charutils::hasLearnedWeaponskill(PChar, PSkill->getUnlockId()) && PChar->GetMLevel() >= 75)))) &&
            (PSkill->hasJob(PChar->GetMJob()) || (PSkill->hasJob(PChar->GetSJob()) && !PSkill->mainOnly()));
 }

@@ -46,27 +46,6 @@ std::unordered_map<uint16, xi::data::MeritCategoryData> categoryById;
 std::unordered_map<uint16, uint16>                      meritIndexById;
 Merit_t                                                 meritDefaults[kMeritPacketSlots]{};
 
-// a merit grants only what it names, so sharing a name with a spell grants nothing
-auto resolveGrant(const std::unordered_map<std::string, uint16>& lookup,
-                  const std::string&                             declared,
-                  const std::string&                             merit,
-                  const std::string_view                         table) -> uint16
-{
-    if (declared.empty())
-    {
-        return 0;
-    }
-
-    const auto match = lookup.find(declared);
-    if (match == lookup.end())
-    {
-        ShowErrorFmt("merit {} names '{}', which is not in {}", merit, declared, table);
-        return 0;
-    }
-
-    return match->second;
-}
-
 auto nextUpgradeCost(const Merit_t& merit) -> uint8
 {
     if (merit.costs == nullptr || merit.upgrade == 0)
@@ -284,7 +263,7 @@ void CMeritPoints::RaiseMerit(const xi::Merit merit)
             }
         }
 
-        if (PMerit->wsunlockid != 0 && !charutils::hasLearnedWeaponskill(m_PChar, PMerit->wsunlockid))
+        if (PMerit->wsunlockid != xi::WsUnlock::None && !charutils::hasLearnedWeaponskill(m_PChar, PMerit->wsunlockid))
         {
             charutils::addLearnedWeaponskill(m_PChar, PMerit->wsunlockid);
             charutils::BuildingCharWeaponSkills(m_PChar);
@@ -326,7 +305,7 @@ void CMeritPoints::LowerMerit(const xi::Merit merit)
         }
     }
 
-    if (PMerit->wsunlockid != 0 && PMerit->count == 0 && charutils::hasLearnedWeaponskill(m_PChar, PMerit->wsunlockid))
+    if (PMerit->wsunlockid != xi::WsUnlock::None && PMerit->count == 0 && charutils::hasLearnedWeaponskill(m_PChar, PMerit->wsunlockid))
     {
         charutils::delLearnedWeaponskill(m_PChar, PMerit->wsunlockid);
         charutils::BuildingCharWeaponSkills(m_PChar);
@@ -392,12 +371,12 @@ void LoadMeritsList()
         return;
     }
 
-    std::unordered_map<std::string, uint16> wsUnlocks;
+    HashMap<xi::WeaponSkill, xi::WsUnlock> wsUnlocks;
     for (const auto& weaponSkill : xi::data::loadDataset<xi::data::datasets::weapon_skills::Dataset>())
     {
         if (weaponSkill.Unlock != xi::WsUnlock::None)
         {
-            wsUnlocks.emplace(weaponSkill.Name, std::to_underlying(weaponSkill.Unlock));
+            wsUnlocks.emplace(weaponSkill.Id, weaponSkill.Unlock);
         }
     }
 
@@ -410,12 +389,25 @@ void LoadMeritsList()
     for (size_t index = 0; index < meritData.Entries.size(); ++index)
     {
         const auto& entry = meritData.Entries[index];
-        const auto  name  = std::string{ xi::data::EnumTraits<xi::Merit>::toName(entry.Id) };
 
         uint32 jobs{};
         for (const auto job : entry.Jobs)
         {
             jobs |= 1u << (std::to_underlying(job) - 1);
+        }
+
+        // A merit grants the weapon skill's unlock, so it can only name a weapon skill that has one.
+        auto wsUnlock = xi::WsUnlock::None;
+        if (entry.WeaponSkill != xi::WeaponSkill::None)
+        {
+            if (const auto it = wsUnlocks.find(entry.WeaponSkill); it != wsUnlocks.end())
+            {
+                wsUnlock = it->second;
+            }
+            else
+            {
+                ShowErrorFmt("merit {} names '{}', which is not in weapon_skills", xi::data::EnumTraits<xi::Merit>::toName(entry.Id), xi::data::EnumTraits<xi::WeaponSkill>::toName(entry.WeaponSkill));
+            }
         }
 
         Merit_t merit{
@@ -424,7 +416,7 @@ void LoadMeritsList()
             .jobs       = jobs,
             .category   = entry.Category,
             .spellid    = entry.Spell,
-            .wsunlockid = resolveGrant(wsUnlocks, entry.WeaponSkill, name, "weapon_skills"),
+            .wsunlockid = wsUnlock,
             .costs      = entry.UpgradeCosts.data(),
         };
 

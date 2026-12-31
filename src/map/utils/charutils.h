@@ -28,6 +28,7 @@
 #include "data/enums/skill_type.h"
 #include "data/enums/spell.h"
 #include "data/enums/title.h"
+#include "data/enums/ws_unlock.h"
 
 #include <memory>
 #include <string>
@@ -178,9 +179,9 @@ auto hasLearnedAbility(CCharEntity* PChar, xi::JobAbility AbilityID) -> int32; /
 auto addLearnedAbility(CCharEntity* PChar, xi::JobAbility AbilityID) -> int32; // add a learned ability
 auto delLearnedAbility(CCharEntity* PChar, xi::JobAbility AbilityID) -> int32; // delete a learned ability
 
-auto hasLearnedWeaponskill(CCharEntity* PChar, uint8 wsUnlockId) -> bool;
-void addLearnedWeaponskill(CCharEntity* PChar, uint8 wsUnlockId);
-void delLearnedWeaponskill(CCharEntity* PChar, uint8 wsUnlockId);
+auto hasLearnedWeaponskill(CCharEntity* PChar, xi::WsUnlock wsUnlockId) -> bool;
+void addLearnedWeaponskill(CCharEntity* PChar, xi::WsUnlock wsUnlockId);
+void delLearnedWeaponskill(CCharEntity* PChar, xi::WsUnlock wsUnlockId);
 
 auto hasAbility(CCharEntity* PChar, xi::JobAbility AbilityID) -> int32; // checking the presence of an ability
 auto addAbility(CCharEntity* PChar, xi::JobAbility AbilityID) -> int32; // add an ability

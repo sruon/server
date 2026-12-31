@@ -4080,7 +4080,7 @@ auto delLearnedAbility(CCharEntity* PChar, const xi::JobAbility AbilityID) -> in
  *                                                                       *
  ************************************************************************/
 
-auto hasLearnedWeaponskill(CCharEntity* PChar, uint8 wsUnlockId) -> bool
+auto hasLearnedWeaponskill(CCharEntity* PChar, const xi::WsUnlock wsUnlock) -> bool
 {
     if (PChar == nullptr)
     {
@@ -4088,6 +4088,7 @@ auto hasLearnedWeaponskill(CCharEntity* PChar, uint8 wsUnlockId) -> bool
         return false;
     }
 
+    const auto wsUnlockId = std::to_underlying(wsUnlock);
     if (wsUnlockId > PChar->m_LearnedWeaponskills.size() - 1)
     {
         ShowError("wsUnlockId is greater than learned weaponskill bitset.");
@@ -4097,7 +4098,7 @@ auto hasLearnedWeaponskill(CCharEntity* PChar, uint8 wsUnlockId) -> bool
     return PChar->m_LearnedWeaponskills[wsUnlockId];
 }
 
-void addLearnedWeaponskill(CCharEntity* PChar, uint8 wsUnlockId)
+void addLearnedWeaponskill(CCharEntity* PChar, const xi::WsUnlock wsUnlock)
 {
     if (PChar == nullptr)
     {
@@ -4105,6 +4106,7 @@ void addLearnedWeaponskill(CCharEntity* PChar, uint8 wsUnlockId)
         return;
     }
 
+    const auto wsUnlockId = std::to_underlying(wsUnlock);
     if (wsUnlockId > PChar->m_LearnedWeaponskills.size() - 1)
     {
         ShowError("wsUnlockId is greater than learned weaponskill bitset.");
@@ -4114,7 +4116,7 @@ void addLearnedWeaponskill(CCharEntity* PChar, uint8 wsUnlockId)
     PChar->m_LearnedWeaponskills[wsUnlockId] = true;
 }
 
-void delLearnedWeaponskill(CCharEntity* PChar, uint8 wsUnlockId)
+void delLearnedWeaponskill(CCharEntity* PChar, const xi::WsUnlock wsUnlock)
 {
     if (PChar == nullptr)
     {
@@ -4122,6 +4124,7 @@ void delLearnedWeaponskill(CCharEntity* PChar, uint8 wsUnlockId)
         return;
     }
 
+    const auto wsUnlockId = std::to_underlying(wsUnlock);
     if (wsUnlockId > PChar->m_LearnedWeaponskills.size() - 1)
     {
         ShowError("wsUnlockId is greater than learned weaponskill bitset.");

@@ -220,7 +220,7 @@ auto Dataset::decode(const std::string_view text) -> Records
                 .Skills       = resolveSkills(merit.skills, meritName),
                 .UpgradeCosts = costs->second,
                 .Spell        = yaml::resolveEnum(merit.spell),
-                .WeaponSkill  = merit.weapon_skill.value_or(std::string{}),
+                .WeaponSkill  = yaml::resolveEnum(merit.weapon_skill),
             });
         }
 

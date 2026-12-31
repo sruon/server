@@ -26,7 +26,9 @@
 #include "data/enums/merit_category.h"
 #include "data/enums/skill_type.h"
 #include "data/enums/spell.h"
+#include "data/enums/ws_unlock.h"
 
+#include <cstddef>
 #include <optional>
 
 constexpr uint16 kMeritPacketSlots = 305; // 5 full packages of 61 elements
@@ -50,9 +52,12 @@ struct Merit_t
     uint32            jobs;       // bitmask of jobs for which merit has effect
     xi::MeritCategory category;   // category which merit belongs to
     xi::Spell         spellid;    // associated spell ID to learn/unlearn
-    uint16            wsunlockid; // associated Weaponskill Unlock ID to learn/unlearn
+    xi::WsUnlock      wsunlockid; // associated Weaponskill Unlock ID to learn/unlearn
     const uint8*      costs;      // merit points required for each successive upgrade, owned by the dataset
 };
+
+// The id, next and count fields pack into the uint32 the merit packets carry.
+static_assert(offsetof(Merit_t, next) == 2 && offsetof(Merit_t, count) == 3 && sizeof(Merit_t::data) == 4);
 
 class CCharEntity;
 

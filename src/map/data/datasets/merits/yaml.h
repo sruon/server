@@ -25,6 +25,7 @@
 #include "data/enums/job.h"
 #include "data/enums/skill_type.h"
 #include "data/enums/spell.h"
+#include "data/enums/weapon_skill.h"
 #include "data/yaml/enum_token.h"
 #include "data/yaml/schema_annotations.h"
 
@@ -43,14 +44,14 @@ using SkillList = std::vector<yaml::EnumToken<xi::SkillType>>;
 
 struct Merit
 {
-    uint16                                    id{};
-    uint16                                    value{};
-    std::string                               upgrade_cost;
-    std::optional<uint8>                      max_upgrades;
-    std::optional<JobList>                    jobs;
-    std::optional<SkillList>                  skills;
-    std::optional<yaml::EnumToken<xi::Spell>> spell;
-    std::optional<std::string>                weapon_skill;
+    uint16                                          id{};
+    uint16                                          value{};
+    std::string                                     upgrade_cost;
+    std::optional<uint8>                            max_upgrades;
+    std::optional<JobList>                          jobs;
+    std::optional<SkillList>                        skills;
+    std::optional<yaml::EnumToken<xi::Spell>>       spell;
+    std::optional<yaml::EnumToken<xi::WeaponSkill>> weapon_skill;
 };
 
 struct Category

@@ -136,13 +136,13 @@ TEST_CASE("merits: a merit only grants what it names", "[data][merit]")
 
     const auto exenterator = find(xi::Merit::Exenterator);
     REQUIRE(exenterator != records.Entries.end());
-    CHECK(exenterator->WeaponSkill == "exenterator");
+    CHECK(exenterator->WeaponSkill == xi::WeaponSkill::Exenterator);
     CHECK(exenterator->Spell == xi::Spell::None);
 
     // Weapon skill unlocks belong to the weapon skill category and nowhere else.
     for (const auto& entry : records.Entries)
     {
-        if (!entry.WeaponSkill.empty())
+        if (entry.WeaponSkill != xi::WeaponSkill::None)
         {
             CHECK(entry.Category == xi::MeritCategory::WeaponSkills);
         }

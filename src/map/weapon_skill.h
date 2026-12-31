@@ -29,6 +29,7 @@
 #include "data/enums/element.h"
 #include "data/enums/skill_type.h"
 #include "data/enums/skillchain_type.h"
+#include "data/enums/ws_unlock.h"
 
 #include "entities/battle_entity.h"
 #include "enums/action/animation.h"
@@ -54,7 +55,7 @@ public:
     auto getAnimationId() const -> ActionAnimation;
     auto getAnimationTime() -> timer::duration;
     auto getType() const -> xi::SkillType;
-    auto getUnlockId() const -> uint8;
+    auto getUnlockId() const -> xi::WsUnlock;
 
     void setID(uint16 id);
     void setJobs(const std::bitset<MAX_JOBTYPE>& jobs);
@@ -68,7 +69,7 @@ public:
     void setAnimationTime(timer::duration time);
     void setType(xi::SkillType type);
     void setMainOnly(uint8 main);
-    void setUnlockId(uint8 id);
+    void setUnlockId(xi::WsUnlock id);
 
     auto getSkillchains() const -> const std::array<xi::SkillchainType, 3>&;
 
@@ -88,7 +89,7 @@ private:
     uint8                             m_AOE;
     float                             m_Radius{ 0 };
     uint8                             m_mainOnly;
-    uint8                             m_unlockId;
+    xi::WsUnlock                      m_unlockId{};
 
     std::string m_name;
 };

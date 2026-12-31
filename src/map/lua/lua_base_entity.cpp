@@ -11306,7 +11306,7 @@ auto CLuaBaseEntity::getCharSkillLevel(const xi::SkillType skillID) -> uint16
  *  Notes   : Do not see implemented in any script
  ************************************************************************/
 
-void CLuaBaseEntity::addLearnedWeaponskill(uint8 wsUnlockId)
+void CLuaBaseEntity::addLearnedWeaponskill(xi::WsUnlock wsUnlockId)
 {
     if (m_PBaseEntity->objtype != TYPE_PC)
     {
@@ -11329,7 +11329,7 @@ void CLuaBaseEntity::addLearnedWeaponskill(uint8 wsUnlockId)
  *  Notes   :
  ************************************************************************/
 
-auto CLuaBaseEntity::hasLearnedWeaponskill(uint8 wsUnlockId) -> bool
+auto CLuaBaseEntity::hasLearnedWeaponskill(xi::WsUnlock wsUnlockId) -> bool
 {
     if (m_PBaseEntity->objtype != TYPE_PC)
     {
@@ -11347,7 +11347,7 @@ auto CLuaBaseEntity::hasLearnedWeaponskill(uint8 wsUnlockId) -> bool
  *  Notes   :
  ************************************************************************/
 
-void CLuaBaseEntity::delLearnedWeaponskill(uint8 wsUnlockId)
+void CLuaBaseEntity::delLearnedWeaponskill(xi::WsUnlock wsUnlockId)
 {
     if (m_PBaseEntity->objtype != TYPE_PC)
     {

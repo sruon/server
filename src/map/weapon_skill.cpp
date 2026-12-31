@@ -28,7 +28,6 @@ CWeaponSkill::CWeaponSkill(const uint16 id)
 , m_Range(0)
 , m_AOE(0)
 , m_mainOnly(0)
-, m_unlockId(0)
 {
 }
 
@@ -57,7 +56,7 @@ void CWeaponSkill::setMainOnly(uint8 main)
     m_mainOnly = main;
 }
 
-void CWeaponSkill::setUnlockId(uint8 id)
+void CWeaponSkill::setUnlockId(const xi::WsUnlock id)
 {
     m_unlockId = id;
 }
@@ -132,7 +131,7 @@ auto CWeaponSkill::getType() const -> xi::SkillType
     return m_TypeID;
 }
 
-auto CWeaponSkill::getUnlockId() const -> uint8
+auto CWeaponSkill::getUnlockId() const -> xi::WsUnlock
 {
     return m_unlockId;
 }

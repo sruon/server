@@ -2403,18 +2403,18 @@ end
 function CBaseEntity:getCharSkillLevel(skillID)
 end
 
----@param wsUnlockId integer
+---@param wsUnlockId xi.wsUnlock
 ---@return nil
 function CBaseEntity:addLearnedWeaponskill(wsUnlockId)
 end
 
 ---@nodiscard
----@param wsUnlockId integer
+---@param wsUnlockId xi.wsUnlock
 ---@return boolean
 function CBaseEntity:hasLearnedWeaponskill(wsUnlockId)
 end
 
----@param wsUnlockId integer
+---@param wsUnlockId xi.wsUnlock
 ---@return nil
 function CBaseEntity:delLearnedWeaponskill(wsUnlockId)
 end

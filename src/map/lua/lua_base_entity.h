@@ -58,6 +58,7 @@
 #include "data/enums/terrain_type.h"
 #include "data/enums/title.h"
 #include "data/enums/trait.h"
+#include "data/enums/ws_unlock.h"
 #include "data/enums/zone_misc.h"
 #include "enums/mission_log.h"
 #include "lua_trade_container.h"
@@ -597,9 +598,9 @@ public:
     void setSkillRank(xi::SkillType skillID, uint8 newrank);
     auto getCharSkillLevel(xi::SkillType skillID) -> uint16;
 
-    void addLearnedWeaponskill(uint8 wsUnlockId);
-    auto hasLearnedWeaponskill(uint8 wsUnlockId) -> bool;
-    void delLearnedWeaponskill(uint8 wsUnlockId);
+    void addLearnedWeaponskill(xi::WsUnlock wsUnlockId);
+    auto hasLearnedWeaponskill(xi::WsUnlock wsUnlockId) -> bool;
+    void delLearnedWeaponskill(xi::WsUnlock wsUnlockId);
 
     void trySkillUp(xi::SkillType skill, uint8 level, const sol::object& forceSkillUpObj, const sol::object& useSubSkillObj);
 
