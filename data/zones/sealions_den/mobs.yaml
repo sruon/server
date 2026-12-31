@@ -3,7 +3,6 @@
 templates:
 
   Cherukiki:
-    id:         710
     species:    humes
     type:       [notorious]
     spell_list: beastmen_whm
@@ -28,7 +27,6 @@ templates:
         hp: 50000
 
   Cherukiki_2:
-    id:           710
     display_name: Cherukiki
     species:      humes
     type:         [notorious]
@@ -52,7 +50,6 @@ templates:
         type: [scripted]
 
   Kukki-Chebukki:
-    id:      2293
     species: humes
     type:    [notorious]
     spells:
@@ -98,7 +95,6 @@ templates:
         hp: 50000
 
   Kukki-Chebukki_2:
-    id:           2293
     display_name: Kukki-Chebukki
     species:      humes
     type:         [notorious]
@@ -143,7 +139,6 @@ templates:
         type: [scripted]
 
   Makki-Chebukki:
-    id:      2492
     species: humes
     type:    [notorious]
     attributes:
@@ -167,7 +162,6 @@ templates:
         hp: 50000
 
   Makki-Chebukki_2:
-    id:           2492
     display_name: Makki-Chebukki
     species:      humes
     type:         [notorious]
@@ -190,7 +184,6 @@ templates:
         type: [scripted]
 
   Mammet-22_Zeta:
-    id:      2500
     species: mammet
     type:    [notorious, battlefield]
     spells:
@@ -240,7 +233,6 @@ templates:
           item:   bottle_of_yellow_liquid
 
   Omega:
-    id:         2973
     species:    omega
     type:       [notorious, battlefield]
     skill_list: omega
@@ -269,7 +261,6 @@ templates:
         hp: 15500
 
   Omega_2:
-    id:           2973
     display_name: Omega
     species:      omega
     type:         [notorious, battlefield]
@@ -297,7 +288,6 @@ templates:
         type: [scripted]
 
   Tenzen:
-    id:         3875
     species:    humes
     type:       [notorious, battlefield]
     skill_list: humanoid_hume
@@ -323,7 +313,6 @@ templates:
         hp: 15000
 
   Tenzen_2:
-    id:           3875
     display_name: Tenzen
     species:      humes
     type:         [notorious, battlefield]
@@ -348,7 +337,6 @@ templates:
         type: [scripted]
 
   Ultima:
-    id:         4083
     species:    ultima
     type:       [notorious, battlefield]
     skill_list: ultima_phase1
@@ -376,7 +364,6 @@ templates:
         hp: 15500
 
   Ultima_2:
-    id:           4083
     display_name: Ultima
     species:      ultima
     type:         [notorious, battlefield]

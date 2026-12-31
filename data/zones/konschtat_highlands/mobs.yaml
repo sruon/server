@@ -3,7 +3,6 @@
 templates:
 
   Amber_Quadav:
-    id:         103
     species:    quadav
     spell_list: beastmen_blm
     skill_list: quadav_3
@@ -35,7 +34,6 @@ templates:
         serving_of_herb_crawler_eggs: 0
 
   Amethyst_Quadav:
-    id:         107
     species:    quadav
     spell_list: beastmen_whm
     skill_list: quadav_3
@@ -73,7 +71,6 @@ templates:
         serving_of_herb_crawler_eggs: 0
 
   Bendigeit_Vran:
-    id:         390
     species:    shadow
     type:       [notorious]
     skill_list: shadow_1
@@ -114,7 +111,6 @@ templates:
           item:   rogetsurin
 
   Chesma:
-    id:         7018
     species:    coeurl
     type:       [notorious]
     skill_list: coeurl_cop
@@ -140,7 +136,6 @@ templates:
     content: wotg
 
   Dawon:
-    id:         7020
     species:    tiger
     type:       [notorious]
     spells:     [haste, aeroga_iii, silencega, graviga]
@@ -286,7 +281,6 @@ templates:
     content: wotg
 
   Earth_Elemental:
-    id:         1160
     species:    earth_elemental
     spell_list: elemental_earth
     attributes:
@@ -318,7 +312,6 @@ templates:
           item:   earth_cluster
 
   Forger:
-    id:         1407
     species:    bomb
     type:       [notorious]
     skill_list: bomb
@@ -344,7 +337,6 @@ templates:
           item:   lump_of_bomb_steel
 
   Ghillie_Dhu:
-    id:         5544
     species:    sapling
     type:       [notorious]
     skill_list: ghillie_dhu
@@ -376,7 +368,6 @@ templates:
     content: wotg
 
   Ghost:
-    id:         1514
     species:    ghost
     spell_list: undead
     skill_list: ghost
@@ -409,7 +400,6 @@ templates:
         square_of_cotton_cloth: 0
 
   Goblin_Ambusher:
-    id:         1635
     species:    goblin
     skill_list: goblin
     attributes:
@@ -446,7 +436,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Archaeologist:
-    id:         1636
     species:    goblin
     type:       [notorious]
     skill_list: goblin
@@ -508,7 +497,6 @@ templates:
       steal: gold_beastcoin
 
   Goblin_Butcher:
-    id:         1643
     species:    armored_goblin
     skill_list: goblin
     attributes:
@@ -542,7 +530,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Digger_far:
-    id:           6658
     display_name: Goblin_Digger
     species:      goblin
     skill_list:   goblin
@@ -576,7 +563,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Thug:
-    id:         1737
     species:    goblin
     skill_list: goblin
     attributes:
@@ -612,7 +598,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Tinkerer:
-    id:         1738
     species:    armored_goblin
     spell_list: beastmen_drk
     skill_list: goblin
@@ -648,7 +633,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Weaver:
-    id:         1744
     species:    goblin
     spell_list: beastmen_rdm
     skill_list: goblin
@@ -691,7 +675,6 @@ templates:
         goblin_mushpot:            0
 
   Greater_Quadav:
-    id:         1808
     species:    quadav
     spell_list: beastmen_drk
     skill_list: quadav_3
@@ -722,7 +705,6 @@ templates:
         serving_of_herb_crawler_eggs: 0
 
   Grenade:
-    id:         1812
     species:    bomb
     skill_list: bomb
     attributes:
@@ -751,7 +733,6 @@ templates:
         pinch_of_bomb_ash: 0
 
   Gwynn_ap_Nudd:
-    id:         5163
     species:    crowned_corpselight
     type:       [notorious]
     spell_list: beastmen_blm
@@ -779,7 +760,6 @@ templates:
         mp: 9999
 
   Haty:
-    id:         1899
     species:    hound
     type:       [notorious]
     skill_list: hound_2
@@ -807,7 +787,6 @@ templates:
           item:   rogetsurin
 
   Highlander_Lizard:
-    id:      5545
     species: hill_lizard
     type:    [notorious]
     skills:
@@ -836,7 +815,6 @@ templates:
     content: wotg
 
   Huge_Wasp:
-    id:         2003
     species:    yellow_bee
     skill_list: bee
     attributes:
@@ -867,7 +845,6 @@ templates:
       steal: pot_of_honey
 
   Mad_Sheep:
-    id:         2473
     species:    sheep
     skill_list: sheep
     attributes:
@@ -898,7 +875,6 @@ templates:
         sheep_tooth: 50
 
   Mist_Lizard:
-    id:         2679
     species:    hill_lizard
     skill_list: lizard
     attributes:
@@ -926,7 +902,6 @@ templates:
         lizard_egg:  0
 
   Onyx_Quadav:
-    id:         2986
     species:    quadav
     spell_list: beastmen_rdm
     skill_list: quadav_3
@@ -957,7 +932,6 @@ templates:
         serving_of_herb_crawler_eggs: 0
 
   Otherworldly_Rimester:
-    id:         6827
     species:    ghost
     type:       [notorious]
     skill_list: ghost
@@ -978,7 +952,6 @@ templates:
         type: [scripted]
 
   Pixie:
-    id:         3148
     species:    pixie
     spell_list: beastmen_whm
     skill_list: pixie
@@ -1001,7 +974,6 @@ templates:
           item:   pinch_of_stygian_ash
 
   Poltergeist:
-    id:         3170
     species:    evil_weapon
     skill_list: evil_weapon
     attributes:
@@ -1020,7 +992,6 @@ templates:
         respawn: 300
 
   Prickly_Sheep:
-    id:         7016
     species:    sheep
     type:       [notorious]
     skill_list: sheep
@@ -1041,7 +1012,6 @@ templates:
     content: wotg
 
   Rampaging_Ram:
-    id:         3316
     species:    ram
     type:       [notorious]
     skill_list: ram
@@ -1088,7 +1058,6 @@ templates:
       steal: clump_of_sheep_wool
 
   Rock_Eater:
-    id:         3378
     species:    worm
     roam:       [worm]
     spell_list: worm
@@ -1126,7 +1095,6 @@ templates:
         chunk_of_zinc_ore:   0
 
   Skeleton_Sorcerer:
-    id:         3646
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -1155,7 +1123,6 @@ templates:
         bone_chip: 0
 
   Skeleton_Warrior:
-    id:         3647
     species:    skeleton
     skill_list: skeleton
     attributes:
@@ -1182,7 +1149,6 @@ templates:
         bone_chip: 0
 
   Steelfleece_Baldarich:
-    id:         3766
     species:    ram
     type:       [notorious]
     skill_list: ram
@@ -1230,7 +1196,6 @@ templates:
           item:   ram_skin
 
   Stray_Mary:
-    id:         3785
     species:    sheep
     type:       [notorious]
     skill_list: sheep
@@ -1270,7 +1235,6 @@ templates:
       steal: clump_of_sheep_wool
 
   Strolling_Sapling_LTP_KH:
-    id:           3895
     display_name: Strolling_Sapling
     species:      sapling
     skill_list:   sapling
@@ -1301,7 +1265,6 @@ templates:
         bag_of_wildgrass_seeds: 0
 
   Tammuz:
-    id:         7019
     species:    ram
     type:       [notorious]
     skill_list: ram
@@ -1329,7 +1292,6 @@ templates:
     content: wotg
 
   Thunder_Elemental:
-    id:         3912
     species:    thunder_elemental
     spell_list: elemental_thunder
     attributes:
@@ -1361,7 +1323,6 @@ templates:
           item:   lightning_cluster
 
   Thunderhead:
-    id:         3911
     species:    sheep
     skill_list: sheep
     attributes:
@@ -1378,7 +1339,6 @@ templates:
         type: [scripted]
 
   Tremor_Ram:
-    id:         3995
     species:    ram
     skill_list: ram
     attributes:
@@ -1421,7 +1381,6 @@ templates:
         ram_horn: 0
 
   Veteran_Quadav:
-    id:         4226
     species:    quadav
     spell_list: beastmen_pld
     skill_list: quadav_3
@@ -1452,7 +1411,6 @@ templates:
         serving_of_herb_crawler_eggs: 0
 
   Void_Hare:
-    id:         7017
     species:    rabbit
     type:       [notorious]
     skill_list: rabbit
@@ -1471,7 +1429,6 @@ templates:
     content: wotg
 
   Wolf_Zombie:
-    id:         4359
     species:    hound
     skill_list: hound_2
     attributes:
@@ -1500,7 +1457,6 @@ templates:
         revival_tree_root: 0
 
   Yilbegan:
-    id:      6999
     species: zilant
     type:    [notorious]
     spells:
@@ -1663,7 +1619,6 @@ templates:
     content: wotg
 
   Young_Quadav:
-    id:         4477
     species:    quadav
     skill_list: quadav_3
     attributes:

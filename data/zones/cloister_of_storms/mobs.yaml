@@ -3,7 +3,6 @@
 templates:
 
   Lightning_Gremlin:
-    id:         2410
     species:    evil_weapon
     type:       [notorious, battlefield]
     skill_list: evil_weapon
@@ -26,7 +25,6 @@ templates:
         hp: 7000
 
   Ramuh_Prime_ASA:
-    id:           7041
     display_name: Ramuh_Prime
     species:      ramuh
     type:         [notorious, battlefield]
@@ -55,7 +53,6 @@ templates:
     content: asa
 
   Ramuh_Prime_TBL:
-    id:           4643
     display_name: Ramuh_Prime
     species:      ramuh
     type:         [notorious, battlefield]
@@ -83,7 +80,6 @@ templates:
         hp: 8000
 
   Ramuh_Prime_TBL_2:
-    id:           4643
     display_name: Ramuh_Prime
     species:      ramuh
     type:         [notorious, battlefield]
@@ -109,7 +105,6 @@ templates:
         type: [scripted]
 
   Ramuh_Prime_TSTBL:
-    id:           7050
     display_name: Ramuh_Prime
     species:      ramuh
     type:         [notorious, battlefield]
@@ -138,7 +133,6 @@ templates:
         hp: 700
 
   Ramuh_Prime_WTB:
-    id:           3317
     display_name: Ramuh_Prime
     species:      ramuh
     type:         [notorious, battlefield]
@@ -179,7 +173,6 @@ templates:
         hp: 25000
 
   Thunder_Elemental_T:
-    id:           6141
     display_name: Thunder_Elemental
     species:      thunder_elemental
     type:         [battlefield]
@@ -209,7 +202,6 @@ templates:
         hp: 3000
 
   Thunder_Gremlin:
-    id:         3914
     species:    evil_weapon
     type:       [notorious, battlefield]
     spell_list: beastmen_rdm

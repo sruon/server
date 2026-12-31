@@ -3,7 +3,6 @@
 templates:
 
   Abyss_Sahagin:
-    id:         27
     species:    yellow_sahagin
     type:       [notorious]
     spell_list: beastmen_brd
@@ -44,7 +43,6 @@ templates:
       steal: gold_beastcoin
 
   Bakunawa:
-    id:         6887
     species:    sea_monk
     type:       [notorious]
     skill_list: sea_monk
@@ -69,7 +67,6 @@ templates:
         type: [scripted]
 
   Big_Jaw_fished:
-    id:           417
     display_name: Big_Jaw
     species:      pugil
     type:         [fished]
@@ -95,7 +92,6 @@ templates:
         handful_of_fish_scales:  0
 
   Bigclaw_aggro:
-    id:           413
     display_name: Bigclaw
     species:      crab
     skill_list:   crab_3
@@ -129,7 +125,6 @@ templates:
         crab_shell:              0
 
   Bigclaw_fished:
-    id:           1268
     display_name: Bigclaw
     species:      crab
     type:         [fished]
@@ -164,7 +159,6 @@ templates:
         crab_shell:              0
 
   Blubber_Eyes:
-    id:           476
     display_name: Blubber_Eyes_PX
     species:      hecteye
     spell_list:   hecteyes
@@ -197,7 +191,6 @@ templates:
         hecteyes_eye: 0
 
   Bog_Sahagin:
-    id:         488
     species:    blue_sahagin
     skill_list: sahagin_drg
     attributes:
@@ -240,7 +233,6 @@ templates:
         coral_butterfly: 0
 
   Brook_Sahagin:
-    id:         541
     species:    blue_sahagin
     skill_list: sahagin_drg
     attributes:
@@ -283,7 +275,6 @@ templates:
         coral_butterfly: 0
 
   Charybdis:
-    id:         698
     species:    sea_monk
     type:       [notorious]
     skill_list: sea_monk
@@ -318,7 +309,6 @@ templates:
           item:   piece_of_oxblood
 
   Coastal_Sahagin:
-    id:         752
     species:    yellow_sahagin
     spell_list: beastmen_brd
     skill_list: sahagin
@@ -368,7 +358,6 @@ templates:
         coral_butterfly: 0
 
   Coral_Sahagin:
-    id:         795
     species:    yellow_sahagin
     type:       [notorious]
     spell_list: beastmen_whm
@@ -406,7 +395,6 @@ templates:
       steal: gold_beastcoin
 
   Delta_Sahagin:
-    id:         965
     species:    blue_sahagin
     skill_list: sahagin_drg
     attributes:
@@ -449,7 +437,6 @@ templates:
         coral_butterfly: 0
 
   Denn_the_Orcavoiced:
-    id:         999
     species:    yellow_sahagin
     type:       [notorious]
     spell_list: beastmen_brd
@@ -495,7 +482,6 @@ templates:
           one_of: [scroll_of_herculean_etude, scroll_of_uncanny_etude, scroll_of_vital_etude, scroll_of_swift_etude, scroll_of_sage_etude, scroll_of_logical_etude, scroll_of_bewitching_etude]
 
   Devil_Manta:
-    id:         1018
     species:    sea_monk
     skill_list: sea_monk
     attributes:
@@ -524,7 +510,6 @@ templates:
         seashell: 0
 
   Dire_Bat_UDT_TC_SSG:
-    id:         6456
     species:    bat
     skill_list: bat
     attributes:
@@ -557,7 +542,6 @@ templates:
         bat_wing: 0
 
   Fyuu_the_Seabellow:
-    id:         1443
     species:    yellow_sahagin
     type:       [notorious]
     spell_list: beastmen_brd
@@ -593,7 +577,6 @@ templates:
           item:   quus
 
   Ghast_blm:
-    id:         1511
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -631,7 +614,6 @@ templates:
         bone_chip: 0
 
   Ghast_war:
-    id:         6549
     species:    skeleton
     skill_list: skeleton
     attributes:
@@ -667,7 +649,6 @@ templates:
         bone_chip: 0
 
   Glyryvilu:
-    id:         1626
     species:    sea_monk
     type:       [notorious]
     skill_list: sea_monk
@@ -690,7 +671,6 @@ templates:
         hp: 5750
 
   Greatclaw:
-    id:         1799
     species:    crab
     skill_list: crab_3
     attributes:
@@ -722,7 +702,6 @@ templates:
         crab_shell:              0
 
   Grotto_Pugil:
-    id:         1826
     species:    pugil
     skill_list: pugil
     attributes:
@@ -751,7 +730,6 @@ templates:
         handful_of_fish_scales:  0
 
   Ironshell:
-    id:         2099
     species:    crab
     skill_list: crab_3
     attributes:
@@ -782,7 +760,6 @@ templates:
         crab_shell:              0
 
   Kanavid:
-    id:         6888
     species:    sea_monk
     type:       [notorious]
     skill_list: sea_monk
@@ -805,7 +782,6 @@ templates:
         type: [scripted]
 
   Lagoon_Sahagin:
-    id:         2317
     species:    yellow_sahagin
     spell_list: beastmen_whm
     skill_list: sahagin
@@ -849,7 +825,6 @@ templates:
         coral_butterfly: 0
 
   Lake_Sahagin:
-    id:         2321
     species:    yellow_sahagin
     spell_list: beastmen_brd
     skill_list: sahagin
@@ -884,7 +859,6 @@ templates:
         coral_butterfly: 0
 
   Marsh_Sahagin:
-    id:         2581
     species:    blue_sahagin
     skill_list: sahagin
     attributes:
@@ -925,7 +899,6 @@ templates:
       steal: mythril_beastcoin
 
   Masan:
-    id:         2584
     species:    leech
     type:       [notorious]
     skill_list: leech_1
@@ -959,7 +932,6 @@ templates:
           item:   vial_of_beastman_blood
 
   Mimic:
-    id:         2664
     species:    mimic
     type:       [notorious]
     skill_list: mimic
@@ -991,7 +963,6 @@ templates:
           item:   grotto_coffer_key
 
   Mindgazer_SSG:
-    id:         6390
     species:    hecteye
     spell_list: hecteyes
     skill_list: hecteyes
@@ -1023,7 +994,6 @@ templates:
         hecteyes_eye: 0
 
   Mousse_SSG:
-    id:           2764
     display_name: Mousse
     species:      slime
     skill_list:   slime_2
@@ -1051,7 +1021,6 @@ templates:
         vial_of_slime_oil: 0
 
   Mouu_the_Waverider:
-    id:         2765
     species:    blue_sahagin
     type:       [notorious]
     skill_list: sahagin_drg
@@ -1089,7 +1058,6 @@ templates:
       steal: gold_beastcoin
 
   Namtar:
-    id:         2803
     species:    skeleton
     type:       [notorious]
     spell_list: undead
@@ -1124,7 +1092,6 @@ templates:
           item:   revival_tree_root
 
   Nightmare_Bats_NM_SSG:
-    id:         6432
     species:    flock_bat
     skill_list: bats
     attributes:
@@ -1158,7 +1125,6 @@ templates:
         bat_wing: 0
 
   Novv_the_Whitehearted:
-    id:         2914
     species:    yellow_sahagin
     type:       [notorious]
     spell_list: beastmen_whm
@@ -1203,7 +1169,6 @@ templates:
           item:   minstrels_coat
 
   Ocean_Sahagin:
-    id:         2938
     species:    blue_sahagin
     type:       [notorious]
     skill_list: sahagin_drg
@@ -1237,7 +1202,6 @@ templates:
       steal: platinum_beastcoin
 
   Ooze:
-    id:         2987
     species:    slime
     skill_list: slime_2
     attributes:
@@ -1266,7 +1230,6 @@ templates:
         vial_of_slime_oil: 0
 
   Pahh_the_Gullcaller:
-    id:         3084
     species:    blue_sahagin
     type:       [notorious]
     skill_list: sahagin_drg
@@ -1301,7 +1264,6 @@ templates:
           item:   quus
 
   Pond_Sahagin:
-    id:         3174
     species:    blue_sahagin
     skill_list: sahagin
     attributes:
@@ -1335,7 +1297,6 @@ templates:
         coral_butterfly: 0
 
   Qull_the_Shellbuster:
-    id:         3291
     species:    blue_sahagin
     type:       [notorious]
     skill_list: sahagin
@@ -1371,7 +1332,6 @@ templates:
           item:   quus
 
   Razorjaw_Pugil:
-    id:         3336
     species:    pugil
     skill_list: pugil
     attributes:
@@ -1400,7 +1360,6 @@ templates:
         handful_of_fish_scales:  0
 
   Riparian_Sahagin:
-    id:         3369
     species:    yellow_sahagin
     spell_list: beastmen_brd
     skill_list: sahagin
@@ -1438,7 +1397,6 @@ templates:
         coral_butterfly: 0
 
   Rivulet_Sahagin:
-    id:         3374
     species:    yellow_sahagin
     spell_list: beastmen_whm
     skill_list: sahagin
@@ -1476,7 +1434,6 @@ templates:
         coral_butterfly: 0
 
   Robber_Crab_SSG:
-    id:         6368
     species:    crab
     skill_list: crab_3
     attributes:
@@ -1509,7 +1466,6 @@ templates:
         crab_shell:              0
 
   Rock_Crab:
-    id:         3377
     species:    crab
     skill_list: crab_3
     attributes:
@@ -1543,7 +1499,6 @@ templates:
         crab_shell:              0
 
   Rock_Crab_fished:
-    id:           6777
     display_name: Rock_Crab
     species:      crab
     type:         [fished]
@@ -1579,7 +1534,6 @@ templates:
         crab_shell:              0
 
   Royal_Leech:
-    id:         3406
     species:    leech
     skill_list: leech_1
     attributes:
@@ -1610,7 +1564,6 @@ templates:
         vial_of_bird_blood:     0
 
   Sahagin_Parasite:
-    id:         3440
     species:    leech
     skill_list: leech_1
     attributes:
@@ -1641,7 +1594,6 @@ templates:
         vial_of_bird_blood:     0
 
   Sahagins_Wyvern:
-    id:         3442
     species:    blue_wyvern
     type:       [battlefield]
     skill_list: mob_wyvern
@@ -1660,7 +1612,6 @@ templates:
         type: [scripted]
 
   Sea_Bonze:
-    id:         3519
     species:    sea_monk
     skill_list: sea_monk
     attributes:
@@ -1687,7 +1638,6 @@ templates:
         seashell: 0
 
   Sea_Hog:
-    id:         3521
     species:    pugil
     type:       [notorious]
     skill_list: pugil
@@ -1720,7 +1670,6 @@ templates:
           item:   shall_shell
 
   Seww_the_Squidlimbed:
-    id:         3558
     species:    yellow_sahagin
     type:       [notorious]
     spell_list: beastmen_brd
@@ -1750,7 +1699,6 @@ templates:
           item:   mermaid_tail
 
   Shore_Sahagin:
-    id:         3609
     species:    blue_sahagin
     skill_list: sahagin
     attributes:
@@ -1784,7 +1732,6 @@ templates:
         coral_butterfly: 0
 
   Spring_Sahagin:
-    id:         3743
     species:    yellow_sahagin
     spell_list: beastmen_whm
     skill_list: sahagin
@@ -1819,7 +1766,6 @@ templates:
         coral_butterfly: 0
 
   Stygian_Pugil_fished:
-    id:           6768
     display_name: Stygian_Pugil
     species:      pugil
     type:         [fished]
@@ -1845,7 +1791,6 @@ templates:
         handful_of_fish_scales:  0
 
   Swamp_Sahagin:
-    id:         3822
     species:    yellow_sahagin
     spell_list: beastmen_brd
     skill_list: sahagin
@@ -1889,7 +1834,6 @@ templates:
         coral_butterfly: 0
 
   Thunder_Elemental:
-    id:         3912
     species:    thunder_elemental
     spell_list: elemental_thunder
     attributes:
@@ -1921,7 +1865,6 @@ templates:
           item:   lightning_cluster
 
   Undead_Bats_SSG:
-    id:           4406
     display_name: Undead_Bats
     species:      flock_bat
     skill_list:   bats
@@ -1953,7 +1896,6 @@ templates:
         bat_wing: 0
 
   Vampire_Bat:
-    id:         4127
     species:    bat
     skill_list: bat
     attributes:
@@ -1985,7 +1927,6 @@ templates:
         bat_wing: 0
 
   Voll_the_Sharkfinned:
-    id:         4250
     species:    blue_sahagin
     type:       [notorious]
     skill_list: sahagin
@@ -2022,7 +1963,6 @@ templates:
       steal: gold_beastcoin
 
   Water_Elemental:
-    id:         4309
     species:    water_elemental
     spell_list: elemental_water
     attributes:
@@ -2054,7 +1994,6 @@ templates:
           item:   water_cluster
 
   Water_Leaper:
-    id:         4311
     species:    pugil
     skill_list: pugil
     attributes:
@@ -2076,7 +2015,6 @@ templates:
         hp: 10000
 
   Worr_the_Clawfisted:
-    id:         4377
     species:    blue_sahagin
     type:       [notorious]
     skill_list: sahagin
@@ -2112,7 +2050,6 @@ templates:
           item:   quus
 
   Wuur_the_Sandcomber:
-    id:         4383
     species:    blue_sahagin
     type:       [notorious]
     spell_list: beastmen_whm
@@ -2150,7 +2087,6 @@ templates:
           item:   quus
 
   Yarr_the_Pearleyed:
-    id:         4467
     species:    yellow_sahagin
     type:       [notorious]
     spell_list: beastmen_whm
@@ -2201,7 +2137,6 @@ templates:
       steal: gold_beastcoin
 
   Zuug_the_Shoreleaper:
-    id:         4525
     species:    blue_sahagin
     type:       [notorious]
     skill_list: sahagin_drg

@@ -3,7 +3,6 @@
 templates:
 
   Gessho_Reisenjima:
-    id:           6035
     display_name: Gessho
     species:      unclassified
     type:         [battlefield]
@@ -24,7 +23,6 @@ templates:
     allegiance: player
 
   Katashiro:
-    id:      6031
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -43,7 +41,6 @@ templates:
         type: [scripted]
 
   Nii_Aquu:
-    id:      6032
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -63,7 +60,6 @@ templates:
     allegiance: player
 
   Reikuu:
-    id:      6033
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -82,7 +78,6 @@ templates:
         type: [scripted]
 
   Zhuu_Buxu_the_Silent_Reisenjima:
-    id:           6034
     display_name: Zhuu_Buxu_the_Silent
     species:      unclassified
     type:         [battlefield]

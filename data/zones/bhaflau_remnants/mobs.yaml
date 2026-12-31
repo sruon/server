@@ -3,7 +3,6 @@
 templates:
 
   Acrolith:
-    id:      39
     species: acrolith
     type:    [event]
     attributes:
@@ -25,7 +24,6 @@ templates:
         type: [scripted]
 
   Archaic_Chariot:
-    id:         216
     species:    chariot
     type:       [notorious]
     skill_list: chariot
@@ -78,7 +76,6 @@ templates:
           one_of: [anus_tiara, enyos_leggings, hoshikazu_tekko, nemains_sabots, njords_trousers]
 
   Archaic_Gear:
-    id:         218
     species:    gear
     type:       [notorious]
     skill_list: gear
@@ -100,7 +97,6 @@ templates:
         type: [scripted]
 
   Archaic_Gear_2:
-    id:           218
     display_name: Archaic_Gear
     species:      gear
     type:         [notorious]
@@ -137,7 +133,6 @@ templates:
           one_of: [hoshikazu_tekko, enyos_leggings, nemains_sabots, njords_trousers, anus_tiara]
 
   Archaic_Gear_3:
-    id:           218
     display_name: Archaic_Gear
     species:      gear
     type:         [notorious]
@@ -174,7 +169,6 @@ templates:
           one_of: [anus_tiara, enyos_leggings, hoshikazu_tekko, nemains_sabots, njords_trousers]
 
   Archaic_Gears:
-    id:         219
     species:    triple_gear
     type:       [notorious]
     skill_list: gear
@@ -197,7 +191,6 @@ templates:
         type: [scripted]
 
   Archaic_Gears_2:
-    id:           219
     display_name: Archaic_Gears
     species:      triple_gear
     type:         [notorious]
@@ -235,7 +228,6 @@ templates:
           one_of: [hoshikazu_tekko, enyos_leggings, nemains_sabots, njords_trousers, anus_tiara]
 
   Archaic_Gears_3:
-    id:           219
     display_name: Archaic_Gears
     species:      triple_gear
     type:         [notorious]
@@ -273,7 +265,6 @@ templates:
           one_of: [hoshikazu_tekko, enyos_leggings, nemains_sabots, njords_trousers, anus_tiara]
 
   Archaic_Rampart:
-    id:         221
     species:    rampart
     type:       [notorious]
     skill_list: rampart
@@ -295,7 +286,6 @@ templates:
         type: [scripted]
 
   Bifrons:
-    id:         412
     species:    bomb
     skill_list: bomb
     attributes:
@@ -320,7 +310,6 @@ templates:
           one_of: [hoshikazu_tekko, enyos_leggings, nemains_sabots, njords_trousers, anus_tiara]
 
   Black_Pudding:
-    id:         437
     species:    flan
     spell_list: beastmen_blm
     skill_list: flan
@@ -343,7 +332,6 @@ templates:
         type: [scripted]
 
   Black_Pudding_2:
-    id:           437
     display_name: Black_Pudding
     species:      flan
     spell_list:   beastmen_blm
@@ -373,7 +361,6 @@ templates:
           one_of: [hoshikazu_tekko, enyos_leggings, nemains_sabots, njords_trousers, anus_tiara]
 
   Carmine_Eruca:
-    id:         642
     species:    eruca
     skill_list: eruca_1
     attributes:
@@ -399,7 +386,6 @@ templates:
           one_of: [hoshikazu_tekko, enyos_leggings, nemains_sabots, njords_trousers, anus_tiara]
 
   Cerberus:
-    id:         680
     species:    cerberus
     type:       [notorious]
     skill_list: cerberus
@@ -434,7 +420,6 @@ templates:
         type: [scripted]
 
   Chigoe:
-    id:      714
     species: chigoe
     type:    [battlefield]
     roam:    [stealth]
@@ -458,7 +443,6 @@ templates:
         hp: 3200
 
   Colibri:
-    id:         765
     species:    colibri
     skill_list: colibri
     attributes:
@@ -479,7 +463,6 @@ templates:
         hp: 4000
 
   Dahak:
-    id:         894
     species:    dahak
     skill_list: dahak
     attributes:
@@ -498,7 +481,6 @@ templates:
         type: [scripted]
 
   Demented_Jalaawa:
-    id:         967
     species:    soulflayer
     spell_list: beastmen_blm
     skill_list: soulflayer
@@ -524,7 +506,6 @@ templates:
           item:   anus_doublet
 
   Empathic_Flan:
-    id:         1209
     species:    flan
     type:       [notorious]
     spell_list: beastmen_blm
@@ -564,7 +545,6 @@ templates:
           one_of: [hoshikazu_tekko, enyos_leggings, nemains_sabots, njords_trousers, anus_tiara]
 
   Flux_Flan:
-    id:         1372
     species:    flan
     type:       [notorious]
     spell_list: beastmen_blm
@@ -590,7 +570,6 @@ templates:
         hp: 8900
 
   Gate_Widow:
-    id:         1477
     species:    spider
     skill_list: spider
     attributes:
@@ -619,7 +598,6 @@ templates:
           item:   enlils_brayettes
 
   Hunting_Wasp:
-    id:         2014
     species:    yellow_bee
     type:       [notorious]
     skill_list: bee
@@ -639,7 +617,6 @@ templates:
         hp: 3200
 
   Long-Bowed_Chariot:
-    id:         2433
     species:    chariot
     type:       [notorious]
     skill_list: chariot
@@ -678,7 +655,6 @@ templates:
         type: [scripted]
 
   Long-Bowed_Chariot_2:
-    id:           2433
     display_name: Long-Bowed_Chariot
     species:      chariot
     type:         [notorious]
@@ -728,7 +704,6 @@ templates:
           one_of: [tsukikazu_haidate, freyrs_ledelsens, phoboss_mask, eas_dastanas, phoboss_cuirass, bodbs_crown, bodbs_robe]
 
   Mad_Bomber:
-    id:         2471
     species:    bomb
     type:       [notorious]
     skill_list: bomb
@@ -749,7 +724,6 @@ templates:
         hp: 19000
 
   Peryton:
-    id:         3120
     species:    roc
     skill_list: giant_bird
     attributes:
@@ -777,7 +751,6 @@ templates:
           item:   enlils_brayettes
 
   Reactionary_Rampart:
-    id:         3338
     species:    rampart
     skill_list: rampart
     attributes:
@@ -809,7 +782,6 @@ templates:
           item:   piece_of_alexandrite
 
   Skirmish_Pephredo:
-    id:         3651
     species:    yellow_bee
     type:       [notorious]
     skill_list: bee
@@ -836,7 +808,6 @@ templates:
           item:   freyas_mask
 
   Sulfur_Scorpion:
-    id:         3808
     species:    scorpion
     skill_list: scorpion
     attributes:
@@ -870,7 +841,6 @@ templates:
           one_of: [hoshikazu_tekko, enyos_leggings, nemains_sabots, njords_trousers, anus_tiara]
 
   Sulfur_Scorpion_2:
-    id:           3808
     display_name: Sulfur_Scorpion
     species:      scorpion
     skill_list:   scorpion
@@ -897,7 +867,6 @@ templates:
           one_of: [hoshikazu_tekko, enyos_leggings, nemains_sabots, njords_trousers, anus_tiara]
 
   Tragopan:
-    id:         3984
     species:    bird
     skill_list: bird_expansion
     attributes:
@@ -918,7 +887,6 @@ templates:
         hp: 3940
 
   Troll_Cameist:
-    id:         4010
     species:    light_troll
     spell_list: beastmen_rdm
     skill_list: troll
@@ -941,7 +909,6 @@ templates:
         type: [scripted]
 
   Troll_Cameist_2:
-    id:           4010
     display_name: Troll_Cameist
     species:      light_troll
     spell_list:   beastmen_rdm
@@ -971,7 +938,6 @@ templates:
           one_of: [hoshikazu_tekko, enyos_leggings, nemains_sabots, njords_trousers, anus_tiara]
 
   Troll_Cameist_3:
-    id:           4010
     display_name: Troll_Cameist
     species:      light_troll
     spell_list:   beastmen_rdm
@@ -1001,7 +967,6 @@ templates:
           one_of: [hoshikazu_tekko, enyos_leggings, nemains_sabots, njords_trousers, anus_tiara]
 
   Troll_Engraver:
-    id:         4015
     species:    light_troll
     skill_list: troll
     attributes:
@@ -1024,7 +989,6 @@ templates:
         type: [scripted]
 
   Troll_Engraver_2:
-    id:           4015
     display_name: Troll_Engraver
     species:      light_troll
     skill_list:   troll
@@ -1054,7 +1018,6 @@ templates:
           one_of: [hoshikazu_tekko, enyos_leggings, nemains_sabots, njords_trousers, anus_tiara]
 
   Troll_Engraver_3:
-    id:           4015
     display_name: Troll_Engraver
     species:      light_troll
     skill_list:   troll
@@ -1084,7 +1047,6 @@ templates:
           one_of: [hoshikazu_tekko, enyos_leggings, nemains_sabots, njords_trousers, anus_tiara]
 
   Troll_Gemologist:
-    id:         4017
     species:    heavy_troll
     spell_list: beastmen_pld
     skill_list: armored_troll
@@ -1107,7 +1069,6 @@ templates:
         type: [scripted]
 
   Troll_Gemologist_2:
-    id:           4017
     display_name: Troll_Gemologist
     species:      heavy_troll
     spell_list:   beastmen_pld
@@ -1137,7 +1098,6 @@ templates:
           one_of: [hoshikazu_tekko, enyos_leggings, nemains_sabots, njords_trousers, anus_tiara]
 
   Troll_Gemologist_3:
-    id:           4017
     display_name: Troll_Gemologist
     species:      heavy_troll
     spell_list:   beastmen_pld
@@ -1167,7 +1127,6 @@ templates:
           one_of: [hoshikazu_tekko, enyos_leggings, nemains_sabots, njords_trousers, anus_tiara]
 
   Troll_Ironworker:
-    id:         4021
     species:    heavy_troll
     skill_list: armored_troll
     attributes:
@@ -1194,7 +1153,6 @@ templates:
           one_of: [hoshikazu_tekko, enyos_leggings, nemains_sabots, njords_trousers, anus_tiara]
 
   Troll_Ironworker_2:
-    id:           4021
     display_name: Troll_Ironworker
     species:      heavy_troll
     skill_list:   armored_troll
@@ -1222,7 +1180,6 @@ templates:
           one_of: [hoshikazu_tekko, enyos_leggings, nemains_sabots, njords_trousers, anus_tiara]
 
   Troll_Ironworker_3:
-    id:           4021
     display_name: Troll_Ironworker
     species:      heavy_troll
     skill_list:   armored_troll
@@ -1250,7 +1207,6 @@ templates:
           one_of: [hoshikazu_tekko, enyos_leggings, nemains_sabots, njords_trousers, anus_tiara]
 
   Troll_Ironworker_4:
-    id:           4021
     display_name: Troll_Ironworker
     species:      heavy_troll
     skill_list:   armored_troll
@@ -1278,7 +1234,6 @@ templates:
           one_of: [hoshikazu_tekko, enyos_leggings, nemains_sabots, njords_trousers, anus_tiara]
 
   Troll_Lapidarist:
-    id:         4022
     species:    heavy_troll
     spell_list: beastmen_drk
     skill_list: armored_troll
@@ -1301,7 +1256,6 @@ templates:
         type: [scripted]
 
   Troll_Lapidarist_2:
-    id:           4022
     display_name: Troll_Lapidarist
     species:      heavy_troll
     spell_list:   beastmen_drk
@@ -1331,7 +1285,6 @@ templates:
           one_of: [hoshikazu_tekko, enyos_leggings, nemains_sabots, njords_trousers, anus_tiara]
 
   Troll_Lapidarist_3:
-    id:           4022
     display_name: Troll_Lapidarist
     species:      heavy_troll
     spell_list:   beastmen_drk
@@ -1361,7 +1314,6 @@ templates:
           one_of: [hoshikazu_tekko, enyos_leggings, nemains_sabots, njords_trousers, anus_tiara]
 
   Troll_Smelter:
-    id:         4030
     species:    light_troll
     skill_list: troll
     attributes:
@@ -1383,7 +1335,6 @@ templates:
         type: [scripted]
 
   Troll_Smelter_2:
-    id:           4030
     display_name: Troll_Smelter
     species:      light_troll
     skill_list:   troll
@@ -1412,7 +1363,6 @@ templates:
           one_of: [hoshikazu_tekko, enyos_leggings, nemains_sabots, njords_trousers, anus_tiara]
 
   Troll_Smelter_3:
-    id:           4030
     display_name: Troll_Smelter
     species:      light_troll
     skill_list:   troll
@@ -1441,7 +1391,6 @@ templates:
           one_of: [hoshikazu_tekko, enyos_leggings, nemains_sabots, njords_trousers, anus_tiara]
 
   Troll_Stoneworker:
-    id:         4032
     species:    light_troll
     skill_list: troll
     attributes:
@@ -1464,7 +1413,6 @@ templates:
         type: [scripted]
 
   Troll_Stoneworker_2:
-    id:           4032
     display_name: Troll_Stoneworker
     species:      light_troll
     skill_list:   troll
@@ -1494,7 +1442,6 @@ templates:
           one_of: [hoshikazu_tekko, enyos_leggings, nemains_sabots, njords_trousers, anus_tiara]
 
   Troll_Stoneworker_3:
-    id:           4032
     display_name: Troll_Stoneworker
     species:      light_troll
     skill_list:   troll
@@ -1524,7 +1471,6 @@ templates:
           one_of: [hoshikazu_tekko, enyos_leggings, nemains_sabots, njords_trousers, anus_tiara]
 
   Trolls_Automaton:
-    id:         4035
     species:    automaton
     spell_list: harlequin_frame
     skill_list: automaton_harlequin
@@ -1546,7 +1492,6 @@ templates:
         type: [scripted]
 
   Trolls_Automaton_2:
-    id:           4035
     display_name: Trolls_Automaton
     species:      automaton
     spell_list:   harlequin_frame
@@ -1571,7 +1516,6 @@ templates:
         hp: 4065
 
   Trolls_Automaton_3:
-    id:           4035
     display_name: Trolls_Automaton
     species:      automaton
     spell_list:   harlequin_frame
@@ -1596,7 +1540,6 @@ templates:
         hp: 4840
 
   Wamouracampa:
-    id:         4281
     species:    wamouracampa
     skill_list: wamouracampa_strech
     attributes:
@@ -1617,7 +1560,6 @@ templates:
         type: [scripted]
 
   Wamouracampa_2:
-    id:           4281
     display_name: Wamouracampa
     species:      wamouracampa
     skill_list:   wamouracampa_strech
@@ -1645,7 +1587,6 @@ templates:
           one_of: [hoshikazu_tekko, enyos_leggings, nemains_sabots, njords_trousers, anus_tiara]
 
   Wandering_Wamoura:
-    id:         4286
     species:    wamoura
     skill_list: wamoura
     attributes:
@@ -1664,7 +1605,6 @@ templates:
         type: [scripted]
 
   Wandering_Wamoura_2:
-    id:           4286
     display_name: Wandering_Wamoura
     species:      wamoura
     skill_list:   wamoura
@@ -1698,7 +1638,6 @@ templates:
           one_of: [hoshikazu_tekko, enyos_leggings, nemains_sabots, njords_trousers, anus_tiara]
 
   Wandering_Wamoura_3:
-    id:           4286
     display_name: Wandering_Wamoura
     species:      wamoura
     skill_list:   wamoura
@@ -1724,7 +1663,6 @@ templates:
           one_of: [hoshikazu_tekko, enyos_leggings, nemains_sabots, njords_trousers, anus_tiara]
 
   Zebra_Zachary:
-    id:         4497
     species:    cockatrice
     type:       [notorious]
     skill_list: cockatrice

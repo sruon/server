@@ -3,7 +3,6 @@
 templates:
 
   Ingester:
-    id:         2080
     species:    gorger
     type:       [battlefield]
     skill_list: gorger_nm
@@ -27,7 +26,6 @@ templates:
         hp: 2000
 
   Neogorger:
-    id:         2824
     species:    gorger
     type:       [battlefield]
     skill_list: gorger
@@ -49,7 +47,6 @@ templates:
         hp: 800
 
   Neoingester:
-    id:         2825
     species:    gorger
     type:       [battlefield]
     skill_list: gorger
@@ -71,7 +68,6 @@ templates:
         hp: 800
 
   Neosatiator:
-    id:         2827
     species:    gorger
     type:       [battlefield]
     skill_list: gorger
@@ -109,7 +105,6 @@ templates:
         agaricus_mushroom: 0
 
   Offspring:
-    id:         2947
     species:    gorger
     type:       [battlefield]
     skill_list: gorger
@@ -135,7 +130,6 @@ templates:
         hp: 450
 
   Progenerator:
-    id:         3204
     species:    gorger
     type:       [battlefield]
     skill_list: gorger_nm
@@ -162,7 +156,6 @@ templates:
         hp: 3700
 
   Wanderer_enm:
-    id:           4283
     display_name: Wanderer
     species:      wanderer
     type:         [battlefield]

@@ -3,7 +3,6 @@
 templates:
 
   Alpine_Rabbit:
-    id:         4789
     species:    rabbit
     type:       [notorious]
     skill_list: rabbit
@@ -25,7 +24,6 @@ templates:
         hp: 20000
 
   Ashen_Tiger:
-    id:         4809
     species:    tiger
     skill_list: tiger
     attributes:
@@ -44,7 +42,6 @@ templates:
         respawn: 960
 
   Awoken_Nihhus:
-    id:         6107
     species:    wivre
     type:       [notorious]
     spell_list: default_buff
@@ -65,7 +62,6 @@ templates:
         type: [scripted]
 
   Bedraggled_Lucerewe:
-    id:         4803
     species:    lucerewe
     skill_list: sheep
     attributes:
@@ -84,7 +80,6 @@ templates:
         respawn: 960
 
   Calydontis:
-    id:         6938
     species:    raaz
     type:       [notorious]
     skill_list: raaz
@@ -103,7 +98,6 @@ templates:
         type: [scripted]
 
   Cherti:
-    id:         6939
     species:    ovim
     type:       [notorious]
     skill_list: ram
@@ -125,7 +119,6 @@ templates:
         type: [scripted]
 
   Chilblain_Snoll:
-    id:         4794
     species:    snoll
     skill_list: snoll
     attributes:
@@ -147,7 +140,6 @@ templates:
         hp: 20000
 
   Cicatricose_Raaz:
-    id:         4807
     species:    raaz
     skill_list: raaz
     attributes:
@@ -161,7 +153,6 @@ templates:
         respawn: 960
 
   Contumacious_Ovim:
-    id:         4784
     species:    ram
     type:       [notorious]
     skill_list: ram
@@ -183,7 +174,6 @@ templates:
         hp: 20000
 
   Cyanotic_Raptor:
-    id:         4801
     species:    raptor
     skill_list: raptor_1
     attributes:
@@ -203,7 +193,6 @@ templates:
         respawn: 960
 
   Famished_Raaz:
-    id:         4785
     species:    raaz
     type:       [notorious]
     skill_list: raaz
@@ -222,7 +211,6 @@ templates:
         hp: 20000
 
   Frostfang_Tiger:
-    id:         4783
     species:    tiger
     type:       [notorious]
     skill_list: tiger
@@ -245,7 +233,6 @@ templates:
         hp: 20000
 
   Gnarring_Yztarg:
-    id:         4808
     species:    yztarg
     skill_list: yztarg
     attributes:
@@ -267,7 +254,6 @@ templates:
         respawn: 960
 
   Graupel_Formation:
-    id:         4805
     species:    unclassified
     skill_list: geyser
     attributes:
@@ -287,7 +273,6 @@ templates:
         respawn: 960
 
   Hailstone:
-    id:         4806
     species:    snoll
     skill_list: snoll
     attributes:
@@ -307,7 +292,6 @@ templates:
         respawn: 960
 
   Icy_Palisade:
-    id:      4795
     species: unclassified
     type:    [event]
     attributes:
@@ -327,7 +311,6 @@ templates:
         hp: 20000
 
   Incensed_Lucerewe:
-    id:         4787
     species:    sheep
     type:       [notorious]
     skill_list: sheep
@@ -350,7 +333,6 @@ templates:
         hp: 20000
 
   Kumhau:
-    id:         4799
     species:    cehuetzi
     type:       [notorious]
     skill_list: kumhau
@@ -372,7 +354,6 @@ templates:
         mp: 5000
 
   Mirka:
-    id:         6940
     species:    yztarg
     type:       [notorious]
     skill_list: yztarg
@@ -393,7 +374,6 @@ templates:
         type: [scripted]
 
   Pungent_Ovim:
-    id:         4782
     species:    ram
     type:       [notorious]
     skill_list: ram
@@ -415,7 +395,6 @@ templates:
         hp: 20000
 
   Raptor_Nightstalker:
-    id:         4792
     species:    raptor
     type:       [notorious]
     skill_list: raptor_1
@@ -438,7 +417,6 @@ templates:
         hp: 20000
 
   Shaggy_Ovim:
-    id:         4804
     species:    ovim
     skill_list: ram
     attributes:
@@ -458,7 +436,6 @@ templates:
         respawn: 960
 
   Shaggy_Ovim_Small:
-    id:           7283
     display_name: Shaggy_Ovim
     species:      ovim
     skill_list:   ram
@@ -478,7 +455,6 @@ templates:
         respawn: 960
 
   Sharptusk_Raaz:
-    id:         4791
     species:    raaz
     type:       [notorious]
     skill_list: raaz
@@ -497,7 +473,6 @@ templates:
         hp: 20000
 
   Shivering_Heartwing:
-    id:         6699
     species:    heartwing
     spell_list: beastmen_blm
     skill_list: heartwing
@@ -517,7 +492,6 @@ templates:
         mp: 5000
 
   Slobbering_Ruszor:
-    id:         4812
     species:    ruszor
     skill_list: ruszor
     attributes:
@@ -534,7 +508,6 @@ templates:
         mp: 5000
 
   Snowpaw_Rabbit:
-    id:         4788
     species:    rabbit
     type:       [notorious]
     skill_list: rabbit
@@ -555,7 +528,6 @@ templates:
         hp: 20000
 
   Snowpelt_Rabbit:
-    id:         4800
     species:    rabbit
     skill_list: rabbit
     attributes:
@@ -574,7 +546,6 @@ templates:
         respawn: 960
 
   Sprightly_Leafkin:
-    id:         4810
     species:    leafkin
     skill_list: leafkin
     attributes:
@@ -592,7 +563,6 @@ templates:
         respawn: 960
 
   Territorial_Lucerewe:
-    id:         4790
     species:    sheep
     type:       [notorious]
     skill_list: sheep
@@ -615,7 +585,6 @@ templates:
         hp: 20000
 
   Umberwood_Tiger:
-    id:         4793
     species:    tiger
     type:       [notorious]
     skill_list: tiger
@@ -638,7 +607,6 @@ templates:
         hp: 20000
 
   Wailing_Umbril:
-    id:         4802
     species:    umbril
     skill_list: umbril
     attributes:
@@ -662,7 +630,6 @@ templates:
         mp: 5000
 
   Wintry_Cave:
-    id:      4786
     species: unclassified
     type:    [event]
     attributes:

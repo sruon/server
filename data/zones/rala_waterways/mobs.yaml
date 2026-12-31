@@ -3,7 +3,6 @@
 templates:
 
   Awoken_Hakenmann:
-    id:         6108
     species:    orobon
     type:       [notorious]
     spell_list: default_buff
@@ -25,7 +24,6 @@ templates:
         type: [scripted]
 
   Baleful_Tarichuk:
-    id:         5041
     species:    eft
     skill_list: eft
     attributes:
@@ -43,7 +41,6 @@ templates:
         respawn: 300
 
   Barnacle_Crab:
-    id:         5047
     species:    carrier_crab
     type:       [battlefield]
     spell_list: beastmen_pld
@@ -66,7 +63,6 @@ templates:
         respawn: 300
 
   Chalybeous_Slime:
-    id:         5043
     species:    slime
     skill_list: slime_2
     attributes:
@@ -84,7 +80,6 @@ templates:
         respawn: 300
 
   Depthswalker_Crab:
-    id:         5046
     species:    crab
     skill_list: crab_3
     attributes:
@@ -102,7 +97,6 @@ templates:
         respawn: 300
 
   Duskbringer_Bat:
-    id:         5052
     species:    bat
     skill_list: bat
     attributes:
@@ -122,7 +116,6 @@ templates:
         respawn: 300
 
   Duskjaw_Obdella:
-    id:         5049
     species:    leech
     skill_list: leech_1
     attributes:
@@ -142,7 +135,6 @@ templates:
         respawn: 300
 
   Flavescent_Slime:
-    id:         5044
     species:    clot
     skill_list: clot
     attributes:
@@ -160,7 +152,6 @@ templates:
         respawn: 300
 
   New_Moon_Bats:
-    id:         5051
     species:    flock_bat
     skill_list: bats
     attributes:
@@ -181,7 +172,6 @@ templates:
         respawn: 300
 
   Pewter_Diremite:
-    id:         5045
     species:    diremite
     skill_list: diremite
     attributes:
@@ -201,7 +191,6 @@ templates:
         respawn: 300
 
   Plantpassage_Slug:
-    id:         5053
     species:    slug
     skill_list: slug
     attributes:
@@ -220,7 +209,6 @@ templates:
         respawn: 300
 
   Rustwater_Toad:
-    id:      5038
     species: toad
     attributes:
       combat:
@@ -241,7 +229,6 @@ templates:
         respawn: 300
 
   Skittering_Spider:
-    id:         5050
     species:    spider
     skill_list: spider
     attributes:
@@ -260,7 +247,6 @@ templates:
         respawn: 300
 
   Spoutdrenched_Toad:
-    id:      5037
     species: toad
     attributes:
       render:
@@ -274,7 +260,6 @@ templates:
         respawn: 300
 
   Stillwater_Funguar:
-    id:         5040
     species:    funguar
     skill_list: funguar
     attributes:
@@ -292,7 +277,6 @@ templates:
         respawn: 300
 
   Unrelenting_Eft:
-    id:         5042
     species:    eft
     skill_list: eft
     attributes:
@@ -308,7 +292,6 @@ templates:
         respawn: 300
 
   Waterway_Pugil:
-    id:         5039
     species:    pugil
     skill_list: pugil
     attributes:
@@ -326,7 +309,6 @@ templates:
         respawn: 300
 
   Weatherworn_Leech:
-    id:         5048
     species:    leech
     skill_list: leech_1
     attributes:

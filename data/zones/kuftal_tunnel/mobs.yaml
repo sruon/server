@@ -3,7 +3,6 @@
 templates:
 
   Air_Elemental:
-    id:         71
     species:    air_elemental
     spell_list: elemental_air
     attributes:
@@ -35,7 +34,6 @@ templates:
           item:   wind_cluster
 
   Amemet:
-    id:         105
     species:    hill_lizard
     type:       [notorious]
     skill_list: lizard
@@ -69,7 +67,6 @@ templates:
           item:   amemet_skin
 
   Arachne:
-    id:         207
     species:    spider
     type:       [notorious]
     skill_list: spider
@@ -104,7 +101,6 @@ templates:
           item:   arachne_web
 
   Bloodthirster_Madkix:
-    id:         463
     species:    goblin
     type:       [notorious]
     skill_list: goblin
@@ -139,7 +135,6 @@ templates:
       steal: gold_beastcoin
 
   Cancer:
-    id:         620
     species:    crab
     type:       [notorious]
     skill_list: crab_4
@@ -176,7 +171,6 @@ templates:
           item:   crab_shell
 
   Cave_Worm_KT:
-    id:         668
     species:    worm
     roam:       [worm]
     spell_list: worm
@@ -216,7 +210,6 @@ templates:
         chunk_of_zinc_ore:   0
 
   Deinonychus:
-    id:         962
     species:    raptor
     skill_list: raptor_1
     attributes:
@@ -243,7 +236,6 @@ templates:
         raptor_skin: 0
 
   Dervos_Ghost:
-    id:         1003
     species:    ghost
     type:       [notorious]
     spell_list: undead
@@ -266,7 +258,6 @@ templates:
         type: [scripted]
 
   Devil_Manta_fished:
-    id:           6778
     display_name: Devil_Manta
     species:      sea_monk
     type:         [fished]
@@ -293,7 +284,6 @@ templates:
           item:   piece_of_angel_skin
 
   Diplopod:
-    id:         1039
     species:    scorpion
     skill_list: scorpion
     attributes:
@@ -324,7 +314,6 @@ templates:
         scorpion_claw:  0
 
   Fire_Elemental:
-    id:         1341
     species:    fire_elemental
     spell_list: elemental_fire
     attributes:
@@ -356,7 +345,6 @@ templates:
           item:   fire_cluster
 
   Gizerls_Ghost:
-    id:         1609
     species:    ghost
     type:       [notorious]
     spell_list: undead
@@ -379,7 +367,6 @@ templates:
         type: [scripted]
 
   Goblin_Alchemist:
-    id:         1634
     species:    goblin
     spell_list: beastmen_whm
     skill_list: goblin
@@ -423,7 +410,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Bandit:
-    id:         1637
     species:    goblin
     skill_list: goblin
     attributes:
@@ -458,7 +444,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Mercenary:
-    id:         1687
     species:    armored_goblin
     skill_list: goblin
     attributes:
@@ -492,7 +477,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Tamer:
-    id:         1734
     species:    goblin
     skill_list: goblin
     attributes:
@@ -536,7 +520,6 @@ templates:
         goblin_mushpot:            0
 
   Goblins_Spider:
-    id:         1732
     species:    spider
     skill_list: spider
     attributes:
@@ -555,7 +538,6 @@ templates:
         type: [scripted]
 
   Gordovs_Ghost:
-    id:         1763
     species:    ghost
     type:       [notorious]
     spell_list: undead
@@ -579,7 +561,6 @@ templates:
         type: [scripted]
 
   Greater_Cockatrice:
-    id:         1801
     species:    cockatrice
     skill_list: cockatrice
     attributes:
@@ -610,7 +591,6 @@ templates:
         giant_bird_feather: 0
 
   Guivre:
-    id:         1841
     species:    wyvern
     type:       [notorious]
     skill_list: guivre_wyvern
@@ -642,7 +622,6 @@ templates:
           item:   guivres_skull
 
   Haunt:
-    id:         1900
     species:    ghost
     spell_list: undead
     skill_list: ghost
@@ -676,7 +655,6 @@ templates:
         square_of_cotton_cloth: 0
 
   Kettenkaefer:
-    id:         2214
     species:    beetle
     type:       [notorious]
     spell_list: beastmen_drk
@@ -700,7 +678,6 @@ templates:
         hp: 10500
 
   Koura:
-    id:         5181
     species:    crab
     type:       [notorious]
     skill_list: crab_3
@@ -723,7 +700,6 @@ templates:
         mp: 9999
 
   Kuftal_Delver:
-    id:         6417
     species:    worm
     roam:       [worm]
     spell_list: worm
@@ -761,7 +737,6 @@ templates:
     content: abyssea
 
   Kuftal_Digger:
-    id:         2292
     species:    worm
     roam:       [worm]
     spell_list: worm
@@ -799,7 +774,6 @@ templates:
         chunk_of_zinc_ore:   0
 
   Ladon:
-    id:         2314
     species:    wyvern
     skill_list: wyvern
     attributes:
@@ -830,7 +804,6 @@ templates:
         handful_of_wyvern_scales: 0
 
   Machairodus:
-    id:         3677
     species:    tiger
     skill_list: tiger
     attributes:
@@ -863,7 +836,6 @@ templates:
     content: abyssea
 
   Mimic:
-    id:         2664
     species:    mimic
     type:       [notorious]
     skill_list: mimic
@@ -895,7 +867,6 @@ templates:
           item:   kuftal_coffer_key
 
   Moki:
-    id:         5183
     species:    pugil
     type:       [notorious]
     skill_list: pugil
@@ -914,7 +885,6 @@ templates:
         type: [scripted]
 
   Ovinnik:
-    id:         3079
     species:    tiger
     skill_list: tiger
     attributes:
@@ -943,7 +913,6 @@ templates:
         black_tiger_hide: 0
 
   Pekapeka:
-    id:         5182
     species:    sea_monk
     type:       [notorious]
     skill_list: sea_monk
@@ -964,7 +933,6 @@ templates:
         type: [scripted]
 
   Pelican:
-    id:         3115
     species:    cockatrice
     type:       [notorious]
     skill_list: cockatrice
@@ -1005,7 +973,6 @@ templates:
           item:   cockatrice_skin
 
   Phantom_Worm:
-    id:         3129
     species:    worm
     type:       [notorious]
     roam:       [worm]
@@ -1054,7 +1021,6 @@ templates:
             chunk_of_adaman_ore:     5
 
   Recluse_Spider:
-    id:         3342
     species:    spider
     skill_list: spider
     attributes:
@@ -1087,7 +1053,6 @@ templates:
         spider_web:              0
 
   Robber_Crab:
-    id:         3375
     species:    crab
     skill_list: crab_3
     attributes:
@@ -1121,7 +1086,6 @@ templates:
         crab_shell:              0
 
   Robber_Crab_2:
-    id:           3375
     display_name: Robber_Crab
     species:      crab
     skill_list:   crab_3
@@ -1156,7 +1120,6 @@ templates:
         crab_shell:              0
 
   Sabotender_Mariachi:
-    id:         3432
     species:    sabotender
     type:       [notorious]
     skill_list: sabotender
@@ -1188,7 +1151,6 @@ templates:
           item:   cactuar_root
 
   Sabotender_Sediendo:
-    id:         3433
     species:    sabotender
     skill_list: sabotender
     attributes:
@@ -1223,7 +1185,6 @@ templates:
         cactuar_needle: 0
 
   Sand_Lizard:
-    id:         3456
     species:    hill_lizard
     skill_list: lizard
     attributes:
@@ -1257,7 +1218,6 @@ templates:
         lizard_egg:  0
 
   Scavenger_Crab_fished:
-    id:           6781
     display_name: Scavenger_Crab
     species:      crab
     type:         [fished]
@@ -1295,7 +1255,6 @@ templates:
       steal: chunk_of_rock_salt
 
   Specter_Worm:
-    id:         6884
     species:    worm
     type:       [notorious]
     roam:       [worm]
@@ -1321,7 +1280,6 @@ templates:
         type: [scripted]
 
   Stygian_Pugil_fished:
-    id:           6768
     display_name: Stygian_Pugil
     species:      pugil
     type:         [fished]
@@ -1350,7 +1308,6 @@ templates:
         handful_of_fish_scales:  0
 
   Tangaroa:
-    id:         5180
     species:    uragnite
     type:       [notorious]
     spell_list: beastmen_blm
@@ -1377,7 +1334,6 @@ templates:
         mp: 50000
 
   Yowie:
-    id:         4478
     species:    raptor
     type:       [notorious]
     skill_list: raptor_1

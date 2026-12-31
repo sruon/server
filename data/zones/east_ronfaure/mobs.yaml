@@ -3,7 +3,6 @@
 templates:
 
   Bigmouth_Billy:
-    id:         414
     species:    worm
     type:       [notorious]
     roam:       [worm]
@@ -52,7 +51,6 @@ templates:
       steal: chunk_of_gold_ore
 
   Bomb:
-    id:         490
     species:    bomb
     skill_list: bomb
     attributes:
@@ -81,7 +79,6 @@ templates:
         pinch_of_bomb_ash: 0
 
   Bull_[Herd1]:
-    id:         579
     species:    sheep
     skill_list: sheep
     attributes:
@@ -96,7 +93,6 @@ templates:
         type: [scripted]
 
   Bull_[Herd2]:
-    id:         580
     species:    sheep
     skill_list: sheep
     attributes:
@@ -111,7 +107,6 @@ templates:
         type: [scripted]
 
   Bull_[Herd3]:
-    id:         581
     species:    sheep
     skill_list: sheep
     attributes:
@@ -126,7 +121,6 @@ templates:
         type: [scripted]
 
   Calf_[Herd1]:
-    id:         611
     species:    sheep
     skill_list: sheep
     attributes:
@@ -143,7 +137,6 @@ templates:
         type: [scripted]
 
   Calf_[Herd2]:
-    id:         612
     species:    sheep
     skill_list: sheep
     attributes:
@@ -159,7 +152,6 @@ templates:
         type: [scripted]
 
   Calf_[Herd3]:
-    id:         613
     species:    sheep
     skill_list: sheep
     attributes:
@@ -175,7 +167,6 @@ templates:
         type: [scripted]
 
   Capricornus:
-    id:         6996
     species:    pugil
     type:       [notorious]
     skill_list: capricornus
@@ -201,7 +192,6 @@ templates:
     content: wotg
 
   Carrion_Worm:
-    id:         656
     species:    worm
     roam:       [worm]
     spell_list: worm
@@ -236,7 +226,6 @@ templates:
         chunk_of_zinc_ore:   0
 
   Cheval_Pugil:
-    id:         711
     species:    pugil
     skill_list: pugil
     attributes:
@@ -262,7 +251,6 @@ templates:
         handful_of_fish_scales:  0
 
   Cow_[Herd1]:
-    id:         821
     species:    sheep
     skill_list: sheep
     attributes:
@@ -278,7 +266,6 @@ templates:
         type: [scripted]
 
   Cow_[Herd2]:
-    id:         822
     species:    sheep
     skill_list: sheep
     attributes:
@@ -294,7 +281,6 @@ templates:
         type: [scripted]
 
   Cow_[Herd3]:
-    id:         823
     species:    sheep
     skill_list: sheep
     attributes:
@@ -310,7 +296,6 @@ templates:
         type: [scripted]
 
   Ding_Bats:
-    id:         1038
     species:    flock_bat
     skill_list: bats
     attributes:
@@ -335,7 +320,6 @@ templates:
         bat_wing: 0
 
   Enchanted_Bones_blm:
-    id:         1214
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -363,7 +347,6 @@ templates:
         bone_chip: 0
 
   Enchanted_Bones_war:
-    id:         6543
     species:    skeleton
     skill_list: skeleton
     attributes:
@@ -389,7 +372,6 @@ templates:
         bone_chip: 0
 
   Fighting_Pugil:
-    id:         1336
     species:    pugil
     type:       [fished]
     skill_list: pugil
@@ -416,7 +398,6 @@ templates:
         handful_of_fish_scales:  0
 
   Forest_Funguar:
-    id:         1403
     species:    funguar
     skill_list: funguar
     attributes:
@@ -444,7 +425,6 @@ templates:
         agaricus_mushroom: 0
 
   Forest_Hare:
-    id:         1404
     species:    rabbit
     skill_list: rabbit
     attributes:
@@ -470,7 +450,6 @@ templates:
         slice_of_hare_meat: 0
 
   Gawky_Gawain:
-    id:         1479
     species:    beetle
     type:       [notorious]
     spell_list: beastmen_pld
@@ -493,7 +472,6 @@ templates:
         type: [scripted]
 
   Goblin_Digger_near:
-    id:           1648
     display_name: Goblin_Digger
     species:      goblin
     skill_list:   goblin
@@ -530,7 +508,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Fisher:
-    id:         1659
     species:    armored_goblin
     skill_list: goblin
     attributes:
@@ -571,7 +548,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Thug:
-    id:         1737
     species:    goblin
     skill_list: goblin
     attributes:
@@ -607,7 +583,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Weaver:
-    id:         1744
     species:    goblin
     spell_list: beastmen_rdm
     skill_list: goblin
@@ -650,7 +625,6 @@ templates:
         goblin_mushpot:            0
 
   Hugemaw_Harold:
-    id:         4850
     species:    worm
     type:       [notorious]
     roam:       [worm]
@@ -674,7 +648,6 @@ templates:
         type: [scripted]
 
   Krabkatoa:
-    id:         6998
     species:    crab
     type:       [notorious]
     skill_list: krabkatoa
@@ -824,7 +797,6 @@ templates:
     content: wotg
 
   Mouse_Bat_Ronf:
-    id:           2757
     display_name: Mouse_Bat
     species:      bat
     skill_list:   bat
@@ -851,7 +823,6 @@ templates:
         bat_wing: 0
 
   Mud_Pugil:
-    id:         2768
     species:    pugil
     type:       [fished]
     skill_list: pugil
@@ -878,7 +849,6 @@ templates:
         handful_of_fish_scales:  0
 
   Orcish_Fodder:
-    id:         3013
     species:    orc
     skill_list: orc
     attributes:
@@ -906,7 +876,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Grappler:
-    id:         3016
     species:    orc
     skill_list: orc
     attributes:
@@ -933,7 +902,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Mesmerizer:
-    id:         3022
     species:    orc
     spell_list: beastmen_blm
     skill_list: orc
@@ -965,7 +933,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Pixie:
-    id:         3148
     species:    pixie
     spell_list: beastmen_whm
     skill_list: pixie
@@ -988,7 +955,6 @@ templates:
           item:   pinch_of_stygian_ash
 
   Pug_Pugil_fished:
-    id:           6769
     display_name: Pug_Pugil
     species:      pugil
     type:         [fished]
@@ -1016,7 +982,6 @@ templates:
         handful_of_fish_scales:  0
 
   Pugil:
-    id:         3221
     species:    pugil
     skill_list: pugil
     attributes:
@@ -1040,7 +1005,6 @@ templates:
         handful_of_fish_scales:  0
 
   Pugil_fished:
-    id:           6773
     display_name: Pugil
     species:      pugil
     type:         [fished]
@@ -1068,7 +1032,6 @@ templates:
         handful_of_fish_scales:  0
 
   Pyracmon:
-    id:         3241
     species:    ahriman
     spell_list: ahriman
     skill_list: ahriman
@@ -1092,7 +1055,6 @@ templates:
           one_of: [kingdom_stables_collar, republic_stables_medal, federation_stables_scarf]
 
   Quagmire_Pugil:
-    id:         6995
     species:    pugil
     type:       [notorious]
     skill_list: pugil
@@ -1113,7 +1075,6 @@ templates:
     content: wotg
 
   Rambukk:
-    id:         5734
     species:    ram
     type:       [notorious]
     skill_list: rambukk
@@ -1142,7 +1103,6 @@ templates:
     content: wotg
 
   Sarimanok:
-    id:         5165
     species:    puk
     type:       [notorious]
     spell_list: beastmen_blm
@@ -1168,7 +1128,6 @@ templates:
         mp: 9999
 
   Scarab_Beetle:
-    id:         3494
     species:    beetle
     skill_list: beetle
     attributes:
@@ -1197,7 +1156,6 @@ templates:
         beetle_jaw:   0
 
   Sunderclaw:
-    id:         6994
     species:    crab
     type:       [notorious]
     skill_list: crab_3
@@ -1220,7 +1178,6 @@ templates:
     content: wotg
 
   Swamfisk:
-    id:         3818
     species:    pugil
     type:       [notorious]
     skill_list: swamfisk
@@ -1249,7 +1206,6 @@ templates:
           item:   shall_shell
 
   Tainted_Hound:
-    id:         3836
     species:    hound
     skill_list: hound_2
     attributes:
@@ -1277,7 +1233,6 @@ templates:
         revival_tree_root: 0
 
   Tunnel_Worm:
-    id:         4053
     species:    worm
     roam:       [worm]
     spell_list: worm
@@ -1306,7 +1261,6 @@ templates:
         chunk_of_zinc_ore:   0
 
   Wild_Rabbit:
-    id:         4343
     species:    rabbit
     skill_list: rabbit
     attributes:
@@ -1332,7 +1286,6 @@ templates:
         slice_of_hare_meat: 0
 
   Wild_Sheep:
-    id:         4344
     species:    sheep
     skill_list: sheep
     attributes:
@@ -1362,7 +1315,6 @@ templates:
         sheep_tooth: 50
 
   Wraith_Bat:
-    id:         4381
     species:    bat
     skill_list: bat
     attributes:
@@ -1377,7 +1329,6 @@ templates:
         type: [scripted]
 
   Yacumama:
-    id:         6997
     species:    sea_monk
     type:       [notorious]
     skill_list: sea_monk
@@ -1403,7 +1354,6 @@ templates:
     content: wotg
 
   Yilbegan:
-    id:      6999
     species: zilant
     type:    [notorious]
     spells:

@@ -3,7 +3,6 @@
 templates:
 
   Acid_Grease_fished:
-    id:           6785
     display_name: Acid_Grease
     species:      slime
     type:         [fished]
@@ -30,7 +29,6 @@ templates:
         vial_of_slime_oil: 0
 
   Arioch:
-    id:         233
     species:    bat
     type:       [notorious]
     skill_list: bat
@@ -59,7 +57,6 @@ templates:
           item:   vial_of_beastman_blood
 
   Blind_Bat:
-    id:         6475
     species:    bat
     skill_list: bat
     attributes:
@@ -88,7 +85,6 @@ templates:
     content: abyssea
 
   Bloodsucker_BO:
-    id:           6393
     display_name: Bloodsucker
     species:      leech
     skill_list:   leech_1
@@ -121,7 +117,6 @@ templates:
         vial_of_bird_blood:     0
 
   Bloodsucker_NM:
-    id:           5138
     display_name: Bloodsucker
     species:      leech
     type:         [notorious]
@@ -159,7 +154,6 @@ templates:
           item:   bloodbead_ring
 
   Bloodsucker_fished:
-    id:           6770
     display_name: Bloodsucker
     species:      leech
     type:         [fished]
@@ -192,7 +186,6 @@ templates:
         vial_of_bird_blood:     0
 
   Bodach:
-    id:         482
     species:    skeleton
     type:       [notorious]
     skill_list: skeleton
@@ -215,7 +208,6 @@ templates:
         hp: 7500
 
   Dabilla:
-    id:         6527
     species:    hound
     skill_list: hound_2
     attributes:
@@ -246,7 +238,6 @@ templates:
     content: abyssea
 
   Dark_Aspic:
-    id:         908
     species:    slime
     skill_list: slime_2
     attributes:
@@ -275,7 +266,6 @@ templates:
         vial_of_slime_oil: 0
 
   Drexerion_the_Condemned:
-    id:         1118
     species:    shadow
     type:       [notorious]
     skill_list: shadow_1
@@ -317,7 +307,6 @@ templates:
           item:   flagellants_crossbow
 
   Funnel_Bats_BO:
-    id:         1440
     species:    flock_bat
     skill_list: bats
     attributes:
@@ -351,7 +340,6 @@ templates:
         bat_wing: 0
 
   Garbage_Gel:
-    id:         6723
     species:    slime
     skill_list: slime_2
     attributes:
@@ -371,7 +359,6 @@ templates:
         type: [scripted]
 
   Garm_BO:
-    id:         6526
     species:    hound
     skill_list: hound_2
     attributes:
@@ -399,7 +386,6 @@ templates:
         revival_tree_root: 0
 
   Gespenst:
-    id:         1505
     species:    ghost
     spell_list: undead
     skill_list: ghost
@@ -430,7 +416,6 @@ templates:
         square_of_cotton_cloth: 0
 
   Gespenst_Large:
-    id:           7161
     display_name: Gespenst
     species:      ghost
     spell_list:   undead
@@ -462,7 +447,6 @@ templates:
         square_of_cotton_cloth: 0
 
   Haunt:
-    id:         1900
     species:    ghost
     spell_list: undead
     skill_list: ghost
@@ -492,7 +476,6 @@ templates:
         square_of_cotton_cloth: 0
 
   Hecatomb_Hound:
-    id:         1911
     species:    hound
     skill_list: hound_2
     attributes:
@@ -520,7 +503,6 @@ templates:
         revival_tree_root: 0
 
   Manes:
-    id:         2548
     species:    ghost
     type:       [notorious]
     spell_list: undead
@@ -552,7 +534,6 @@ templates:
           item:   square_of_taffeta_cloth
 
   Mousse_BO:
-    id:           2959
     display_name: Mousse
     species:      slime
     skill_list:   slime_2
@@ -582,7 +563,6 @@ templates:
         vial_of_slime_oil: 0
 
   Mousse_fished:
-    id:           6784
     display_name: Mousse
     species:      slime
     type:         [fished]
@@ -610,7 +590,6 @@ templates:
         vial_of_slime_oil: 0
 
   Nachtmahr:
-    id:         6509
     species:    ghost
     spell_list: undead
     skill_list: ghost
@@ -644,7 +623,6 @@ templates:
     content: abyssea
 
   Panna_Cotta:
-    id:         6411
     species:    slime
     skill_list: slime_2
     attributes:
@@ -673,7 +651,6 @@ templates:
     content: abyssea
 
   Phanduron_the_Condemned:
-    id:         3125
     species:    shadow
     type:       [notorious]
     spell_list: beastmen_blm
@@ -717,7 +694,6 @@ templates:
           item:   ascalon
 
   Sewer_Syrup:
-    id:         3557
     species:    slime
     type:       [notorious]
     skill_list: slime_2
@@ -751,7 +727,6 @@ templates:
             none:        5
 
   Shii:
-    id:         3597
     species:    hound
     type:       [notorious]
     skill_list: hound_2
@@ -781,7 +756,6 @@ templates:
           item:   revival_tree_root
 
   Trion_Bostaunieux:
-    id:           6043
     display_name: Trion
     species:      elvaan
     type:         [notorious, battlefield]
@@ -804,7 +778,6 @@ templates:
         type: [scripted]
 
   Werebat:
-    id:         4321
     species:    bat
     skill_list: bat
     attributes:
@@ -836,7 +809,6 @@ templates:
         bat_wing: 0
 
   Wurdalak:
-    id:         6582
     species:    vampyr
     spells:     [absorb_acc, drain, drain_ii, stun, absorb_tp, dread_spikes]
     skill_list: nosferatu

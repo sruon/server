@@ -3,7 +3,6 @@
 templates:
 
   Air_Elemental:
-    id:         71
     species:    air_elemental
     spell_list: elemental_air
     attributes:
@@ -35,7 +34,6 @@ templates:
           item:   wind_cluster
 
   Aqueduct_Spider:
-    id:         4531
     species:    spider
     skill_list: spider
     attributes:
@@ -60,7 +58,6 @@ templates:
     content: abyssea
 
   Azren_Kuba:
-    id:         314
     species:    skeleton
     type:       [event]
     spell_list: undead
@@ -85,7 +82,6 @@ templates:
         hp: 300
 
   Azren_Kuguza:
-    id:         315
     species:    skeleton
     type:       [event]
     skill_list: skeleton
@@ -108,7 +104,6 @@ templates:
         hp: 300
 
   Balor:
-    id:         333
     species:    fomor
     type:       [notorious]
     skill_list: fomor_one_handed
@@ -137,7 +132,6 @@ templates:
           item:   swift_belt
 
   Blubber_Eyes:
-    id:           476
     display_name: Blubber_Eyes_PX
     species:      hecteye
     spell_list:   hecteyes
@@ -168,7 +162,6 @@ templates:
         hecteyes_eye: 0
 
   Caithleann:
-    id:         608
     species:    fomor
     type:       [notorious]
     spell_list: default_buff
@@ -198,7 +191,6 @@ templates:
           item:   swift_belt
 
   Dark_Elemental:
-    id:         913
     species:    dark_elemental
     spell_list: elemental_dark
     attributes:
@@ -230,7 +222,6 @@ templates:
           item:   dark_cluster
 
   Elel:
-    id:         1196
     species:    corse
     type:       [notorious]
     spell_list: default_buff
@@ -270,7 +261,6 @@ templates:
           item:   frenzy_sallet
 
   Fomor_Bard:
-    id:         1380
     species:    fomor
     spell_list: beastmen_brd
     skill_list: fomor_1
@@ -301,7 +291,6 @@ templates:
           item:   revival_tree_root
 
   Fomor_Beastmaster:
-    id:         1381
     species:    fomor
     skill_list: fomor_1
     attributes:
@@ -331,7 +320,6 @@ templates:
           item:   revival_tree_root
 
   Fomor_Black_Mage:
-    id:         1382
     species:    fomor
     spell_list: beastmen_blm
     skill_list: fomor_1
@@ -362,7 +350,6 @@ templates:
           item:   revival_tree_root
 
   Fomor_Dark_Knight:
-    id:         1383
     species:    fomor
     spell_list: beastmen_drk
     skill_list: fomor_1
@@ -393,7 +380,6 @@ templates:
           item:   revival_tree_root
 
   Fomor_Dragoon:
-    id:         1384
     species:    fomor
     skill_list: fomor_1
     attributes:
@@ -423,7 +409,6 @@ templates:
           item:   revival_tree_root
 
   Fomor_Monk:
-    id:         1385
     species:    fomor
     skill_list: fomor_1
     attributes:
@@ -454,7 +439,6 @@ templates:
           item:   revival_tree_root
 
   Fomor_Ninja:
-    id:         1386
     species:    fomor
     spell_list: beastmen_nin
     skill_list: fomor_1
@@ -487,7 +471,6 @@ templates:
           item:   sacrarium_chest_key
 
   Fomor_Paladin:
-    id:         1387
     species:    fomor
     spell_list: beastmen_pld
     skill_list: fomor_1
@@ -518,7 +501,6 @@ templates:
           item:   revival_tree_root
 
   Fomor_Ranger:
-    id:         1388
     species:    fomor
     skill_list: fomor_1
     attributes:
@@ -552,7 +534,6 @@ templates:
           item:   revival_tree_root
 
   Fomor_Ranger_Large:
-    id:           7284
     display_name: Fomor_Ranger
     species:      fomor
     skill_list:   fomor_1
@@ -588,7 +569,6 @@ templates:
           item:   revival_tree_root
 
   Fomor_Red_Mage:
-    id:         1389
     species:    fomor
     spell_list: beastmen_rdm
     skill_list: fomor_1
@@ -619,7 +599,6 @@ templates:
           item:   revival_tree_root
 
   Fomor_Samurai:
-    id:         1390
     species:    fomor
     skill_list: fomor_1
     attributes:
@@ -651,7 +630,6 @@ templates:
           item:   sacrarium_chest_key
 
   Fomor_Summoner:
-    id:         1391
     species:    fomor
     spells:     [fire_spirit, ice_spirit, air_spirit, earth_spirit, thunder_spirit]
     skill_list: fomor_1
@@ -682,7 +660,6 @@ templates:
           item:   revival_tree_root
 
   Fomor_Thief:
-    id:         1397
     species:    fomor
     skill_list: fomor_1
     attributes:
@@ -715,7 +692,6 @@ templates:
           item:   sacrarium_chest_key
 
   Fomor_Warrior:
-    id:         1398
     species:    fomor
     skill_list: fomor_1
     attributes:
@@ -743,7 +719,6 @@ templates:
           item:   revival_tree_root
 
   Fomors_Avatar:
-    id:         1392
     species:    carbuncle
     skill_list: avatar_carbuncle
     attributes:
@@ -760,7 +735,6 @@ templates:
         type: [scripted]
 
   Fomors_Bats_Sacrarium:
-    id:           7347
     display_name: Fomors_Bats
     species:      flock_bat
     skill_list:   bats_cop
@@ -782,7 +756,6 @@ templates:
         type: [scripted]
 
   Fomors_Elemental:
-    id:         1395
     species:    earth_elemental
     spell_list: beastmen_blm
     attributes:
@@ -803,7 +776,6 @@ templates:
         type: [scripted]
 
   Fomors_Elemental_2:
-    id:           1395
     display_name: Fomors_Elemental
     species:      earth_elemental
     spell_list:   beastmen_blm
@@ -827,7 +799,6 @@ templates:
         hp: 790
 
   Fomors_Wyvern:
-    id:         1396
     species:    blue_wyvern
     skill_list: mob_wyvern
     attributes:
@@ -847,7 +818,6 @@ templates:
         type: [scripted]
 
   Gazer:
-    id:         1481
     species:    hecteye
     spell_list: hecteyes
     skill_list: hecteyes
@@ -879,7 +849,6 @@ templates:
         hecteyes_eye: 0
 
   Greater_Gaylas_Sacrarium:
-    id:           7346
     display_name: Greater_Gaylas
     species:      flock_bat
     skill_list:   bats_cop
@@ -913,7 +882,6 @@ templates:
         bat_wing: 0
 
   Indich:
-    id:         2074
     species:    fomor
     type:       [notorious]
     spell_list: default_buff
@@ -943,7 +911,6 @@ templates:
           item:   swift_belt
 
   Keremet:
-    id:         2210
     species:    corse
     type:       [notorious, event]
     spell_list: beastmen_blm
@@ -977,7 +944,6 @@ templates:
           item:   sealion_crest_key
 
   Lich:
-    id:         2407
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -1007,7 +973,6 @@ templates:
         bone_chip: 0
 
   Lobais:
-    id:      2427
     species: fomor
     type:    [notorious]
     skills:
@@ -1042,7 +1007,6 @@ templates:
           item:   swift_belt
 
   Luaith:
-    id:         2444
     species:    fomor
     type:       [notorious]
     skill_list: fomor_one_handed
@@ -1071,7 +1035,6 @@ templates:
           item:   swift_belt
 
   Mariselles_Pupil:
-    id:         2566
     species:    ghost
     type:       [notorious]
     skill_list: ghost
@@ -1096,7 +1059,6 @@ templates:
         hp: 1000
 
   Mummy:
-    id:         2770
     species:    skeleton
     skill_list: skeleton
     attributes:
@@ -1122,7 +1084,6 @@ templates:
         bone_chip: 0
 
   Old_Professor_Mariselle:
-    id:         2964
     species:    ghost
     type:       [notorious]
     spell_list: default_no_buff
@@ -1150,7 +1111,6 @@ templates:
         mp: 5000
 
   Stegotaur_S:
-    id:         6638
     species:    taurus
     skill_list: tauri
     attributes:
@@ -1183,7 +1143,6 @@ templates:
         demon_horn:  0
 
   Teratotaur:
-    id:         3880
     species:    taurus
     skill_list: tauri
     attributes:
@@ -1217,7 +1176,6 @@ templates:
         demon_horn:  0
 
   Thunder_Elemental:
-    id:         3912
     species:    thunder_elemental
     spell_list: elemental_thunder
     attributes:
@@ -1249,7 +1207,6 @@ templates:
           item:   lightning_cluster
 
   Utukku_S:
-    id:         4112
     species:    ghost
     spell_list: undead
     skill_list: ghost

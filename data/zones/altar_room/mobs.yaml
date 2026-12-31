@@ -3,7 +3,6 @@
 templates:
 
   Duu_Masa_the_Onecut:
-    id:         1145
     species:    yagudo
     type:       [notorious]
     skill_list: yagudo_nm
@@ -31,7 +30,6 @@ templates:
         hp: 5000
 
   Fee_Jugu_the_Ramfist:
-    id:         1320
     species:    yagudo
     skill_list: yagudo_nm
     attributes:
@@ -55,7 +53,6 @@ templates:
         hp: 5000
 
   Goo_Pake_the_Bloodhound:
-    id:         1762
     species:    yagudo
     spell_list: beastmen_nin
     skill_list: yagudo_nm
@@ -79,7 +76,6 @@ templates:
         hp: 5000
 
   Kee_Taw_the_Nightingale:
-    id:         2205
     species:    yagudo
     type:       [notorious]
     spell_list: beastmen_brd
@@ -104,7 +100,6 @@ templates:
         hp: 5000
 
   Laa_Yaku_the_Austere:
-    id:         2309
     species:    yagudo
     spell_list: beastmen_whm
     skill_list: yagudo_nm
@@ -129,7 +124,6 @@ templates:
         mp: 2500
 
   Poo_Yozo_the_Babbler:
-    id:         3175
     species:    yagudo
     spell_list: beastmen_blm
     skill_list: yagudo_nm
@@ -154,7 +148,6 @@ templates:
         mp: 2500
 
   Yagudo_Avatar:
-    id:         4408
     species:    yagudo
     type:       [notorious]
     spells:     [fire_spirit, air_spirit, earth_spirit]
@@ -181,7 +174,6 @@ templates:
         mp: 7000
 
   Yagudos_Avatar:
-    id:         4453
     species:    carbuncle
     type:       [battlefield]
     skill_list: avatar_carbuncle
@@ -203,7 +195,6 @@ templates:
         mp: 1500
 
   Yagudos_Elemental:
-    id:         4454
     species:    air_elemental
     spell_list: beastmen_blm
     attributes:

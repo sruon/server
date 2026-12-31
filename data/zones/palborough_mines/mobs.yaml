@@ -3,7 +3,6 @@
 templates:
 
   Amber_Quadav:
-    id:         103
     species:    quadav
     spell_list: beastmen_blm
     skill_list: quadav_3
@@ -37,7 +36,6 @@ templates:
         serving_of_herb_crawler_eggs: 0
 
   Amethyst_Quadav:
-    id:         107
     species:    quadav
     spell_list: beastmen_whm
     skill_list: quadav_3
@@ -83,7 +81,6 @@ templates:
         serving_of_herb_crawler_eggs: 0
 
   Awoken_Ariri_Samariri:
-    id:         6101
     species:    red_poroggo
     type:       [notorious]
     spell_list: default_buff
@@ -120,7 +117,6 @@ templates:
         type: [scripted]
 
   BeHya_Hundredwall:
-    id:         5774
     species:    quadav
     type:       [notorious]
     skill_list: quadav_3
@@ -157,7 +153,6 @@ templates:
     content: wotg
 
   Brass_Quadav:
-    id:         525
     species:    quadav
     spell_list: beastmen_drk
     skill_list: quadav_3
@@ -202,7 +197,6 @@ templates:
         serving_of_herb_crawler_eggs: 0
 
   BuGhi_Howlblade:
-    id:         590
     species:    quadav
     type:       [notorious]
     skill_list: quadav_3
@@ -239,7 +233,6 @@ templates:
             scale_gorget:   5
 
   Cave_Funguar:
-    id:         663
     species:    funguar
     skill_list: funguar
     attributes:
@@ -267,7 +260,6 @@ templates:
         agaricus_mushroom: 0
 
   Copper_Beetle:
-    id:         790
     species:    beetle
     skill_list: beetle
     attributes:
@@ -296,7 +288,6 @@ templates:
         beetle_jaw:   0
 
   Copper_Quadav:
-    id:         791
     species:    quadav
     skill_list: quadav_3
     attributes:
@@ -340,7 +331,6 @@ templates:
         serving_of_herb_crawler_eggs: 0
 
   Coral_Crab:
-    id:         794
     species:    crab
     type:       [fished]
     skill_list: crab_3
@@ -371,7 +361,6 @@ templates:
         crab_shell:              0
 
   Greater_Quadav:
-    id:         1808
     species:    quadav
     spell_list: beastmen_drk
     skill_list: quadav_3
@@ -403,7 +392,6 @@ templates:
       steal: beastcoin
 
   Incensed_Pineapple:
-    id:      6725
     species: bomb
     type:    [notorious]
     attributes:
@@ -423,7 +411,6 @@ templates:
         type: [scripted]
 
   Mind-warped_Scorpion:
-    id:         6078
     species:    scorpion
     type:       [notorious]
     skill_list: phuabo
@@ -463,7 +450,6 @@ templates:
         type: [scripted]
 
   Mine_Crab:
-    id:         2673
     species:    crab
     type:       [fished]
     skill_list: crab_3
@@ -491,7 +477,6 @@ templates:
         crab_shell:              0
 
   Mine_Scorpion:
-    id:         2674
     species:    scorpion
     skill_list: scorpion
     attributes:
@@ -521,7 +506,6 @@ templates:
         scorpion_claw:  0
 
   NiGhu_Nestfender:
-    id:         2897
     species:    quadav
     type:       [notorious]
     spell_list: beastmen_pld
@@ -559,7 +543,6 @@ templates:
           item:   mottled_quadav_egg
 
   NoMho_Crimsonarmor:
-    id:         2916
     species:    quadav
     type:       [notorious]
     spell_list: beastmen_whm
@@ -598,7 +581,6 @@ templates:
             pixie_mace:     10
 
   Old_Quadav:
-    id:         2965
     species:    quadav
     skill_list: quadav_3
     attributes:
@@ -643,7 +625,6 @@ templates:
         serving_of_herb_crawler_eggs: 0
 
   Onyx_Quadav:
-    id:         2986
     species:    quadav
     spell_list: beastmen_rdm
     skill_list: quadav_3
@@ -684,7 +665,6 @@ templates:
         serving_of_herb_crawler_eggs: 0
 
   Pit_Hare:
-    id:         3143
     species:    rabbit
     skill_list: rabbit
     attributes:
@@ -712,7 +692,6 @@ templates:
         slice_of_hare_meat: 0
 
   QuVho_Deathhurler:
-    id:      5420
     species: quadav
     type:    [notorious]
     skills:
@@ -744,7 +723,6 @@ templates:
     content: wotg
 
   Rabid_Rat:
-    id:         3300
     species:    rabbit
     skill_list: rabbit
     attributes:
@@ -773,7 +751,6 @@ templates:
         slice_of_hare_meat: 0
 
   Scimitar_Scorpion:
-    id:         3500
     species:    scorpion
     skill_list: scorpion
     attributes:
@@ -806,7 +783,6 @@ templates:
         scorpion_claw:  0
 
   Snipper_fished:
-    id:           3682
     display_name: Snipper
     species:      crab
     type:         [fished]
@@ -828,7 +804,6 @@ templates:
         type: [scripted]
 
   Stag_Crab:
-    id:         3753
     species:    crab
     type:       [fished]
     skill_list: crab_3
@@ -861,7 +836,6 @@ templates:
         crab_shell:              0
 
   Veteran_Quadav:
-    id:         4226
     species:    quadav
     spell_list: beastmen_pld
     skill_list: quadav_3
@@ -902,7 +876,6 @@ templates:
         serving_of_herb_crawler_eggs: 0
 
   Young_Quadav:
-    id:         4477
     species:    quadav
     skill_list: quadav_3
     attributes:
@@ -938,7 +911,6 @@ templates:
         serving_of_herb_crawler_eggs: 0
 
   ZiGhi_Boneeater:
-    id:         4511
     species:    quadav
     type:       [notorious]
     spell_list: beastmen_pld

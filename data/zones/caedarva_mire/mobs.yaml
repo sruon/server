@@ -3,7 +3,6 @@
 templates:
 
   Arisen_Soulflayer:
-    id:         6119
     species:    soulflayer
     type:       [notorious]
     spell_list: undead
@@ -27,7 +26,6 @@ templates:
         type: [scripted]
 
   Awoken_Vampyr_Jarl:
-    id:         6097
     species:    vampyr
     type:       [notorious]
     spell_list: default_buff
@@ -50,7 +48,6 @@ templates:
         type: [scripted]
 
   Aynu-Kaysey:
-    id:         5206
     species:    qutrub
     type:       [notorious]
     skill_list: qutrub_1
@@ -81,7 +78,6 @@ templates:
     content: wotg
 
   Brekekekex:
-    id:         5207
     species:    blue_poroggo
     type:       [notorious]
     spell_list: beastmen_blm
@@ -106,7 +102,6 @@ templates:
         mp: 20000
 
   Caedarva_Leech:
-    id:         603
     species:    leech
     skill_list: leech_1
     attributes:
@@ -137,7 +132,6 @@ templates:
         vial_of_bird_blood:     0
 
   Caedarva_Marshscum:
-    id:         604
     species:    scum
     type:       [fished]
     skill_list: slime_2
@@ -163,7 +157,6 @@ templates:
         vial_of_slime_oil: 0
 
   Caedarva_Pondscum:
-    id:         605
     species:    scum
     type:       [fished]
     skill_list: slime_2
@@ -189,7 +182,6 @@ templates:
         vial_of_slime_oil: 0
 
   Caedarva_Toad:
-    id:         606
     species:    doomed
     type:       [notorious]
     skill_list: doomed
@@ -212,7 +204,6 @@ templates:
         hp: 8400
 
   Chigoe:
-    id:      714
     species: chigoe
     roam:    [stealth]
     attributes:
@@ -239,7 +230,6 @@ templates:
           item:   vial_of_demon_blood
 
   Chigoe_Caedarva:
-    id:           7299
     display_name: Chigoe
     species:      chigoe
     roam:         [stealth]
@@ -268,7 +258,6 @@ templates:
           item:   vial_of_demon_blood
 
   Chigoe_Small:
-    id:           7188
     display_name: Chigoe
     species:      chigoe
     roam:         [stealth]
@@ -296,7 +285,6 @@ templates:
           item:   vial_of_demon_blood
 
   Chorus_Toad:
-    id:         5208
     species:    blue_poroggo
     type:       [notorious]
     skill_list: poroggo
@@ -316,7 +304,6 @@ templates:
         mp: 20000
 
   Dark_Bugler:
-    id:         910
     species:    imp
     spell_list: imp
     skill_list: imp
@@ -340,7 +327,6 @@ templates:
         type: [scripted]
 
   Dark_Elemental:
-    id:         913
     species:    dark_elemental
     spell_list: elemental_dark
     attributes:
@@ -372,7 +358,6 @@ templates:
           item:   dark_cluster
 
   Dark_Esquire:
-    id:         914
     species:    kindred
     skill_list: kindred_1
     attributes:
@@ -392,7 +377,6 @@ templates:
         type: [scripted]
 
   Dark_Rider:
-    id:         916
     species:    odin
     type:       [notorious]
     roam:       [scripted]
@@ -415,7 +399,6 @@ templates:
         type: [scripted]
 
   Dazbog:
-    id:      6124
     species: meeble
     type:    [notorious]
     attributes:
@@ -434,7 +417,6 @@ templates:
         type: [scripted]
 
   Descended_Winebibber:
-    id:         6120
     species:    soulflayer
     type:       [notorious]
     spell_list: undead
@@ -459,7 +441,6 @@ templates:
         type: [scripted]
 
   Draugar_Servant_blm:
-    id:           5195
     display_name: Draugar_Servant
     species:      draugar
     spell_list:   beastmen_blm
@@ -490,7 +471,6 @@ templates:
         bone_chip: 0
 
   Draugar_Servant_drg:
-    id:           5196
     display_name: Draugar_Servant
     species:      draugar
     skill_list:   bloody_bones_2
@@ -520,7 +500,6 @@ templates:
         bone_chip: 0
 
   Draugar_Servant_drk:
-    id:           1111
     display_name: Draugar_Servant
     species:      draugar
     spell_list:   beastmen_drk
@@ -551,7 +530,6 @@ templates:
         bone_chip: 0
 
   Draugar_Servant_thf:
-    id:           5197
     display_name: Draugar_Servant
     species:      draugar
     skill_list:   bloody_bones_2
@@ -581,7 +559,6 @@ templates:
         bone_chip: 0
 
   Draugars_Wyvern:
-    id:         1112
     species:    shadow_wyvern
     skill_list: mob_wyvern
     attributes:
@@ -599,7 +576,6 @@ templates:
         type: [scripted]
 
   Elder_Treant:
-    id:         1193
     species:    winter_treant
     skill_list: treant
     attributes:
@@ -624,7 +600,6 @@ templates:
         bag_of_wildgrass_seeds: 0
 
   Ephramadian_Shade_cor:
-    id:           5205
     display_name: Ephramadian_Shade
     species:      fomor
     skill_list:   fomor_1
@@ -650,7 +625,6 @@ templates:
           item:   timeworn_talisman
 
   Ephramadian_Shade_mnk:
-    id:           5203
     display_name: Ephramadian_Shade
     species:      fomor
     skill_list:   fomor_1
@@ -676,7 +650,6 @@ templates:
           item:   timeworn_talisman
 
   Ephramadian_Shade_rdm:
-    id:           5202
     display_name: Ephramadian_Shade
     species:      fomor
     spell_list:   beastmen_rdm
@@ -703,7 +676,6 @@ templates:
           item:   timeworn_talisman
 
   Ephramadian_Shade_rng:
-    id:           5204
     display_name: Ephramadian_Shade
     species:      fomor
     skill_list:   fomor_1
@@ -729,7 +701,6 @@ templates:
           item:   timeworn_talisman
 
   Experimental_Lamia:
-    id:      1272
     species: experimental
     type:    [notorious]
     skills:
@@ -770,7 +741,6 @@ templates:
           one_of: [mekki_shakki, aurum_cuisses, enkidus_leggings]
 
   Gloom_Phantom:
-    id:      6122
     species: goblin
     type:    [notorious]
     attributes:
@@ -790,7 +760,6 @@ templates:
         type: [scripted]
 
   Guard_Bhoot:
-    id:         1833
     species:    bhoot
     spell_list: undead
     skill_list: bhoot
@@ -819,7 +788,6 @@ templates:
         square_of_cotton_cloth: 0
 
   Guard_Skeleton_blm:
-    id:         1835
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -852,7 +820,6 @@ templates:
         bone_chip: 0
 
   Guard_Skeleton_war:
-    id:         6554
     species:    skeleton
     skill_list: skeleton
     attributes:
@@ -883,7 +850,6 @@ templates:
         bone_chip: 0
 
   Heraldic_Imp_CM:
-    id:         6636
     species:    imp
     spell_list: imp
     skill_list: imp
@@ -914,7 +880,6 @@ templates:
         imp_wing: 0
 
   Jazaraat:
-    id:         2144
     species:    fomor
     type:       [notorious]
     skill_list: fomor_1
@@ -939,7 +904,6 @@ templates:
         hp: 13500
 
   Jnun_CM:
-    id:         6483
     species:    doomed
     skill_list: doomed
     attributes:
@@ -968,7 +932,6 @@ templates:
         undead_skin: 0
 
   Khimaira:
-    id:         2220
     species:    khimaira
     type:       [notorious]
     skill_list: khimaira
@@ -1008,7 +971,6 @@ templates:
           item:   hauteclaire
 
   Lamia_Chaukidar:
-    id:         2326
     species:    lamiae
     skill_list: lamiae
     attributes:
@@ -1042,7 +1004,6 @@ templates:
         lamian_kaman_m1: 0
 
   Lamia_Deathdancer:
-    id:         2330
     species:    lamiae
     skill_list: lamiae
     attributes:
@@ -1064,7 +1025,6 @@ templates:
         type: [scripted]
 
   Lamia_Fatedealer:
-    id:         2332
     species:    lamiae
     skill_list: lamiae
     attributes:
@@ -1098,7 +1058,6 @@ templates:
         lamian_kaman_m1: 0
 
   Lamia_Idolater_blm:
-    id:           6748
     display_name: Lamia_Idolater
     species:      qutrub
     spell_list:   beastmen_blm
@@ -1130,7 +1089,6 @@ templates:
         qutrub_gorget:  0
 
   Lamia_Idolater_drk:
-    id:           2335
     display_name: Lamia_Idolater
     species:      qutrub
     spell_list:   beastmen_drk
@@ -1162,7 +1120,6 @@ templates:
         qutrub_gorget:  0
 
   Lamia_Necromancer_CM:
-    id:           6672
     display_name: Lamia_Necromancer
     species:      lamiae
     spell_list:   undead
@@ -1196,7 +1153,6 @@ templates:
         lamian_kaman_m1: 0
 
   Lamia_No27:
-    id:         2349
     species:    lamiae
     type:       [notorious]
     spell_list: undead
@@ -1222,7 +1178,6 @@ templates:
         type: [scripted]
 
   Lamia_Toxophilite_CM:
-    id:           6674
     display_name: Lamia_Toxophilite
     species:      lamiae
     skill_list:   lamiae
@@ -1257,7 +1212,6 @@ templates:
         lamian_kaman_m1: 0
 
   Llamhigyn_Y_Dwr:
-    id:         2426
     species:    doomed
     type:       [fished, battlefield]
     skill_list: doomed
@@ -1288,7 +1242,6 @@ templates:
         undead_skin: 0
 
   Locus_Imp:
-    id:         7356
     species:    imp
     spell_list: imp
     skill_list: imp
@@ -1316,7 +1269,6 @@ templates:
     content: tvr
 
   Magh_Bihu:
-    id:      6123
     species: citrullus
     type:    [notorious]
     attributes:
@@ -1335,7 +1287,6 @@ templates:
         type: [scripted]
 
   Mahjlaef_the_Paintorn:
-    id:         2489
     species:    soulflayer
     type:       [notorious]
     spell_list: undead
@@ -1392,7 +1343,6 @@ templates:
           one_of: [legion_scutum, aurum_gauntlets, oracles_braconi]
 
   Marsh_Murre:
-    id:         2580
     species:    bird
     skill_list: bird
     attributes:
@@ -1424,7 +1374,6 @@ templates:
         bird_egg:     0
 
   Mature_Treant:
-    id:         2587
     species:    treant
     skill_list: treant
     attributes:
@@ -1461,7 +1410,6 @@ templates:
         bag_of_wildgrass_seeds: 0
 
   Merrow_Shadowdancer:
-    id:         2627
     species:    merrow
     spell_list: beastmen_rdm
     skill_list: merrow
@@ -1484,7 +1432,6 @@ templates:
         type: [scripted]
 
   Merrow_Typhoondancer:
-    id:         2630
     species:    merrow
     skill_list: merrow
     attributes:
@@ -1506,7 +1453,6 @@ templates:
         type: [scripted]
 
   Mnejing:
-    id:      6125
     species: automaton
     attributes:
       combat:
@@ -1523,7 +1469,6 @@ templates:
     allegiance: player
 
   Moshdahn:
-    id:         2752
     species:    qutrub
     type:       [notorious]
     spell_list: beastmen_drk
@@ -1551,7 +1496,6 @@ templates:
         hp: 8333
 
   Mosshorn:
-    id:         2753
     species:    mosshorn
     skill_list: ram
     attributes:
@@ -1596,7 +1540,6 @@ templates:
         ram_horn: 0
 
   Oil_Slick_CM:
-    id:         2957
     species:    slime
     skill_list: slime_2
     attributes:
@@ -1621,7 +1564,6 @@ templates:
         vial_of_slime_oil: 0
 
   Orderly_Imp:
-    id:         3049
     species:    imp
     spell_list: imp
     skill_list: imp
@@ -1653,7 +1595,6 @@ templates:
         imp_wing: 0
 
   Peallaidh:
-    id:         3109
     species:    karakul
     type:       [notorious]
     skill_list: karakul
@@ -1682,7 +1623,6 @@ templates:
           item:   nightmare_gloves
 
   Puktrap:
-    id:         3224
     species:    flytrap
     skill_list: flytrap
     attributes:
@@ -1706,7 +1646,6 @@ templates:
         flytrap_leaf: 0
 
   Qiqirn_Mine:
-    id:      3258
     species: fortifications
     attributes:
       combat:
@@ -1726,7 +1665,6 @@ templates:
         type: [scripted]
 
   Qiqirn_Mireguide:
-    id:         3260
     species:    qiqirn
     skill_list: qiqirn
     attributes:
@@ -1756,7 +1694,6 @@ templates:
         qiqirn_sandbag: 0
 
   Qiqirn_Rock_Hound:
-    id:         3264
     species:    qiqirn
     skill_list: qiqirn
     attributes:
@@ -1789,7 +1726,6 @@ templates:
         qiqirn_sandbag: 0
 
   Ravin_Raven:
-    id:         3331
     species:    bird
     type:       [notorious]
     skill_list: bird
@@ -1811,7 +1747,6 @@ templates:
           item:   elm_log
 
   Reserve_Draugar_CM_blm:
-    id:           6575
     display_name: Reserve_Draugar
     species:      draugar
     spell_list:   beastmen_blm
@@ -1845,7 +1780,6 @@ templates:
         bone_chip: 0
 
   Reserve_Draugar_CM_thf:
-    id:           6576
     display_name: Reserve_Draugar
     species:      draugar
     skill_list:   bloody_bones_2
@@ -1878,7 +1812,6 @@ templates:
         bone_chip: 0
 
   Shedu:
-    id:         6758
     species:    khimaira
     type:       [notorious]
     skill_list: khimaira
@@ -1906,7 +1839,6 @@ templates:
         type: [scripted]
 
   Slough_Skua:
-    id:         5336
     species:    bird
     skill_list: bird
     attributes:
@@ -1938,7 +1870,6 @@ templates:
     content: abyssea
 
   Soulflayer:
-    id:         3704
     species:    soulflayer
     spell_list: undead
     skill_list: soulflayer
@@ -1971,7 +1902,6 @@ templates:
         soulflayer_robe:  0
 
   Spongilla_Fly:
-    id:         3738
     species:    fly
     skill_list: fly_1
     attributes:
@@ -1997,7 +1927,6 @@ templates:
         insect_wing: 0
 
   Suhur_Mas_fished:
-    id:           6767
     display_name: Suhur_Mas
     species:      pugil
     type:         [fished]
@@ -2023,7 +1952,6 @@ templates:
         handful_of_fish_scales:  0
 
   Thunder_Elemental:
-    id:         3912
     species:    thunder_elemental
     spell_list: elemental_thunder
     attributes:
@@ -2055,7 +1983,6 @@ templates:
           item:   lightning_cluster
 
   Treant_Sapling_AS_CM:
-    id:         6354
     species:    sapling
     skill_list: sapling
     attributes:
@@ -2074,7 +2001,6 @@ templates:
         respawn: 300
 
   Tyger:
-    id:      4063
     species: khimaira
     type:    [notorious]
     skills:
@@ -2130,7 +2056,6 @@ templates:
           one_of: [hachiryu_kote, enforcer, antares]
 
   Uran-Mafran:
-    id:      6121
     species: tarutaru
     attributes:
       combat:
@@ -2154,7 +2079,6 @@ templates:
     allegiance: player
 
   Vauxia_Fly:
-    id:         5337
     species:    fly
     skill_list: fly_1
     attributes:
@@ -2181,7 +2105,6 @@ templates:
     content: abyssea
 
   Verdelet:
-    id:         4221
     species:    imp
     spell_list: imp
     type:       [notorious]
@@ -2233,7 +2156,6 @@ templates:
           item:   muse_tariqah
 
   Water_Elemental:
-    id:         4309
     species:    water_elemental
     spell_list: elemental_water
     attributes:
@@ -2265,7 +2187,6 @@ templates:
           item:   water_cluster
 
   Wild_Karakul:
-    id:         4342
     species:    karakul
     skill_list: karakul
     attributes:
@@ -2293,7 +2214,6 @@ templates:
         sheep_tooth: 0
 
   Zikko:
-    id:         4503
     species:    imp
     spell_list: imp
     type:       [notorious]

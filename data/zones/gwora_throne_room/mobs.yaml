@@ -3,7 +3,6 @@
 templates:
 
   Bahamut:
-    id:         325
     species:    bahamut
     type:       [battlefield]
     spell_list: default_buff
@@ -28,7 +27,6 @@ templates:
         type: [scripted]
 
   Chaos_Gwora_Throne:
-    id:           3867
     display_name: Chaos
     species:      bahamut
     type:         [notorious]
@@ -48,7 +46,6 @@ templates:
         type: [scripted]
 
   Cornelia:
-    id:      6156
     species: humes
     attributes:
       combat:
@@ -63,7 +60,6 @@ templates:
     allegiance: player
 
   Dazbog_Gwora_Throne:
-    id:           6694
     display_name: Dazbog
     species:      meeble
     type:         [notorious]
@@ -83,7 +79,6 @@ templates:
     allegiance: player
 
   Dazbog_Gwora_Throne_2:
-    id:           6694
     display_name: Dazbog
     species:      meeble
     type:         [notorious]
@@ -102,7 +97,6 @@ templates:
         type: [scripted]
 
   Fickblix:
-    id:      6158
     species: goblin
     attributes:
       combat:
@@ -117,7 +111,6 @@ templates:
     allegiance: player
 
   Garazu-Horeizu:
-    id:      6152
     species: tarutaru
     type:    [battlefield]
     attributes:
@@ -136,7 +129,6 @@ templates:
         type: [scripted]
 
   Gloom_Phantom_Gwora_Throne:
-    id:           3869
     display_name: Gloom_Phantom
     species:      goblin
     type:         [notorious]
@@ -157,7 +149,6 @@ templates:
     allegiance: player
 
   Gloom_Phantom_Gwora_Throne_2:
-    id:           3869
     display_name: Gloom_Phantom
     species:      goblin
     type:         [notorious]
@@ -177,7 +168,6 @@ templates:
         type: [scripted]
 
   Gurebu-Ogurebu:
-    id:      6154
     species: tarutaru
     attributes:
       combat:
@@ -192,7 +182,6 @@ templates:
     allegiance: player
 
   Lehko_Habhoka:
-    id:      6157
     species: mithra
     attributes:
       combat:
@@ -207,7 +196,6 @@ templates:
     allegiance: player
 
   Magh_Bihu_Gwora_Throne:
-    id:           6080
     display_name: Magh_Bihu
     species:      citrullus
     type:         [notorious]
@@ -227,7 +215,6 @@ templates:
     allegiance: player
 
   Magh_Bihu_Gwora_Throne_2:
-    id:           6080
     display_name: Magh_Bihu
     species:      citrullus
     type:         [notorious]
@@ -246,7 +233,6 @@ templates:
         type: [scripted]
 
   Medada:
-    id:      6155
     species: tarutaru
     attributes:
       combat:
@@ -261,7 +247,6 @@ templates:
     allegiance: player
 
   Paragons_Gloam:
-    id:      6159
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -280,7 +265,6 @@ templates:
         type: [scripted]
 
   Profane_Circle:
-    id:      6153
     species: gyre
     type:    [battlefield]
     attributes:
@@ -299,7 +283,6 @@ templates:
         type: [scripted]
 
   Ragelise:
-    id:         3305
     species:    shadow
     type:       [notorious, battlefield]
     spell_list: beastmen_pld
@@ -326,7 +309,6 @@ templates:
     allegiance: player
 
   luzaf:
-    id:           5928
     display_name: Luzaf
     species:      elvaan
     attributes:

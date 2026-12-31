@@ -3,7 +3,6 @@
 templates:
 
   Gurfurlur_the_Menacing:
-    id:         7596
     species:    general
     type:       [battlefield]
     skill_list: troll_gurfurlur
@@ -31,7 +30,6 @@ templates:
         type: [scripted]
 
   Hilltroll_Elite_Guard:
-    id:         7594
     species:    heavy_troll
     type:       [battlefield]
     spell_list: beastmen_pld
@@ -56,7 +54,6 @@ templates:
         type: [scripted]
 
   Immortal_Flan:
-    id:         2063
     species:    flan
     type:       [notorious, battlefield]
     spell_list: beastmen_blm
@@ -86,7 +83,6 @@ templates:
         mp: 4200
 
   Karababa:
-    id:         2189
     species:    tarutaru
     type:       [battlefield]
     level:      [75, 75]
@@ -109,7 +105,6 @@ templates:
     allegiance: player
 
   Khimaira_13:
-    id:      2221
     species: khimaira
     type:    [battlefield]
     skills:
@@ -138,7 +133,6 @@ templates:
         type: [scripted]
 
   Pudding_Master:
-    id:         3219
     species:    flan
     type:       [battlefield]
     spell_list: beastmen_blm
@@ -160,7 +154,6 @@ templates:
         type: [scripted]
 
   Shamarhaan:
-    id:         3582
     species:    elvaan
     type:       [battlefield]
     skill_list: gowam
@@ -182,7 +175,6 @@ templates:
         hp: 1900
 
   Two-faced_Flan:
-    id:      4058
     species: flan
     type:    [notorious, battlefield]
     # Two-faced Flan from Happy Caster ISNM3000
@@ -233,7 +225,6 @@ templates:
         mp: 20000
 
   Valkeng:
-    id:         4123
     species:    automaton
     type:       [notorious, battlefield]
     spell_list: default_buff
@@ -260,7 +251,6 @@ templates:
         mp: 1300
 
   Watch_Wamoura:
-    id:         4307
     species:    wamouracampa
     type:       [battlefield]
     skill_list: wamouracampa_strech
@@ -288,7 +278,6 @@ templates:
         hp: 7200
 
   Woodtroll_Elite_Guard:
-    id:         7595
     species:    light_troll
     type:       [battlefield]
     skill_list: troll

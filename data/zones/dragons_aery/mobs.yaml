@@ -3,7 +3,6 @@
 templates:
 
   Bark_Tarantula:
-    id:         344
     species:    spider
     skill_list: spider
     attributes:
@@ -32,7 +31,6 @@ templates:
         spider_web:              0
 
   Darter:
-    id:         920
     species:    fly
     skill_list: fly_1
     attributes:
@@ -57,7 +55,6 @@ templates:
         insect_wing: 0
 
   Demonic_Pugil_fished:
-    id:           6783
     display_name: Demonic_Pugil
     species:      pugil
     type:         [fished]
@@ -83,7 +80,6 @@ templates:
         handful_of_fish_scales:  0
 
   Demonic_Rose:
-    id:         978
     species:    morbol
     skill_list: morbol
     attributes:
@@ -116,7 +112,6 @@ templates:
       steal: malboro_vine
 
   Fafnir:
-    id:         1280
     species:    black_wyrm
     type:       [notorious]
     skill_list: fafnir_wyrm
@@ -179,7 +174,6 @@ templates:
             earthen_abjuration_hands:  23
 
   Nidhogg:
-    id:         2840
     species:    black_wyrm
     type:       [notorious]
     skill_list: nidhogg_wyrm

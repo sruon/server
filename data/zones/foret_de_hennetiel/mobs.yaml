@@ -3,7 +3,6 @@
 templates:
 
   Bashful_Heartwing:
-    id:         5098
     species:    heartwing
     spell_list: beastmen_blm
     skill_list: heartwing
@@ -21,7 +20,6 @@ templates:
         respawn: 300
 
   Bellicose_Tarichuk:
-    id:         5097
     species:    eft
     skill_list: eft
     attributes:
@@ -50,7 +48,6 @@ templates:
         eft_skin:   0
 
   Blood_Toad:
-    id:         4898
     species:    toad
     skill_list: poroggo
     attributes:
@@ -75,7 +72,6 @@ templates:
         mp:  5000
 
   Broadleaf_Palm:
-    id:      4897
     species: unclassified
     type:    [event]
     attributes:
@@ -95,7 +91,6 @@ templates:
         mp:  5000
 
   Careening_Twitherym:
-    id:         5007
     species:    twitherym
     skill_list: twitherym
     attributes:
@@ -112,7 +107,6 @@ templates:
         respawn: 300
 
   Cinder_Crab:
-    id:         4895
     species:    crab
     type:       [notorious]
     skill_list: crab_3
@@ -137,7 +131,6 @@ templates:
         mp:  5000
 
   Craklaw_FdH:
-    id:         4886
     species:    craklaw
     type:       [notorious]
     skill_list: cracklaw
@@ -167,7 +160,6 @@ templates:
         mp:  5000
 
   Cunning_Craklaw:
-    id:         6372
     species:    craklaw
     type:       [notorious]
     skill_list: cracklaw
@@ -194,7 +186,6 @@ templates:
         type: [scripted]
 
   Delectable_Orobon:
-    id:         6915
     species:    orobon
     type:       [fished]
     skill_list: orobon
@@ -215,7 +206,6 @@ templates:
         type: [scripted]
 
   Divagating_Jagil:
-    id:         6917
     species:    pugil
     type:       [notorious]
     skill_list: pugil
@@ -237,7 +227,6 @@ templates:
         type: [scripted]
 
   Epigean_Leafkin:
-    id:         4965
     species:    leafkin
     skill_list: leafkin
     attributes:
@@ -253,7 +242,6 @@ templates:
         respawn: 300
 
   Faded_Craklaw:
-    id:         6916
     species:    craklaw
     type:       [notorious]
     skill_list: cracklaw
@@ -282,7 +270,6 @@ templates:
         type: [scripted]
 
   Famished_Jagil:
-    id:         6914
     species:    pugil
     type:       [fished]
     skill_list: pugil
@@ -302,7 +289,6 @@ templates:
         type: [scripted]
 
   Glutinous_Clot:
-    id:      4964
     species: clot
     attributes:
       combat:
@@ -319,7 +305,6 @@ templates:
         respawn: 300
 
   Gurgling_Crab:
-    id:         6913
     species:    crab
     type:       [fished]
     skill_list: crab_3
@@ -340,7 +325,6 @@ templates:
         type: [scripted]
 
   Hoary_Craklaw:
-    id:         5095
     species:    craklaw
     skill_list: cracklaw
     attributes:
@@ -369,7 +353,6 @@ templates:
         craklaw_pincer: 0
 
   Insidio:
-    id:         6920
     species:    orobon
     type:       [notorious]
     skill_list: cirein_croin_pre50
@@ -391,7 +374,6 @@ templates:
         type: [scripted]
 
   Krabakarpo:
-    id:         6919
     species:    crab
     type:       [notorious]
     skill_list: crab_3
@@ -415,7 +397,6 @@ templates:
         type: [scripted]
 
   Nerrivik:
-    id:         6918
     species:    orobon
     type:       [notorious]
     skill_list: cirein_croin_pre50
@@ -440,7 +421,6 @@ templates:
         type: [scripted]
 
   Numbing_Blossom:
-    id:      5013
     species: unclassified
     type:    [notorious]
     attributes:
@@ -461,7 +441,6 @@ templates:
         respawn: 300
 
   Perfidious_Crab:
-    id:         5096
     species:    crab
     skill_list: crab_3
     attributes:
@@ -494,7 +473,6 @@ templates:
         crab_shell:              0
 
   Phantasmagoric_Umbril:
-    id:         4970
     species:    umbril
     skill_list: umbril
     attributes:
@@ -529,7 +507,6 @@ templates:
         jar_of_umbril_ooze: 0
 
   Primordial_Orobon:
-    id:         4973
     species:    orobon
     skill_list: orobon
     attributes:
@@ -558,7 +535,6 @@ templates:
         chunk_of_orobon_meat: 0
 
   Primrose_Jagil:
-    id:         4768
     species:    pugil
     skill_list: jagil
     attributes:
@@ -580,7 +556,6 @@ templates:
         mp:  5000
 
   Pungent_Patricia:
-    id:         6921
     species:    morbol
     type:       [notorious]
     skill_list: morbol
@@ -603,7 +578,6 @@ templates:
         type: [scripted]
 
   Riverwashed_Toad:
-    id:      5093
     species: toad
     attributes:
       combat:
@@ -619,7 +593,6 @@ templates:
         respawn: 300
 
   Scummy_Slug:
-    id:         4969
     species:    slug
     skill_list: slug
     attributes:
@@ -648,7 +621,6 @@ templates:
         slug_eye: 0
 
   Sere_Stump:
-    id:      4893
     species: unclassified
     type:    [notorious]
     attributes:
@@ -667,7 +639,6 @@ templates:
         mp:  5000
 
   Shrouded_Obdella:
-    id:         4916
     species:    leech
     skill_list: leech_1
     attributes:
@@ -687,7 +658,6 @@ templates:
         respawn: 300
 
   Skinsipper_Chigoe:
-    id:      4971
     species: djigga
     roam:    [stealth]
     attributes:
@@ -715,7 +685,6 @@ templates:
           item:   zaffre_yggrete_rock
 
   Tchakka:
-    id:         4925
     species:    rockfin
     skill_list: achuka
     attributes:
@@ -735,7 +704,6 @@ templates:
         mp: 9999
 
   Treefrost_Gefyrst:
-    id:         4972
     species:    gefyrst
     spell_list: elemental_ice
     attributes:
@@ -756,7 +724,6 @@ templates:
         mp: 500
 
   Vampire_Leech:
-    id:         4966
     species:    leech
     skill_list: leech_1
     attributes:
@@ -784,7 +751,6 @@ templates:
         vial_of_bird_blood:     0
 
   Velkk_Destructeur:
-    id:         4968
     species:    red_velkk
     skill_list: velkk
     attributes:
@@ -813,7 +779,6 @@ templates:
         velkk_mask:     0
 
   Velkk_Sage:
-    id:         4967
     species:    blue_velkk
     spell_list: beastmen_whm
     skill_list: velkk
@@ -844,7 +809,6 @@ templates:
         velkk_mask:     0
 
   Vorst_Gnat:
-    id:         4974
     species:    midge
     skill_list: gnat
     attributes:
@@ -871,7 +835,6 @@ templates:
         gnat_wing: 0
 
   Wetlands_Orobon:
-    id:         4894
     species:    orobon
     type:       [notorious]
     skill_list: orobon
@@ -894,7 +857,6 @@ templates:
         mp:  5000
 
   Zoldeff_Jagil:
-    id:         5094
     species:    pugil
     skill_list: jagil
     attributes:
@@ -926,7 +888,6 @@ templates:
         handful_of_fish_scales:  0
 
   Zoldeff_Jagil_Small:
-    id:           7260
     display_name: Zoldeff_Jagil
     species:      pugil
     skill_list:   jagil

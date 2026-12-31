@@ -3,7 +3,6 @@
 templates:
 
   Andhrimnir:
-    id:      133
     species: corse
     type:    [notorious, battlefield]
     spells:
@@ -47,7 +46,6 @@ templates:
         hp: 85000
 
   Angantyr:
-    id:         137
     species:    kindred
     type:       [notorious]
     skill_list: einherjar_demon
@@ -75,7 +73,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Ariri_Samariri:
-    id:         234
     species:    red_poroggo
     type:       [notorious, battlefield]
     spell_list: ariri_samariri
@@ -115,7 +112,6 @@ templates:
         hp: 95000
 
   Audhumbla:
-    id:         283
     species:    buffalo
     type:       [notorious]
     skill_list: buffalo
@@ -144,7 +140,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Balrahn:
-    id:         334
     species:    ephramadian
     type:       [notorious, battlefield]
     spell_list: balrahn
@@ -170,7 +165,6 @@ templates:
         hp: 77000
 
   Barri:
-    id:         351
     species:    kindred
     type:       [notorious]
     skill_list: einherjar_demon
@@ -198,7 +192,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Battlemite:
-    id:         367
     species:    diremite
     type:       [notorious]
     skill_list: diremite
@@ -228,7 +221,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Berserkr_blm:
-    id:           7081
     display_name: Berserkr
     species:      kindred
     type:         [notorious]
@@ -259,7 +251,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Berserkr_drk:
-    id:           7082
     display_name: Berserkr
     species:      kindred
     type:         [notorious]
@@ -290,7 +281,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Berserkr_war:
-    id:           397
     display_name: Berserkr
     species:      kindred
     type:         [notorious]
@@ -319,7 +309,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Brami:
-    id:         521
     species:    kindred
     type:       [notorious]
     spell_list: einherjar_drk
@@ -349,7 +338,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Brunhilde:
-    id:         547
     species:    valkyr
     type:       [called, battlefield]
     skill_list: fomor_1
@@ -374,7 +362,6 @@ templates:
         hp: 12500
 
   Bugard-X:
-    id:         558
     species:    bugard
     type:       [notorious]
     skill_list: bugard
@@ -402,7 +389,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Bui:
-    id:         571
     species:    kindred
     type:       [notorious]
     spell_list: einherjar_blm
@@ -432,7 +418,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Chigoe_einherjar:
-    id:           7074
     display_name: Chigoe
     species:      chigoe
     type:         [notorious]
@@ -462,7 +447,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Corrupt_Einherjar:
-    id:      800
     species: taurus
     type:    [notorious]
     skills:
@@ -502,7 +486,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Craven_Einherjar:
-    id:      829
     species: ghost
     type:    [notorious]
     spells:
@@ -555,7 +538,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Craven_Einherjar_bhoot:
-    id:           7075
     display_name: Craven_Einherjar
     species:      bhoot
     type:         [notorious]
@@ -599,7 +581,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Dark_Elemental_einherjar:
-    id:           7079
     display_name: Dark_Elemental
     species:      dark_elemental
     type:         [notorious]
@@ -641,7 +622,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Dendainsonne:
-    id:         998
     species:    behemoth
     type:       [notorious, battlefield]
     skill_list: behemoth
@@ -668,7 +648,6 @@ templates:
         hp: 70000
 
   Djigga:
-    id:      1071
     species: djigga
     type:    [notorious]
     attributes:
@@ -696,7 +675,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Djigga_2:
-    id:           1071
     display_name: Djigga
     species:      djigga
     type:         [notorious]
@@ -721,7 +699,6 @@ templates:
         hp: 900
 
   Einherjar_Brei:
-    id:         1187
     species:    slime
     type:       [notorious]
     skill_list: slime_2
@@ -749,7 +726,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Einherjar_Eater:
-    id:         1188
     species:    worm
     type:       [notorious]
     roam:       [worm]
@@ -779,7 +755,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Experimental_Poroggo:
-    id:         1273
     species:    green_poroggo
     type:       [notorious]
     spell_list: einherjar_blm
@@ -809,7 +784,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Flames_of_Muspelheim:
-    id:         1356
     species:    cluster
     type:       [notorious]
     skill_list: cluster_1
@@ -837,7 +811,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Freke:
-    id:         1422
     species:    cerberus
     type:       [notorious, battlefield]
     skill_list: freke
@@ -872,7 +845,6 @@ templates:
         hp: 80000
 
   Gardsvor:
-    id:         1459
     species:    spider
     type:       [notorious]
     skill_list: spider
@@ -900,7 +872,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Gerhilde:
-    id:         1499
     species:    valkyr
     type:       [called, battlefield]
     skill_list: fomor_1
@@ -925,7 +896,6 @@ templates:
         hp: 12500
 
   Gorgimera:
-    id:         1769
     species:    khimaira
     type:       [notorious, battlefield]
     skill_list: gorgimera
@@ -953,7 +923,6 @@ templates:
         hp: 98000
 
   Grimgerde:
-    id:         1815
     species:    valkyr
     type:       [called, battlefield]
     skill_list: fomor_1
@@ -978,7 +947,6 @@ templates:
         hp: 12500
 
   Hadding_the_Elder:
-    id:         1870
     species:    kindred
     type:       [notorious]
     spell_list: einherjar_blm
@@ -1007,7 +975,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Hadding_the_Younger:
-    id:         1871
     species:    kindred
     type:       [notorious]
     spell_list: einherjar_drk
@@ -1036,7 +1003,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Hafgygr:
-    id:         1873
     species:    scorpion
     type:       [notorious]
     skill_list: scorpion
@@ -1064,7 +1030,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Hakenmann:
-    id:         1876
     species:    orobon
     type:       [notorious, battlefield]
     skill_list: orobon
@@ -1089,7 +1054,6 @@ templates:
         hp: 105000
 
   Hazhalm_Bat:
-    id:      1905
     species: bat
     type:    [notorious]
     skills:
@@ -1119,7 +1083,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Hazhalm_Bats:
-    id:         1906
     species:    bat
     type:       [notorious]
     skill_list: bats
@@ -1147,7 +1110,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Hazhalm_Leech:
-    id:         1907
     species:    leech
     type:       [notorious]
     skill_list: leech_1
@@ -1175,7 +1137,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Heithrun:
-    id:      1916
     species: karakul
     type:    [notorious]
     attributes:
@@ -1198,7 +1159,6 @@ templates:
         hp: 5250
 
   Helmwige:
-    id:         1927
     species:    valkyr
     type:       [called, battlefield]
     spell_list: beastmen_pld
@@ -1223,7 +1183,6 @@ templates:
         hp: 12500
 
   Hervarth:
-    id:         1936
     species:    kindred
     type:       [notorious]
     skill_list: einherjar_demon
@@ -1251,7 +1210,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Hildesvini:
-    id:         1944
     species:    marid
     type:       [notorious, battlefield]
     skill_list: marid_1
@@ -1276,7 +1234,6 @@ templates:
         hp: 95000
 
   Himinrjot:
-    id:      1957
     species: buffalo
     type:    [notorious, battlefield]
     skills:
@@ -1306,7 +1263,6 @@ templates:
         hp: 85000
 
   Hjorvarth:
-    id:         1962
     species:    kindred
     type:       [notorious]
     spell_list: einherjar_blm
@@ -1336,7 +1292,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Hraesvelg:
-    id:         1996
     species:    manticore
     type:       [notorious, battlefield]
     skill_list: manticore
@@ -1361,7 +1316,6 @@ templates:
         hp: 110000
 
   Hrani:
-    id:         1997
     species:    kindred
     type:       [notorious]
     spell_list: einherjar_drk
@@ -1391,7 +1345,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Hrungnir:
-    id:         1999
     species:    golem
     type:       [notorious, battlefield]
     skill_list: hrungnir
@@ -1416,7 +1369,6 @@ templates:
         hp: 53000
 
   Hrungnir_clone:
-    id:           7086
     display_name: Hrungnir
     species:      golem
     type:         [notorious, battlefield]
@@ -1450,7 +1402,6 @@ templates:
         hp: 53000
 
   Huginn:
-    id:      2004
     species: bird
     type:    [notorious]
     attributes:
@@ -1474,7 +1425,6 @@ templates:
         hp: 5250
 
   Hyndla:
-    id:      2037
     species: hound
     type:    [notorious]
     attributes:
@@ -1502,7 +1452,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Idun:
-    id:         2049
     species:    bhoot
     type:       [notorious]
     spell_list: undead
@@ -1532,7 +1481,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Infected_Wamoura:
-    id:         2076
     species:    wamoura
     type:       [notorious]
     skill_list: wamoura
@@ -1560,7 +1508,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Liquified_Einherjar:
-    id:      2422
     species: flan
     type:    [notorious]
     spells:
@@ -1614,7 +1561,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Logi:
-    id:      7083
     species: bomb
     type:    [notorious]
     spells:  [enfire, fire_iv, firaga_iii, flare, burn, blaze_spikes]
@@ -1646,7 +1592,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Logi_grow:
-    id:           2430
     display_name: Logi
     species:      bomb
     type:         [notorious]
@@ -1682,7 +1627,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Manticore-X:
-    id:      2555
     species: manticore
     type:    [notorious]
     skills:
@@ -1718,7 +1662,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Margygr:
-    id:      2561
     species: ahriman
     type:    [notorious]
     spells:
@@ -1772,7 +1715,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Marid-X:
-    id:         2563
     species:    marid
     type:       [notorious]
     skill_list: marid_1
@@ -1800,7 +1742,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Mokkuralfi:
-    id:      2716
     species: flan
     type:    [notorious, battlefield]
     spells:
@@ -1851,7 +1792,6 @@ templates:
         hp: 95000
 
   Morbol_Emperor:
-    id:      2744
     species: morbol
     type:    [notorious, battlefield]
     skills:
@@ -1881,7 +1821,6 @@ templates:
         hp: 90000
 
   Motsognir:
-    id:      2756
     species: dvergr
     type:    [notorious, battlefield]
     spells:
@@ -1938,7 +1877,6 @@ templates:
         hp: 100000
 
   Muninn:
-    id:      2771
     species: bird
     type:    [notorious]
     skills:
@@ -1964,7 +1902,6 @@ templates:
         hp: 5250
 
   Nickur:
-    id:         2838
     species:    doomed
     type:       [notorious]
     skill_list: doomed
@@ -1997,7 +1934,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Nihhus:
-    id:         2879
     species:    wivre
     type:       [notorious, battlefield]
     skill_list: nihhus
@@ -2020,7 +1956,6 @@ templates:
         hp: 105000
 
   Odin:
-    id:         2941
     species:    odin
     type:       [battlefield]
     spell_list: beastmen_drk
@@ -2056,7 +1991,6 @@ templates:
           one_of: [hofud, valkyries_fork, valhalla_helm, valhalla_breastplate]
 
   Odins_Fool:
-    id:         2942
     species:    imp
     spell_list: imp
     type:       [notorious]
@@ -2090,7 +2024,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Odins_Jester:
-    id:         2943
     species:    imp
     spell_list: imp
     type:       [notorious]
@@ -2124,7 +2057,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Ormr:
-    id:      3054
     species: dragon
     type:    [notorious]
     skills:
@@ -2155,7 +2087,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Ortlinde:
-    id:         3062
     species:    valkyr
     type:       [called, battlefield]
     spell_list: beastmen_pld
@@ -2180,7 +2111,6 @@ templates:
         hp: 12500
 
   Reifnir:
-    id:         3349
     species:    kindred
     type:       [notorious]
     spell_list: einherjar_blm
@@ -2210,7 +2140,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Rossweisse:
-    id:         3394
     species:    valkyr
     type:       [called, battlefield]
     skill_list: fomor_1
@@ -2235,7 +2164,6 @@ templates:
         hp: 12500
 
   Rossweisse_Large:
-    id:           7270
     display_name: Rossweisse
     species:      valkyr
     type:         [called, battlefield]
@@ -2260,7 +2188,6 @@ templates:
         hp: 12500
 
   Rotting_Huskarl_blm:
-    id:           7076
     display_name: Rotting_Huskarl
     species:      skeleton
     type:         [notorious]
@@ -2316,7 +2243,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Rotting_Huskarl_drk:
-    id:           7077
     display_name: Rotting_Huskarl
     species:      skeleton
     type:         [notorious]
@@ -2366,7 +2292,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Rotting_Huskarl_thf:
-    id:           7078
     display_name: Rotting_Huskarl
     species:      skeleton
     type:         [notorious]
@@ -2397,7 +2322,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Rotting_Huskarl_war:
-    id:           3397
     display_name: Rotting_Huskarl
     species:      skeleton
     type:         [notorious]
@@ -2426,7 +2350,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Saehrimnir:
-    id:      3436
     species: tiger
     type:    [notorious]
     skills:
@@ -2455,7 +2378,6 @@ templates:
         hp: 5250
 
   Schwertleite:
-    id:         3499
     species:    valkyr
     type:       [called, battlefield]
     skill_list: fomor_1
@@ -2479,7 +2401,6 @@ templates:
         hp: 12500
 
   Schwertleite_Large:
-    id:           7271
     display_name: Schwertleite
     species:      fomor
     type:         [called, battlefield]
@@ -2504,7 +2425,6 @@ templates:
         hp: 12500
 
   Siegrune:
-    id:         3622
     species:    valkyr
     type:       [called, battlefield]
     skill_list: fomor_1
@@ -2529,7 +2449,6 @@ templates:
         hp: 12500
 
   Siegrune_Large:
-    id:           7269
     display_name: Siegrune
     species:      fomor
     type:         [called, battlefield]
@@ -2554,7 +2473,6 @@ templates:
         hp: 12500
 
   Sjokrakjen:
-    id:         3641
     species:    sea_monk
     type:       [notorious]
     skill_list: sea_monk
@@ -2583,7 +2501,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Soulflayer_einherjar:
-    id:           7080
     display_name: Soulflayer
     species:      soulflayer
     type:         [notorious]
@@ -2641,7 +2558,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Stoorworm:
-    id:         3782
     species:    hydra
     type:       [notorious, battlefield]
     skill_list: hydra
@@ -2688,7 +2604,6 @@ templates:
         hp: 82000
 
   Tanngrisnir:
-    id:      3842
     species: dragon
     type:    [notorious, battlefield]
     skills:
@@ -2720,7 +2635,6 @@ templates:
         hp: 88000
 
   Tind:
-    id:         3921
     species:    kindred
     type:       [notorious]
     spell_list: einherjar_drk
@@ -2750,7 +2664,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Tyrfing:
-    id:         4069
     species:    kindred
     type:       [notorious]
     skill_list: einherjar_demon
@@ -2778,7 +2691,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Utgarth_Bat:
-    id:         4109
     species:    bat
     type:       [notorious]
     skill_list: bat_cop
@@ -2807,7 +2719,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Utgarth_Bats:
-    id:      4110
     species: flock_bat
     type:    [notorious]
     skills:
@@ -2840,7 +2751,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Utgarth_Leech:
-    id:         4111
     species:    leech
     type:       [notorious]
     skill_list: leech_1
@@ -2868,7 +2778,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Vampyr_Bats:
-    id:         4128
     species:    flock_bat
     type:       [notorious]
     skill_list: bats
@@ -2891,7 +2800,6 @@ templates:
         hp: 6000
 
   Vampyr_Dog:
-    id:         4129
     species:    hound
     type:       [notorious]
     skill_list: hound_2
@@ -2920,7 +2828,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Vampyr_Jarl:
-    id:      4130
     species: vampyr
     type:    [notorious, battlefield]
     spells:
@@ -2959,7 +2866,6 @@ templates:
         hp: 50000
 
   Vampyr_Wolf:
-    id:         4131
     species:    hound
     type:       [notorious]
     skill_list: hound_2
@@ -2982,7 +2888,6 @@ templates:
         hp: 6000
 
   Vanquished_Einherjar_blm:
-    id:           4201
     display_name: Vanquished_Einherjar
     species:      draugar
     type:         [notorious]
@@ -3038,7 +2943,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Vanquished_Einherjar_drk:
-    id:           7085
     display_name: Vanquished_Einherjar
     species:      draugar
     type:         [notorious]
@@ -3091,7 +2995,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Vanquished_Einherjar_thf:
-    id:           7084
     display_name: Vanquished_Einherjar
     species:      draugar
     type:         [notorious]
@@ -3125,7 +3028,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Waldgeist:
-    id:      4276
     species: hecteye
     type:    [notorious]
     spells:
@@ -3180,7 +3082,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Waltraute:
-    id:         4279
     species:    valkyr
     type:       [called, battlefield]
     skill_list: fomor_1
@@ -3205,7 +3106,6 @@ templates:
         hp: 12500
 
   Winebibber:
-    id:         4352
     species:    clot
     type:       [notorious]
     skill_list: clot
@@ -3250,7 +3150,6 @@ templates:
           item:   page_from_balrahns_reflections
 
   Wivre-X:
-    id:      4356
     species: wivre
     type:    [notorious]
     skills:

@@ -3,7 +3,6 @@
 templates:
 
   Air_Elemental:
-    id:         71
     species:    air_elemental
     spell_list: elemental_air
     attributes:
@@ -35,7 +34,6 @@ templates:
           item:   wind_cluster
 
   Airi:
-    id:         70
     species:    ghost
     type:       [notorious]
     spell_list: undead
@@ -61,7 +59,6 @@ templates:
         mp: 15000
 
   Bahamut:
-    id:         325
     species:    bahamut
     type:       [battlefield]
     spell_list: default_buff
@@ -89,7 +86,6 @@ templates:
         mp: 15000
 
   Bahamut_2:
-    id:           325
     display_name: Bahamut
     species:      bahamut
     type:         [battlefield]
@@ -148,7 +144,6 @@ templates:
             divine_log:          25
 
   Blazedrake:
-    id:         4530
     species:    wyvern
     skill_list: wyvern
     attributes:
@@ -180,7 +175,6 @@ templates:
     content: abyssea
 
   Book_Browser_Bokabraq:
-    id:      503
     species: moblin
     # Book Browser Bokabraq (BLM) Go! Go! Gobmuffin!
     spells:
@@ -226,7 +220,6 @@ templates:
         type: [scripted]
 
   Boroka:
-    id:         513
     species:    hippogryph
     type:       [notorious]
     spell_list: beastmen_brd
@@ -271,7 +264,6 @@ templates:
           item:   boroka_earring
 
   Chemical_Cook_Chemachiq:
-    id:      708
     species: moblin
     # Chemical Cook Chemachiq (WHM) Go! Go! Gobmuffin!
     spells:
@@ -313,7 +305,6 @@ templates:
         type: [scripted]
 
   Earth_Elemental:
-    id:         1160
     species:    earth_elemental
     spell_list: elemental_earth
     attributes:
@@ -347,7 +338,6 @@ templates:
           item:   earth_cluster
 
   Ignidrake:
-    id:         2051
     species:    wyvern
     skill_list: wyvern
     attributes:
@@ -377,7 +367,6 @@ templates:
         handful_of_wyvern_scales: 0
 
   Imdugud:
-    id:         2060
     species:    hippogryph
     type:       [notorious]
     skill_list: hippogryph_nm
@@ -415,7 +404,6 @@ templates:
           item:   heavy_lance
 
   Iruci:
-    id:         2105
     species:    skeleton
     type:       [notorious]
     spell_list: undead
@@ -441,7 +429,6 @@ templates:
         mp: 15000
 
   Jormungand_bv2:
-    id:           7552
     display_name: Jormungand
     species:      blue_wyrm
     type:         [notorious]
@@ -470,7 +457,6 @@ templates:
         mp: 15000
 
   Lesser_Roc:
-    id:         2399
     species:    roc
     skill_list: giant_bird
     attributes:
@@ -500,7 +486,6 @@ templates:
         giant_bird_feather: 0
 
   Lunantishee:
-    id:         2452
     species:    morbol
     skill_list: morbol
     attributes:
@@ -531,7 +516,6 @@ templates:
       steal: malboro_vine
 
   Nimbus_Hippogryph:
-    id:         2882
     species:    hippogryph
     skill_list: hippogryph
     attributes:
@@ -568,7 +552,6 @@ templates:
         hippogryph_tailfeather: 0
 
   Nitro_Cluster:
-    id:         2891
     species:    cluster
     skill_list: cluster_1
     attributes:
@@ -599,7 +582,6 @@ templates:
       steal: cluster_core
 
   Ouryu_bv2:
-    id:           7554
     display_name: Ouryu
     species:      earth_wyrm
     type:         [notorious, battlefield]
@@ -629,7 +611,6 @@ templates:
         mp: 15000
 
   Pey:
-    id:         3124
     species:    skeleton
     type:       [notorious]
     skill_list: skeleton
@@ -652,7 +633,6 @@ templates:
         hp: 1900
 
   Pyrodrake:
-    id:         3242
     species:    wyvern
     skill_list: wyvern
     attributes:
@@ -680,7 +660,6 @@ templates:
         handful_of_wyvern_scales: 0
 
   Spell_Spitter_Spilospok:
-    id:      3725
     species: moblin
     skills:
       - smokebomb_1
@@ -705,7 +684,6 @@ templates:
         type: [scripted]
 
   Strato_Hippogryph:
-    id:         3783
     species:    hippogryph
     skill_list: hippogryph
     attributes:
@@ -742,7 +720,6 @@ templates:
         hippogryph_tailfeather: 0
 
   Thunder_Elemental:
-    id:         3912
     species:    thunder_elemental
     spell_list: elemental_thunder
     attributes:
@@ -774,7 +751,6 @@ templates:
           item:   lightning_cluster
 
   Tiamat_bv2:
-    id:           7551
     display_name: Tiamat
     species:      orange_wyrm
     type:         [notorious]
@@ -803,7 +779,6 @@ templates:
         mp: 15000
 
   Unstable_Cluster:
-    id:         4102
     species:    cluster
     type:       [notorious]
     skill_list: cluster_1
@@ -837,7 +812,6 @@ templates:
           item:   cluster_arm
 
   Vrtra_bv2:
-    id:           7553
     display_name: Vrtra
     species:      black_wyrm
     type:         [notorious]
@@ -876,7 +850,6 @@ templates:
         mp: 15000
 
   Water_Elemental:
-    id:         4309
     species:    water_elemental
     spell_list: elemental_water
     attributes:
@@ -910,7 +883,6 @@ templates:
           item:   water_cluster
 
   Ziryu:
-    id:         4507
     species:    worm
     type:       [battlefield]
     roam:       [worm]

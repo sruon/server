@@ -3,7 +3,6 @@
 templates:
 
   Angler_Orobon:
-    id:      139
     species: orobon
     type:    [battlefield]
     skills:
@@ -32,7 +31,6 @@ templates:
         hp: 12800
 
   Arrapago_Leech:
-    id:         255
     species:    leech
     type:       [fished, battlefield]
     skill_list: leech_1
@@ -52,7 +50,6 @@ templates:
         type: [scripted]
 
   Gessho:
-    id:         1506
     species:    yagudo
     type:       [notorious, battlefield, event]
     spell_list: beastmen_nin
@@ -76,7 +73,6 @@ templates:
         type: [scripted]
 
   Gessho_2:
-    id:           1506
     display_name: Gessho
     species:      yagudo
     type:         [notorious, battlefield, event]
@@ -103,7 +99,6 @@ templates:
         hp: 2000
 
   Giant_Orobon:
-    id:         1534
     species:    orobon
     type:       [fished, battlefield]
     skill_list: orobon
@@ -133,7 +128,6 @@ templates:
         chunk_of_orobon_meat: 0
 
   Imp_Bandsman:
-    id:         2071
     species:    imp
     spell_list: imp
     type:       [battlefield]
@@ -163,7 +157,6 @@ templates:
         hp: 8000
 
   Imp_Bandsman_2:
-    id:           2071
     display_name: Imp_Bandsman
     species:      imp
     spell_list:   imp
@@ -193,7 +186,6 @@ templates:
         hp: 1400
 
   Lahama_fished:
-    id:           4813
     display_name: Lahama
     species:      sea_monk
     type:         [fished, battlefield]
@@ -214,7 +206,6 @@ templates:
         type: [scripted]
 
   Lamia_Exon_BLM:
-    id:           7592
     display_name: Lamia_Exon
     species:      lamiae
     type:         [battlefield]
@@ -237,7 +228,6 @@ templates:
         type: [scripted]
 
   Lamia_Exon_COR:
-    id:           7593
     display_name: Lamia_Exon
     species:      lamiae
     type:         [battlefield]
@@ -259,7 +249,6 @@ templates:
         type: [scripted]
 
   Llamhigyn_Y_Dwr:
-    id:         2426
     species:    doomed
     type:       [fished, battlefield]
     skill_list: doomed
@@ -290,7 +279,6 @@ templates:
         undead_skin: 0
 
   Medusa:
-    id:         7591
     species:    medusa
     type:       [battlefield]
     skill_list: medusa
@@ -318,7 +306,6 @@ templates:
         type: [scripted]
 
   Qultada:
-    id:         3292
     species:    elvaan
     type:       [battlefield]
     skill_list: gowam
@@ -340,7 +327,6 @@ templates:
         hp: 1925
 
   Talacca_Clot:
-    id:         3840
     species:    clot
     type:       [fished, battlefield]
     skill_list: clot
@@ -358,7 +344,6 @@ templates:
         type: [scripted]
 
   Valkeng:
-    id:         4123
     species:    automaton
     type:       [notorious, battlefield]
     spell_list: default_no_buff
@@ -391,7 +376,6 @@ templates:
         mp: 13200
 
   Valkeng_Large:
-    id:           7288
     display_name: Valkeng
     species:      automaton
     type:         [notorious, battlefield]
@@ -414,7 +398,6 @@ templates:
         type: [scripted]
 
   Wootzshell_fished:
-    id:         6370
     species:    crab
     type:       [fished, battlefield]
     skill_list: crab_3

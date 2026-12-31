@@ -3,7 +3,6 @@
 templates:
 
   Apex_Jagil:
-    id:         5393
     species:    pugil
     skill_list: jagil
     attributes:
@@ -20,7 +19,6 @@ templates:
         respawn: 300
 
   Apex_Toad:
-    id:      5399
     species: toad
     attributes:
       combat:
@@ -39,7 +37,6 @@ templates:
         respawn: 300
 
   Bergschrund_Gefyrst:
-    id:         6697
     species:    gefyrst
     spell_list: elemental_ice
     attributes:
@@ -58,7 +55,6 @@ templates:
         respawn: 600
 
   Bound_Twitherym:
-    id:         6339
     species:    twitherym
     skill_list: twitherym
     attributes:
@@ -78,7 +74,6 @@ templates:
         respawn: 300
 
   Calcined_Umbril:
-    id:         6703
     species:    umbril
     skill_list: umbril
     attributes:
@@ -101,7 +96,6 @@ templates:
         mp: 9999
 
   Chrysoberyl_Jagil:
-    id:         6942
     species:    pugil
     skill_list: pugil
     attributes:
@@ -119,7 +113,6 @@ templates:
         type: [scripted]
 
   Cliffclinger_Toad:
-    id:      4989
     species: toad
     attributes:
       render:
@@ -132,7 +125,6 @@ templates:
         respawn: 600
 
   Cowll_Hippogryph:
-    id:         5475
     species:    hippogryph
     type:       [notorious]
     skill_list: hippogryph
@@ -160,7 +152,6 @@ templates:
         type: [scripted]
 
   Depthdiver_Bats:
-    id:         6442
     species:    flock_bat
     skill_list: bats
     attributes:
@@ -182,7 +173,6 @@ templates:
         respawn: 600
 
   Draftrider_Bat:
-    id:         6477
     species:    bat
     skill_list: bat
     attributes:
@@ -201,7 +191,6 @@ templates:
         type: [scripted]
 
   Drusy_Twitherym:
-    id:         6340
     species:    twitherym
     skill_list: twitherym
     attributes:
@@ -222,7 +211,6 @@ templates:
         respawn: 600
 
   Dullahan_generic:
-    id:         5250
     species:    dullahan
     skill_list: dullahan
     attributes:
@@ -241,7 +229,6 @@ templates:
         respawn: 300
 
   Grimfang_Bat:
-    id:         6476
     species:    bat
     skill_list: bat
     attributes:
@@ -261,7 +248,6 @@ templates:
         respawn: 600
 
   Knotted_Root_DG_WG:
-    id:           6711
     display_name: Knotted_Root
     species:      unclassified
     type:         [event]
@@ -280,7 +266,6 @@ templates:
         type: [scripted]
 
   Malodorous_Tarichuk:
-    id:         5640
     species:    eft
     skill_list: eft
     attributes:
@@ -298,7 +283,6 @@ templates:
         respawn: 300
 
   Metalcruncher_Worm:
-    id:         6421
     species:    morion
     roam:       [worm]
     spell_list: worm
@@ -321,7 +305,6 @@ templates:
         respawn: 600
 
   Nesting_Hippogryph:
-    id:         6479
     species:    hippogryph
     skill_list: hippogryph
     attributes:
@@ -341,7 +324,6 @@ templates:
         respawn: 300
 
   Pestiferous_Acuex:
-    id:         6381
     species:    acuex
     skill_list: bloated_acuex
     attributes:
@@ -360,7 +342,6 @@ templates:
         respawn: 300
 
   Powdery_Snoll:
-    id:         6603
     species:    snoll
     skill_list: snoll
     attributes:
@@ -380,7 +361,6 @@ templates:
         respawn: 600
 
   Schorl_Umbril:
-    id:         6706
     species:    umbril
     type:       [notorious]
     skill_list: umbril
@@ -408,7 +388,6 @@ templates:
         respawn: 300
 
   Serac_Rabbit:
-    id:         5358
     species:    rabbit
     skill_list: rabbit
     attributes:
@@ -428,7 +407,6 @@ templates:
         respawn: 600
 
   Slabspitter_Jagil:
-    id:         5756
     species:    pugil
     skill_list: jagil
     attributes:
@@ -446,7 +424,6 @@ templates:
         respawn: 300
 
   Soundsplitter_Bat:
-    id:         6478
     species:    bat
     skill_list: bat
     attributes:
@@ -463,7 +440,6 @@ templates:
         respawn: 300
 
   Spinescent_Protuberance:
-    id:      6714
     species: unclassified
     attributes:
       combat:
@@ -483,7 +459,6 @@ templates:
         respawn: 600
 
   Stonesoftener_Acuex:
-    id:           6382
     display_name: Bloated_Acuex
     species:      acuex
     skill_list:   bloated_acuex
@@ -504,7 +479,6 @@ templates:
         type: [scripted]
 
   Talus_Tarichuk:
-    id:         6808
     species:    eft
     skill_list: eft
     attributes:
@@ -522,7 +496,6 @@ templates:
         respawn: 600
 
   Touched_Gefyrst:
-    id:         6698
     species:    gefyrst
     spell_list: beastmen_rdm
     attributes:
@@ -545,7 +518,6 @@ templates:
         mp: 9999
 
   Velkk_Abyssal:
-    id:         5217
     species:    blue_velkk
     skill_list: velkk
     attributes:
@@ -567,7 +539,6 @@ templates:
         respawn: 600
 
   Velkk_Junglemancer:
-    id:         5220
     species:    blue_velkk
     spell_list: beastmen_whm
     skill_list: velkk
@@ -592,7 +563,6 @@ templates:
         mp: 5000
 
   Velkk_Mindmelter:
-    id:         5218
     species:    red_velkk
     spell_list: beastmen_whm
     skill_list: velkk
@@ -617,7 +587,6 @@ templates:
         mp: 5000
 
   Velkk_Tearlicker:
-    id:         5219
     species:    blue_velkk
     skill_list: velkk
     attributes:
@@ -639,7 +608,6 @@ templates:
         respawn: 600
 
   Wheezing_Acuex:
-    id:         4752
     species:    acuex
     skill_list: bloated_acuex
     attributes:

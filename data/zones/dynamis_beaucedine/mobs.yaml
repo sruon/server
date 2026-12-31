@@ -3,7 +3,6 @@
 templates:
 
   Adamantking_Effigy:
-    id:         43
     species:    quadav_statue
     skill_list: dynamis_statue_quadav
     attributes:
@@ -41,7 +40,6 @@ templates:
           item:   one_byne_bill
 
   Adamantking_Image:
-    id:         5111
     species:    quadav_statue
     type:       [notorious]
     skill_list: dynamis_statue_quadav
@@ -71,7 +69,6 @@ templates:
         mp: 1000
 
   Angra_Mainyu:
-    id:         141
     species:    dynamis_ahriman
     type:       [notorious]
     spell_list: default_no_buff
@@ -109,7 +106,6 @@ templates:
           one_of: [lungo_nango_jadeshell, montiont_silverpiece, one_hundred_byne_bill]
 
   Arch_Angra_Mainyu:
-    id:         6093
     species:    dynamis_ahriman
     type:       [notorious]
     skill_list: dynamis_eye
@@ -147,7 +143,6 @@ templates:
           one_of: [lungo_nango_jadeshell, montiont_silverpiece, one_hundred_byne_bill]
 
   Ascetox_Ratgums:
-    id:         257
     species:    dynamis_goblin
     type:       [notorious]
     spell_list: beastmen_blm
@@ -190,7 +185,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Avatar_Icon:
-    id:         294
     species:    yagudo_statue
     spell_list: beastmen_blm
     skill_list: dynamis_statue_yagudo
@@ -230,7 +224,6 @@ templates:
           item:   tukuku_whiteshell
 
   Avatar_Idol:
-    id:         295
     species:    yagudo_statue
     type:       [notorious]
     spell_list: beastmen_blm
@@ -262,7 +255,6 @@ templates:
         mp: 1000
 
   BeZhe_Keeprazer:
-    id:         401
     species:    dynamis_quadav
     type:       [notorious]
     spells:     [carbuncle, ifrit, titan, leviathan, garuda, shiva, ramuh]
@@ -311,7 +303,6 @@ templates:
       steal: one_byne_bill
 
   Bhuu_Wjato_the_Firepool:
-    id:         408
     species:    dynamis_yagudo
     type:       [notorious]
     spell_list: beastmen_blm
@@ -356,7 +347,6 @@ templates:
       steal: tukuku_whiteshell
 
   Bordox_Kittyback:
-    id:         508
     species:    dynamis_goblin
     type:       [notorious]
     skill_list: dynamis_goblin_nm
@@ -398,7 +388,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Brewnix_Bittypupils:
-    id:         529
     species:    dynamis_goblin
     type:       [notorious]
     spell_list: beastmen_whm
@@ -441,7 +430,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Caa_Xaza_the_Madpiercer:
-    id:         594
     species:    dynamis_yagudo
     type:       [notorious]
     spell_list: beastmen_rdm
@@ -486,7 +474,6 @@ templates:
       steal: tukuku_whiteshell
 
   Cavanneche:
-    id:         6067
     species:    dynamis_fomor
     type:       [notorious]
     spell_list: beastmen_drk
@@ -528,7 +515,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Cobraclaw_Buchzvotch:
-    id:         755
     species:    dynamis_orc
     type:       [notorious]
     skill_list: dynamis_orc_nm
@@ -573,7 +559,6 @@ templates:
       steal: ordelle_bronzepiece
 
   Dagourmarche:
-    id:         892
     species:    dynamis_fomor
     type:       [notorious]
     skill_list: fomor_2
@@ -604,7 +589,6 @@ templates:
           one_of: [attestation_of_bravery, attestation_of_fortitude, attestation_of_virtue]
 
   Dagourmarches_Avatar:
-    id:         1179
     species:    carbuncle
     type:       [called]
     skill_list: avatar_carbuncle
@@ -625,7 +609,6 @@ templates:
         type: [scripted]
 
   Dagourmarches_Wyvern:
-    id:         893
     species:    shadow_wyvern
     type:       [called]
     skill_list: mob_wyvern
@@ -647,7 +630,6 @@ templates:
         type: [scripted]
 
   DeBho_Pyrohand:
-    id:         1021
     species:    dynamis_quadav
     type:       [notorious]
     spell_list: beastmen_blm
@@ -696,7 +678,6 @@ templates:
       steal: one_byne_bill
 
   Deathcaller_Bidfbid:
-    id:         934
     species:    dynamis_orc
     type:       [notorious]
     spells:     [carbuncle, ifrit, titan, leviathan, garuda, shiva, ramuh]
@@ -741,7 +722,6 @@ templates:
       steal: ordelle_bronzepiece
 
   Drakefeast_Wubmfub:
-    id:         1107
     species:    dynamis_orc
     type:       [notorious]
     skill_list: dynamis_orc_drg_nm
@@ -785,7 +765,6 @@ templates:
       steal: ordelle_bronzepiece
 
   Draklix_Scalecrust:
-    id:         1109
     species:    dynamis_goblin
     type:       [notorious]
     skill_list: dynamis_goblin_nm
@@ -827,7 +806,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Droprix_Granitepalms:
-    id:         1125
     species:    dynamis_goblin
     type:       [notorious]
     skill_list: goblin
@@ -870,7 +848,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Elvaanlopper_Grokdok:
-    id:         1204
     species:    dynamis_orc
     type:       [notorious]
     skill_list: dynamis_orc_nm
@@ -914,7 +891,6 @@ templates:
       steal: ordelle_bronzepiece
 
   Fire_Pukis:
-    id:      1344
     species: dragon
     type:    [notorious]
     skills:
@@ -951,7 +927,6 @@ templates:
         chr: a
 
   Foo_Peku_the_Bloodcloak:
-    id:         1399
     species:    dynamis_yagudo
     type:       [notorious]
     skill_list: dynamis_yagudo_nm
@@ -994,7 +969,6 @@ templates:
       steal: tukuku_whiteshell
 
   GaFho_Venomtouch:
-    id:         1484
     species:    dynamis_quadav
     type:       [notorious]
     spell_list: beastmen_whm
@@ -1043,7 +1017,6 @@ templates:
       steal: one_byne_bill
 
   Galkarider_Retzpratz:
-    id:         1453
     species:    dynamis_orc
     type:       [notorious]
     skill_list: dynamis_orc_nm
@@ -1087,7 +1060,6 @@ templates:
       steal: ordelle_bronzepiece
 
   Gibberox_Pimplebeak:
-    id:         1542
     species:    dynamis_goblin
     type:       [notorious]
     spell_list: beastmen_rdm
@@ -1130,7 +1102,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   GoTyo_Magenapper:
-    id:         1784
     species:    dynamis_quadav
     type:       [notorious]
     skill_list: dynamis_quadav_nm
@@ -1178,7 +1149,6 @@ templates:
       steal: one_byne_bill
 
   Goblin_Replica:
-    id:         1707
     species:    goblin_statue
     spell_list: beastmen_whm
     skill_list: dynamis_statue_goblin
@@ -1219,7 +1189,6 @@ templates:
           one_of: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Goblin_Statue:
-    id:         1716
     species:    goblin_statue
     type:       [notorious]
     spells:     [haste, protectra_iv, shellra_iv]
@@ -1252,7 +1221,6 @@ templates:
         mp: 1000
 
   Goublefaupe:
-    id:         1774
     species:    dynamis_fomor
     type:       [notorious]
     skill_list: fomor_2
@@ -1282,7 +1250,6 @@ templates:
           one_of: [attestation_of_glory, attestation_of_righteousness, attestation_of_force, attestation_of_invulnerability]
 
   GuKhu_Dukesniper:
-    id:         1857
     species:    dynamis_quadav
     type:       [notorious]
     skill_list: dynamis_quadav_nm
@@ -1330,7 +1297,6 @@ templates:
       steal: one_byne_bill
 
   GuNha_Wallstormer:
-    id:         1858
     species:    dynamis_quadav
     type:       [notorious]
     skill_list: dynamis_quadav_nm
@@ -1377,7 +1343,6 @@ templates:
       steal: one_byne_bill
 
   Guu_Waji_the_Preacher:
-    id:         1853
     species:    dynamis_yagudo
     type:       [notorious]
     skill_list: dynamis_yagudo_nm
@@ -1419,7 +1384,6 @@ templates:
       steal: tukuku_whiteshell
 
   Heavymail_Djidzbad:
-    id:         1909
     species:    dynamis_orc
     type:       [notorious]
     spell_list: beastmen_pld
@@ -1464,7 +1428,6 @@ templates:
       steal: ordelle_bronzepiece
 
   Hee_Mida_the_Meticulous:
-    id:         1914
     species:    dynamis_yagudo
     type:       [notorious]
     spell_list: beastmen_nin
@@ -1509,7 +1472,6 @@ templates:
       steal: tukuku_whiteshell
 
   Hitaume:
-    id:      6066
     species: dynamis_fomor
     type:    [notorious]
     attributes:
@@ -1550,7 +1512,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Humegutter_Adzjbadj:
-    id:         2005
     species:    dynamis_orc
     type:       [notorious]
     skill_list: dynamis_orc_nm
@@ -1593,7 +1554,6 @@ templates:
       steal: ordelle_bronzepiece
 
   Hydra_Bard:
-    id:         2019
     species:    hydra_fomor
     spell_list: beastmen_brd
     skill_list: fomor_2
@@ -1628,7 +1588,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Hydra_Bard_HI:
-    id:         6486
     species:    dynamis_fomor
     spell_list: beastmen_brd
     skill_list: fomor_2
@@ -1665,7 +1624,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Hydra_Beastmaster:
-    id:         2020
     species:    hydra_fomor
     skill_list: fomor_2
     attributes:
@@ -1699,7 +1657,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Hydra_Beastmaster_HI:
-    id:         6487
     species:    dynamis_fomor
     skill_list: fomor_2
     attributes:
@@ -1735,7 +1692,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Hydra_Black_Mage:
-    id:         2021
     species:    hydra_fomor
     spell_list: beastmen_blm
     skill_list: fomor_2
@@ -1770,7 +1726,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Hydra_Black_Mage_HI:
-    id:         6488
     species:    dynamis_fomor
     spell_list: beastmen_blm
     skill_list: fomor_2
@@ -1807,7 +1762,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Hydra_Dark_Knight:
-    id:         2022
     species:    hydra_fomor
     spell_list: beastmen_drk
     skill_list: fomor_2
@@ -1842,7 +1796,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Hydra_Dark_Knight_HI:
-    id:         6489
     species:    dynamis_fomor
     spell_list: beastmen_drk
     skill_list: fomor_2
@@ -1879,7 +1832,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Hydra_Dragoon:
-    id:         2023
     species:    hydra_fomor
     skill_list: fomor_2
     attributes:
@@ -1913,7 +1865,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Hydra_Dragoon_HI:
-    id:         6490
     species:    dynamis_fomor
     skill_list: fomor_2
     attributes:
@@ -1949,7 +1900,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Hydra_Monk:
-    id:         2024
     species:    hydra_fomor
     skill_list: fomor_2
     attributes:
@@ -1984,7 +1934,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Hydra_Monk_HI:
-    id:         6491
     species:    dynamis_fomor
     skill_list: fomor_2
     attributes:
@@ -2021,7 +1970,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Hydra_Ninja:
-    id:         2025
     species:    hydra_fomor
     spell_list: beastmen_nin
     skill_list: fomor_2
@@ -2056,7 +2004,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Hydra_Ninja_HI:
-    id:         6492
     species:    dynamis_fomor
     spell_list: beastmen_nin
     skill_list: fomor_2
@@ -2093,7 +2040,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Hydra_Paladin:
-    id:         2026
     species:    hydra_fomor
     spell_list: beastmen_pld
     skill_list: fomor_2
@@ -2128,7 +2074,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Hydra_Paladin_HI:
-    id:         6493
     species:    dynamis_fomor
     spell_list: beastmen_pld
     skill_list: fomor_2
@@ -2165,7 +2110,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Hydra_Ranger:
-    id:         2027
     species:    hydra_fomor
     skill_list: fomor_2
     attributes:
@@ -2199,7 +2143,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Hydra_Ranger_HI:
-    id:         6494
     species:    dynamis_fomor
     skill_list: fomor_2
     attributes:
@@ -2235,7 +2178,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Hydra_Red_Mage:
-    id:         2028
     species:    hydra_fomor
     spell_list: beastmen_rdm
     skill_list: fomor_2
@@ -2270,7 +2212,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Hydra_Red_Mage_HI:
-    id:         6495
     species:    dynamis_fomor
     spell_list: beastmen_rdm
     skill_list: fomor_2
@@ -2307,7 +2248,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Hydra_Samurai:
-    id:         2029
     species:    hydra_fomor
     skill_list: fomor_2
     attributes:
@@ -2341,7 +2281,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Hydra_Samurai_HI:
-    id:         6496
     species:    dynamis_fomor
     skill_list: fomor_2
     attributes:
@@ -2377,7 +2316,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Hydra_Summoner:
-    id:         2030
     species:    hydra_fomor
     spells:     [carbuncle, ifrit, titan, leviathan, garuda, shiva, ramuh]
     skill_list: fomor_2
@@ -2412,7 +2350,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Hydra_Summoner_HI:
-    id:         6497
     species:    dynamis_fomor
     spells:     [carbuncle, ifrit, titan, leviathan, garuda, shiva, ramuh]
     skill_list: fomor_2
@@ -2449,7 +2386,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Hydra_Thief:
-    id:         2034
     species:    hydra_fomor
     skill_list: fomor_2
     attributes:
@@ -2483,7 +2419,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Hydra_Thief_HI:
-    id:         6498
     species:    dynamis_fomor
     skill_list: fomor_2
     attributes:
@@ -2519,7 +2454,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Hydra_Warrior:
-    id:         2035
     species:    hydra_fomor
     skill_list: fomor_2
     attributes:
@@ -2552,7 +2486,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Hydra_Warrior_HI:
-    id:         6499
     species:    dynamis_fomor
     skill_list: fomor_2
     attributes:
@@ -2587,7 +2520,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Hydra_White_Mage:
-    id:         2036
     species:    hydra_fomor
     spell_list: beastmen_whm
     skill_list: fomor_2
@@ -2622,7 +2554,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Hydra_White_Mage_HI:
-    id:         6500
     species:    dynamis_fomor
     spell_list: beastmen_whm
     skill_list: fomor_2
@@ -2659,7 +2590,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Hydras_Avatar:
-    id:         2031
     species:    carbuncle
     type:       [called]
     skill_list: avatar_carbuncle
@@ -2683,7 +2613,6 @@ templates:
         mp: 1000
 
   Hydras_Hound:
-    id:      2032
     species: hound
     type:    [called]
     spells:
@@ -2723,7 +2652,6 @@ templates:
         chr: a
 
   Hydras_Wyvern:
-    id:         2033
     species:    blue_wyvern
     type:       [called]
     skill_list: mob_wyvern
@@ -2749,7 +2677,6 @@ templates:
         mp: 1000
 
   Jeunoraider_Gepkzip:
-    id:         2148
     species:    dynamis_orc
     type:       [notorious]
     spell_list: beastmen_nin
@@ -2794,7 +2721,6 @@ templates:
       steal: ordelle_bronzepiece
 
   JiFhu_Infiltrator:
-    id:         2151
     species:    dynamis_quadav
     type:       [notorious]
     skill_list: dynamis_quadav_nm
@@ -2842,7 +2768,6 @@ templates:
       steal: one_byne_bill
 
   JiKhu_Towercleaver:
-    id:         2153
     species:    dynamis_quadav
     type:       [notorious]
     skill_list: dynamis_quadav_nm
@@ -2890,7 +2815,6 @@ templates:
       steal: one_byne_bill
 
   Knii_Hoqo_the_Bisector:
-    id:         2273
     species:    dynamis_yagudo
     type:       [notorious]
     skill_list: dynamis_yagudo_nm
@@ -2934,7 +2858,6 @@ templates:
       steal: tukuku_whiteshell
 
   Koo_Saxu_the_Everfast:
-    id:         2281
     species:    dynamis_yagudo
     type:       [notorious]
     spell_list: beastmen_whm
@@ -2979,7 +2902,6 @@ templates:
       steal: tukuku_whiteshell
 
   Kuu_Xuka_the_Nimble:
-    id:         2303
     species:    dynamis_yagudo
     type:       [notorious]
     spell_list: beastmen_nin
@@ -3024,7 +2946,6 @@ templates:
       steal: tukuku_whiteshell
 
   Lockbuster_Zapdjipp:
-    id:         2429
     species:    dynamis_orc
     type:       [notorious]
     skill_list: dynamis_orc_nm
@@ -3068,7 +2989,6 @@ templates:
       steal: ordelle_bronzepiece
 
   Maa_Zaua_the_Wyrmkeeper:
-    id:         2466
     species:    dynamis_yagudo
     type:       [notorious]
     skill_list: dynamis_yagudo_nm
@@ -3110,7 +3030,6 @@ templates:
       steal: tukuku_whiteshell
 
   MiRhe_Whisperblade:
-    id:         2683
     species:    dynamis_quadav
     type:       [notorious]
     spell_list: beastmen_nin
@@ -3159,7 +3078,6 @@ templates:
       steal: one_byne_bill
 
   Mildaunegeux:
-    id:         2660
     species:    dynamis_fomor
     type:       [notorious]
     skill_list: fomor_2
@@ -3190,7 +3108,6 @@ templates:
           one_of: [attestation_of_might, attestation_of_legerity, attestation_of_accuracy]
 
   Mithraslaver_Debhabob:
-    id:         2681
     species:    dynamis_orc
     type:       [notorious]
     skill_list: dynamis_orc_nm
@@ -3234,7 +3151,6 @@ templates:
       steal: ordelle_bronzepiece
 
   Moltenox_Stubthumbs:
-    id:         2728
     species:    dynamis_goblin
     type:       [notorious]
     skill_list: dynamis_goblin_nm
@@ -3275,7 +3191,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Morblox_Chubbychin:
-    id:         2740
     species:    dynamis_goblin
     type:       [notorious]
     spells:     [carbuncle, ifrit, titan, leviathan, garuda, shiva, ramuh]
@@ -3318,7 +3233,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   MuGha_Legionkiller:
-    id:         2778
     species:    dynamis_quadav
     type:       [notorious]
     spell_list: beastmen_pld
@@ -3367,7 +3281,6 @@ templates:
       steal: one_byne_bill
 
   NaHya_Floodmaker:
-    id:         2814
     species:    dynamis_quadav
     type:       [notorious]
     spell_list: beastmen_rdm
@@ -3416,7 +3329,6 @@ templates:
       steal: one_byne_bill
 
   Nee_Huxa_the_Judgmental:
-    id:         2818
     species:    dynamis_yagudo
     type:       [notorious]
     skill_list: dynamis_yagudo_nm
@@ -3460,7 +3372,6 @@ templates:
       steal: tukuku_whiteshell
 
   NuBhi_Spiraleye:
-    id:         2928
     species:    dynamis_quadav
     type:       [notorious]
     spell_list: beastmen_brd
@@ -3509,7 +3420,6 @@ templates:
       steal: one_byne_bill
 
   Petro_Pukis:
-    id:      3122
     species: dragon
     type:    [notorious]
     skills:
@@ -3546,7 +3456,6 @@ templates:
         chr: a
 
   Pignonpausard:
-    id:         6065
     species:    dynamis_fomor
     type:       [notorious]
     spell_list: beastmen_whm
@@ -3588,7 +3497,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Poison_Pukis:
-    id:      3167
     species: dragon
     type:    [notorious]
     skills:
@@ -3625,7 +3533,6 @@ templates:
         chr: a
 
   Puu_Timu_the_Phantasmal:
-    id:         3238
     species:    dynamis_yagudo
     type:       [notorious]
     spells:     [carbuncle, ifrit, titan, leviathan, garuda, shiva, ramuh]
@@ -3671,7 +3578,6 @@ templates:
       steal: tukuku_whiteshell
 
   Quiebitiel:
-    id:         3289
     species:    dynamis_fomor
     type:       [notorious]
     skill_list: fomor_2
@@ -3702,7 +3608,6 @@ templates:
           one_of: [attestation_of_celerity, attestation_of_sacrifice, attestation_of_harmony]
 
   Rearguard_Eye:
-    id:         6064
     species:    dynamis_ahriman
     type:       [notorious]
     spell_list: ahriman
@@ -3730,7 +3635,6 @@ templates:
         mp: 8000
 
   Routsix_Rubbertendon:
-    id:         3399
     species:    dynamis_goblin
     type:       [notorious]
     skill_list: dynamis_goblin_nm
@@ -3772,7 +3676,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Ruffbix_Jumbolobes:
-    id:         3412
     species:    dynamis_goblin
     type:       [notorious]
     spell_list: beastmen_pld
@@ -3815,7 +3718,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Ryy_Qihi_the_Idolrobber:
-    id:         3423
     species:    dynamis_yagudo
     type:       [notorious]
     skill_list: dynamis_yagudo_nm
@@ -3859,7 +3761,6 @@ templates:
       steal: tukuku_whiteshell
 
   Serjeant_Tombstone:
-    id:         3548
     species:    orc_statue
     spell_list: beastmen_blm
     skill_list: dynamis_statue_orc
@@ -3899,7 +3800,6 @@ templates:
           item:   ordelle_bronzepiece
 
   Shisox_Widebrow:
-    id:         3606
     species:    dynamis_goblin
     type:       [notorious]
     skill_list: dynamis_goblin_nm
@@ -3941,7 +3841,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Skinmask_Ugghfogg:
-    id:         3650
     species:    dynamis_orc
     type:       [notorious]
     spell_list: beastmen_drk
@@ -3986,7 +3885,6 @@ templates:
       steal: ordelle_bronzepiece
 
   Slinkix_Trufflesniff:
-    id:         3671
     species:    dynamis_goblin
     type:       [notorious]
     skill_list: dynamis_goblin_nm
@@ -4028,7 +3926,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   SoGho_Adderhandler:
-    id:         3715
     species:    dynamis_quadav
     type:       [notorious]
     skill_list: dynamis_quadav_nm
@@ -4076,7 +3973,6 @@ templates:
       steal: one_byne_bill
 
   SoZho_Metalbender:
-    id:         3717
     species:    dynamis_quadav
     type:       [notorious]
     skill_list: dynamis_quadav_nm
@@ -4124,7 +4020,6 @@ templates:
       steal: one_byne_bill
 
   Soo_Jopo_the_Fiendking:
-    id:         3702
     species:    dynamis_yagudo
     type:       [notorious]
     skill_list: dynamis_yagudo_nm
@@ -4168,7 +4063,6 @@ templates:
       steal: tukuku_whiteshell
 
   Spinalsucker_Galflmall:
-    id:         3729
     species:    dynamis_orc
     type:       [notorious]
     spell_list: beastmen_rdm
@@ -4213,7 +4107,6 @@ templates:
       steal: ordelle_bronzepiece
 
   Swypestix_Tigershins:
-    id:         3829
     species:    dynamis_goblin
     type:       [notorious]
     spell_list: beastmen_nin
@@ -4256,7 +4149,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   TaHyu_Gallanthunter:
-    id:         3857
     species:    dynamis_quadav
     type:       [notorious]
     spell_list: beastmen_drk
@@ -4305,7 +4197,6 @@ templates:
       steal: one_byne_bill
 
   Taquede:
-    id:         6094
     species:    dynamis_fomor
     type:       [notorious]
     skill_list: fomor_2
@@ -4349,7 +4240,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Taquedes_Wyvern:
-    id:         2169
     species:    shadow_wyvern
     type:       [called]
     skill_list: mob_wyvern
@@ -4376,7 +4266,6 @@ templates:
         mp: 8000
 
   Taruroaster_Biggsjig:
-    id:         3849
     species:    dynamis_orc
     type:       [notorious]
     spell_list: beastmen_blm
@@ -4421,7 +4310,6 @@ templates:
       steal: ordelle_bronzepiece
 
   Tocktix_Thinlids:
-    id:         3940
     species:    dynamis_goblin
     type:       [notorious]
     spell_list: beastmen_drk
@@ -4464,7 +4352,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Ultrasonic_Zeknajak:
-    id:         4084
     species:    dynamis_orc
     type:       [notorious]
     spell_list: beastmen_brd
@@ -4509,7 +4396,6 @@ templates:
       steal: ordelle_bronzepiece
 
   Vanguard_Alchemist:
-    id:         4133
     species:    dynamis_goblin
     spell_list: beastmen_whm
     skill_list: dynamis_goblin
@@ -4546,7 +4432,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Vanguard_Ambusher:
-    id:         4134
     species:    dynamis_goblin
     skill_list: dynamis_goblin
     attributes:
@@ -4582,7 +4467,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Vanguard_Amputator:
-    id:         4135
     species:    dynamis_orc
     spell_list: beastmen_whm
     skill_list: dynamis_orc
@@ -4623,7 +4507,6 @@ templates:
       steal: ordelle_bronzepiece
 
   Vanguard_Armorer:
-    id:         4136
     species:    dynamis_goblin
     spell_list: beastmen_pld
     skill_list: dynamis_goblin
@@ -4662,7 +4545,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Vanguard_Assassin:
-    id:         4137
     species:    dynamis_yagudo
     spell_list: beastmen_nin
     skill_list: dynamis_yagudo
@@ -4703,7 +4585,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Backstabber:
-    id:         4138
     species:    dynamis_orc
     spell_list: beastmen_nin
     skill_list: dynamis_orc
@@ -4746,7 +4627,6 @@ templates:
       steal: ordelle_bronzepiece
 
   Vanguard_Beasttender:
-    id:         4139
     species:    dynamis_quadav
     skill_list: dynamis_quadav
     attributes:
@@ -4787,7 +4667,6 @@ templates:
       steal: one_byne_bill
 
   Vanguard_Bugler:
-    id:         4140
     species:    dynamis_orc
     spell_list: beastmen_brd
     skill_list: dynamis_orc
@@ -4830,7 +4709,6 @@ templates:
       steal: ordelle_bronzepiece
 
   Vanguard_Chanter:
-    id:         4141
     species:    dynamis_yagudo
     spell_list: beastmen_brd
     skill_list: dynamis_yagudo
@@ -4871,7 +4749,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Constable:
-    id:         4142
     species:    dynamis_quadav
     spell_list: beastmen_whm
     skill_list: dynamis_quadav
@@ -4911,7 +4788,6 @@ templates:
       steal: one_byne_bill
 
   Vanguard_Defender:
-    id:         4143
     species:    dynamis_quadav
     spell_list: beastmen_pld
     skill_list: dynamis_quadav
@@ -4953,7 +4829,6 @@ templates:
       steal: one_byne_bill
 
   Vanguard_Dollmaster:
-    id:         4144
     species:    dynamis_orc
     spells:     [carbuncle, ifrit, titan, leviathan, garuda, shiva, ramuh]
     skill_list: dynamis_orc
@@ -4994,7 +4869,6 @@ templates:
       steal: ordelle_bronzepiece
 
   Vanguard_Dragontamer:
-    id:         4649
     species:    dynamis_goblin
     skill_list: dynamis_goblin
     attributes:
@@ -5032,7 +4906,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Vanguard_Drakekeeper:
-    id:         4146
     species:    dynamis_quadav
     skill_list: dynamis_quadav
     attributes:
@@ -5072,7 +4945,6 @@ templates:
       steal: one_byne_bill
 
   Vanguard_Enchanter:
-    id:         4147
     species:    dynamis_goblin
     spell_list: beastmen_rdm
     skill_list: dynamis_goblin
@@ -5111,7 +4983,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Vanguard_Exemplar:
-    id:         4148
     species:    dynamis_yagudo
     spell_list: beastmen_pld
     skill_list: dynamis_yagudo
@@ -5152,7 +5023,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Eye:
-    id:         4149
     species:    dynamis_ahriman
     type:       [notorious]
     spell_list: ahriman
@@ -5187,7 +5057,6 @@ templates:
           one_of: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Vanguard_Footsoldier:
-    id:         4150
     species:    dynamis_orc
     skill_list: dynamis_orc
     attributes:
@@ -5228,7 +5097,6 @@ templates:
       steal: ordelle_bronzepiece
 
   Vanguard_Grappler:
-    id:         4151
     species:    dynamis_orc
     skill_list: dynamis_orc
     attributes:
@@ -5269,7 +5137,6 @@ templates:
       steal: ordelle_bronzepiece
 
   Vanguard_Gutslasher:
-    id:         4152
     species:    dynamis_orc
     skill_list: dynamis_orc
     attributes:
@@ -5311,7 +5178,6 @@ templates:
       steal: ordelle_bronzepiece
 
   Vanguard_Hatamoto:
-    id:         4153
     species:    dynamis_quadav
     skill_list: dynamis_quadav
     attributes:
@@ -5352,7 +5218,6 @@ templates:
       steal: one_byne_bill
 
   Vanguard_Hawker:
-    id:         4154
     species:    dynamis_orc
     skill_list: dynamis_orc
     attributes:
@@ -5394,7 +5259,6 @@ templates:
       steal: ordelle_bronzepiece
 
   Vanguard_Hitman:
-    id:         4155
     species:    dynamis_goblin
     spell_list: beastmen_nin
     skill_list: dynamis_goblin
@@ -5433,7 +5297,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Vanguard_Impaler:
-    id:         4156
     species:    dynamis_orc
     skill_list: dynamis_orc_drg
     attributes:
@@ -5476,7 +5339,6 @@ templates:
       steal: ordelle_bronzepiece
 
   Vanguard_Inciter:
-    id:         4157
     species:    dynamis_yagudo
     spell_list: beastmen_drk
     skill_list: dynamis_yagudo
@@ -5517,7 +5379,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Kusa:
-    id:         4158
     species:    dynamis_quadav
     spell_list: beastmen_nin
     skill_list: dynamis_quadav
@@ -5559,7 +5420,6 @@ templates:
       steal: one_byne_bill
 
   Vanguard_Liberator:
-    id:         4159
     species:    dynamis_yagudo
     skill_list: dynamis_yagudo
     attributes:
@@ -5599,7 +5459,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Maestro:
-    id:         4160
     species:    dynamis_goblin
     spell_list: beastmen_brd
     skill_list: dynamis_goblin
@@ -5638,7 +5497,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Vanguard_Mason:
-    id:         4161
     species:    dynamis_quadav
     skill_list: dynamis_quadav
     attributes:
@@ -5677,7 +5535,6 @@ templates:
       steal: one_byne_bill
 
   Vanguard_Mesmerizer:
-    id:         4162
     species:    dynamis_orc
     spell_list: beastmen_blm
     skill_list: dynamis_orc
@@ -5718,7 +5575,6 @@ templates:
       steal: ordelle_bronzepiece
 
   Vanguard_Militant:
-    id:         4163
     species:    dynamis_quadav
     skill_list: dynamis_quadav
     attributes:
@@ -5756,7 +5612,6 @@ templates:
       steal: one_byne_bill
 
   Vanguard_Minstrel:
-    id:         4164
     species:    dynamis_quadav
     spell_list: beastmen_brd
     skill_list: dynamis_quadav
@@ -5798,7 +5653,6 @@ templates:
       steal: one_byne_bill
 
   Vanguard_Neckchopper:
-    id:         4165
     species:    dynamis_orc
     spell_list: beastmen_drk
     skill_list: dynamis_orc
@@ -5841,7 +5695,6 @@ templates:
       steal: ordelle_bronzepiece
 
   Vanguard_Necromancer:
-    id:         4166
     species:    dynamis_goblin
     spells:     [carbuncle, ifrit, titan, leviathan, garuda, shiva, ramuh]
     skill_list: dynamis_goblin
@@ -5878,7 +5731,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Vanguard_Ogresoother:
-    id:         4167
     species:    dynamis_yagudo
     skill_list: dynamis_yagudo
     attributes:
@@ -5918,7 +5770,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Oracle:
-    id:         4168
     species:    dynamis_yagudo
     spells:     [carbuncle, ifrit, titan, leviathan, garuda, shiva, ramuh]
     skill_list: dynamis_yagudo
@@ -5958,7 +5809,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Partisan:
-    id:         4169
     species:    dynamis_yagudo
     skill_list: dynamis_yagudo
     attributes:
@@ -5998,7 +5848,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Pathfinder:
-    id:         4170
     species:    dynamis_goblin
     skill_list: dynamis_goblin
     attributes:
@@ -6036,7 +5885,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Vanguard_Persecutor:
-    id:         4171
     species:    dynamis_yagudo
     skill_list: dynamis_yagudo
     attributes:
@@ -6076,7 +5924,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Pillager:
-    id:         4172
     species:    dynamis_orc
     skill_list: dynamis_orc
     attributes:
@@ -6118,7 +5965,6 @@ templates:
       steal: ordelle_bronzepiece
 
   Vanguard_Pitfighter:
-    id:         4173
     species:    dynamis_goblin
     skill_list: dynamis_goblin
     attributes:
@@ -6154,7 +6000,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Vanguard_Predator:
-    id:         4174
     species:    dynamis_orc
     skill_list: dynamis_orc
     attributes:
@@ -6194,7 +6039,6 @@ templates:
       steal: ordelle_bronzepiece
 
   Vanguard_Prelate:
-    id:         4175
     species:    dynamis_yagudo
     spell_list: beastmen_blm
     skill_list: dynamis_yagudo
@@ -6233,7 +6077,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Priest:
-    id:         4176
     species:    dynamis_yagudo
     spell_list: beastmen_whm
     skill_list: dynamis_yagudo
@@ -6272,7 +6115,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Protector:
-    id:         4177
     species:    dynamis_quadav
     spell_list: beastmen_rdm
     skill_list: dynamis_quadav
@@ -6314,7 +6156,6 @@ templates:
       steal: one_byne_bill
 
   Vanguard_Purloiner:
-    id:         4178
     species:    dynamis_quadav
     skill_list: dynamis_quadav
     attributes:
@@ -6354,7 +6195,6 @@ templates:
       steal: one_byne_bill
 
   Vanguard_Ronin:
-    id:         4179
     species:    dynamis_goblin
     skill_list: dynamis_goblin
     attributes:
@@ -6392,7 +6232,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Vanguard_Salvager:
-    id:         4180
     species:    dynamis_yagudo
     skill_list: dynamis_yagudo
     attributes:
@@ -6430,7 +6269,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Sentinel:
-    id:         4181
     species:    dynamis_yagudo
     skill_list: dynamis_yagudo
     attributes:
@@ -6469,7 +6307,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Shaman:
-    id:         4182
     species:    dynamis_goblin
     spell_list: beastmen_blm
     skill_list: dynamis_goblin
@@ -6506,7 +6343,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Vanguard_Skirmisher:
-    id:         4183
     species:    dynamis_yagudo
     skill_list: dynamis_yagudo
     attributes:
@@ -6545,7 +6381,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Smithy:
-    id:         4184
     species:    dynamis_goblin
     skill_list: dynamis_goblin
     attributes:
@@ -6582,7 +6417,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Vanguard_Thaumaturge:
-    id:         4191
     species:    dynamis_quadav
     spell_list: beastmen_blm
     skill_list: dynamis_quadav
@@ -6621,7 +6455,6 @@ templates:
       steal: one_byne_bill
 
   Vanguard_Tinkerer:
-    id:         4192
     species:    dynamis_goblin
     spell_list: beastmen_drk
     skill_list: dynamis_goblin
@@ -6660,7 +6493,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Vanguard_Trooper:
-    id:         4193
     species:    dynamis_orc
     spell_list: beastmen_pld
     skill_list: dynamis_orc
@@ -6703,7 +6535,6 @@ templates:
       steal: ordelle_bronzepiece
 
   Vanguard_Undertaker:
-    id:         4194
     species:    dynamis_quadav
     spells:     [carbuncle, ifrit, titan, leviathan, garuda, shiva, ramuh]
     skill_list: dynamis_quadav
@@ -6742,7 +6573,6 @@ templates:
       steal: one_byne_bill
 
   Vanguard_Vexer:
-    id:         4195
     species:    dynamis_orc
     spell_list: beastmen_rdm
     skill_list: dynamis_orc
@@ -6785,7 +6615,6 @@ templates:
       steal: ordelle_bronzepiece
 
   Vanguard_Vigilante:
-    id:         4196
     species:    dynamis_quadav
     spell_list: beastmen_drk
     skill_list: dynamis_quadav
@@ -6827,7 +6656,6 @@ templates:
       steal: one_byne_bill
 
   Vanguard_Vindicator:
-    id:         4197
     species:    dynamis_quadav
     skill_list: dynamis_quadav
     attributes:
@@ -6867,7 +6695,6 @@ templates:
       steal: one_byne_bill
 
   Vanguard_Visionary:
-    id:         4198
     species:    dynamis_yagudo
     spell_list: beastmen_rdm
     skill_list: dynamis_yagudo
@@ -6908,7 +6735,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Welldigger:
-    id:         4199
     species:    dynamis_goblin
     skill_list: dynamis_goblin
     attributes:
@@ -6946,7 +6772,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Vanguards_Avatar:
-    id:         4185
     species:    carbuncle
     type:       [called]
     skill_list: avatar_carbuncle
@@ -6967,7 +6792,6 @@ templates:
         hp: 2400
 
   Vanguards_Crow:
-    id:         4186
     species:    bird
     type:       [called]
     spells:     [silencega]
@@ -7005,7 +6829,6 @@ templates:
         chr: a
 
   Vanguards_Hecteyes:
-    id:         4187
     species:    hecteye
     type:       [called]
     spells:     [dispelga]
@@ -7043,7 +6866,6 @@ templates:
         chr: a
 
   Vanguards_Scorpion:
-    id:         4188
     species:    scorpion
     type:       [called]
     spells:     [breakga]
@@ -7079,7 +6901,6 @@ templates:
         chr: a
 
   Vanguards_Slime:
-    id:         4189
     species:    slime
     type:       [called]
     spells:     [paralyga]
@@ -7116,7 +6937,6 @@ templates:
         chr: a
 
   Vanguards_Wyvern:
-    id:         4190
     species:    shadow_wyvern
     type:       [called]
     skill_list: mob_wyvern
@@ -7141,7 +6961,6 @@ templates:
         hp: 2400
 
   Velosareon:
-    id:         4219
     species:    dynamis_fomor
     type:       [notorious]
     skill_list: fomor_2
@@ -7172,7 +6991,6 @@ templates:
           one_of: [attestation_of_vigor, attestation_of_decisiveness, attestation_of_transcendence]
 
   Warchief_Tombstone:
-    id:         4289
     species:    orc_statue
     type:       [notorious]
     spell_list: beastmen_rdm
@@ -7204,7 +7022,6 @@ templates:
         mp: 1000
 
   Whistrix_Toadthroat:
-    id:         4330
     species:    dynamis_goblin
     type:       [notorious]
     spell_list: beastmen_brd
@@ -7247,7 +7064,6 @@ templates:
       steal: [tukuku_whiteshell, ordelle_bronzepiece, one_byne_bill]
 
   Wind_Pukis:
-    id:      4351
     species: dragon
     type:    [notorious]
     skills:
@@ -7284,7 +7100,6 @@ templates:
         chr: a
 
   Wraithdancer_Gidbnod:
-    id:         4380
     species:    dynamis_orc
     type:       [notorious]
     spell_list: beastmen_whm
@@ -7329,7 +7144,6 @@ templates:
       steal: ordelle_bronzepiece
 
   Xaa_Chau_the_Roctalon:
-    id:         4391
     species:    dynamis_yagudo
     type:       [notorious]
     skill_list: dynamis_yagudo_nm
@@ -7374,7 +7188,6 @@ templates:
       steal: tukuku_whiteshell
 
   Xhoo_Fuza_the_Sublime:
-    id:         4394
     species:    dynamis_yagudo
     type:       [notorious]
     spell_list: beastmen_brd

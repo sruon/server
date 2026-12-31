@@ -3,7 +3,6 @@
 templates:
 
   Archaic_Mirror:
-    id:      220
     species: mirrors
     attributes:
       render:
@@ -22,7 +21,6 @@ templates:
           item:   archaic_mirror
 
   Arrapago_Apkallu:
-    id:         253
     species:    apkallu
     skill_list: apkallu
     attributes:
@@ -54,7 +52,6 @@ templates:
         apkallu_egg:     0
 
   Arrapago_Leech:
-    id:         255
     species:    leech
     type:       [fished, battlefield]
     skill_list: leech_1
@@ -86,7 +83,6 @@ templates:
         vial_of_bird_blood:     0
 
   Ashakku:
-    id:         258
     species:    leech
     skill_list: leech_1
     attributes:
@@ -117,7 +113,6 @@ templates:
         vial_of_bird_blood:     0
 
   Assassins_Apprentice:
-    id:         5199
     species:    qutrub
     type:       [notorious]
     skill_list: qutrub_1
@@ -140,7 +135,6 @@ templates:
         mp: 5000
 
   Awoken_Morbol_Emperor:
-    id:         6102
     species:    morbol
     type:       [notorious]
     spell_list: default_buff
@@ -163,7 +157,6 @@ templates:
         type: [scripted]
 
   Bhoot:
-    id:         404
     species:    bhoot
     spell_list: undead
     skill_list: bhoot
@@ -192,7 +185,6 @@ templates:
         square_of_cotton_cloth: 0
 
   Bloody_Bones:
-    id:         465
     species:    draugar
     type:       [notorious]
     spell_list: default_no_buff
@@ -226,7 +218,6 @@ templates:
           item:   blackjack
 
   Bukki:
-    id:         573
     species:    imp
     spell_list: imp
     type:       [notorious]
@@ -251,7 +242,6 @@ templates:
         hp: 7500
 
   Chimera_Clot:
-    id:         721
     species:    clot
     type:       [fished]
     skill_list: clot
@@ -271,7 +261,6 @@ templates:
         type: [scripted]
 
   Dark_Elemental:
-    id:         913
     species:    dark_elemental
     spell_list: elemental_dark
     attributes:
@@ -303,7 +292,6 @@ templates:
           item:   dark_cluster
 
   Dimgruzub:
-    id:         5198
     species:    qutrub
     type:       [notorious]
     spell_list: beastmen_drk
@@ -329,7 +317,6 @@ templates:
         mp: 5000
 
   Draugar_Servant_blm:
-    id:           5195
     display_name: Draugar_Servant
     species:      draugar
     spell_list:   beastmen_blm
@@ -360,7 +347,6 @@ templates:
         bone_chip: 0
 
   Draugar_Servant_drg:
-    id:           5196
     display_name: Draugar_Servant
     species:      draugar
     skill_list:   bloody_bones_2
@@ -390,7 +376,6 @@ templates:
         bone_chip: 0
 
   Draugar_Servant_drk:
-    id:           1111
     display_name: Draugar_Servant
     species:      draugar
     spell_list:   beastmen_drk
@@ -421,7 +406,6 @@ templates:
         bone_chip: 0
 
   Draugar_Servant_thf:
-    id:           5197
     display_name: Draugar_Servant
     species:      draugar
     skill_list:   bloody_bones_2
@@ -451,7 +435,6 @@ templates:
         bone_chip: 0
 
   Draugars_Wyvern:
-    id:         1112
     species:    shadow_wyvern
     skill_list: mob_wyvern
     attributes:
@@ -469,7 +452,6 @@ templates:
         type: [scripted]
 
   Dweomershell:
-    id:         5329
     species:    crab
     skill_list: crab_3
     attributes:
@@ -504,7 +486,6 @@ templates:
     content: abyssea
 
   Emperor_Apkallu:
-    id:         1211
     species:    apkallu
     skill_list: apkallu
     attributes:
@@ -535,7 +516,6 @@ templates:
         apkallu_egg:     0
 
   Ephramadian_Shade_cor:
-    id:           5205
     display_name: Ephramadian_Shade
     species:      fomor
     skill_list:   fomor_1
@@ -561,7 +541,6 @@ templates:
           item:   timeworn_talisman
 
   Ephramadian_Shade_mnk:
-    id:           5203
     display_name: Ephramadian_Shade
     species:      fomor
     skill_list:   fomor_1
@@ -587,7 +566,6 @@ templates:
           item:   timeworn_talisman
 
   Ephramadian_Shade_rdm:
-    id:           5202
     display_name: Ephramadian_Shade
     species:      fomor
     spell_list:   beastmen_rdm
@@ -614,7 +592,6 @@ templates:
           item:   timeworn_talisman
 
   Ephramadian_Shade_rng:
-    id:           5204
     display_name: Ephramadian_Shade
     species:      fomor
     skill_list:   fomor_1
@@ -640,7 +617,6 @@ templates:
           item:   timeworn_talisman
 
   Euryale:
-    id:         5892
     species:    lamiae
     type:       [notorious]
     skill_list: lamiae
@@ -673,7 +649,6 @@ templates:
     content: wotg
 
   Fallen_Imperial_Trooper:
-    id:         1285
     species:    fallen
     spell_list: beastmen_drk
     skill_list: fomor_1
@@ -694,7 +669,6 @@ templates:
         respawn: 960
 
   Fallen_Imperial_Wizard:
-    id:         1286
     species:    fallen
     spell_list: beastmen_blm
     skill_list: fomor_1
@@ -715,7 +689,6 @@ templates:
         respawn: 960
 
   Fallen_Volunteer:
-    id:         1292
     species:    fallen
     skill_list: fomor_1
     attributes:
@@ -734,7 +707,6 @@ templates:
         respawn: 960
 
   Giant_Orobon:
-    id:         1534
     species:    orobon
     type:       [fished, battlefield]
     skill_list: orobon
@@ -757,7 +729,6 @@ templates:
         hp: 7700
 
   Heraldic_Imp:
-    id:         1933
     species:    imp
     spell_list: imp
     skill_list: imp
@@ -788,7 +759,6 @@ templates:
         imp_wing: 0
 
   Ice_Elemental:
-    id:         2043
     species:    ice_elemental
     spell_list: elemental_ice
     attributes:
@@ -820,7 +790,6 @@ templates:
           item:   ice_cluster
 
   Jnun_AR:
-    id:         2154
     species:    doomed
     skill_list: doomed
     attributes:
@@ -849,7 +818,6 @@ templates:
         undead_skin: 0
 
   Lahama:
-    id:         2318
     species:    sea_monk
     skill_list: sea_monk
     attributes:
@@ -876,7 +844,6 @@ templates:
         seashell: 0
 
   Lahama_fished:
-    id:           4813
     display_name: Lahama
     species:      sea_monk
     type:         [fished, battlefield]
@@ -905,7 +872,6 @@ templates:
         seashell: 0
 
   Lamia_Bellydancer:
-    id:         2324
     species:    lamiae
     spell_list: lamiae_smn
     skill_list: lamiae
@@ -940,7 +906,6 @@ templates:
         lamian_kaman_m1: 0
 
   Lamia_Dancer:
-    id:         2328
     species:    lamiae
     spell_list: lamiae_smn
     skill_list: lamiae
@@ -977,7 +942,6 @@ templates:
         lamian_kaman_m1: 0
 
   Lamia_Dartist:
-    id:         2329
     species:    lamiae
     skill_list: lamiae
     attributes:
@@ -1013,7 +977,6 @@ templates:
         lamian_kaman_m1: 0
 
   Lamia_Deathdancer:
-    id:         2330
     species:    lamiae
     skill_list: lamiae
     attributes:
@@ -1047,7 +1010,6 @@ templates:
         lamian_kaman_m1: 0
 
   Lamia_Exon:
-    id:         2331
     species:    lamiae
     spell_list: undead
     skill_list: lamiae
@@ -1068,7 +1030,6 @@ templates:
         type: [scripted]
 
   Lamia_Fatedealer:
-    id:         2332
     species:    lamiae
     skill_list: lamiae
     attributes:
@@ -1102,7 +1063,6 @@ templates:
         lamian_kaman_m1: 0
 
   Lamia_Graverobber:
-    id:         2334
     species:    lamiae
     spell_list: undead
     skill_list: lamiae
@@ -1139,7 +1099,6 @@ templates:
         lamian_kaman_m1: 0
 
   Lamia_Idolater_blm:
-    id:           6748
     display_name: Lamia_Idolater
     species:      qutrub
     spell_list:   beastmen_blm
@@ -1175,7 +1134,6 @@ templates:
         qutrub_gorget:  0
 
   Lamia_Idolater_drk:
-    id:           2335
     display_name: Lamia_Idolater
     species:      qutrub
     spell_list:   beastmen_drk
@@ -1211,7 +1169,6 @@ templates:
         qutrub_gorget:  0
 
   Lamia_Necromancer_AR:
-    id:           2338
     display_name: Lamia_Necromancer
     species:      lamiae
     spell_list:   undead
@@ -1247,7 +1204,6 @@ templates:
         lamian_kaman_m1: 0
 
   Lamia_No11:
-    id:         2339
     species:    lamiae
     skill_list: lamiae
     attributes:
@@ -1266,7 +1222,6 @@ templates:
         type: [scripted]
 
   Lamia_No18:
-    id:         2344
     species:    lamiae
     skill_list: lamiae
     attributes:
@@ -1285,7 +1240,6 @@ templates:
         type: [scripted]
 
   Lamia_No19:
-    id:         2345
     species:    lamiae
     type:       [notorious]
     spell_list: default_buff
@@ -1319,7 +1273,6 @@ templates:
           item:   templar_mace
 
   Lamia_No24:
-    id:         2348
     species:    lamiae
     spell_list: undead
     skill_list: lamiae
@@ -1339,7 +1292,6 @@ templates:
         type: [scripted]
 
   Lamia_Palace_Guard_cor:
-    id:           6673
     display_name: Lamia_Palace_Guard
     species:      lamiae
     skill_list:   lamiae
@@ -1363,7 +1315,6 @@ templates:
         type: [scripted]
 
   Lamia_Palace_Guard_rng:
-    id:           2354
     display_name: Lamia_Palace_Guard
     species:      lamiae
     skill_list:   lamiae
@@ -1387,7 +1338,6 @@ templates:
         type: [scripted]
 
   Lamia_Toxophilite_AR:
-    id:           2361
     display_name: Lamia_Toxophilite
     species:      lamiae
     skill_list:   lamiae
@@ -1422,7 +1372,6 @@ templates:
         lamian_kaman_m1: 0
 
   Lamias_Avatar:
-    id:         2358
     species:    carbuncle
     skill_list: avatar_carbuncle
     attributes:
@@ -1442,7 +1391,6 @@ templates:
         type: [scripted]
 
   Lamias_Elemental:
-    id:         2359
     species:    dark_elemental
     spell_list: beastmen_drk
     attributes:
@@ -1461,7 +1409,6 @@ templates:
         type: [scripted]
 
   Lamias_Skeleton:
-    id:         2360
     species:    draugar
     skill_list: skeleton
     attributes:
@@ -1481,7 +1428,6 @@ templates:
         hp: 4200
 
   Lamie_Bellydancer:
-    id:         2362
     species:    lamiae
     skill_list: lamiae
     attributes:
@@ -1514,7 +1460,6 @@ templates:
         lamian_kaman_m1: 0
 
   Lamie_Deathdancer:
-    id:         2363
     species:    lamiae
     skill_list: lamiae
     attributes:
@@ -1547,7 +1492,6 @@ templates:
         lamian_kaman_m1: 0
 
   Lamie_Necromancer:
-    id:         2364
     species:    lamiae
     spell_list: beastmen_blm
     skill_list: lamiae
@@ -1581,7 +1525,6 @@ templates:
         lamian_kaman_m1: 0
 
   Lamie_No7:
-    id:         2365
     species:    lamiae
     type:       [notorious]
     skill_list: lamiae
@@ -1616,7 +1559,6 @@ templates:
           item:   lamian_armlet
 
   Lamie_No8:
-    id:         2366
     species:    lamiae
     type:       [notorious]
     skill_list: lamiae
@@ -1651,7 +1593,6 @@ templates:
           item:   lamian_armlet
 
   Lamie_No9:
-    id:         2367
     species:    lamiae
     type:       [notorious]
     skill_list: lamiae
@@ -1681,7 +1622,6 @@ templates:
           item:   lamian_armlet
 
   Lamie_Toxophilite:
-    id:         2368
     species:    lamiae
     skill_list: lamiae
     attributes:
@@ -1714,7 +1654,6 @@ templates:
         lamian_kaman_m1: 0
 
   Lil_Apkallu:
-    id:      2417
     species: apkallu
     type:    [notorious]
     skills:
@@ -1751,7 +1690,6 @@ templates:
           item:   hakke_habaki
 
   Llamhigyn_Y_Dwr:
-    id:         2426
     species:    doomed
     type:       [fished, battlefield]
     skill_list: doomed
@@ -1782,7 +1720,6 @@ templates:
         undead_skin: 0
 
   Mamool_Ja_Diver:
-    id:         6129
     species:    blue_sahagin
     skill_list: sahagin
     attributes:
@@ -1804,7 +1741,6 @@ templates:
         type: [scripted]
 
   Medusa:
-    id:         2606
     species:    medusa
     type:       [notorious]
     skill_list: medusa
@@ -1859,7 +1795,6 @@ templates:
           item:   mercenarys_dastanas
 
   Merrow_Bladedancer:
-    id:         2617
     species:    merrow
     spell_list: beastmen_rdm
     skill_list: merrow
@@ -1894,7 +1829,6 @@ templates:
         lamian_kaman_m1: 0
 
   Merrow_Chantress:
-    id:         2619
     species:    merrow
     spell_list: beastmen_brd
     skill_list: merrow
@@ -1931,7 +1865,6 @@ templates:
         lamian_kaman_m1: 0
 
   Merrow_Icedancer:
-    id:         2620
     species:    merrow
     skill_list: merrow
     attributes:
@@ -1967,7 +1900,6 @@ templates:
         lamian_kaman_m1: 0
 
   Merrow_Kabukidancer_2621:
-    id:           2621
     display_name: Merrow_Kabukidancer
     species:      merrow
     skill_list:   merrow
@@ -2004,7 +1936,6 @@ templates:
         lamian_kaman_m1: 0
 
   Merrow_Kabukidancer_6128:
-    id:           6128
     display_name: Merrow_Kabukidancer
     species:      merrow
     skill_list:   merrow
@@ -2027,7 +1958,6 @@ templates:
         type: [scripted]
 
   Merrow_No5:
-    id:         2625
     species:    merrow
     type:       [notorious]
     spell_list: beastmen_blu
@@ -2074,7 +2004,6 @@ templates:
           item:   vial_of_chimera_blood
 
   Merrow_Shadowdancer:
-    id:         2627
     species:    merrow
     spell_list: beastmen_rdm
     skill_list: merrow
@@ -2111,7 +2040,6 @@ templates:
         lamian_kaman_m1: 0
 
   Merrow_Songstress:
-    id:         2629
     species:    merrow
     spell_list: beastmen_brd
     skill_list: merrow
@@ -2146,7 +2074,6 @@ templates:
         lamian_kaman_m1: 0
 
   Merrow_Typhoondancer:
-    id:         2630
     species:    merrow
     skill_list: merrow
     attributes:
@@ -2180,7 +2107,6 @@ templates:
         lamian_kaman_m1: 0
 
   Merrow_Typhoondancer_Large:
-    id:           7169
     display_name: Merrow_Typhoondancer
     species:      merrow
     skill_list:   merrow
@@ -2214,7 +2140,6 @@ templates:
         lamian_kaman_m1: 0
 
   Merrow_Wavedancer:
-    id:         2631
     species:    merrow
     skill_list: merrow
     attributes:
@@ -2247,7 +2172,6 @@ templates:
         lamian_kaman_m1: 0
 
   Naraka_Bat:
-    id:         5326
     species:    bat
     skill_list: bat_cop
     attributes:
@@ -2279,7 +2203,6 @@ templates:
         bat_wing: 0
 
   Nipper:
-    id:         2890
     species:    crab
     skill_list: crab_3
     attributes:
@@ -2313,7 +2236,6 @@ templates:
         crab_shell:              0
 
   Nirgali:
-    id:         5327
     species:    leech
     skill_list: leech_1
     attributes:
@@ -2345,7 +2267,6 @@ templates:
     content: rov
 
   Nix_Bladedancer:
-    id:         2893
     species:    merrow
     spell_list: beastmen_rdm
     skill_list: merrow
@@ -2380,7 +2301,6 @@ templates:
         lamian_kaman_m1: 0
 
   Nix_Songstress:
-    id:         2894
     species:    merrow
     spell_list: beastmen_brd
     skill_list: merrow
@@ -2416,7 +2336,6 @@ templates:
         lamian_kaman_m1: 0
 
   Nix_Typhoondancer:
-    id:         2895
     species:    merrow
     skill_list: merrow
     attributes:
@@ -2450,7 +2369,6 @@ templates:
         lamian_kaman_m1: 0
 
   Nix_Wavedancer:
-    id:         2896
     species:    merrow
     skill_list: merrow
     attributes:
@@ -2484,7 +2402,6 @@ templates:
         lamian_kaman_m1: 0
 
   Nostokulshedra:
-    id:         5328
     species:    sea_monk
     skill_list: sea_monk
     attributes:
@@ -2513,7 +2430,6 @@ templates:
     content: rov
 
   Nuhn:
-    id:      2920
     species: orobon
     type:    [notorious]
     attributes:
@@ -2546,7 +2462,6 @@ templates:
           one_of: [oninohocho, enkidus_mittens, oracles_pigaches]
 
   Ornery_Orobon:
-    id:         3057
     species:    orobon
     skill_list: orobon
     attributes:
@@ -2565,7 +2480,6 @@ templates:
         type: [scripted]
 
   Phasma:
-    id:         3130
     species:    ghost
     spell_list: undead
     skill_list: ghost
@@ -2594,7 +2508,6 @@ templates:
         square_of_cotton_cloth: 0
 
   Purgatory_Bat_Arrapago:
-    id:           7327
     display_name: Purgatory_Bat
     species:      bat
     skill_list:   bat_cop
@@ -2628,7 +2541,6 @@ templates:
         bat_wing: 0
 
   Qiqirn_Mine:
-    id:      3258
     species: fortifications
     attributes:
       combat:
@@ -2648,7 +2560,6 @@ templates:
         type: [scripted]
 
   Qiqirn_Trailer:
-    id:         3265
     species:    qiqirn
     skill_list: qiqirn
     attributes:
@@ -2693,7 +2604,6 @@ templates:
         qiqirn_sandbag: 0
 
   Qiqirn_Treasure_Hunter:
-    id:         3267
     species:    qiqirn
     skill_list: qiqirn
     attributes:
@@ -2736,7 +2646,6 @@ templates:
         qiqirn_sandbag: 0
 
   Qutrub:
-    id:         6127
     species:    qutrub
     spell_list: beastmen_drk
     skill_list: qutrub_1
@@ -2758,7 +2667,6 @@ templates:
         type: [scripted]
 
   Qutrub_blm:
-    id:           6747
     display_name: Qutrub
     species:      qutrub
     spell_list:   beastmen_blm
@@ -2791,7 +2699,6 @@ templates:
         qutrub_gorget:  0
 
   Qutrub_drk:
-    id:           3294
     display_name: Qutrub
     species:      qutrub
     spell_list:   beastmen_drk
@@ -2824,7 +2731,6 @@ templates:
         qutrub_gorget:  0
 
   Reserve_Draugar_AR_blm:
-    id:           3355
     display_name: Reserve_Draugar
     species:      draugar
     spell_list:   beastmen_blm
@@ -2857,7 +2763,6 @@ templates:
         bone_chip: 0
 
   Reserve_Draugar_AR_drg:
-    id:           5194
     display_name: Reserve_Draugar
     species:      draugar
     skill_list:   bloody_bones_2
@@ -2889,7 +2794,6 @@ templates:
         bone_chip: 0
 
   Reserve_Draugar_AR_drk:
-    id:           5193
     display_name: Reserve_Draugar
     species:      draugar
     spell_list:   beastmen_drk
@@ -2922,7 +2826,6 @@ templates:
         bone_chip: 0
 
   Reserve_Draugar_AR_thf:
-    id:           5192
     display_name: Reserve_Draugar
     species:      draugar
     skill_list:   bloody_bones_2
@@ -2954,7 +2857,6 @@ templates:
         bone_chip: 0
 
   Seneschal_Imp_AR:
-    id:           6749
     display_name: Seneschal_Imp
     species:      imp
     spell_list:   imp
@@ -2987,7 +2889,6 @@ templates:
         imp_wing: 0
 
   Soulflayer:
-    id:         3704
     species:    soulflayer
     spell_list: undead
     skill_list: soulflayer
@@ -3020,7 +2921,6 @@ templates:
         soulflayer_robe:  0
 
   Velionis:
-    id:      4217
     species: skeleton
     type:    [notorious]
     spells:
@@ -3073,7 +2973,6 @@ templates:
           item:   corsairs_belt
 
   Wootzshell_fished:
-    id:         6370
     species:    crab
     type:       [fished, battlefield]
     skill_list: crab_3
@@ -3108,7 +3007,6 @@ templates:
         crab_shell:              0
 
   Zareehkl_the_Jubilant:
-    id:         4490
     species:    qutrub
     type:       [notorious]
     spell_list: beastmen_drk

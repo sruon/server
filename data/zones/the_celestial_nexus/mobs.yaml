@@ -3,7 +3,6 @@
 templates:
 
   Ark_Angel_EV_CP:
-    id:           7585
     display_name: Ark_Angel_EV
     species:      elvaan
     type:         [battlefield]
@@ -47,7 +46,6 @@ templates:
         type: [scripted]
 
   Ark_Angel_GK_CP:
-    id:           7587
     display_name: Ark_Angel_GK
     species:      galks
     type:         [battlefield]
@@ -74,7 +72,6 @@ templates:
         type: [scripted]
 
   Ark_Angel_HM_CP:
-    id:           7581
     display_name: Ark_Angel_HM
     species:      humes
     type:         [battlefield]
@@ -102,7 +99,6 @@ templates:
         type: [scripted]
 
   Ark_Angel_MR_CP:
-    id:           7582
     display_name: Ark_Angel_MR
     species:      mithra
     type:         [battlefield]
@@ -129,7 +125,6 @@ templates:
         type: [scripted]
 
   Ark_Angel_TT_CP:
-    id:           7586
     display_name: Ark_Angel_TT
     species:      tarutaru
     type:         [battlefield]
@@ -198,7 +193,6 @@ templates:
         type: [scripted]
 
   Ark_Angels_Adamant_CP:
-    id:           7584
     display_name: Ark_Angels_Adamantoise
     species:      adamantoise
     type:         [battlefield]
@@ -221,7 +215,6 @@ templates:
         type: [scripted]
 
   Ark_Angels_Behemoth_CP:
-    id:           7583
     display_name: Ark_Angels_Behemoth
     species:      behemoth
     type:         [battlefield]
@@ -245,7 +238,6 @@ templates:
         type: [scripted]
 
   Ark_Angels_Wyvern_CP:
-    id:           7588
     display_name: Ark_Angels_Wyvern
     species:      shadow_wyvern
     type:         [battlefield]
@@ -269,7 +261,6 @@ templates:
         type: [scripted]
 
   Ealdnarche:
-    id:      1158
     species: humes
     type:    [battlefield]
     spells:
@@ -301,7 +292,6 @@ templates:
         mp: 5000
 
   Ealdnarche_2_1158:
-    id:           1158
     display_name: Ealdnarche
     species:      humes
     type:         [battlefield]
@@ -331,7 +321,6 @@ templates:
         type: [scripted]
 
   Ealdnarche_2_2:
-    id:           4676
     display_name: Ealdnarche_2
     species:      humes
     type:         [battlefield]
@@ -364,7 +353,6 @@ templates:
         type: [scripted]
 
   Ealdnarche_2_4676:
-    id:           4676
     display_name: Ealdnarche_2
     species:      humes
     type:         [battlefield]
@@ -400,7 +388,6 @@ templates:
         mp: 5000
 
   Ealdnarche_CP:
-    id:           7589
     display_name: Ealdnarche
     species:      humes
     type:         [battlefield]
@@ -435,7 +422,6 @@ templates:
         type: [scripted]
 
   Exoplates:
-    id:      1270
     species: belfrys
     type:    [notorious, battlefield]
     attributes:
@@ -459,7 +445,6 @@ templates:
         hp: 10000
 
   Exoplates_2:
-    id:           1270
     display_name: Exoplates
     species:      belfrys
     type:         [notorious, battlefield]
@@ -482,7 +467,6 @@ templates:
         type: [scripted]
 
   Kamlanaut_CP:
-    id:           7580
     display_name: Kamlanaut
     species:      humes
     type:         [battlefield]
@@ -510,7 +494,6 @@ templates:
         type: [scripted]
 
   Orbital:
-    id:         2993
     species:    spheroid
     type:       [notorious, battlefield]
     skill_list: spheroid
@@ -532,7 +515,6 @@ templates:
         hp: 145
 
   Orbital_2:
-    id:           2993
     display_name: Orbital
     species:      spheroid
     type:         [notorious, battlefield]
@@ -553,7 +535,6 @@ templates:
         type: [scripted]
 
   Orbital_CP:
-    id:           7590
     display_name: Orbital
     species:      spheroid
     type:         [battlefield]

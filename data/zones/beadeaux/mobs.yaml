@@ -3,7 +3,6 @@
 templates:
 
   Ancient_Quadav:
-    id:         125
     species:    quadav
     skill_list: quadav_3
     attributes:
@@ -42,7 +41,6 @@ templates:
         serving_of_herb_crawler_eggs: 0
 
   BiGho_Headtaker_B:
-    id:           427
     display_name: BiGho_Headtaker
     species:      quadav
     type:         [notorious]
@@ -83,7 +81,6 @@ templates:
       steal: silver_beastcoin
 
   Big_Jaw_Beadeaux:
-    id:           7309
     display_name: Big_Jaw
     species:      pugil
     skill_list:   pugil
@@ -111,7 +108,6 @@ templates:
         handful_of_fish_scales:  0
 
   Big_Jaw_Large:
-    id:           7184
     display_name: Big_Jaw
     species:      pugil
     skill_list:   pugil
@@ -139,7 +135,6 @@ templates:
         handful_of_fish_scales:  0
 
   Brass_Quadav:
-    id:         525
     species:    quadav
     spell_list: beastmen_drk
     skill_list: quadav_3
@@ -180,7 +175,6 @@ templates:
         serving_of_herb_crawler_eggs: 0
 
   Bronze_Quadav:
-    id:         538
     species:    quadav
     spell_list: beastmen_pld
     skill_list: quadav_3
@@ -219,7 +213,6 @@ templates:
         serving_of_herb_crawler_eggs: 0
 
   Broo:
-    id:         539
     species:    sheep
     skill_list: sheep
     attributes:
@@ -268,7 +261,6 @@ templates:
         sheep_tooth: 50
 
   Caterpillar:
-    id:         659
     species:    crawler
     skill_list: crawler
     attributes:
@@ -293,7 +285,6 @@ templates:
         crawler_egg:             0
 
   Charging_Sheep:
-    id:         696
     species:    sheep
     skill_list: sheep
     attributes:
@@ -335,7 +326,6 @@ templates:
         sheep_tooth: 50
 
   Copper_Quadav:
-    id:         791
     species:    quadav
     skill_list: quadav_3
     attributes:
@@ -371,7 +361,6 @@ templates:
         serving_of_herb_crawler_eggs: 0
 
   DaDha_Hundredmask:
-    id:         928
     species:    quadav
     type:       [notorious]
     skill_list: quadav_3
@@ -409,7 +398,6 @@ templates:
             mithran_scimitar: 10
 
   Darksteel_Quadav:
-    id:         907
     species:    quadav
     spell_list: beastmen_pld
     skill_list: quadav_3
@@ -444,7 +432,6 @@ templates:
         hard_boiled_egg:              0
 
   DeVyu_Headhunter:
-    id:         1023
     species:    quadav
     type:       [notorious]
     skill_list: quadav_3
@@ -485,7 +472,6 @@ templates:
           item:   quadav_charm
 
   Elder_Quadav:
-    id:         1192
     species:    quadav
     skill_list: quadav_3
     attributes:
@@ -522,7 +508,6 @@ templates:
         serving_of_herb_crawler_eggs: 0
 
   Emerald_Quadav:
-    id:         1207
     species:    quadav
     spell_list: beastmen_rdm
     skill_list: quadav_3
@@ -563,7 +548,6 @@ templates:
         serving_of_herb_crawler_eggs: 0
 
   GaBhu_Unvanquished:
-    id:         1482
     species:    quadav
     type:       [notorious]
     spell_list: beastmen_rdm
@@ -603,7 +587,6 @@ templates:
       steal: mythril_beastcoin
 
   Garnet_Quadav:
-    id:         1472
     species:    quadav
     spell_list: beastmen_whm
     skill_list: quadav_3
@@ -646,7 +629,6 @@ templates:
         serving_of_herb_crawler_eggs: 0
 
   GeDha_Evileye:
-    id:         1509
     species:    quadav
     type:       [notorious]
     spell_list: beastmen_whm
@@ -689,7 +671,6 @@ templates:
           item:   faerie_tunic
 
   Gloop:
-    id:         1624
     species:    slime
     skill_list: slime_2
     attributes:
@@ -718,7 +699,6 @@ templates:
         vial_of_slime_oil: 0
 
   Gloop_Large:
-    id:           7183
     display_name: Gloop
     species:      slime
     skill_list:   slime_2
@@ -748,7 +728,6 @@ templates:
         vial_of_slime_oil: 0
 
   GoBhu_Gascon:
-    id:         1778
     species:    quadav
     type:       [notorious]
     skill_list: quadav_3
@@ -789,7 +768,6 @@ templates:
           item:   quadav_augury_shell
 
   Gold_Quadav:
-    id:         1753
     species:    quadav
     skill_list: quadav_3
     attributes:
@@ -825,7 +803,6 @@ templates:
         serving_of_herb_crawler_eggs: 0
 
   Iron_Quadav:
-    id:         2102
     species:    quadav
     spell_list: beastmen_pld
     skill_list: quadav_3
@@ -864,7 +841,6 @@ templates:
         serving_of_herb_crawler_eggs: 0
 
   Land_Pugil_Beadeaux:
-    id:           2634
     display_name: Land_Pugil
     species:      pugil
     skill_list:   pugil
@@ -892,7 +868,6 @@ templates:
         handful_of_fish_scales:  0
 
   Land_Pugil_Small_Beadeaux:
-    id:           2661
     display_name: Land_Pugil
     species:      pugil
     skill_list:   pugil
@@ -919,7 +894,6 @@ templates:
         handful_of_fish_scales:  0
 
   Larva:
-    id:         2377
     species:    crawler
     skill_list: crawler
     attributes:
@@ -946,7 +920,6 @@ templates:
         crawler_egg:             0
 
   Magnes_Quadav_NM:
-    id:         7089
     species:    quadav
     type:       [notorious]
     spell_list: beastmen_blm
@@ -977,7 +950,6 @@ templates:
         type: [scripted]
 
   Mimic:
-    id:         2664
     species:    mimic
     type:       [notorious]
     skill_list: mimic
@@ -1009,7 +981,6 @@ templates:
           item:   beadeaux_coffer_key
 
   Mythril_Quadav:
-    id:         2795
     species:    quadav
     spell_list: beastmen_drk
     skill_list: quadav_3
@@ -1052,7 +1023,6 @@ templates:
         serving_of_herb_crawler_eggs: 0
 
   Nickel_Quadav_NM:
-    id:         7090
     species:    quadav
     type:       [notorious]
     spell_list: beastmen_pld
@@ -1083,7 +1053,6 @@ templates:
         type: [scripted]
 
   Old_Quadav:
-    id:         2965
     species:    quadav
     skill_list: quadav_3
     attributes:
@@ -1112,7 +1081,6 @@ templates:
         serving_of_herb_crawler_eggs: 0
 
   Ooze:
-    id:         2987
     species:    slime
     skill_list: slime_2
     attributes:
@@ -1139,7 +1107,6 @@ templates:
         vial_of_slime_oil: 0
 
   Platinum_Quadav:
-    id:         3156
     species:    quadav
     skill_list: quadav_3
     attributes:
@@ -1173,7 +1140,6 @@ templates:
         serving_of_herb_crawler_eggs: 0
 
   Sapphire_Quadav:
-    id:         3463
     species:    quadav
     spell_list: beastmen_blm
     skill_list: quadav_3
@@ -1222,7 +1188,6 @@ templates:
         serving_of_herb_crawler_eggs: 0
 
   Silver_Quadav:
-    id:         3628
     species:    quadav
     skill_list: quadav_3
     attributes:
@@ -1260,7 +1225,6 @@ templates:
         serving_of_herb_crawler_eggs: 0
 
   Spinel_Quadav:
-    id:         3731
     species:    quadav
     spell_list: beastmen_blm
     skill_list: quadav_3
@@ -1299,7 +1263,6 @@ templates:
         serving_of_herb_crawler_eggs: 0
 
   Steel_Quadav:
-    id:         3769
     species:    quadav
     spell_list: beastmen_pld
     skill_list: quadav_3
@@ -1338,7 +1301,6 @@ templates:
         serving_of_herb_crawler_eggs: 0
 
   Thunder_Elemental:
-    id:         3912
     species:    thunder_elemental
     spell_list: elemental_thunder
     attributes:
@@ -1370,7 +1332,6 @@ templates:
           item:   lightning_cluster
 
   Topaz_Quadav:
-    id:         3974
     species:    quadav
     spell_list: beastmen_whm
     skill_list: quadav_3
@@ -1410,7 +1371,6 @@ templates:
         serving_of_herb_crawler_eggs: 0
 
   Water_Elemental:
-    id:         4309
     species:    water_elemental
     spell_list: elemental_water
     attributes:
@@ -1442,7 +1402,6 @@ templates:
           item:   water_cluster
 
   Zircon_Quadav:
-    id:         4506
     species:    quadav
     spell_list: beastmen_blm
     skill_list: quadav_3
@@ -1481,7 +1440,6 @@ templates:
         serving_of_herb_crawler_eggs: 0
 
   ZoKhu_Blackcloud:
-    id:         4522
     species:    quadav
     type:       [notorious]
     spell_list: beastmen_blm

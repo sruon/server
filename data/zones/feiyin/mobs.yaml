@@ -3,7 +3,6 @@
 templates:
 
   Altedour_I_Tavnazia:
-    id:         99
     species:    shadow
     type:       [notorious]
     spell_list: beastmen_blm
@@ -49,7 +48,6 @@ templates:
           item:   revival_tree_root
 
   Arcus_Blades:
-    id:         6889
     species:    animated_weapons
     type:       [notorious]
     spell_list: beastmen_blm
@@ -83,7 +81,6 @@ templates:
         type: [scripted]
 
   Australis_Shadow:
-    id:         6894
     species:    shadow
     type:       [notorious]
     spell_list: beastmen_rdm
@@ -119,7 +116,6 @@ templates:
         type: [scripted]
 
   Balayang:
-    id:         6474
     species:    bat
     skill_list: bat
     attributes:
@@ -147,7 +143,6 @@ templates:
     content: abyssea
 
   Borealis_Shadow:
-    id:         6893
     species:    shadow
     type:       [notorious]
     skill_list: shadow_1
@@ -181,7 +176,6 @@ templates:
         type: [scripted]
 
   Camazotz_FY:
-    id:         6453
     species:    bat
     skill_list: bat
     attributes:
@@ -213,7 +207,6 @@ templates:
         bat_wing: 0
 
   Capricious_Cassie:
-    id:         630
     species:    scarce_morbol
     type:       [notorious]
     skill_list: capricious_cassie
@@ -260,7 +253,6 @@ templates:
       steal: malboro_vine
 
   Carousing_Celine:
-    id:         6896
     species:    morbol
     type:       [notorious]
     skill_list: capricious_cassie
@@ -285,7 +277,6 @@ templates:
         base_damage_multiplier: 150
 
   Clockwork_Pod_FY:
-    id:         744
     species:    magic_pot
     spell_list: magicpot
     skill_list: magic_pot
@@ -318,7 +309,6 @@ templates:
         magic_pot_shard: 0
 
   Colossus:
-    id:         770
     species:    golem
     skill_list: golem
     attributes:
@@ -350,7 +340,6 @@ templates:
         golem_shard:          0
 
   Dabotzs_Ghost:
-    id:         888
     species:    ghost
     type:       [notorious]
     spell_list: undead
@@ -376,7 +365,6 @@ templates:
         mp: 5400
 
   Dark_Elemental:
-    id:         913
     species:    dark_elemental
     spell_list: elemental_dark
     attributes:
@@ -408,7 +396,6 @@ templates:
           item:   dark_cluster
 
   Droma_FY:
-    id:         1120
     species:    magic_pot
     spell_list: magicpot
     skill_list: magic_pot
@@ -441,7 +428,6 @@ templates:
         magic_pot_shard: 0
 
   Drone:
-    id:         1122
     species:    doll
     skill_list: doll_3
     attributes:
@@ -467,7 +453,6 @@ templates:
           item:   vial_of_mercury
 
   Eastern_Shadow:
-    id:         1164
     species:    shadow
     type:       [notorious]
     skill_list: shadow_3
@@ -510,7 +495,6 @@ templates:
           item:   valis_bow
 
   Goliath:
-    id:         1754
     species:    golem
     type:       [notorious]
     skill_list: golem
@@ -545,7 +529,6 @@ templates:
           item:   golem_shard
 
   Hellish_Weapon:
-    id:         1921
     species:    evil_weapon
     spell_list: evilweapon
     skill_list: evil_weapon
@@ -571,7 +554,6 @@ templates:
           item:   scroll_of_reraise_ii
 
   Ice_Elemental:
-    id:         2043
     species:    ice_elemental
     spell_list: elemental_ice
     attributes:
@@ -603,7 +585,6 @@ templates:
           item:   ice_cluster
 
   Jenglot:
-    id:         5324
     species:    doll
     type:       [notorious]
     skill_list: doll_3
@@ -633,7 +614,6 @@ templates:
     content: wotg
 
   Killing_Weapon:
-    id:         2231
     species:    evil_weapon
     skill_list: evil_weapon
     attributes:
@@ -653,7 +633,6 @@ templates:
         respawn: 300
 
   Mind_Hoarder:
-    id:      5765
     species: magic_pot
     type:    [notorious]
     skills:
@@ -685,7 +664,6 @@ templates:
     content: wotg
 
   Miser_Murphy:
-    id:         2678
     species:    ghost
     type:       [notorious]
     spell_list: undead
@@ -715,7 +693,6 @@ templates:
           item:   antique_coin
 
   Northern_Shadow:
-    id:         2907
     species:    shadow
     type:       [notorious]
     skill_list: shadow_3
@@ -757,7 +734,6 @@ templates:
           item:   executioner
 
   Occidentalis_Shadow:
-    id:         6895
     species:    shadow
     type:       [notorious]
     skill_list: shadow_1
@@ -792,7 +768,6 @@ templates:
         type: [scripted]
 
   Ore_Golem:
-    id:         3051
     species:    golem
     skill_list: golem
     attributes:
@@ -825,7 +800,6 @@ templates:
         golem_shard:          0
 
   Orientalis_Shadow:
-    id:         6892
     species:    shadow
     type:       [notorious]
     skill_list: shadow_1
@@ -860,7 +834,6 @@ templates:
         type: [scripted]
 
   Revenant_SoZ_ENS_FY:
-    id:         3358
     species:    ghost
     spell_list: undead
     skill_list: ghost
@@ -892,7 +865,6 @@ templates:
         square_of_silk_cloth: 0
 
   Sentient_Carafe:
-    id:         6598
     species:    magic_pot
     spell_list: magicpot
     skill_list: magic_pot
@@ -925,7 +897,6 @@ templates:
     content: abyssea
 
   Shadow_blm:
-    id:         5317
     species:    shadow
     spell_list: beastmen_blm
     skill_list: shadow_1
@@ -955,7 +926,6 @@ templates:
           item:   revival_tree_root
 
   Shadow_rng:
-    id:         5319
     species:    shadow
     skill_list: shadow_1
     attributes:
@@ -984,7 +954,6 @@ templates:
           item:   revival_tree_root
 
   Shadow_thf:
-    id:         5318
     species:    shadow
     skill_list: shadow_1
     attributes:
@@ -1013,7 +982,6 @@ templates:
           item:   revival_tree_root
 
   Shadow_war:
-    id:         3561
     species:    shadow
     skill_list: shadow_1
     attributes:
@@ -1041,7 +1009,6 @@ templates:
           item:   revival_tree_root
 
   Sluagh:
-    id:         5323
     species:    ghost
     type:       [notorious]
     skill_list: ghost
@@ -1070,7 +1037,6 @@ templates:
     content: wotg
 
   Southern_Shadow:
-    id:         3709
     species:    shadow
     type:       [notorious]
     spell_list: beastmen_blm
@@ -1114,7 +1080,6 @@ templates:
           item:   master_shield
 
   Specter_blm:
-    id:         5320
     species:    shadow
     spell_list: beastmen_blm
     skill_list: shadow_1
@@ -1149,7 +1114,6 @@ templates:
         revival_tree_root: 0
 
   Specter_rng:
-    id:         5322
     species:    shadow
     skill_list: shadow_1
     attributes:
@@ -1183,7 +1147,6 @@ templates:
         revival_tree_root: 0
 
   Specter_thf:
-    id:         5321
     species:    shadow
     skill_list: shadow_1
     attributes:
@@ -1217,7 +1180,6 @@ templates:
         revival_tree_root: 0
 
   Specter_war:
-    id:         3723
     species:    shadow
     skill_list: shadow_1
     attributes:
@@ -1250,7 +1212,6 @@ templates:
         revival_tree_root: 0
 
   Talos:
-    id:         3841
     species:    doll
     skill_list: doll_3
     attributes:
@@ -1276,7 +1237,6 @@ templates:
           item:   vial_of_mercury
 
   Undead_Bats_FY:
-    id:           4092
     display_name: Undead_Bats
     species:      flock_bat
     skill_list:   bats
@@ -1306,7 +1266,6 @@ templates:
         bat_wing: 0
 
   Underworld_Bats:
-    id:         4098
     species:    flock_bat
     skill_list: bats
     attributes:
@@ -1340,7 +1299,6 @@ templates:
         bat_wing: 0
 
   Utukku_EN_FY:
-    id:         6512
     species:    ghost
     spell_list: undead
     skill_list: ghost
@@ -1374,7 +1332,6 @@ templates:
         square_of_cotton_cloth: 0
 
   Vampire_Bat_FY:
-    id:         5132
     species:    bat
     skill_list: bat
     attributes:
@@ -1404,7 +1361,6 @@ templates:
         bat_wing: 0
 
   Wekufe:
-    id:         6513
     species:    ghost
     spell_list: undead
     skill_list: ghost
@@ -1439,7 +1395,6 @@ templates:
     content: abyssea
 
   Western_Shadow:
-    id:         4323
     species:    shadow
     type:       [notorious]
     skill_list: shadow_3

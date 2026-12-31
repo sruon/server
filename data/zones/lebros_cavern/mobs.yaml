@@ -3,7 +3,6 @@
 templates:
 
   Black_Shuck:
-    id:         438
     species:    cerberus
     type:       [notorious]
     spell_list: beastmen_drk
@@ -38,7 +37,6 @@ templates:
         hp: 25000
 
   Brittle_Rock:
-    id:      534
     species: rocks
     type:    [notorious, battlefield]
     attributes:
@@ -61,7 +59,6 @@ templates:
         hp: 2400
 
   Broken_Troll_Soldier_mnk:
-    id:         535
     species:    light_troll
     skill_list: troll
     attributes:
@@ -83,7 +80,6 @@ templates:
         type: [scripted]
 
   Broken_Troll_Soldier_pld:
-    id:         5470
     species:    heavy_troll
     spell_list: beastmen_pld
     skill_list: troll
@@ -108,7 +104,6 @@ templates:
         mp: 9999
 
   Broken_Troll_Soldier_rdm:
-    id:         5472
     species:    light_troll
     spell_list: beastmen_rdm
     skill_list: troll
@@ -133,7 +128,6 @@ templates:
         mp: 9999
 
   Broken_Troll_Soldier_war:
-    id:         5471
     species:    heavy_troll
     skill_list: troll
     attributes:
@@ -154,7 +148,6 @@ templates:
         type: [scripted]
 
   Crimson_Eruca:
-    id:         837
     species:    eruca
     type:       [notorious]
     skill_list: eruca_1
@@ -176,7 +169,6 @@ templates:
         type: [scripted]
 
   Dahak:
-    id:         894
     species:    dahak
     skill_list: dahak
     attributes:
@@ -195,7 +187,6 @@ templates:
         type: [scripted]
 
   Djahama:
-    id:         1070
     species:    humes
     spell_list: beastmen_blu
     skill_list: humanoid_hume
@@ -213,7 +204,6 @@ templates:
     allegiance: player
 
   Jorporbor_the_Hellraker:
-    id:         2157
     species:    heavy_troll
     spell_list: beastmen_drk
     skill_list: troll
@@ -235,7 +225,6 @@ templates:
         type: [scripted]
 
   Kadjaya:
-    id:         2177
     species:    humes
     skill_list: humanoid_hume
     attributes:
@@ -257,7 +246,6 @@ templates:
     allegiance: player
 
   Kudjreel:
-    id:         2291
     species:    humes
     spell_list: beastmen_blu
     skill_list: humanoid_hume
@@ -275,7 +263,6 @@ templates:
     allegiance: player
 
   Nocuous_Inferno:
-    id:         2903
     species:    fire_elemental
     type:       [notorious]
     spell_list: beastmen_blm
@@ -296,7 +283,6 @@ templates:
         type: [scripted]
 
   Old_Troll:
-    id:         2967
     species:    light_troll
     skill_list: troll
     attributes:
@@ -320,7 +306,6 @@ templates:
         hp: 4500
 
   Qiqirn_Ceramist:
-    id:         3248
     species:    qiqirn
     skill_list: qiqirn
     attributes:
@@ -341,7 +326,6 @@ templates:
         type: [scripted]
 
   Qiqirn_Eggler:
-    id:         3251
     species:    qiqirn
     skill_list: qiqirn
     attributes:
@@ -362,7 +346,6 @@ templates:
         type: [scripted]
 
   Qiqirn_Mine:
-    id:           5872
     display_name: Qiqirn Mine
     species:      bomb
     type:         [unused, event]
@@ -388,7 +371,6 @@ templates:
     allegiance: player
 
   Qiqirn_Volcanist:
-    id:         3268
     species:    qiqirn
     skill_list: qiqirn
     attributes:
@@ -411,7 +393,6 @@ templates:
         type: [scripted]
 
   Ranch_Wamoura:
-    id:         3318
     species:    wamoura
     skill_list: wamoura
     attributes:
@@ -433,7 +414,6 @@ templates:
         hp: 5000
 
   Ranch_Wamouracampa:
-    id:         3319
     species:    wamouracampa
     skill_list: wamouracampa_strech
     attributes:
@@ -456,7 +436,6 @@ templates:
         hp: 4000
 
   Troll_Combatant:
-    id:         4012
     species:    light_troll
     skill_list: troll
     attributes:
@@ -480,7 +459,6 @@ templates:
         type: [scripted]
 
   Volcanic_Bomb:
-    id:         4245
     species:    bomb
     skill_list: bomb
     attributes:
@@ -500,7 +478,6 @@ templates:
         type: [scripted]
 
   Vulcanian_Bomb:
-    id:         4263
     species:    bomb
     spell_list: beastmen_blm
     skill_list: bomb
@@ -519,7 +496,6 @@ templates:
         type: [scripted]
 
   Wamouracampa:
-    id:         4281
     species:    wamouracampa
     skill_list: wamouracampa_strech
     attributes:
@@ -540,7 +516,6 @@ templates:
         type: [scripted]
 
   Yanshaal:
-    id:         4465
     species:    humes
     skill_list: humanoid_hume
     attributes:

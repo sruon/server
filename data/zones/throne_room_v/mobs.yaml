@@ -3,7 +3,6 @@
 templates:
 
   Oshasha:
-    id:      6147
     species: tarutaru
     type:    [notorious]
     attributes:
@@ -23,7 +22,6 @@ templates:
     allegiance: player
 
   Romaa_Mihgo_TR:
-    id:           6148
     display_name: Romaa_Mihgo
     species:      mithra
     attributes:
@@ -40,7 +38,6 @@ templates:
     allegiance: player
 
   Shadow_Lord_TR:
-    id:           6149
     display_name: Shadow_Lord
     species:      shadow_lord
     type:         [notorious]
@@ -60,7 +57,6 @@ templates:
         type: [scripted]
 
   Valli:
-    id:      6150
     species: elvaan
     attributes:
       combat:
@@ -76,7 +72,6 @@ templates:
     allegiance: player
 
   Volker_Throne_V:
-    id:           3866
     display_name: Volker
     species:      humes
     type:         [notorious]
@@ -96,7 +91,6 @@ templates:
     allegiance: player
 
   Zeid_TR:
-    id:           6151
     display_name: Zeid
     species:      galks
     attributes:

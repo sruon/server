@@ -3,7 +3,6 @@
 templates:
 
   Azrael:
-    id:         6882
     species:    hecteye
     type:       [notorious]
     spell_list: hecteyes
@@ -29,7 +28,6 @@ templates:
         type: [scripted]
 
   Bifrons_Den_of_Rancor:
-    id:           6585
     display_name: Bifrons_DoR
     species:      bomb
     skill_list:   bomb
@@ -60,7 +58,6 @@ templates:
         pinch_of_bomb_ash: 0
 
   Bistre-hearted_Malberry:
-    id:         424
     species:    tonberry
     type:       [notorious]
     spell_list: beastmen_blm
@@ -107,7 +104,6 @@ templates:
           item:   scroll_of_flood
 
   Bloodsucker_fished:
-    id:           6770
     display_name: Bloodsucker
     species:      leech
     type:         [fished]
@@ -140,7 +136,6 @@ templates:
         vial_of_bird_blood:     0
 
   Bullbeggar:
-    id:         574
     species:    opo_opo
     skill_list: opo_opo
     attributes:
@@ -173,7 +168,6 @@ templates:
         bunch_of_pamamas: 0
 
   Carmine-tailed_Janberry:
-    id:         640
     species:    tonberry
     type:       [notorious]
     spells:     [fire_spirit, water_spirit, light_spirit]
@@ -212,7 +206,6 @@ templates:
           item:   pinch_of_dried_mugwort
 
   Cave_Worm_DoR:
-    id:         6414
     species:    worm
     roam:       [worm]
     spell_list: worm
@@ -250,7 +243,6 @@ templates:
         chunk_of_zinc_ore:   0
 
   Celeste-eyed_Tozberry:
-    id:         669
     species:    tonberry
     type:       [notorious]
     spell_list: beastmen_nin
@@ -287,7 +279,6 @@ templates:
           item:   pinch_of_dried_mugwort
 
   Cutlass_Scorpion_DR:
-    id:         6333
     species:    scorpion
     skill_list: scorpion
     attributes:
@@ -320,7 +311,6 @@ templates:
         scorpion_claw:  0
 
   Demonic_Pugil:
-    id:         976
     species:    pugil
     skill_list: pugil
     attributes:
@@ -347,7 +337,6 @@ templates:
         handful_of_fish_scales:  0
 
   Den_Scorpion:
-    id:         1000
     species:    scorpion
     skill_list: scorpion
     attributes:
@@ -378,7 +367,6 @@ templates:
         scorpion_claw:  0
 
   Dire_Bat:
-    id:         1044
     species:    bat
     skill_list: bat
     attributes:
@@ -409,7 +397,6 @@ templates:
         bat_wing: 0
 
   Doom_Toad:
-    id:         1086
     species:    doomed
     skill_list: doomed
     attributes:
@@ -436,7 +423,6 @@ templates:
         undead_skin: 0
 
   Fire_Elemental:
-    id:         1341
     species:    fire_elemental
     spell_list: elemental_fire
     attributes:
@@ -468,7 +454,6 @@ templates:
           item:   fire_cluster
 
   Friar_Rush:
-    id:         1425
     species:    bomb
     type:       [notorious]
     skill_list: bomb
@@ -499,7 +484,6 @@ templates:
       steal: bomb_arm
 
   Hakutaku:
-    id:         1877
     species:    hecteye
     type:       [notorious]
     spell_list: default_buff
@@ -543,7 +527,6 @@ templates:
           item:   scroll_of_flare
 
   Million_Eyes_DR:
-    id:         2662
     species:    hecteye
     spell_list: hecteyes
     skill_list: hecteyes
@@ -581,7 +564,6 @@ templates:
         hecteyes_eye: 0
 
   Mimic:
-    id:         2664
     species:    mimic
     type:       [notorious]
     skill_list: mimic
@@ -613,7 +595,6 @@ templates:
           item:   rancor_den_coffer_key
 
   Mokumokuren:
-    id:         2718
     species:    hecteye
     type:       [notorious]
     spell_list: hecteyes
@@ -638,7 +619,6 @@ templates:
         hp: 9000
 
   Mousse_DoR_PMS:
-    id:         6409
     species:    slime
     skill_list: slime_2
     attributes:
@@ -667,7 +647,6 @@ templates:
         vial_of_slime_oil: 0
 
   Mousse_fished:
-    id:           6784
     display_name: Mousse
     species:      slime
     type:         [fished]
@@ -698,7 +677,6 @@ templates:
         vial_of_slime_oil: 0
 
   Ogama:
-    id:         2948
     species:    doomed
     type:       [notorious]
     skill_list: doomed
@@ -734,7 +712,6 @@ templates:
           item:   revival_tree_root
 
   Puck:
-    id:         3217
     species:    korrigan
     skill_list: mandragora
     attributes:
@@ -767,7 +744,6 @@ templates:
         ball_of_saruta_cotton:   0
 
   Rancor_Torch:
-    id:         3321
     species:    bomb
     type:       [notorious]
     skill_list: bomb
@@ -787,7 +763,6 @@ templates:
         type: [scripted]
 
   Razorjaw_Pugil_fished:
-    id:           6776
     display_name: Razorjaw_Pugil
     species:      pugil
     type:         [fished]
@@ -813,7 +788,6 @@ templates:
         handful_of_fish_scales:  0
 
   Rock_Crab_fished:
-    id:           6777
     display_name: Rock_Crab
     species:      crab
     type:         [fished]
@@ -847,7 +821,6 @@ templates:
         crab_shell:              0
 
   Sozu_Bliberry:
-    id:         3711
     species:    kingberry
     type:       [notorious]
     spell_list: beastmen_blm
@@ -886,7 +859,6 @@ templates:
       steal: gold_beastcoin
 
   Succubus_Bats:
-    id:         3806
     species:    flock_bat
     skill_list: bats
     attributes:
@@ -920,7 +892,6 @@ templates:
         bat_wing: 0
 
   Tawny-fingered_Mugberry:
-    id:         3855
     species:    tonberry
     type:       [notorious]
     skill_list: tonberry
@@ -956,7 +927,6 @@ templates:
       steal: gold_beastcoin
 
   Tonberry_Beleaguerer:
-    id:         3949
     species:    tonberry
     spells:     [fire_spirit, water_spirit, light_spirit]
     skill_list: tonberry
@@ -995,7 +965,6 @@ templates:
         bag_of_poison_flour:  0
 
   Tonberry_Decapitator:
-    id:         3953
     species:    tonberry
     type:       [notorious]
     spell_list: beastmen_nin
@@ -1042,7 +1011,6 @@ templates:
       steal: gold_beastcoin
 
   Tonberry_Imprecator:
-    id:         3959
     species:    tonberry
     spell_list: beastmen_blm
     skill_list: tonberry
@@ -1081,7 +1049,6 @@ templates:
         bag_of_poison_flour:  0
 
   Tonberry_Pontifex:
-    id:         3964
     species:    tonberry
     type:       [notorious]
     spell_list: beastmen_blm
@@ -1131,7 +1098,6 @@ templates:
       steal: platinum_beastcoin
 
   Tonberry_Slasher:
-    id:         3967
     species:    tonberry
     spell_list: beastmen_nin
     skill_list: tonberry
@@ -1178,7 +1144,6 @@ templates:
         bag_of_poison_flour:  0
 
   Tonberry_Tracker:
-    id:         3972
     species:    tonberry
     type:       [notorious]
     skill_list: tonberry
@@ -1216,7 +1181,6 @@ templates:
       steal: gold_beastcoin
 
   Tonberry_Trailer:
-    id:         3973
     species:    tonberry
     skill_list: tonberry
     attributes:
@@ -1254,7 +1218,6 @@ templates:
         bag_of_poison_flour:  0
 
   Tonberrys_Elemental:
-    id:         3971
     species:    fire_elemental
     type:       [called]
     spell_list: beastmen_blm
@@ -1277,7 +1240,6 @@ templates:
         type: [scripted]
 
   Tormentor:
-    id:         3977
     species:    ash_lizard
     skill_list: lizard
     attributes:
@@ -1308,7 +1270,6 @@ templates:
         lizard_egg:  0
 
   Water_Elemental:
-    id:         4309
     species:    water_elemental
     spell_list: elemental_water
     attributes:

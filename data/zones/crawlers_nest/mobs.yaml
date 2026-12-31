@@ -3,7 +3,6 @@
 templates:
 
   Aqrabuamelu:
-    id:      4705
     species: great_scorpion
     type:    [notorious]
     skills:
@@ -45,7 +44,6 @@ templates:
     content: wotg
 
   Awd_Goggie:
-    id:         297
     species:    crawler
     type:       [notorious]
     skill_list: crawler
@@ -80,7 +78,6 @@ templates:
       steal: spool_of_silk_thread
 
   Blazer_Beetle:
-    id:         447
     species:    beetle
     skill_list: beetle
     attributes:
@@ -117,7 +114,6 @@ templates:
         beetle_jaw:   0
 
   Caveberry:
-    id:         661
     species:    sapling
     skill_list: sapling
     attributes:
@@ -149,7 +145,6 @@ templates:
         bag_of_wildgrass_seeds: 0
 
   Crawler_Hunter:
-    id:         832
     species:    scorpion
     skill_list: scorpion
     attributes:
@@ -183,7 +178,6 @@ templates:
         scorpion_claw:  0
 
   Dancing_Jewel:
-    id:         6325
     species:    fly
     skill_list: fly_1
     attributes:
@@ -207,7 +201,6 @@ templates:
     content: abyssea
 
   Death_Jacket_CN_RFS:
-    id:         6305
     species:    yellow_bee
     skill_list: bee
     attributes:
@@ -241,7 +234,6 @@ templates:
         pot_of_honey:  0
 
   Demonic_Tiphia:
-    id:         979
     species:    yellow_bee
     type:       [notorious]
     spell_list: demonic_tiphia
@@ -279,7 +271,6 @@ templates:
           item:   serving_of_royal_jelly
 
   Doom_Scorpion:
-    id:         1084
     species:    scorpion
     skill_list: scorpion
     attributes:
@@ -311,7 +302,6 @@ templates:
         scorpion_claw:  0
 
   Dragonfly_CN:
-    id:         1099
     species:    fly
     skill_list: fly_1
     attributes:
@@ -340,7 +330,6 @@ templates:
         insect_wing: 0
 
   Dreadbug:
-    id:         1113
     species:    crawler
     type:       [notorious]
     skill_list: crawler
@@ -373,7 +362,6 @@ templates:
           item:   giant_shell_bug
 
   Drone_Crawler:
-    id:         1123
     species:    crawler
     type:       [notorious]
     skill_list: crawler
@@ -405,7 +393,6 @@ templates:
       steal: spool_of_silk_thread
 
   Dynast_Beetle:
-    id:         5854
     species:    beetle
     type:       [notorious]
     skill_list: beetle
@@ -436,7 +423,6 @@ templates:
     content: wotg
 
   Exoray:
-    id:         1271
     species:    funguar
     skill_list: funguar
     attributes:
@@ -474,7 +460,6 @@ templates:
         agaricus_mushroom: 0
 
   Fire_Elemental:
-    id:         1341
     species:    fire_elemental
     spell_list: elemental_fire
     attributes:
@@ -510,7 +495,6 @@ templates:
           item:   fire_cluster
 
   Guardian_Crawler:
-    id:         1830
     species:    crawler
     type:       [notorious]
     skill_list: crawler
@@ -541,7 +525,6 @@ templates:
       steal: spool_of_silk_thread
 
   Helm_Beetle_aggro:
-    id:           6075
     display_name: Helm_Beetle
     species:      beetle
     skill_list:   beetle
@@ -579,7 +562,6 @@ templates:
         beetle_jaw:   0
 
   Hornfly:
-    id:         1990
     species:    fly
     skill_list: fly_1
     attributes:
@@ -607,7 +589,6 @@ templates:
         insect_wing: 0
 
   Killer_Mushroom:
-    id:         2229
     species:    funguar
     skill_list: funguar
     attributes:
@@ -640,7 +621,6 @@ templates:
         agaricus_mushroom: 0
 
   King_Crawler:
-    id:         5839
     species:    crawler
     skill_list: crawler
     attributes:
@@ -669,7 +649,6 @@ templates:
     content: abyssea
 
   Knight_Crawler_CN:
-    id:         6318
     species:    crawler
     skill_list: crawler
     attributes:
@@ -698,7 +677,6 @@ templates:
         crawler_egg:             0
 
   Labyrinth_Lizard_CN:
-    id:           6720
     display_name: Labyrinth_Lizard
     species:      hill_lizard
     skill_list:   lizard
@@ -752,7 +730,6 @@ templates:
         lizard_egg:  0
 
   Matron_Crawler:
-    id:         2586
     species:    crawler
     type:       [notorious]
     skill_list: crawler
@@ -784,7 +761,6 @@ templates:
       steal: spool_of_silk_thread
 
   Maze_Lizard:
-    id:         2598
     species:    hill_lizard
     skill_list: lizard
     attributes:
@@ -826,7 +802,6 @@ templates:
         lizard_egg:  0
 
   Mellonia:
-    id:         4704
     species:    gnat
     type:       [notorious]
     skill_list: cardian
@@ -850,7 +825,6 @@ templates:
         type: [scripted]
 
   Mimic:
-    id:         2664
     species:    mimic
     type:       [notorious]
     skill_list: mimic
@@ -882,7 +856,6 @@ templates:
           item:   nest_coffer_key
 
   Mushussu_CN:
-    id:         6332
     species:    scorpion
     skill_list: scorpion
     attributes:
@@ -916,7 +889,6 @@ templates:
         scorpion_claw:  0
 
   Nest_Beetle:
-    id:         2835
     species:    beetle
     skill_list: beetle
     attributes:
@@ -948,7 +920,6 @@ templates:
         beetle_jaw:   0
 
   Olid_Funguar:
-    id:         6344
     species:    funguar
     skill_list: funguar
     attributes:
@@ -982,7 +953,6 @@ templates:
     content: abyssea
 
   Puroboros:
-    id:         3232
     species:    bomb
     skill_list: bomb
     attributes:
@@ -1011,7 +981,6 @@ templates:
         pinch_of_bomb_ash: 0
 
   Queen_Crawler:
-    id:         3281
     species:    crawler
     type:       [notorious]
     skill_list: crawler
@@ -1043,7 +1012,6 @@ templates:
       steal: spool_of_silk_thread
 
   Rumble_Crawler:
-    id:         7035
     species:    crawler
     skill_list: crawler
     attributes:
@@ -1072,7 +1040,6 @@ templates:
         crawler_egg:             0
 
   Soldier_Crawler:
-    id:         3697
     species:    crawler
     skill_list: crawler
     attributes:
@@ -1099,7 +1066,6 @@ templates:
         crawler_egg:             0
 
   Soul_Stinger:
-    id:         3707
     species:    yellow_bee
     skill_list: bee
     attributes:
@@ -1136,7 +1102,6 @@ templates:
         pot_of_honey:  0
 
   Vespo:
-    id:         3335
     species:    yellow_bee
     skill_list: bee
     attributes:
@@ -1170,7 +1135,6 @@ templates:
     content: abyssea
 
   Water_Elemental:
-    id:         4309
     species:    water_elemental
     spell_list: elemental_water
     attributes:
@@ -1206,7 +1170,6 @@ templates:
           item:   nest_chest_key
 
   Water_Elemental_SA:
-    id:           5532
     display_name: Water_Elemental
     species:      water_elemental
     type:         [notorious]
@@ -1238,7 +1201,6 @@ templates:
           item:   water_cluster
 
   Wespe_CN:
-    id:         4322
     species:    yellow_bee
     skill_list: bee
     attributes:
@@ -1272,7 +1234,6 @@ templates:
       steal: pot_of_honey
 
   Witch_Hazel:
-    id:         4354
     species:    sapling
     skill_list: sapling
     attributes:
@@ -1302,7 +1263,6 @@ templates:
         bag_of_wildgrass_seeds: 0
 
   Worker_Crawler_CN:
-    id:         6316
     species:    crawler
     skill_list: crawler
     attributes:

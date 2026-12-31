@@ -3,7 +3,6 @@
 templates:
 
   Apex_Idle_Drifter:
-    id:         2048
     species:    wanderer
     skill_list: wanderer
     attributes:
@@ -30,7 +29,6 @@ templates:
     content: abyssea
 
   Apex_Livid_Rager:
-    id:         4527
     species:    seether
     skill_list: seether
     attributes:
@@ -62,7 +60,6 @@ templates:
     content: abyssea
 
   Apex_Woeful_Lamenter:
-    id:         298
     species:    weeper
     skill_list: weeper
     attributes:
@@ -93,7 +90,6 @@ templates:
     content: abyssea
 
   Cerebrator:
-    id:         681
     species:    thinker
     type:       [notorious]
     skill_list: thinker_nm
@@ -129,7 +125,6 @@ templates:
           item:   teal_memosphere
 
   Memory_Receptacle_PH:
-    id:           2614
     display_name: Memory_Receptacle
     species:      receptacle
     type:         [notorious, battlefield]
@@ -157,7 +152,6 @@ templates:
         hp: 2300
 
   Seether_Prom:
-    id:         3634
     species:    seether
     skill_list: seether
     attributes:
@@ -185,7 +179,6 @@ templates:
           one_of: [remnant_of_a_burning_memory, remnant_of_a_bitter_memory, remnant_of_a_fleeting_memory, remnant_of_a_profane_memory, remnant_of_a_startling_memory, remnant_of_a_somber_memory, remnant_of_a_radiant_memory, remnant_of_a_malevolent_memory]
 
   Stray:
-    id:         3784
     species:    wanderer
     type:       [notorious]
     skill_list: wanderer
@@ -209,7 +202,6 @@ templates:
         type: [scripted]
 
   Thinker_PH:
-    id:           3897
     display_name: Thinker
     species:      thinker
     skill_list:   thinker
@@ -242,7 +234,6 @@ templates:
           one_of: [remnant_of_a_burning_memory, remnant_of_a_bitter_memory, remnant_of_a_fleeting_memory, remnant_of_a_profane_memory, remnant_of_a_startling_memory, remnant_of_a_somber_memory, remnant_of_a_radiant_memory, remnant_of_a_malevolent_memory]
 
   Thinker_PH_2:
-    id:           3897
     display_name: Thinker
     species:      thinker
     skill_list:   thinker
@@ -275,7 +266,6 @@ templates:
           one_of: [remnant_of_a_burning_memory, remnant_of_a_bitter_memory, remnant_of_a_fleeting_memory, remnant_of_a_profane_memory, remnant_of_a_startling_memory, remnant_of_a_somber_memory, remnant_of_a_radiant_memory, remnant_of_a_malevolent_memory]
 
   Wanderer_PV:
-    id:           6651
     display_name: Wanderer
     species:      wanderer
     skill_list:   wanderer
@@ -304,7 +294,6 @@ templates:
           one_of: [remnant_of_a_burning_memory, remnant_of_a_bitter_memory, remnant_of_a_fleeting_memory, remnant_of_a_profane_memory, remnant_of_a_startling_memory, remnant_of_a_somber_memory, remnant_of_a_radiant_memory, remnant_of_a_malevolent_memory]
 
   Wanderer_PV_2:
-    id:           6651
     display_name: Wanderer
     species:      wanderer
     skill_list:   wanderer
@@ -333,7 +322,6 @@ templates:
           one_of: [remnant_of_a_burning_memory, remnant_of_a_bitter_memory, remnant_of_a_fleeting_memory, remnant_of_a_profane_memory, remnant_of_a_startling_memory, remnant_of_a_somber_memory, remnant_of_a_radiant_memory, remnant_of_a_malevolent_memory]
 
   Weeper_PH:
-    id:           4331
     display_name: Weeper
     species:      weeper
     skill_list:   weeper
@@ -362,7 +350,6 @@ templates:
           one_of: [remnant_of_a_burning_memory, remnant_of_a_bitter_memory, remnant_of_a_fleeting_memory, remnant_of_a_profane_memory, remnant_of_a_startling_memory, remnant_of_a_somber_memory, remnant_of_a_radiant_memory, remnant_of_a_malevolent_memory]
 
   Weeper_PH_2:
-    id:           4331
     display_name: Weeper
     species:      weeper
     skill_list:   weeper

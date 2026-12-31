@@ -3,7 +3,6 @@
 templates:
 
   Bat_Eye:
-    id:         374
     species:    ahriman
     spell_list: ahriman
     skill_list: ahriman
@@ -36,7 +35,6 @@ templates:
         ahriman_wing:            0
 
   Bilesucker:
-    id:         6459
     species:    bat
     skill_list: bat
     attributes:
@@ -64,7 +62,6 @@ templates:
     content: abyssea
 
   Blade_Bat_Ranguemont_Pass:
-    id:           8169
     display_name: Blade_Bat
     species:      bat
     skill_list:   bat
@@ -92,7 +89,6 @@ templates:
         bat_wing: 0
 
   Cave_Scorpion:
-    id:         666
     species:    scorpion
     skill_list: scorpion
     attributes:
@@ -123,7 +119,6 @@ templates:
         scorpion_claw:  0
 
   Evil_Weapon:
-    id:         1267
     species:    evil_weapon
     skill_list: evil_weapon
     attributes:
@@ -147,7 +142,6 @@ templates:
           item:   pinch_of_glittersand
 
   Giant_Scorpion:
-    id:         1537
     species:    scorpion
     skill_list: scorpion
     attributes:
@@ -178,7 +172,6 @@ templates:
         scorpion_claw:  0
 
   Gloom_Eye:
-    id:         5849
     species:    ahriman
     type:       [notorious]
     skill_list: gloom_eye
@@ -207,7 +200,6 @@ templates:
     content: wotg
 
   Goblin_Artificer:
-    id:         6662
     species:    armored_goblin
     skill_list: goblin
     attributes:
@@ -244,7 +236,6 @@ templates:
     content: abyssea
 
   Goblin_Chaser:
-    id:         6668
     species:    goblin
     skill_list: goblin
     attributes:
@@ -282,7 +273,6 @@ templates:
     content: abyssea
 
   Goblin_Gambler:
-    id:         1666
     species:    goblin
     spell_list: beastmen_blm
     skill_list: goblin
@@ -322,7 +312,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Hoodoo:
-    id:         6657
     species:    goblin
     spell_list: beastmen_blm
     skill_list: goblin
@@ -361,7 +350,6 @@ templates:
     content: abyssea
 
   Goblin_Leecher:
-    id:         1683
     species:    goblin
     spell_list: beastmen_whm
     skill_list: goblin
@@ -415,7 +403,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Mugger:
-    id:         1690
     species:    goblin
     skill_list: goblin
     attributes:
@@ -452,7 +439,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Tanner:
-    id:         6655
     species:    goblin
     skill_list: goblin
     attributes:
@@ -498,7 +484,6 @@ templates:
     content: abyssea
 
   Goblin_Thug:
-    id:         1737
     species:    goblin
     skill_list: goblin
     attributes:
@@ -536,7 +521,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Weaver:
-    id:         1744
     species:    goblin
     spell_list: beastmen_rdm
     skill_list: goblin
@@ -581,7 +565,6 @@ templates:
         goblin_mushpot:            0
 
   Goblins_Bats:
-    id:         1721
     species:    flock_bat
     skill_list: bats
     attributes:
@@ -603,7 +586,6 @@ templates:
     content: abyssea
 
   Harnessed_Smilodon_Ranguemont:
-    id:           6042
     display_name: Harnessed_Smilodon
     species:      smilodon
     type:         [notorious]
@@ -625,7 +607,6 @@ templates:
         type: [scripted]
 
   Hecteyes_RP:
-    id:         1912
     species:    hecteye
     spell_list: hecteyes
     skill_list: hecteyes
@@ -658,7 +639,6 @@ templates:
         hecteyes_eye: 0
 
   Hovering_Oculus:
-    id:         6606
     species:    ahriman
     spell_list: ahriman
     skill_list: ahriman
@@ -695,7 +675,6 @@ templates:
     content: abyssea
 
   Hyakume:
-    id:         6883
     species:    hecteye
     type:       [notorious]
     spell_list: hecteyes
@@ -723,7 +702,6 @@ templates:
     content: wotg
 
   Metallic_Slime:
-    id:         2633
     species:    slime
     skill_list: slime_2
     attributes:
@@ -742,7 +720,6 @@ templates:
         type: [scripted]
 
   Mucoid_Mass:
-    id:         4574
     species:    slime
     type:       [notorious]
     spell_list: beastmen_drk
@@ -770,7 +747,6 @@ templates:
     content: wotg
 
   Oil_Slick_RP:
-    id:         6412
     species:    slime
     skill_list: slime_2
     attributes:
@@ -794,7 +770,6 @@ templates:
         vial_of_slime_oil: 0
 
   Ooze:
-    id:         2987
     species:    slime
     skill_list: slime_2
     attributes:
@@ -819,7 +794,6 @@ templates:
         vial_of_slime_oil: 0
 
   Seeker_Bats_KT_RP_Qufim:
-    id:           3642
     display_name: Seeker_Bats
     species:      flock_bat
     skill_list:   bats
@@ -847,7 +821,6 @@ templates:
         bat_wing: 0
 
   Stirge:
-    id:         3776
     species:    bat
     skill_list: bat
     attributes:
@@ -878,7 +851,6 @@ templates:
         bat_wing: 0
 
   Taisai:
-    id:         3838
     species:    hecteye
     spell_list: hecteyes
     skill_list: hecteyes
@@ -908,7 +880,6 @@ templates:
         hecteyes_eye: 0
 
   Taisaijin:
-    id:         3839
     species:    hecteye
     type:       [notorious]
     spell_list: taisaijin
@@ -946,7 +917,6 @@ templates:
             scroll_of_refresh_ii:  5
 
   Tros:
-    id:      4041
     species: sea_monk
     type:    [notorious]
     spells:
@@ -974,7 +944,6 @@ templates:
         mp: 2000
 
   Wind_Bats_RP:
-    id:           4349
     display_name: Wind_Bats
     species:      flock_bat
     skill_list:   bats

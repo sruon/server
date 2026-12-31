@@ -3,7 +3,6 @@
 templates:
 
   Banshee:
-    id:         338
     species:    ghost
     spell_list: undead
     skill_list: ghost
@@ -38,7 +37,6 @@ templates:
         square_of_cotton_cloth: 0
 
   Big_Bat:
-    id:         415
     species:    bat
     skill_list: bat
     attributes:
@@ -68,7 +66,6 @@ templates:
         bat_wing: 0
 
   Eurytos:
-    id:         1262
     species:    gigas
     type:       [notorious]
     skill_list: gigas_unarmed_lightning
@@ -103,7 +100,6 @@ templates:
           item:   maple_shield
 
   Evil_Spirit_MDT:
-    id:         6506
     species:    ghost
     spell_list: undead
     skill_list: ghost
@@ -137,7 +133,6 @@ templates:
         square_of_cotton_cloth: 0
 
   Gerwitzs_Scythe:
-    id:         1502
     species:    evil_weapon
     type:       [notorious]
     spell_list: beastmen_rdm
@@ -164,7 +159,6 @@ templates:
         mp: 10000
 
   Giant_Gatekeeper:
-    id:         1526
     species:    gigas
     skill_list: gigas_armed_lightning
     attributes:
@@ -190,7 +184,6 @@ templates:
         square_of_wool_cloth: 0
 
   Giant_Guard:
-    id:         1528
     species:    gigas
     skill_list: gigas_unarmed_lightning
     attributes:
@@ -218,7 +211,6 @@ templates:
         square_of_wool_cloth: 0
 
   Giant_Lobber:
-    id:         1531
     species:    gigas
     skill_list: gigas_unarmed_lightning
     attributes:
@@ -245,7 +237,6 @@ templates:
         square_of_wool_cloth: 0
 
   Giant_Sentry:
-    id:         1538
     species:    gigas
     skill_list: gigas_armed_lightning
     attributes:
@@ -272,7 +263,6 @@ templates:
         square_of_wool_cloth: 0
 
   Gigas_Jailer:
-    id:         1569
     species:    gigas
     skill_list: gigas_unarmed_lightning
     attributes:
@@ -294,7 +284,6 @@ templates:
         respawn: 300
 
   Gigas_Kettlemaster:
-    id:         1570
     species:    gigas
     skill_list: gigas_armed_lightning
     attributes:
@@ -319,7 +308,6 @@ templates:
         square_of_wool_cloth: 0
 
   Gigas_Quarrier:
-    id:         1580
     species:    gigas
     skill_list: gigas_unarmed_lightning
     attributes:
@@ -340,7 +328,6 @@ templates:
         respawn: 300
 
   Gigas_Wallwatcher:
-    id:         1597
     species:    gigas
     skill_list: gigas_armed_lightning
     attributes:
@@ -364,7 +351,6 @@ templates:
         square_of_wool_cloth: 0
 
   Gigass_Bat:
-    id:         1589
     species:    bat
     skill_list: bat
     attributes:
@@ -384,7 +370,6 @@ templates:
         type: [scripted]
 
   Gigass_Bats:
-    id:         1590
     species:    flock_bat
     skill_list: bats
     attributes:
@@ -405,7 +390,6 @@ templates:
         type: [scripted]
 
   Goblin_Furrier:
-    id:         1665
     species:    goblin
     skill_list: goblin
     attributes:
@@ -450,7 +434,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Pathfinder:
-    id:         1694
     species:    goblin
     skill_list: goblin
     attributes:
@@ -487,7 +470,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Shaman:
-    id:         1710
     species:    goblin
     spell_list: beastmen_blm
     skill_list: goblin
@@ -525,7 +507,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Smithy:
-    id:         1715
     species:    armored_goblin
     skill_list: goblin
     attributes:
@@ -561,7 +542,6 @@ templates:
         goblin_mushpot:            0
 
   Goblins_Bat:
-    id:         1720
     species:    bat
     skill_list: bat
     attributes:
@@ -581,7 +561,6 @@ templates:
         type: [scripted]
 
   Jagd_Doll:
-    id:         2124
     species:    doll
     skill_list: doll_3
     attributes:
@@ -607,7 +586,6 @@ templates:
           item:   vial_of_mercury
 
   Light_Elemental:
-    id:         2413
     species:    light_elemental
     spell_list: elemental_light
     attributes:
@@ -637,7 +615,6 @@ templates:
           item:   light_cluster
 
   Magic_Jar:
-    id:         2477
     species:    magic_pot
     spell_list: magicpot
     skill_list: magic_pot
@@ -666,7 +643,6 @@ templates:
         magic_pot_shard: 0
 
   Magic_Pot:
-    id:         2480
     species:    magic_pot
     spell_list: beastmen_rdm
     skill_list: magic_pot
@@ -695,7 +671,6 @@ templates:
         magic_pot_shard: 0
 
   Mold_Bats:
-    id:         2719
     species:    flock_bat
     skill_list: bats
     attributes:
@@ -722,7 +697,6 @@ templates:
         bat_wing: 0
 
   Ogygos:
-    id:         2956
     species:    gigas
     type:       [notorious]
     skill_list: gigas_armed_lightning
@@ -756,7 +730,6 @@ templates:
           item:   ogygoss_bracelets
 
   Ophion:
-    id:         2988
     species:    gigas
     type:       [notorious]
     skill_list: gigas_armed_lightning
@@ -790,7 +763,6 @@ templates:
           item:   maple_shield
 
   Panzer_Doll:
-    id:         3094
     species:    doll
     skill_list: doll_3
     attributes:
@@ -818,7 +790,6 @@ templates:
         doll_shard: 0
 
   Polybotes:
-    id:         3171
     species:    gigas
     type:       [notorious]
     skill_list: gigas_armed_lightning
@@ -852,7 +823,6 @@ templates:
           item:   maple_shield
 
   Rhoikos:
-    id:         3359
     species:    gigas
     type:       [notorious]
     skill_list: gigas_unarmed_lightning
@@ -886,7 +856,6 @@ templates:
           item:   maple_shield
 
   Rhoitos:
-    id:         3360
     species:    gigas
     type:       [notorious]
     skill_list: gigas_unarmed_lightning
@@ -921,7 +890,6 @@ templates:
           item:   maple_shield
 
   Scythe_Victim_blm:
-    id:         6564
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -947,7 +915,6 @@ templates:
         mp: 8000
 
   Scythe_Victim_war:
-    id:         3514
     species:    skeleton
     skill_list: skeleton
     attributes:
@@ -970,7 +937,6 @@ templates:
         hp: 6500
 
   Stirge:
-    id:         3776
     species:    bat
     skill_list: bat
     attributes:
@@ -998,7 +964,6 @@ templates:
         bat_wing: 0
 
   Thunder_Elemental:
-    id:         3912
     species:    thunder_elemental
     spell_list: elemental_thunder
     attributes:
@@ -1030,7 +995,6 @@ templates:
           item:   lightning_cluster
 
   Tower_Bats:
-    id:         3981
     species:    flock_bat
     skill_list: bats
     attributes:

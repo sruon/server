@@ -73,7 +73,6 @@ struct LootData
 
 struct MobTemplateData
 {
-    uint32           Id{};        // pool id, read at runtime for modifier lookups
     std::string      Name;        // the template's key
     std::string      DisplayName; // packet name, sent to the client
     xi::Species      Species{};

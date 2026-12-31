@@ -3,7 +3,6 @@
 templates:
 
   Amikiri:
-    id:         109
     species:    scorpion
     type:       [notorious]
     skill_list: scorpion
@@ -36,7 +35,6 @@ templates:
           item:   venomous_claw
 
   Antares_GT:
-    id:         6334
     species:    scorpion
     skill_list: scorpion
     attributes:
@@ -67,7 +65,6 @@ templates:
         scorpion_claw:  0
 
   Baobhan_Sith:
-    id:         339
     species:    ghost
     type:       [notorious]
     spell_list: undead
@@ -102,7 +99,6 @@ templates:
           item:   square_of_cheviot_cloth
 
   Baronial_Bat:
-    id:         348
     species:    bat
     type:       [notorious]
     skill_list: bat
@@ -127,7 +123,6 @@ templates:
         hp: 10500
 
   Bompupu:
-    id:      6905
     species: tarutaru
     type:    [notorious]
     spells:
@@ -171,7 +166,6 @@ templates:
     content: asa
 
   Boulder_Eater:
-    id:         4580
     species:    entozoon
     roam:       [worm]
     spell_list: worm
@@ -209,7 +203,6 @@ templates:
     content: abyssea
 
   Bune:
-    id:         584
     species:    wyvern
     type:       [notorious]
     skill_list: wyvern
@@ -254,7 +247,6 @@ templates:
           item:   enhancing_sword
 
   Demonic_Pugil:
-    id:         976
     species:    pugil
     skill_list: pugil
     attributes:
@@ -281,7 +273,6 @@ templates:
         handful_of_fish_scales:  0
 
   Doom_Guard:
-    id:         1082
     species:    skeleton
     spell_list: beastmen_drk
     skill_list: skeleton
@@ -311,7 +302,6 @@ templates:
         bone_chip: 0
 
   Doom_Mage:
-    id:         1083
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -343,7 +333,6 @@ templates:
         bone_chip: 0
 
   Doom_Soldier:
-    id:         1085
     species:    skeleton
     spell_list: beastmen_drk
     skill_list: skeleton
@@ -375,7 +364,6 @@ templates:
         bone_chip: 0
 
   Doom_Warlock:
-    id:         1087
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -412,7 +400,6 @@ templates:
         bone_chip: 0
 
   Earth_Elemental:
-    id:         1160
     species:    earth_elemental
     spell_list: elemental_earth
     attributes:
@@ -444,7 +431,6 @@ templates:
           item:   earth_cluster
 
   Erlik:
-    id:         1255
     species:    ghost
     spell_list: undead
     skill_list: ghost
@@ -473,7 +459,6 @@ templates:
         square_of_cotton_cloth: 0
 
   Fire_Elemental:
-    id:         1341
     species:    fire_elemental
     spell_list: elemental_fire
     attributes:
@@ -505,7 +490,6 @@ templates:
           item:   fire_cluster
 
   Gigaplasm:
-    id:         1550
     species:    slime
     type:       [notorious]
     skill_list: slime_2
@@ -529,7 +513,6 @@ templates:
         hp: 4500
 
   Goblin_Alchemist:
-    id:         1634
     species:    goblin
     spell_list: beastmen_whm
     skill_list: goblin
@@ -573,7 +556,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Mercenary:
-    id:         1687
     species:    armored_goblin
     skill_list: goblin
     attributes:
@@ -607,7 +589,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Mine_Gustav:
-    id:           7303
     display_name: Goblin_Mine
     species:      unclassified
     attributes:
@@ -628,7 +609,6 @@ templates:
         type: [scripted]
 
   Goblin_Mine_XLarge:
-    id:           7179
     display_name: Goblin_Mine
     species:      unclassified
     attributes:
@@ -649,7 +629,6 @@ templates:
         type: [scripted]
 
   Goblin_Poacher:
-    id:         1701
     species:    goblin
     skill_list: goblin
     attributes:
@@ -686,7 +665,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Reaper:
-    id:         1705
     species:    armored_goblin
     spell_list: beastmen_drk
     skill_list: goblin
@@ -724,7 +702,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Robber:
-    id:         1709
     species:    goblin
     skill_list: goblin
     attributes:
@@ -761,7 +738,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Shepherd:
-    id:         1711
     species:    goblin
     skill_list: goblin
     attributes:
@@ -798,7 +774,6 @@ templates:
         goblin_mushpot:            0
 
   Goblins_Leech:
-    id:         1728
     species:    leech
     skill_list: leech_1
     attributes:
@@ -817,7 +792,6 @@ templates:
         type: [scripted]
 
   Goblinsavior_Heronox:
-    id:         1632
     species:    goblin
     type:       [notorious]
     skill_list: goblin
@@ -851,7 +825,6 @@ templates:
           item:   eisentaenzer
 
   Gorattz:
-    id:      6904
     species: galks
     type:    [notorious]
     skills:
@@ -890,7 +863,6 @@ templates:
     content: asa
 
   Greater_Gaylas:
-    id:         1804
     species:    flock_bat
     skill_list: bats
     attributes:
@@ -923,7 +895,6 @@ templates:
         bat_wing: 0
 
   Hawker:
-    id:         1901
     species:    fly
     skill_list: fly_1
     attributes:
@@ -948,7 +919,6 @@ templates:
         insect_wing: 0
 
   Hell_Bat:
-    id:         1924
     species:    bat
     skill_list: bat
     attributes:
@@ -980,7 +950,6 @@ templates:
         bat_wing: 0
 
   Labyrinth_Leech:
-    id:         2310
     species:    leech
     skill_list: leech_1
     attributes:
@@ -1011,7 +980,6 @@ templates:
         vial_of_bird_blood:     0
 
   Labyrinth_Lizard_GT:
-    id:           2311
     display_name: Labyrinth_Lizard
     species:      hill_lizard
     skill_list:   lizard
@@ -1044,7 +1012,6 @@ templates:
         lizard_egg:  0
 
   Macroplasm:
-    id:         2469
     species:    slime
     type:       [notorious]
     skill_list: slime_2
@@ -1068,7 +1035,6 @@ templates:
         hp: 3000
 
   Makara:
-    id:         2491
     species:    pugil
     skill_list: pugil
     attributes:
@@ -1095,7 +1061,6 @@ templates:
         handful_of_fish_scales:  0
 
   Microplasm:
-    id:         2648
     species:    slime
     type:       [notorious]
     skill_list: slime_2
@@ -1119,7 +1084,6 @@ templates:
         hp: 1050
 
   Nanoplasm:
-    id:         2806
     species:    slime
     type:       [notorious]
     skill_list: slime_2
@@ -1142,7 +1106,6 @@ templates:
         hp: 850
 
   Pygmytoise:
-    id:         4579
     species:    adamantoise
     skill_list: adamantoise
     attributes:
@@ -1173,7 +1136,6 @@ templates:
     content: abyssea
 
   Renfred:
-    id:      6903
     species: humes
     type:    [notorious]
     skills:
@@ -1211,7 +1173,6 @@ templates:
     content: asa
 
   Robber_Crab:
-    id:         3375
     species:    crab
     skill_list: crab_3
     attributes:
@@ -1243,7 +1204,6 @@ templates:
         crab_shell:              0
 
   Taxim:
-    id:         3856
     species:    skeleton
     type:       [notorious]
     spell_list: undead
@@ -1285,7 +1245,6 @@ templates:
             scroll_of_freeze:       12.5
 
   Typhoon_Wyvern:
-    id:         4065
     species:    wyvern
     skill_list: wyvern
     attributes:
@@ -1312,7 +1271,6 @@ templates:
         handful_of_wyvern_scales: 0
 
   Ungur:
-    id:         4100
     species:    wyvern
     type:       [notorious]
     skill_list: wyvern
@@ -1355,7 +1313,6 @@ templates:
           item:   handful_of_wyvern_scales
 
   Wyvernhunter_Bambrox:
-    id:         6906
     species:    goblin
     type:       [notorious]
     skill_list: goblin
@@ -1380,7 +1337,6 @@ templates:
         type: [scripted]
 
   Wyvernpoacher_Drachlox:
-    id:         4390
     species:    goblin
     type:       [notorious]
     skill_list: goblin

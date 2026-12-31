@@ -3,7 +3,6 @@
 templates:
 
   Awoken_Ariri_Samariri_Movalpolos:
-    id:           3865
     display_name: Awoken_Ariri_Samariri
     species:      red_poroggo
     type:         [notorious]
@@ -40,7 +39,6 @@ templates:
         type: [scripted]
 
   Awoken_Hildesvini_Movalpolos:
-    id:           3864
     display_name: Awoken_Hildesvini
     species:      marid
     type:         [notorious]
@@ -63,7 +61,6 @@ templates:
         type: [scripted]
 
   Awoken_Vampyr_Jarl_Movalpolos:
-    id:           3863
     display_name: Awoken_Vampyr_Jarl
     species:      vampyr
     type:         [notorious]
@@ -86,7 +83,6 @@ templates:
         type: [scripted]
 
   Bugbby:
-    id:      559
     species: bugbear
     type:    [notorious, battlefield]
     attributes:
@@ -117,7 +113,6 @@ templates:
         base_damage_multiplier: 166
 
   Bugboy:
-    id:         569
     species:    bugbear
     type:       [battlefield]
     skill_list: bugbear
@@ -145,7 +140,6 @@ templates:
         base_damage_multiplier: 166
 
   Chekochuk:
-    id:         707
     species:    moblin
     type:       [notorious, battlefield]
     spell_list: beastmen_blm
@@ -173,7 +167,6 @@ templates:
         hp: 2200
 
   Elvaan_Automaton:
-    id:         1206
     species:    elvaan
     type:       [notorious, battlefield]
     spell_list: default_buff
@@ -199,7 +192,6 @@ templates:
         mp: 3000
 
   Fantoccini:
-    id:         1296
     species:    humes
     type:       [battlefield]
     spell_list: default_buff
@@ -221,7 +213,6 @@ templates:
         mp: 8000
 
   Fantoccini_Automaton:
-    id:         1297
     species:    automaton
     type:       [notorious, battlefield]
     spell_list: beastmen_rdm
@@ -246,7 +237,6 @@ templates:
         mp: 8000
 
   Fantoccini_Avatar:
-    id:         1298
     species:    carbuncle
     type:       [battlefield]
     spell_list: beastmen_blm
@@ -271,7 +261,6 @@ templates:
         hp: 750
 
   Fantoccini_Monster:
-    id:         1299
     species:    rabbit
     type:       [battlefield]
     skill_list: rabbit
@@ -294,7 +283,6 @@ templates:
         hp: 750
 
   Fantoccini_Wyvern:
-    id:         1300
     species:    blue_wyvern
     type:       [battlefield]
     skill_list: mob_wyvern
@@ -318,7 +306,6 @@ templates:
         hp: 750
 
   Galkan_Automaton:
-    id:         1452
     species:    galks
     type:       [notorious, battlefield]
     spell_list: beastmen_pld
@@ -344,7 +331,6 @@ templates:
         mp: 3600
 
   Gloom_Phantom:
-    id:         6160
     species:    goblin
     type:       [notorious]
     spell_list: default_buff
@@ -365,7 +351,6 @@ templates:
         type: [scripted]
 
   Hume_Automaton:
-    id:         2006
     species:    humes
     type:       [notorious, battlefield]
     spell_list: default_no_buff
@@ -389,7 +374,6 @@ templates:
         mp: 3000
 
   Jabbos:
-    id:         6161
     species:    galks
     type:       [notorious]
     spell_list: default_buff
@@ -419,7 +403,6 @@ templates:
     allegiance: player
 
   Mithran_Automaton:
-    id:         2680
     species:    mithra
     type:       [notorious, battlefield]
     spell_list: beastmen_pld
@@ -445,7 +428,6 @@ templates:
         mp: 2900
 
   Moblin_Clergyman:
-    id:         2688
     species:    moblin
     type:       [battlefield]
     spell_list: beastmen_whm
@@ -471,7 +453,6 @@ templates:
         mp: 2500
 
   Moblin_Fantocciniman:
-    id:         2693
     species:    moblin
     type:       [battlefield]
     skill_list: moblin
@@ -493,7 +474,6 @@ templates:
         hp: 3800
 
   Moblin_Wisewoman:
-    id:         2707
     species:    moblin
     type:       [battlefield]
     spell_list: beastmen_rdm
@@ -519,7 +499,6 @@ templates:
         mp: 2500
 
   Movamuq:
-    id:         2766
     species:    moblin
     type:       [notorious, battlefield]
     spell_list: beastmen_whm
@@ -547,7 +526,6 @@ templates:
         hp: 2300
 
   Swipostik:
-    id:         3828
     species:    moblin
     type:       [notorious, battlefield]
     skill_list: moblin
@@ -574,7 +552,6 @@ templates:
         hp: 2400
 
   Tarutaru_Automaton:
-    id:         3850
     species:    tarutaru
     type:       [notorious, battlefield]
     spell_list: default_no_buff
@@ -600,7 +577,6 @@ templates:
         mp: 2000
 
   Trikotrak:
-    id:         4005
     species:    moblin
     type:       [notorious, battlefield]
     spell_list: beastmen_rdm
@@ -628,7 +604,6 @@ templates:
         hp: 2300
 
   Twilotak:
-    id:         4057
     species:    moblin
     type:       [battlefield]
     spell_list: beastmen_drk

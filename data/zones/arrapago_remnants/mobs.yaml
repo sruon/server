@@ -3,7 +3,6 @@
 templates:
 
   Archaic_Chariot:
-    id:         216
     species:    chariot
     type:       [notorious]
     skill_list: chariot
@@ -64,7 +63,6 @@ templates:
           item:   freyas_ledelsens
 
   Archaic_Gear:
-    id:         218
     species:    gear
     type:       [notorious]
     skill_list: gear
@@ -106,7 +104,6 @@ templates:
           item:   hoshikazu_hachimaki
 
   Archaic_Gears:
-    id:         219
     species:    triple_gear
     type:       [notorious]
     skill_list: gear
@@ -149,7 +146,6 @@ templates:
           item:   hoshikazu_hachimaki
 
   Archaic_Rampart:
-    id:         221
     species:    rampart
     type:       [notorious]
     skill_list: rampart
@@ -183,7 +179,6 @@ templates:
           item:   spissatus_cell
 
   Armored_Chariot:
-    id:         246
     species:    shielded_chariot
     type:       [notorious]
     skill_list: chariot_armored
@@ -216,7 +211,6 @@ templates:
           one_of: [eas_doublet, bodbs_pigaches, eas_tiara, tsukikazu_gote, freyrs_trousers, phoboss_sabatons]
 
   Demonic_Pugil:
-    id:         976
     species:    pugil
     skill_list: pugil
     attributes:
@@ -235,7 +229,6 @@ templates:
         type: [scripted]
 
   Demonic_Rose:
-    id:         978
     species:    morbol
     skill_list: morbol
     attributes:
@@ -265,7 +258,6 @@ templates:
           item:   stratus_cell
 
   Deviate_Bhoot:
-    id:         1015
     species:    bhoot
     type:       [notorious]
     spell_list: undead
@@ -300,7 +292,6 @@ templates:
           item:   cotton_coin_purse
 
   Devil_Manta:
-    id:         1018
     species:    sea_monk
     skill_list: sea_monk
     attributes:
@@ -325,7 +316,6 @@ templates:
           item:   cirrocumulus_cell
 
   Draugars_Wyvern:
-    id:         1112
     species:    shadow_wyvern
     skill_list: mob_wyvern
     attributes:
@@ -343,7 +333,6 @@ templates:
         type: [scripted]
 
   Gespenst:
-    id:         1505
     species:    ghost
     spell_list: undead
     skill_list: ghost
@@ -375,7 +364,6 @@ templates:
           item:   virga_cell
 
   Goobbue_Wanderer:
-    id:         1761
     species:    goobbue
     type:       [notorious]
     skill_list: goobbue
@@ -400,7 +388,6 @@ templates:
           item:   fractus_cell
 
   Korrigan:
-    id:         2282
     species:    korrigan
     skill_list: mandragora
     attributes:
@@ -428,7 +415,6 @@ templates:
           item:   nimbus_cell
 
   Lamia_Dancer:
-    id:         2328
     species:    lamiae
     spell_list: lamiae_smn
     skill_list: lamiae
@@ -457,7 +443,6 @@ templates:
           item:   spissatus_cell
 
   Lamia_Dartist:
-    id:         2329
     species:    lamiae
     skill_list: lamiae
     attributes:
@@ -487,7 +472,6 @@ templates:
           item:   opacus_cell
 
   Lamia_Fatedealer:
-    id:         2332
     species:    lamiae
     skill_list: lamiae
     attributes:
@@ -515,7 +499,6 @@ templates:
           item:   opacus_cell
 
   Lamia_Graverobber:
-    id:         2334
     species:    lamiae
     spell_list: undead
     skill_list: lamiae
@@ -544,7 +527,6 @@ templates:
           item:   spissatus_cell
 
   Lamias_Elemental:
-    id:         2359
     species:    dark_elemental
     spell_list: beastmen_drk
     attributes:
@@ -563,7 +545,6 @@ templates:
         type: [scripted]
 
   Merrow_Chantress:
-    id:         2619
     species:    merrow
     spell_list: beastmen_brd
     skill_list: merrow
@@ -592,7 +573,6 @@ templates:
           item:   praecipitatio_cell
 
   Merrow_Icedancer:
-    id:         2620
     species:    merrow
     skill_list: merrow
     attributes:
@@ -620,7 +600,6 @@ templates:
           item:   opacus_cell
 
   Merrow_Kabukidancer:
-    id:         2621
     species:    merrow
     skill_list: merrow
     attributes:
@@ -648,7 +627,6 @@ templates:
           item:   spissatus_cell
 
   Merrow_Shadowdancer:
-    id:         2627
     species:    merrow
     spell_list: beastmen_rdm
     skill_list: merrow
@@ -677,7 +655,6 @@ templates:
           item:   spissatus_cell
 
   Migrant_Russula:
-    id:         2653
     species:    funguar
     type:       [notorious]
     skill_list: funguar
@@ -706,7 +683,6 @@ templates:
           item:   spissatus_cell
 
   Mourioche:
-    id:         2762
     species:    mandragora
     skill_list: mandragora
     attributes:
@@ -732,7 +708,6 @@ templates:
           item:   mediocris_cell
 
   Nipper:
-    id:         2890
     species:    crab
     skill_list: crab_3
     attributes:
@@ -758,7 +733,6 @@ templates:
           item:   congestus_cell
 
   Orobon_AR:
-    id:           6722
     display_name: Orobon
     species:      orobon
     skill_list:   orobon
@@ -783,7 +757,6 @@ templates:
           item:   radiatus_cell
 
   Princess_Pudding:
-    id:         3197
     species:    flan
     type:       [notorious]
     spell_list: beastmen_blm
@@ -817,7 +790,6 @@ templates:
           item:   spissatus_cell
 
   Psycheflayer:
-    id:         3215
     species:    soulflayer
     spell_list: undead
     skill_list: soulflayer
@@ -851,7 +823,6 @@ templates:
           item:   cotton_coin_purse
 
   Qiqirn_Astrologer:
-    id:         3246
     species:    qiqirn
     spell_list: beastmen_blm
     skill_list: qiqirn
@@ -895,7 +866,6 @@ templates:
       steal: duplicatus_cell
 
   Qiqirn_Mine:
-    id:      3258
     species: fortifications
     attributes:
       combat:
@@ -915,7 +885,6 @@ templates:
         type: [scripted]
 
   Qiqirn_Treasure_Hunter:
-    id:         3267
     species:    qiqirn
     skill_list: qiqirn
     attributes:
@@ -957,7 +926,6 @@ templates:
       steal: cumulus_cell
 
   Qutrub_drk:
-    id:           3294
     display_name: Qutrub
     species:      qutrub
     spell_list:   beastmen_drk
@@ -985,7 +953,6 @@ templates:
           item:   castellanus_cell
 
   Reserve_Draugar_AR_blm:
-    id:           3355
     display_name: Reserve_Draugar
     species:      draugar
     spell_list:   beastmen_blm
@@ -1021,7 +988,6 @@ templates:
           item:   humilus_cell
 
   Reserve_Draugar_AR_drg:
-    id:           5194
     display_name: Reserve_Draugar
     species:      draugar
     skill_list:   bloody_bones_2
@@ -1056,7 +1022,6 @@ templates:
           item:   humilus_cell
 
   Reserve_Draugar_AR_drk:
-    id:           5193
     display_name: Reserve_Draugar
     species:      draugar
     spell_list:   beastmen_drk
@@ -1092,7 +1057,6 @@ templates:
           item:   humilus_cell
 
   Reserve_Draugar_AR_thf:
-    id:           5192
     display_name: Reserve_Draugar
     species:      draugar
     skill_list:   bloody_bones_2
@@ -1127,7 +1091,6 @@ templates:
           item:   humilus_cell
 
   Sabotender_Maestro:
-    id:         3431
     species:    sabotender
     skill_list: sabotender
     attributes:
@@ -1154,7 +1117,6 @@ templates:
           item:   mediocris_cell
 
   Seasonal_Treant:
-    id:         3517
     species:    treant
     skill_list: treant
     attributes:
@@ -1176,7 +1138,6 @@ templates:
           item:   fractus_cell
 
   Staggering_Sapling:
-    id:         3751
     species:    sapling
     skill_list: sapling
     attributes:
@@ -1199,7 +1160,6 @@ templates:
           item:   pileus_cell
 
   Vile_Wahzil:
-    id:         4233
     species:    soulflayer
     spell_list: beastmen_blm
     skill_list: soulflayer

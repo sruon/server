@@ -3,7 +3,6 @@
 templates:
 
   Leviathan_Prime_ASA:
-    id:           7044
     display_name: Leviathan_Prime
     species:      leviathan
     type:         [notorious, battlefield]
@@ -32,7 +31,6 @@ templates:
     content: asa
 
   Leviathan_Prime_TBL:
-    id:           4646
     display_name: Leviathan_Prime
     species:      leviathan
     type:         [notorious, battlefield]
@@ -60,7 +58,6 @@ templates:
         hp: 8000
 
   Leviathan_Prime_TBL_2:
-    id:           4646
     display_name: Leviathan_Prime
     species:      leviathan
     type:         [notorious, battlefield]
@@ -86,7 +83,6 @@ templates:
         type: [scripted]
 
   Leviathan_Prime_TSTBW:
-    id:           7054
     display_name: Leviathan_Prime
     species:      leviathan
     type:         [notorious, battlefield]
@@ -120,7 +116,6 @@ templates:
         hp: 700
 
   Leviathan_Prime_WTB:
-    id:           2402
     display_name: Leviathan_Prime
     species:      leviathan
     type:         [notorious, battlefield]
@@ -163,7 +158,6 @@ templates:
         hp: 25000
 
   Water_Elemental_T:
-    id:           6142
     display_name: Water_Elemental
     species:      water_elemental
     type:         [battlefield]

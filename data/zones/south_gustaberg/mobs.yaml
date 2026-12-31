@@ -3,7 +3,6 @@
 templates:
 
   Amber_Quadav:
-    id:         103
     species:    quadav
     spell_list: beastmen_blm
     skill_list: quadav_3
@@ -35,7 +34,6 @@ templates:
         serving_of_herb_crawler_eggs: 0
 
   Amethyst_Quadav:
-    id:         107
     species:    quadav
     spell_list: beastmen_whm
     skill_list: quadav_3
@@ -73,7 +71,6 @@ templates:
         serving_of_herb_crawler_eggs: 0
 
   Bhishani:
-    id:         4688
     species:    pixie
     type:       [notorious]
     spell_list: beastmen_blm
@@ -103,7 +100,6 @@ templates:
         mp: 9999
 
   Black_Wolf:
-    id:         441
     species:    hound
     skill_list: hound_2
     attributes:
@@ -131,7 +127,6 @@ templates:
         revival_tree_root: 0
 
   Bounding_Belinda:
-    id:         6830
     species:    hill_lizard
     type:       [notorious]
     skill_list: lizard
@@ -153,7 +148,6 @@ templates:
         type: [scripted]
 
   Bubbly_Bernie:
-    id:         551
     species:    crab
     type:       [notorious]
     skill_list: crab_3
@@ -182,7 +176,6 @@ templates:
       steal: chunk_of_rock_salt
 
   Bull_[Herd1]:
-    id:         579
     species:    sheep
     skill_list: sheep
     attributes:
@@ -197,7 +190,6 @@ templates:
         type: [scripted]
 
   Bull_[Herd2]:
-    id:         580
     species:    sheep
     skill_list: sheep
     attributes:
@@ -212,7 +204,6 @@ templates:
         type: [scripted]
 
   Bull_[Herd3]:
-    id:         581
     species:    sheep
     skill_list: sheep
     attributes:
@@ -227,7 +218,6 @@ templates:
         type: [scripted]
 
   Calf_[Herd1]:
-    id:         611
     species:    sheep
     skill_list: sheep
     attributes:
@@ -244,7 +234,6 @@ templates:
         type: [scripted]
 
   Calf_[Herd2]:
-    id:         612
     species:    sheep
     skill_list: sheep
     attributes:
@@ -260,7 +249,6 @@ templates:
         type: [scripted]
 
   Calf_[Herd3]:
-    id:         613
     species:    sheep
     skill_list: sheep
     attributes:
@@ -276,7 +264,6 @@ templates:
         type: [scripted]
 
   Carnero:
-    id:         645
     species:    sheep
     type:       [notorious]
     skill_list: sheep
@@ -313,7 +300,6 @@ templates:
           item:   vial_of_fresh_blood
 
   Cow_[Herd1]:
-    id:         821
     species:    sheep
     skill_list: sheep
     attributes:
@@ -329,7 +315,6 @@ templates:
         type: [scripted]
 
   Cow_[Herd2]:
-    id:         822
     species:    sheep
     skill_list: sheep
     attributes:
@@ -345,7 +330,6 @@ templates:
         type: [scripted]
 
   Cow_[Herd3]:
-    id:         823
     species:    sheep
     skill_list: sheep
     attributes:
@@ -361,7 +345,6 @@ templates:
         type: [scripted]
 
   Ding_Bats:
-    id:         1038
     species:    flock_bat
     skill_list: bats
     attributes:
@@ -386,7 +369,6 @@ templates:
         bat_wing: 0
 
   Enchanted_Bones_blm:
-    id:         1214
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -414,7 +396,6 @@ templates:
         bone_chip: 0
 
   Enchanted_Bones_war:
-    id:         6543
     species:    skeleton
     skill_list: skeleton
     attributes:
@@ -440,7 +421,6 @@ templates:
         bone_chip: 0
 
   Fledermaus:
-    id:         1364
     species:    bat
     skill_list: bat
     attributes:
@@ -466,7 +446,6 @@ templates:
         bat_wing: 0
 
   Goblin_Digger_near:
-    id:           1648
     display_name: Goblin_Digger
     species:      goblin
     skill_list:   goblin
@@ -503,7 +482,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Fisher:
-    id:         1659
     species:    armored_goblin
     skill_list: goblin
     attributes:
@@ -544,7 +522,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Thug:
-    id:         1737
     species:    goblin
     skill_list: goblin
     attributes:
@@ -580,7 +557,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Weaver:
-    id:         1744
     species:    goblin
     spell_list: beastmen_rdm
     skill_list: goblin
@@ -623,7 +599,6 @@ templates:
         goblin_mushpot:            0
 
   Grylio:
-    id:         1829
     species:    hill_lizard
     skill_list: lizard
     attributes:
@@ -640,7 +615,6 @@ templates:
         type: [scripted]
 
   Huge_Hornet:
-    id:         2000
     species:    yellow_bee
     skill_list: bee
     attributes:
@@ -667,7 +641,6 @@ templates:
         pot_of_honey:  0
 
   Land_Crab:
-    id:         2372
     species:    crab
     skill_list: crab_3
     attributes:
@@ -695,7 +668,6 @@ templates:
         crab_shell:              0
 
   Land_Crab_fished:
-    id:           6771
     display_name: Land_Crab
     species:      crab
     type:         [fished]
@@ -727,7 +699,6 @@ templates:
         crab_shell:              0
 
   Leaping_Lizzy:
-    id:         2384
     species:    hill_lizard
     type:       [notorious]
     skill_list: lizard
@@ -759,7 +730,6 @@ templates:
       steal: lizard_egg
 
   Maneating_Hornet:
-    id:         2547
     species:    yellow_bee
     skill_list: bee
     attributes:
@@ -791,7 +761,6 @@ templates:
         pot_of_honey:  0
 
   Mole_Crab:
-    id:         2722
     species:    crab
     type:       [fished]
     skill_list: crab_3
@@ -822,7 +791,6 @@ templates:
         crab_shell:              0
 
   Ornery_Sheep:
-    id:         3058
     species:    sheep
     skill_list: sheep
     attributes:
@@ -854,7 +822,6 @@ templates:
         sheep_tooth: 50
 
   Passage_Crab:
-    id:         3102
     species:    crab
     type:       [fished]
     skill_list: crab_3
@@ -888,7 +855,6 @@ templates:
         crab_shell:              0
 
   Pixie:
-    id:         3148
     species:    pixie
     spell_list: beastmen_whm
     skill_list: pixie
@@ -911,7 +877,6 @@ templates:
           item:   pinch_of_stygian_ash
 
   Pyracmon:
-    id:         3241
     species:    ahriman
     spell_list: ahriman
     skill_list: ahriman
@@ -935,7 +900,6 @@ templates:
           one_of: [kingdom_stables_collar, republic_stables_medal, federation_stables_scarf]
 
   Rock_Lizard:
-    id:         3381
     species:    hill_lizard
     skill_list: lizard
     attributes:
@@ -962,7 +926,6 @@ templates:
         lizard_egg:  0
 
   Sand_Crab:
-    id:         3452
     species:    crab
     type:       [fished]
     skill_list: crab_3
@@ -992,7 +955,6 @@ templates:
         crab_shell:              0
 
   Shrapnel:
-    id:         3611
     species:    bomb
     skill_list: bomb
     attributes:
@@ -1021,7 +983,6 @@ templates:
         pinch_of_bomb_ash: 0
 
   Stone_Crab:
-    id:         3779
     species:    crab
     type:       [fished]
     skill_list: crab_3
@@ -1050,7 +1011,6 @@ templates:
         crab_shell:              0
 
   Stone_Eater:
-    id:         3780
     species:    worm
     roam:       [worm]
     spell_list: worm
@@ -1085,7 +1045,6 @@ templates:
         chunk_of_zinc_ore:   0
 
   Tococo:
-    id:         5419
     species:    bird
     type:       [notorious]
     skill_list: bird
@@ -1113,7 +1072,6 @@ templates:
     content: wotg
 
   Tunnel_Worm:
-    id:         4053
     species:    worm
     roam:       [worm]
     spell_list: worm
@@ -1142,7 +1100,6 @@ templates:
         chunk_of_zinc_ore:   0
 
   Vulture:
-    id:         4266
     species:    bird
     skill_list: bird
     attributes:
@@ -1168,7 +1125,6 @@ templates:
         bird_egg:     0
 
   Walking_Sapling:
-    id:         4277
     species:    sapling
     skill_list: sapling
     attributes:
@@ -1197,7 +1153,6 @@ templates:
         bag_of_wildgrass_seeds: 0
 
   Wraith_Bat:
-    id:         4381
     species:    bat
     skill_list: bat
     attributes:
@@ -1212,7 +1167,6 @@ templates:
         type: [scripted]
 
   Young_Quadav:
-    id:         4477
     species:    quadav
     skill_list: quadav_3
     attributes:

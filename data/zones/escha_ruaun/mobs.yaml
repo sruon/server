@@ -3,7 +3,6 @@
 templates:
 
   Amymone:
-    id:         5680
     species:    hydra
     type:       [notorious]
     skill_list: hydra
@@ -44,7 +43,6 @@ templates:
         type: [scripted]
 
   Amymones_Peapuk:
-    id:         5681
     species:    puk
     type:       [notorious]
     skill_list: puk
@@ -67,7 +65,6 @@ templates:
         type: [scripted]
 
   Ark_Angel_EV:
-    id:      235
     species: elvaan
     type:    [notorious, battlefield]
     spells:
@@ -112,7 +109,6 @@ templates:
         mp: 99999
 
   Ark_Angel_GK:
-    id:         236
     species:    galks
     type:       [notorious, battlefield]
     skill_list: ark_angel_gk
@@ -155,7 +151,6 @@ templates:
         type: [scripted]
 
   Ark_Angel_HM:
-    id:         237
     species:    humes
     type:       [notorious, battlefield]
     spells:     [utsusemi_ichi, utsusemi_ni, jubaku_ni, hojo_ni, kurayami_ni, dokumori_ni]
@@ -199,7 +194,6 @@ templates:
         type: [scripted]
 
   Ark_Angel_MR:
-    id:         238
     species:    mithra
     type:       [notorious, battlefield]
     skill_list: ark_angel_mr
@@ -242,7 +236,6 @@ templates:
         type: [scripted]
 
   Ark_Angel_TT:
-    id:      242
     species: tarutaru
     type:    [notorious, battlefield]
     spells:
@@ -310,7 +303,6 @@ templates:
         type: [scripted]
 
   Ark_Angels_Gnat:
-    id:         6991
     species:    gnat
     type:       [notorious]
     spell_list: beastmen_blm
@@ -332,7 +324,6 @@ templates:
         type: [scripted]
 
   Ark_Angels_Karakul:
-    id:         5696
     species:    karakul
     skill_list: karakul
     attributes:
@@ -352,7 +343,6 @@ templates:
         type: [scripted]
 
   Ark_Angels_Wyvern_ER:
-    id:           6992
     display_name: Ark_Angels_Wyvern
     species:      shadow_wyvern
     type:         [notorious, battlefield]
@@ -377,7 +367,6 @@ templates:
         type: [scripted]
 
   Asida:
-    id:         5672
     species:    flan
     type:       [notorious]
     spell_list: beastmen_blm
@@ -408,7 +397,6 @@ templates:
         mp: 99999
 
   Balamor_ER:
-    id:           5631
     display_name: Balamor
     species:      defiant
     type:         [notorious]
@@ -444,7 +432,6 @@ templates:
         type: [scripted]
 
   Bia:
-    id:         6981
     species:    pawn
     type:       [notorious]
     spell_list: beastmen_blm
@@ -487,7 +474,6 @@ templates:
         type: [scripted]
 
   Byakko_ER:
-    id:           5690
     display_name: Byakko
     species:      legendary_tigers
     type:         [notorious]
@@ -515,7 +501,6 @@ templates:
         mp: 99999
 
   Duke_Vepar:
-    id:         6987
     species:    gnat
     type:       [notorious]
     skill_list: adze
@@ -538,7 +523,6 @@ templates:
         type: [scripted]
 
   Duke_Vepars_Gnat:
-    id:         6988
     species:    gnat
     type:       [notorious]
     skill_list: adze
@@ -561,7 +545,6 @@ templates:
         type: [scripted]
 
   Emputa:
-    id:         5670
     species:    imp
     spell_list: imp
     type:       [notorious]
@@ -588,7 +571,6 @@ templates:
         mp: 99999
 
   Eschan_Amoeban:
-    id:         5622
     species:    amoeban
     spell_list: beastmen_blm
     skill_list: amoeban
@@ -609,7 +591,6 @@ templates:
         respawn: 180
 
   Eschan_Clionid:
-    id:         5623
     species:    clionid
     spell_list: beastmen_blm
     skill_list: clionid
@@ -628,7 +609,6 @@ templates:
         respawn: 180
 
   Eschan_Euvhi:
-    id:      5630
     species: euvhi
     attributes:
       combat:
@@ -647,7 +627,6 @@ templates:
         respawn: 180
 
   Eschan_Gargouille:
-    id:      5650
     species: gargouille
     type:    [event]
     attributes:
@@ -668,7 +647,6 @@ templates:
         respawn: 180
 
   Eschan_Ghrah:
-    id:         5627
     species:    bird_ghrah
     skill_list: ghrah_1
     attributes:
@@ -691,7 +669,6 @@ templates:
         respawn: 180
 
   Eschan_Hpemde:
-    id:         5629
     species:    hpemde
     skill_list: hpemde
     attributes:
@@ -712,7 +689,6 @@ templates:
         respawn: 180
 
   Eschan_Ilaerns_Euvhi:
-    id:         5652
     species:    euvhi
     type:       [called]
     skill_list: euvhi
@@ -732,7 +708,6 @@ templates:
         type: [scripted]
 
   Eschan_Ilaerns_Spirit:
-    id:         5653
     species:    dark_elemental
     type:       [called]
     spell_list: beastmen_drk
@@ -754,7 +729,6 @@ templates:
         mp: 9999
 
   Eschan_Ilaerns_Wynav:
-    id:         5651
     species:    wynav
     type:       [called]
     skill_list: mob_wyvern
@@ -776,7 +750,6 @@ templates:
         type: [scripted]
 
   Eschan_Limule:
-    id:         5620
     species:    limule
     spell_list: beastmen_blm
     skill_list: limule
@@ -795,7 +768,6 @@ templates:
         respawn: 180
 
   Eschan_Murex:
-    id:         5621
     species:    murex
     spell_list: beastmen_blm
     skill_list: murex
@@ -814,7 +786,6 @@ templates:
         respawn: 180
 
   Eschan_Phuabo:
-    id:         5626
     species:    phuabo
     skill_list: phuabo
     attributes:
@@ -835,7 +806,6 @@ templates:
         respawn: 180
 
   Eschan_Porxie:
-    id:      5632
     species: porxie
     attributes:
       combat:
@@ -855,7 +825,6 @@ templates:
         respawn: 180
 
   Eschan_Xzomit:
-    id:         5628
     species:    xzomit
     skill_list: xzomit
     attributes:
@@ -874,7 +843,6 @@ templates:
         respawn: 180
 
   Eschan_Yovra:
-    id:         5624
     species:    yovra
     skill_list: yovra
     attributes:
@@ -891,7 +859,6 @@ templates:
         respawn: 180
 
   Eschan_Zdei:
-    id:         5625
     species:    zdei
     skill_list: zdei
     attributes:
@@ -912,7 +879,6 @@ templates:
         respawn: 180
 
   Genbu_ER:
-    id:           5695
     display_name: Genbu
     species:      legendary_adamantoise
     type:         [notorious]
@@ -941,7 +907,6 @@ templates:
         mp: 99999
 
   Hanbi:
-    id:         5676
     species:    gallu
     type:       [notorious]
     spell_list: beastmen_blm
@@ -966,7 +931,6 @@ templates:
         mp: 99999
 
   Hanbis_Demon:
-    id:         5677
     species:    kindred
     type:       [notorious]
     spell_list: beastmen_drk
@@ -992,7 +956,6 @@ templates:
         mp: 99999
 
   Ilaern_blm:
-    id:         6221
     species:    aern
     spell_list: beastmen_blm
     skill_list: aern_dagger
@@ -1013,7 +976,6 @@ templates:
         respawn: 180
 
   Ilaern_brd:
-    id:         6227
     species:    aern
     spell_list: beastmen_brd
     skill_list: aern_dagger
@@ -1035,7 +997,6 @@ templates:
         respawn: 180
 
   Ilaern_bst:
-    id:         6226
     species:    aern
     skill_list: aern_axe
     attributes:
@@ -1056,7 +1017,6 @@ templates:
         respawn: 180
 
   Ilaern_drg:
-    id:         6231
     species:    aern
     skill_list: aern_polearm
     attributes:
@@ -1077,7 +1037,6 @@ templates:
         respawn: 180
 
   Ilaern_drk:
-    id:         6225
     species:    aern
     spell_list: beastmen_drk
     skill_list: aern_sword
@@ -1099,7 +1058,6 @@ templates:
         respawn: 180
 
   Ilaern_mnk:
-    id:         6219
     species:    aern
     skill_list: aern
     attributes:
@@ -1120,7 +1078,6 @@ templates:
         respawn: 180
 
   Ilaern_nin:
-    id:         6230
     species:    aern
     spell_list: beastmen_nin
     skill_list: aern
@@ -1141,7 +1098,6 @@ templates:
         respawn: 180
 
   Ilaern_pld:
-    id:         6224
     species:    aern
     spell_list: beastmen_pld
     skill_list: aern_sword
@@ -1163,7 +1119,6 @@ templates:
         respawn: 180
 
   Ilaern_rdm:
-    id:         6222
     species:    aern
     spell_list: beastmen_rdm
     skill_list: aern_sword
@@ -1185,7 +1140,6 @@ templates:
         respawn: 180
 
   Ilaern_rng:
-    id:         6228
     species:    aern
     skill_list: aern_axe
     attributes:
@@ -1206,7 +1160,6 @@ templates:
         respawn: 180
 
   Ilaern_sam:
-    id:         6229
     species:    aern
     skill_list: aern_polearm
     attributes:
@@ -1227,7 +1180,6 @@ templates:
         respawn: 180
 
   Ilaern_smn:
-    id:         6232
     species:    aern
     skill_list: aern_staff
     attributes:
@@ -1248,7 +1200,6 @@ templates:
         respawn: 180
 
   Ilaern_thf:
-    id:         6223
     species:    aern
     skill_list: aern_dagger
     attributes:
@@ -1268,7 +1219,6 @@ templates:
         respawn: 180
 
   Ilaern_war:
-    id:         6218
     species:    aern
     skill_list: aern_axe
     attributes:
@@ -1288,7 +1238,6 @@ templates:
         respawn: 180
 
   Ilaern_whm:
-    id:         6220
     species:    aern
     spell_list: beastmen_whm
     skill_list: aern_staff
@@ -1310,7 +1259,6 @@ templates:
         respawn: 180
 
   Kammavaca:
-    id:      5633
     species: grimoire
     type:    [notorious]
     attributes:
@@ -1332,7 +1280,6 @@ templates:
         type: [scripted]
 
   Kammavacas_Amoeban:
-    id:         5687
     species:    amoeban
     type:       [notorious]
     spell_list: beastmen_blm
@@ -1357,7 +1304,6 @@ templates:
         mp: 99999
 
   Kammavacas_Clionid:
-    id:         5685
     species:    clionid
     type:       [notorious]
     spell_list: beastmen_blm
@@ -1380,7 +1326,6 @@ templates:
         mp: 99999
 
   Kammavacas_Limule:
-    id:         5684
     species:    limule
     type:       [notorious]
     skill_list: limule
@@ -1401,7 +1346,6 @@ templates:
         mp: 99999
 
   Kammavacas_Murex:
-    id:         5686
     species:    murex
     type:       [notorious]
     spell_list: beastmen_blm
@@ -1424,7 +1368,6 @@ templates:
         mp: 99999
 
   Khon:
-    id:         6983
     species:    bishop
     type:       [notorious]
     spell_list: beastmen_blm
@@ -1450,7 +1393,6 @@ templates:
         type: [scripted]
 
   Khun:
-    id:         5669
     species:    king
     type:       [notorious]
     spell_list: beastmen_blm
@@ -1478,7 +1420,6 @@ templates:
         mp: 99999
 
   Kirin_ER:
-    id:           5693
     display_name: Kirin
     species:      legendary_manticore
     type:         [notorious]
@@ -1508,7 +1449,6 @@ templates:
         type: [scripted]
 
   Kirins_Avatar:
-    id:         2266
     species:    carbuncle
     type:       [called]
     skill_list: avatar_carbuncle
@@ -1530,7 +1470,6 @@ templates:
         type: [scripted]
 
   Kouryu:
-    id:         5694
     species:    earth_wyrm
     type:       [notorious]
     spell_list: beastmen_pld
@@ -1554,7 +1493,6 @@ templates:
         mp: 99999
 
   Ma:
-    id:         5668
     species:    knight
     type:       [notorious]
     spell_list: beastmen_blm
@@ -1599,7 +1537,6 @@ templates:
         mp: 99999
 
   Met:
-    id:         6984
     species:    queen
     type:       [notorious]
     spell_list: beastmen_blm
@@ -1642,7 +1579,6 @@ templates:
         type: [scripted]
 
   Naga_Raja:
-    id:         5634
     species:    blue_wyrm
     type:       [notorious]
     spell_list: default_buff
@@ -1671,7 +1607,6 @@ templates:
         hp: 3400000
 
   Naga_Rajas_Lamia_1:
-    id:         5635
     species:    lamiae
     spell_list: undead
     attributes:
@@ -1695,7 +1630,6 @@ templates:
         hp: 18000
 
   Naga_Rajas_Lamia_2:
-    id:      5636
     species: lamiae
     attributes:
       combat:
@@ -1718,7 +1652,6 @@ templates:
         hp: 18000
 
   Naphula:
-    id:         5682
     species:    dvergr
     type:       [notorious]
     skill_list: pandemonium
@@ -1759,7 +1692,6 @@ templates:
         mp: 99999
 
   Naphulas_Corpselight:
-    id:         5683
     species:    corpselight
     type:       [notorious]
     spell_list: beastmen_blm
@@ -1806,7 +1738,6 @@ templates:
         mp: 99999
 
   Pakecet:
-    id:         5688
     species:    white_pteraketos
     type:       [notorious]
     skill_list: pteraketos
@@ -1830,7 +1761,6 @@ templates:
         mp: 99999
 
   Pakecets_Pugil:
-    id:         5689
     species:    pugil
     type:       [notorious]
     skill_list: pugil
@@ -1851,7 +1781,6 @@ templates:
         type: [scripted]
 
   Palila:
-    id:         5674
     species:    black_waktza
     skill_list: hurkan
     attributes:
@@ -1873,7 +1802,6 @@ templates:
         type: [scripted]
 
   Palilas_Vulture:
-    id:         5675
     species:    bird
     type:       [notorious]
     skill_list: bird
@@ -1894,7 +1822,6 @@ templates:
         type: [scripted]
 
   Peirithoos:
-    id:         5671
     species:    monoceros
     type:       [notorious]
     skill_list: ixion_melee
@@ -1916,7 +1843,6 @@ templates:
         mp: 99999
 
   Ruea:
-    id:         6982
     species:    rook
     type:       [notorious]
     spell_list: beastmen_blm
@@ -1959,7 +1885,6 @@ templates:
         type: [scripted]
 
   Sava_Savanovic:
-    id:         5673
     species:    vampyr
     type:       [notorious]
     spell_list: beastmen_blm
@@ -1984,7 +1909,6 @@ templates:
         mp: 99999
 
   Seiryu_ER:
-    id:           5691
     display_name: Seiryu
     species:      legendary_wyvern
     type:         [notorious]
@@ -2013,7 +1937,6 @@ templates:
         mp: 99999
 
   Suzaku_ER:
-    id:           5692
     display_name: Suzaku
     species:      legendary_roc
     type:         [notorious]
@@ -2042,7 +1965,6 @@ templates:
         mp: 99999
 
   Tenodera:
-    id:         6986
     species:    golden_mantid
     type:       [notorious]
     skill_list: mantis
@@ -2076,7 +1998,6 @@ templates:
         type: [scripted]
 
   Virava:
-    id:         6989
     species:    white_belladonna
     type:       [notorious]
     skill_list: rafflesia
@@ -2100,7 +2021,6 @@ templates:
         type: [scripted]
 
   Viravas_Rafflesia:
-    id:         6990
     species:    rafflesia
     type:       [notorious]
     skill_list: rafflesia
@@ -2123,7 +2043,6 @@ templates:
         type: [scripted]
 
   Warder_of_Courage:
-    id:         5697
     species:    aern
     type:       [notorious]
     spells:     [haste, aero_ii, slowga]
@@ -2151,7 +2070,6 @@ templates:
         mp: 99999
 
   Warder_of_Dignity:
-    id:         5665
     species:    thinker
     type:       [notorious]
     skill_list: thinker
@@ -2176,7 +2094,6 @@ templates:
         mp: 99999
 
   Warder_of_Faith:
-    id:         5656
     species:    euvhi
     type:       [notorious]
     spells:     [stone_iv, stonega_iii, slowga, breakga]
@@ -2203,7 +2120,6 @@ templates:
         mp: 99999
 
   Warder_of_Fortitude:
-    id:         6980
     species:    bird_ghrah
     type:       [notorious]
     spell_list: beastmen_pld
@@ -2236,7 +2152,6 @@ templates:
         type: [scripted]
 
   Warder_of_Hope:
-    id:         5659
     species:    phuabo
     type:       [notorious]
     skill_list: phuabo
@@ -2267,7 +2182,6 @@ templates:
         mp: 99999
 
   Warder_of_Justice:
-    id:         5657
     species:    xzomit
     type:       [notorious]
     skill_list: xzomit
@@ -2288,7 +2202,6 @@ templates:
         mp: 99999
 
   Warder_of_Love:
-    id:         5661
     species:    yovra
     type:       [notorious]
     skill_list: yovra
@@ -2317,7 +2230,6 @@ templates:
         mp: 99999
 
   Warder_of_Loyalty:
-    id:         5666
     species:    gorger
     type:       [notorious]
     skill_list: gorger
@@ -2342,7 +2254,6 @@ templates:
         mp: 99999
 
   Warder_of_Mercy:
-    id:         5667
     species:    craver
     type:       [notorious]
     skill_list: craver
@@ -2368,7 +2279,6 @@ templates:
         mp: 99999
 
   Warder_of_Prudence:
-    id:         5660
     species:    hpemde
     type:       [notorious]
     skill_list: hpemde
@@ -2397,7 +2307,6 @@ templates:
         mp: 99999
 
   Warder_of_Temperance:
-    id:         5654
     species:    zdei
     type:       [notorious]
     skill_list: zdei
@@ -2424,7 +2333,6 @@ templates:
         mp: 99999
 
   Warders_Ghrah:
-    id:         5655
     species:    bird_ghrah
     type:       [notorious]
     skill_list: ghrah_1
@@ -2449,7 +2357,6 @@ templates:
         mp: 99999
 
   Warders_Hpedme:
-    id:         5664
     species:    hpemde
     skill_list: hpemde
     attributes:
@@ -2469,7 +2376,6 @@ templates:
         type: [scripted]
 
   Warders_Phuabo:
-    id:         5662
     species:    phuabo
     type:       [notorious]
     roam:       [stealth]
@@ -2492,7 +2398,6 @@ templates:
         type: [scripted]
 
   Warders_Wynav:
-    id:         5698
     species:    wynav
     type:       [called]
     skill_list: mob_wyvern
@@ -2515,7 +2420,6 @@ templates:
         type: [scripted]
 
   Warders_Xzomit_5658:
-    id:           5658
     display_name: Warders_Xzomit
     species:      xzomit
     type:         [notorious]
@@ -2536,7 +2440,6 @@ templates:
         type: [scripted]
 
   Warders_Xzomit_5663:
-    id:           5663
     display_name: Warders_Xzomit
     species:      xzomit
     type:         [notorious]
@@ -2559,7 +2462,6 @@ templates:
         type: [scripted]
 
   Wasserspeier:
-    id:         6985
     species:    gargouille
     type:       [notorious]
     skill_list: gargoyle_2
@@ -2584,7 +2486,6 @@ templates:
         type: [scripted]
 
   Yilan:
-    id:         5678
     species:    zilant
     type:       [notorious]
     skill_list: yilbegan
@@ -2611,7 +2512,6 @@ templates:
         mp: 99999
 
   Yilans_Dragon:
-    id:         5679
     species:    zilant
     type:       [notorious]
     skill_list: fafnir_wyrm

@@ -3,7 +3,6 @@
 templates:
 
   Akvan:
-    id:         5162
     species:    akoman
     type:       [notorious]
     spell_list: beastmen_blm
@@ -30,7 +29,6 @@ templates:
         mp: 9999
 
   Ancient_Bat_LDT_MoS:
-    id:         6450
     species:    bat
     skill_list: bat
     attributes:
@@ -57,7 +55,6 @@ templates:
         bat_wing: 0
 
   Bogy_LDT:
-    id:         6504
     species:    ghost
     spell_list: undead
     skill_list: ghost
@@ -88,7 +85,6 @@ templates:
         square_of_cotton_cloth: 0
 
   Chaos_Idol:
-    id:         694
     species:    doll
     skill_list: doll_3
     attributes:
@@ -113,7 +109,6 @@ templates:
           item:   vial_of_mercury
 
   Disaster_Idol:
-    id:         1049
     species:    doll
     type:       [notorious]
     spell_list: beastmen_blm
@@ -140,7 +135,6 @@ templates:
         mp: 10000
 
   Epialtes:
-    id:         1248
     species:    gigas
     type:       [notorious]
     skill_list: gigas_armed_lightning
@@ -174,7 +168,6 @@ templates:
           item:   maple_shield
 
   Eurymedon:
-    id:         1261
     species:    gigas
     type:       [notorious]
     skill_list: gigas_armed_lightning
@@ -208,7 +201,6 @@ templates:
           item:   maple_shield
 
   Fomorian_Spear:
-    id:         1379
     species:    evil_weapon
     type:       [notorious]
     skill_list: evil_weapon
@@ -229,7 +221,6 @@ templates:
         type: [scripted]
 
   Giant_Gatekeeper:
-    id:         1526
     species:    gigas
     skill_list: gigas_armed_lightning
     attributes:
@@ -255,7 +246,6 @@ templates:
         square_of_wool_cloth: 0
 
   Giant_Guard:
-    id:         1528
     species:    gigas
     skill_list: gigas_unarmed_lightning
     attributes:
@@ -283,7 +273,6 @@ templates:
         square_of_wool_cloth: 0
 
   Giant_Lobber:
-    id:         1531
     species:    gigas
     skill_list: gigas_unarmed_lightning
     attributes:
@@ -310,7 +299,6 @@ templates:
         square_of_wool_cloth: 0
 
   Giant_Sentry:
-    id:         1538
     species:    gigas
     skill_list: gigas_armed_lightning
     attributes:
@@ -337,7 +325,6 @@ templates:
         square_of_wool_cloth: 0
 
   Gigas_Butcher:
-    id:         1554
     species:    gigas
     skill_list: gigas_armed_lightning
     attributes:
@@ -358,7 +345,6 @@ templates:
         respawn: 300
 
   Gigas_Hallwatcher:
-    id:         1564
     species:    gigas
     skill_list: gigas_armed_lightning
     attributes:
@@ -385,7 +371,6 @@ templates:
         square_of_wool_cloth: 0
 
   Gigas_Punisher:
-    id:         1579
     species:    gigas
     skill_list: gigas_unarmed_lightning
     attributes:
@@ -414,7 +399,6 @@ templates:
         square_of_wool_cloth: 0
 
   Gigas_Sculptor:
-    id:         1582
     species:    gigas
     skill_list: gigas_armed_lightning
     attributes:
@@ -442,7 +426,6 @@ templates:
         square_of_wool_cloth: 0
 
   Gigass_Bat:
-    id:         1589
     species:    bat
     skill_list: bat
     attributes:
@@ -462,7 +445,6 @@ templates:
         type: [scripted]
 
   Gigass_Bats:
-    id:         1590
     species:    flock_bat
     skill_list: bats
     attributes:
@@ -483,7 +465,6 @@ templates:
         type: [scripted]
 
   Goblin_Gambler:
-    id:         1666
     species:    goblin
     spell_list: beastmen_blm
     skill_list: goblin
@@ -505,7 +486,6 @@ templates:
         respawn: 300
 
   Goblin_Leecher:
-    id:         1683
     species:    goblin
     spell_list: beastmen_whm
     skill_list: goblin
@@ -559,7 +539,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Mugger:
-    id:         1690
     species:    goblin
     skill_list: goblin
     attributes:
@@ -596,7 +575,6 @@ templates:
         goblin_mushpot:            0
 
   Hippolytos:
-    id:         1961
     species:    gigas
     type:       [notorious]
     skill_list: gigas_unarmed_lightning
@@ -632,7 +610,6 @@ templates:
           item:   maple_shield
 
   Illusory_Pot:
-    id:         2058
     species:    magic_pot
     spell_list: magicpot
     skill_list: magic_pot
@@ -653,7 +630,6 @@ templates:
         type: [scripted]
 
   Light_Elemental:
-    id:         2413
     species:    light_elemental
     spell_list: elemental_light
     attributes:
@@ -683,7 +659,6 @@ templates:
           item:   light_cluster
 
   Magic_Pot:
-    id:         2480
     species:    magic_pot
     spell_list: beastmen_rdm
     skill_list: magic_pot
@@ -712,7 +687,6 @@ templates:
         magic_pot_shard: 0
 
   Magic_Urn:
-    id:         2483
     species:    magic_pot
     spell_list: magicpot
     skill_list: magic_pot
@@ -744,7 +718,6 @@ templates:
         magic_pot_shard: 0
 
   Orna:
-    id:         3055
     species:    evil_weapon
     type:       [notorious]
     spell_list: beastmen_rdm
@@ -769,7 +742,6 @@ templates:
         type: [scripted]
 
   Seeker_Bats_LDT:
-    id:         6436
     species:    flock_bat
     skill_list: bats
     attributes:
@@ -795,7 +767,6 @@ templates:
         bat_wing: 0
 
   Thunder_Elemental:
-    id:         3912
     species:    thunder_elemental
     spell_list: elemental_thunder
     attributes:
@@ -827,7 +798,6 @@ templates:
           item:   lightning_cluster
 
   Tyrant:
-    id:         5427
     species:    doll
     type:       [notorious]
     spells:     [flash]

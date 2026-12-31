@@ -3,7 +3,6 @@
 templates:
 
   Airi:
-    id:         70
     species:    ghost
     type:       [notorious]
     spell_list: undead
@@ -26,7 +25,6 @@ templates:
         type: [scripted]
 
   Ankou:
-    id:         5726
     species:    skeleton
     type:       [notorious]
     spells:     [bio, drain, aspir]
@@ -56,7 +54,6 @@ templates:
     content: wotg
 
   Arcus_Blades:
-    id:         6889
     species:    animated_weapons
     type:       [notorious]
     spell_list: beastmen_blm
@@ -90,7 +87,6 @@ templates:
         type: [scripted]
 
   Barbastelle:
-    id:         4569
     species:    bat
     type:       [notorious]
     skill_list: barbastelle
@@ -120,7 +116,6 @@ templates:
     content: wotg
 
   Carrion_Worm:
-    id:         656
     species:    worm
     roam:       [worm]
     spell_list: worm
@@ -155,7 +150,6 @@ templates:
         chunk_of_zinc_ore:   0
 
   Cemetery_Cherry:
-    id:         671
     species:    treant
     type:       [notorious]
     spells:     [sleepga_ii, paralyga, graviga]
@@ -194,7 +188,6 @@ templates:
           one_of: [mahogany_log, rosewood_log]
 
   Cherry_Sapling:
-    id:         709
     species:    sapling
     skill_list: sapling
     attributes:
@@ -226,7 +219,6 @@ templates:
         bag_of_wildgrass_seeds: 0
 
   Corrupted_Soffeil:
-    id:         797
     species:    skeleton
     type:       [notorious, event]
     spell_list: default_buff
@@ -250,7 +242,6 @@ templates:
         hp: 6500
 
   Corrupted_Ulbrig:
-    id:         798
     species:    skeleton
     type:       [notorious, event]
     spell_list: default_buff
@@ -274,7 +265,6 @@ templates:
         hp: 6600
 
   Corrupted_Yorgos:
-    id:         799
     species:    skeleton
     type:       [notorious, event]
     skill_list: skeleton
@@ -297,7 +287,6 @@ templates:
         hp: 7250
 
   Crypt_Ghost:
-    id:         857
     species:    ghost
     spell_list: undead
     skill_list: ghost
@@ -333,7 +322,6 @@ templates:
       steal: square_of_cotton_cloth
 
   Ding_Bats:
-    id:         1038
     species:    flock_bat
     skill_list: bats
     attributes:
@@ -360,7 +348,6 @@ templates:
         bat_wing: 0
 
   Enchanted_Bones_blm:
-    id:         1214
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -388,7 +375,6 @@ templates:
         bone_chip: 0
 
   Enchanted_Bones_war:
-    id:         6543
     species:    skeleton
     skill_list: skeleton
     attributes:
@@ -414,7 +400,6 @@ templates:
         bone_chip: 0
 
   Goblin_Ambusher:
-    id:         1635
     species:    goblin
     skill_list: goblin
     attributes:
@@ -457,7 +442,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Butcher:
-    id:         1643
     species:    armored_goblin
     skill_list: goblin
     attributes:
@@ -497,7 +481,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Gambler:
-    id:         1666
     species:    goblin
     spell_list: beastmen_blm
     skill_list: goblin
@@ -539,7 +522,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Gruel:
-    id:         1670
     species:    slime
     skill_list: slime_2
     attributes:
@@ -565,7 +547,6 @@ templates:
         vial_of_slime_oil: 0
 
   Goblin_Leecher:
-    id:         1683
     species:    goblin
     spell_list: beastmen_whm
     skill_list: goblin
@@ -621,7 +602,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Mugger:
-    id:         1690
     species:    goblin
     skill_list: goblin
     attributes:
@@ -660,7 +640,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Thug:
-    id:         1737
     species:    goblin
     skill_list: goblin
     attributes:
@@ -698,7 +677,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Tinkerer:
-    id:         1738
     species:    armored_goblin
     spell_list: beastmen_drk
     skill_list: goblin
@@ -740,7 +718,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Weaver:
-    id:         1744
     species:    goblin
     spell_list: beastmen_rdm
     skill_list: goblin
@@ -785,7 +762,6 @@ templates:
         goblin_mushpot:            0
 
   Grave_Bat:
-    id:         1796
     species:    bat
     skill_list: bat
     attributes:
@@ -815,7 +791,6 @@ templates:
         bat_wing: 0
 
   Gwyllgi:
-    id:      5769
     species: hound
     type:    [notorious]
     skills:
@@ -847,7 +822,6 @@ templates:
     content: wotg
 
   Hahava:
-    id:         5164
     species:    naraka
     type:       [notorious]
     spell_list: beastmen_blm
@@ -878,7 +852,6 @@ templates:
         mp: 9999
 
   Hati:
-    id:         1898
     species:    hound
     skill_list: hound_2
     attributes:
@@ -906,7 +879,6 @@ templates:
         revival_tree_root: 0
 
   Iruci:
-    id:         2105
     species:    skeleton
     type:       [notorious]
     spell_list: undead
@@ -929,7 +901,6 @@ templates:
         type: [scripted]
 
   Locus_Armet_Beetle:
-    id:         244
     species:    beetle
     skill_list: beetle
     attributes:
@@ -966,7 +937,6 @@ templates:
     content: rov
 
   Locus_Cutlass_Scorpion:
-    id:         6801
     species:    scorpion
     skill_list: scorpion
     attributes:
@@ -1003,7 +973,6 @@ templates:
     content: rov
 
   Locus_Dire_Bat:
-    id:         6460
     species:    bat
     skill_list: bat
     attributes:
@@ -1037,7 +1006,6 @@ templates:
     content: rov
 
   Locus_Hati:
-    id:         7058
     species:    hound
     skill_list: hound_2
     attributes:
@@ -1070,7 +1038,6 @@ templates:
     content: rov
 
   Locus_Lemures:
-    id:         2388
     species:    ghost
     spell_list: undead
     skill_list: ghost
@@ -1102,7 +1069,6 @@ templates:
     content: rov
 
   Locus_Spartoi_Sorcerer:
-    id:         7059
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -1147,7 +1113,6 @@ templates:
     content: rov
 
   Locus_Spartoi_Warrior:
-    id:         7060
     species:    skeleton
     skill_list: skeleton
     attributes:
@@ -1180,7 +1145,6 @@ templates:
     content: rov
 
   Locus_Thousand_Eyes:
-    id:           6391
     display_name: Thousand_Eyes_KRT
     species:      hecteye
     spell_list:   hecteyes
@@ -1214,7 +1178,6 @@ templates:
     content: rov
 
   Locus_Tomb_Worm:
-    id:         3946
     species:    worm
     roam:       [worm]
     spell_list: worm
@@ -1255,7 +1218,6 @@ templates:
     content: rov
 
   Mouse_Bat_KRT:
-    id:           2763
     display_name: Mouse_Bat
     species:      bat
     skill_list:   bat
@@ -1285,7 +1247,6 @@ templates:
         bat_wing: 0
 
   Nachzehrer_blm:
-    id:         6563
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -1315,7 +1276,6 @@ templates:
         bone_chip: 0
 
   Nachzehrer_war:
-    id:         2797
     species:    skeleton
     skill_list: skeleton
     attributes:
@@ -1343,7 +1303,6 @@ templates:
         bone_chip: 0
 
   Pey:
-    id:         3124
     species:    skeleton
     type:       [notorious]
     skill_list: skeleton
@@ -1364,7 +1323,6 @@ templates:
         type: [scripted]
 
   Plague_Bats:
-    id:         3152
     species:    flock_bat
     skill_list: bats
     attributes:
@@ -1395,7 +1353,6 @@ templates:
         bat_wing: 0
 
   Rock_Eater_KRT:
-    id:           3908
     display_name: Rock_Eater
     species:      worm
     roam:         [worm]
@@ -1436,7 +1393,6 @@ templates:
         chunk_of_zinc_ore:   0
 
   Spartoi_Sorcerer:
-    id:         3719
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -1476,7 +1432,6 @@ templates:
         bone_chip: 0
 
   Spartoi_Warrior:
-    id:         3720
     species:    skeleton
     skill_list: skeleton
     attributes:
@@ -1504,7 +1459,6 @@ templates:
         bone_chip: 0
 
   Spook:
-    id:         3739
     species:    ghost
     spell_list: undead
     skill_list: ghost
@@ -1541,7 +1495,6 @@ templates:
         square_of_cotton_cloth: 0
 
   Stone_Eater:
-    id:         3780
     species:    worm
     roam:       [worm]
     spell_list: worm
@@ -1578,7 +1531,6 @@ templates:
         chunk_of_zinc_ore:   0
 
   Tomb_Bat:
-    id:         3942
     species:    bat
     skill_list: bat
     attributes:
@@ -1611,7 +1563,6 @@ templates:
         bat_wing: 0
 
   Vrtra:
-    id:         4261
     species:    dark_wyrm
     type:       [notorious]
     spells:     [bio_iii, sleepga_ii, dispelga, blindga]
@@ -1666,7 +1617,6 @@ templates:
           one_of: [damascus_ingot, divine_log, square_of_damascene_cloth, spool_of_malboro_fiber, behemoth_hide, vial_of_black_beetle_blood, piece_of_oxblood, lock_of_sirens_hair]
 
   Wind_Bats_KRT:
-    id:           4372
     display_name: Wind_Bats
     species:      flock_bat
     skill_list:   bats

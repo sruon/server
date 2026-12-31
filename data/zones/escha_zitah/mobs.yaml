@@ -3,7 +3,6 @@
 templates:
 
   Abyssdiver:
-    id:         4853
     species:    bird
     type:       [notorious]
     skill_list: bird
@@ -24,7 +23,6 @@ templates:
         type: [scripted]
 
   Aglaophotis:
-    id:         5618
     species:    rafflesia
     skill_list: rafflesia
     attributes:
@@ -43,7 +41,6 @@ templates:
         type: [scripted]
 
   Alpluachra:
-    id:         5711
     species:    pixie
     type:       [notorious]
     spell_list: beastmen_blm
@@ -71,7 +68,6 @@ templates:
         type: [scripted]
 
   Angrboda:
-    id:         5703
     species:    red_golems
     type:       [notorious]
     spell_list: beastmen_whm
@@ -97,7 +93,6 @@ templates:
         mp: 99999
 
   Azi_Dahaka:
-    id:         5699
     species:    orange_wyrm
     type:       [notorious]
     spells:     [firaga_iii, blaze_spikes]
@@ -127,7 +122,6 @@ templates:
         mp:  99999
 
   Azi_Dahakas_Dragon:
-    id:         5700
     species:    dragon
     type:       [notorious]
     spell_list: beastmen_brd
@@ -149,7 +143,6 @@ templates:
         type: [scripted]
 
   Beist:
-    id:         4857
     species:    dragon
     type:       [notorious, battlefield]
     skill_list: dragon
@@ -172,7 +165,6 @@ templates:
         type: [scripted]
 
   Blazewing:
-    id:         5709
     species:    red_mantid
     skill_list: mantis
     attributes:
@@ -192,7 +184,6 @@ templates:
         type: [scripted]
 
   Brittlis:
-    id:         5717
     species:    gnat
     skill_list: cardian
     attributes:
@@ -213,7 +204,6 @@ templates:
         type: [scripted]
 
   Bucca:
-    id:         5710
     species:    pixie
     type:       [notorious]
     spell_list: beastmen_blm
@@ -242,7 +232,6 @@ templates:
         type: [scripted]
 
   Cunnast:
-    id:         5704
     species:    wyvern
     type:       [notorious]
     skill_list: wyvern
@@ -263,7 +252,6 @@ templates:
         type: [scripted]
 
   Eschan_Bugard:
-    id:         5637
     species:    bugard
     skill_list: bugard
     attributes:
@@ -283,7 +271,6 @@ templates:
         respawn: 300
 
   Eschan_Coeurl:
-    id:         5349
     species:    coeurl
     skill_list: coeurl
     attributes:
@@ -302,7 +289,6 @@ templates:
         respawn: 300
 
   Eschan_Corse:
-    id:         6482
     species:    corse
     spell_list: undead
     skill_list: corse
@@ -325,7 +311,6 @@ templates:
         mp: 9999
 
   Eschan_Crawler:
-    id:         6317
     species:    crawler
     skill_list: crawler
     attributes:
@@ -344,7 +329,6 @@ templates:
         respawn: 300
 
   Eschan_Dhalmel:
-    id:         5350
     species:    dhalmel
     skill_list: dhalmel
     attributes:
@@ -362,7 +346,6 @@ templates:
         respawn: 300
 
   Eschan_Goobbue:
-    id:         5540
     species:    goobbue
     skill_list: goobbue
     attributes:
@@ -381,7 +364,6 @@ templates:
         respawn: 300
 
   Eschan_Jewelweed:
-    id:         5429
     species:    jewelweed
     skill_list: snapweed
     attributes:
@@ -401,7 +383,6 @@ templates:
         type: [scripted]
 
   Eschan_Mosquito:
-    id:         5543
     species:    mosquito
     skill_list: bee
     attributes:
@@ -421,7 +402,6 @@ templates:
         respawn: 300
 
   Eschan_Obdella:
-    id:         6406
     species:    leech
     skill_list: leech_1
     attributes:
@@ -440,7 +420,6 @@ templates:
         respawn: 300
 
   Eschan_Opo-Opo:
-    id:         4849
     species:    opo_opo
     skill_list: opo_opo
     attributes:
@@ -457,7 +436,6 @@ templates:
         respawn: 180
 
   Eschan_Puk:
-    id:         4848
     species:    puk
     skill_list: puk
     attributes:
@@ -476,7 +454,6 @@ templates:
         respawn: 180
 
   Eschan_Shadow_Dragon:
-    id:         5541
     species:    dragon
     skill_list: wind_dragon
     attributes:
@@ -494,7 +471,6 @@ templates:
         respawn: 300
 
   Eschan_Snapweed:
-    id:         4652
     species:    snapweed
     skill_list: snapweed
     attributes:
@@ -514,7 +490,6 @@ templates:
         respawn: 300
 
   Eschan_Sorcerer:
-    id:         6569
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -537,7 +512,6 @@ templates:
         mp: 9999
 
   Eschan_Tarichuk:
-    id:         5542
     species:    eft
     skill_list: eft
     attributes:
@@ -556,7 +530,6 @@ templates:
         respawn: 300
 
   Eschan_Vulture:
-    id:         6446
     species:    bird
     skill_list: bird
     attributes:
@@ -575,7 +548,6 @@ templates:
         respawn: 300
 
   Eschan_Warrior:
-    id:         6553
     species:    skeleton
     skill_list: skeleton
     attributes:
@@ -594,7 +566,6 @@ templates:
         respawn: 300
 
   Eschan_Wasp:
-    id:         5539
     species:    yellow_bee
     skill_list: bee
     attributes:
@@ -613,7 +584,6 @@ templates:
         respawn: 300
 
   Eschan_Weapon:
-    id:         6591
     species:    evil_weapon
     skill_list: evil_weapon
     attributes:
@@ -634,7 +604,6 @@ templates:
         mp: 9999
 
   Eschan_Worm:
-    id:         5538
     species:    worm
     roam:       [worm]
     spell_list: worm
@@ -658,7 +627,6 @@ templates:
         mp: 9999
 
   Eschan_Yztarg:
-    id:         5365
     species:    yztarg
     skill_list: yztarg
     attributes:
@@ -680,7 +648,6 @@ templates:
         respawn: 300
 
   Ferrodon:
-    id:         5706
     species:    wivre
     skill_list: wivre
     attributes:
@@ -700,7 +667,6 @@ templates:
         type: [scripted]
 
   Fleetstalker:
-    id:         5720
     species:    red_yztarg
     skill_list: yztarg
     attributes:
@@ -724,7 +690,6 @@ templates:
         type: [scripted]
 
   Gestalt:
-    id:         5702
     species:    hecteye
     type:       [notorious]
     spell_list: hecteyes
@@ -750,7 +715,6 @@ templates:
         mp: 99999
 
   Gulltop:
-    id:         5707
     species:    beetle
     skill_list: beetle
     attributes:
@@ -772,7 +736,6 @@ templates:
         type: [scripted]
 
   Hugemaw_Harold:
-    id:         4850
     species:    worm
     type:       [notorious]
     roam:       [worm]
@@ -798,7 +761,6 @@ templates:
         mp: 99999
 
   Immanibugard:
-    id:         4856
     species:    bugard
     type:       [notorious]
     skill_list: bugard
@@ -819,7 +781,6 @@ templates:
         type: [scripted]
 
   Ionos:
-    id:         5714
     species:    diremite
     type:       [notorious]
     skill_list: diremite
@@ -842,7 +803,6 @@ templates:
         type: [scripted]
 
   Jester_Malatrix:
-    id:         4855
     species:    evil_weapon
     type:       [notorious]
     skill_list: evil_weapon
@@ -863,7 +823,6 @@ templates:
         type: [scripted]
 
   Kamohoalii:
-    id:         5718
     species:    orobon
     type:       [notorious]
     skill_list: orobon
@@ -885,7 +844,6 @@ templates:
         type: [scripted]
 
   Keeper_of_Heiligtum:
-    id:         4854
     species:    goobbue
     type:       [notorious]
     skill_list: goobbue
@@ -907,7 +865,6 @@ templates:
         type: [scripted]
 
   Lustful_Lydia:
-    id:         5617
     species:    morbol
     type:       [notorious]
     skill_list: morbol
@@ -930,7 +887,6 @@ templates:
         type: [scripted]
 
   Muut:
-    id:         6816
     species:    corse
     type:       [notorious]
     spell_list: beastmen_blm
@@ -959,7 +915,6 @@ templates:
         type: [scripted]
 
   Muuts_Hound_Warrior:
-    id:         5724
     species:    skeleton
     type:       [notorious]
     skill_list: skeleton
@@ -980,7 +935,6 @@ templates:
         type: [scripted]
 
   Muuts_Sacrifice:
-    id:         5723
     species:    skeleton
     type:       [notorious]
     spell_list: beastmen_drk
@@ -1005,7 +959,6 @@ templates:
         mp: 99999
 
   Nosoi:
-    id:         5716
     species:    blue_tulfaire
     type:       [notorious]
     skill_list: tulfaire
@@ -1030,7 +983,6 @@ templates:
         type: [scripted]
 
   Pazuzu:
-    id:         5712
     species:    gallu
     type:       [notorious]
     spell_list: beastmen_blm
@@ -1053,7 +1005,6 @@ templates:
         type: [scripted]
 
   Prickly_Pitriv:
-    id:         4851
     species:    crawler
     type:       [notorious]
     skill_list: crawler
@@ -1077,7 +1028,6 @@ templates:
         mp: 99999
 
   Puca:
-    id:         6993
     species:    pixie
     type:       [notorious]
     skill_list: carabosse
@@ -1107,7 +1057,6 @@ templates:
         type: [scripted]
 
   Revetaur:
-    id:         5705
     species:    taurus
     type:       [notorious]
     spell_list: beastmen_blm
@@ -1137,7 +1086,6 @@ templates:
         mp: 99999
 
   Sensual_Sandy:
-    id:         5715
     species:    morbol
     type:       [notorious]
     skill_list: morbol
@@ -1160,7 +1108,6 @@ templates:
         type: [scripted]
 
   Serpopard_Ninlil:
-    id:         4852
     species:    dhalmel
     type:       [notorious]
     skill_list: dhalmel
@@ -1181,7 +1128,6 @@ templates:
         type: [scripted]
 
   Shockmaw:
-    id:         5721
     species:    pteraketo
     type:       [notorious]
     skill_list: pteraketos
@@ -1203,7 +1149,6 @@ templates:
         type: [scripted]
 
   Tangata_Manu:
-    id:         5619
     species:    harpeia
     type:       [notorious]
     spell_list: beastmen_blm
@@ -1233,7 +1178,6 @@ templates:
         mp: 99999
 
   Umdhlebi:
-    id:         5719
     species:    belladonna
     type:       [notorious]
     skill_list: belladona
@@ -1267,7 +1211,6 @@ templates:
         type: [scripted]
 
   Urmahlullu:
-    id:         5722
     species:    skormoth
     type:       [notorious]
     skill_list: behemoth
@@ -1292,7 +1235,6 @@ templates:
         type: [scripted]
 
   Vidala:
-    id:         5701
     species:    tiger
     type:       [notorious]
     skill_list: tiger
@@ -1314,7 +1256,6 @@ templates:
         mp: 99999
 
   Voso:
-    id:         6907
     species:    coeurl
     type:       [notorious]
     skill_list: coeurl
@@ -1335,7 +1276,6 @@ templates:
         type: [scripted]
 
   Vyala:
-    id:         5708
     species:    coeurl
     type:       [notorious]
     skill_list: coeurl
@@ -1357,7 +1297,6 @@ templates:
         type: [scripted]
 
   Wepwawet:
-    id:         5616
     species:    cerberus
     type:       [notorious]
     spell_list: beastmen_drk
@@ -1393,7 +1332,6 @@ templates:
         mp: 99999
 
   Wrathare:
-    id:         5713
     species:    rabbit
     type:       [notorious]
     skill_list: rabbit

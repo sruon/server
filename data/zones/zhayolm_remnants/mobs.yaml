@@ -3,7 +3,6 @@
 templates:
 
   Acrolith:
-    id:      39
     species: acrolith
     type:    [event]
     attributes:
@@ -25,7 +24,6 @@ templates:
         type: [scripted]
 
   Archaic_Chariot:
-    id:         216
     species:    chariot
     type:       [notorious]
     skill_list: chariot
@@ -72,7 +70,6 @@ templates:
           item:   piece_of_alexandrite
 
   Archaic_Chariot_2:
-    id:           216
     display_name: Archaic_Chariot
     species:      chariot
     type:         [notorious]
@@ -120,7 +117,6 @@ templates:
           item:   piece_of_alexandrite
 
   Archaic_Chariot_3:
-    id:           216
     display_name: Archaic_Chariot
     species:      chariot
     type:         [notorious]
@@ -160,7 +156,6 @@ templates:
         type: [scripted]
 
   Archaic_Gear:
-    id:         218
     species:    gear
     type:       [notorious]
     skill_list: gear
@@ -190,7 +185,6 @@ templates:
           item:   piece_of_alexandrite
 
   Archaic_Gear_2:
-    id:           218
     display_name: Archaic_Gear
     species:      gear
     type:         [notorious]
@@ -221,7 +215,6 @@ templates:
           item:   piece_of_alexandrite
 
   Archaic_Gear_3:
-    id:           218
     display_name: Archaic_Gear
     species:      gear
     type:         [notorious]
@@ -244,7 +237,6 @@ templates:
         type: [scripted]
 
   Archaic_Gears:
-    id:         219
     species:    triple_gear
     type:       [notorious]
     skill_list: gear
@@ -275,7 +267,6 @@ templates:
           item:   piece_of_alexandrite
 
   Archaic_Gears_2:
-    id:           219
     display_name: Archaic_Gears
     species:      triple_gear
     type:         [notorious]
@@ -307,7 +298,6 @@ templates:
           item:   piece_of_alexandrite
 
   Archaic_Gears_3:
-    id:           219
     display_name: Archaic_Gears
     species:      triple_gear
     type:         [notorious]
@@ -331,7 +321,6 @@ templates:
         type: [scripted]
 
   Archaic_Rampart:
-    id:         221
     species:    rampart
     type:       [notorious]
     skill_list: rampart
@@ -361,7 +350,6 @@ templates:
           item:   piece_of_alexandrite
 
   Archaic_Rampart_2:
-    id:           221
     display_name: Archaic_Rampart
     species:      rampart
     type:         [notorious]
@@ -392,7 +380,6 @@ templates:
           item:   piece_of_alexandrite
 
   Archaic_Rampart_3:
-    id:           221
     display_name: Archaic_Rampart
     species:      rampart
     type:         [notorious]
@@ -423,7 +410,6 @@ templates:
           item:   piece_of_alexandrite
 
   Archaic_Rampart_4:
-    id:           221
     display_name: Archaic_Rampart
     species:      rampart
     type:         [notorious]
@@ -454,7 +440,6 @@ templates:
           item:   piece_of_alexandrite
 
   Archaic_Rampart_5:
-    id:           221
     display_name: Archaic_Rampart
     species:      rampart
     type:         [notorious]
@@ -485,7 +470,6 @@ templates:
           item:   piece_of_alexandrite
 
   Archaic_Rampart_6:
-    id:           221
     display_name: Archaic_Rampart
     species:      rampart
     type:         [notorious]
@@ -516,7 +500,6 @@ templates:
           item:   piece_of_alexandrite
 
   Archaic_Rampart_7:
-    id:           221
     display_name: Archaic_Rampart
     species:      rampart
     type:         [notorious]
@@ -539,7 +522,6 @@ templates:
         type: [scripted]
 
   Battleclad_Chariot:
-    id:         364
     species:    chariot
     type:       [notorious]
     skill_list: chariot
@@ -588,7 +570,6 @@ templates:
           one_of: [tsukikazu_togi, phoboss_cuisses, freyrs_gloves, tsukikazu_jinpachi, eas_crackows, bodbs_slops]
 
   Battleclad_Chariot_2:
-    id:           364
     display_name: Battleclad_Chariot
     species:      chariot
     type:         [notorious]
@@ -628,7 +609,6 @@ templates:
         type: [scripted]
 
   Bull_Bugard:
-    id:         577
     species:    bugard
     skill_list: bugard
     attributes:
@@ -658,7 +638,6 @@ templates:
           item:   duplicatus_cell
 
   Bull_Bugard_2:
-    id:           577
     display_name: Bull_Bugard
     species:      bugard
     skill_list:   bugard
@@ -689,7 +668,6 @@ templates:
           item:   praecipitatio_cell
 
   Bull_Bugard_3:
-    id:           577
     display_name: Bull_Bugard
     species:      bugard
     skill_list:   bugard
@@ -714,7 +692,6 @@ templates:
         hp: 1700
 
   Bull_Bugard_4:
-    id:           577
     display_name: Bull_Bugard
     species:      bugard
     skill_list:   bugard
@@ -743,7 +720,6 @@ templates:
           item:   duplicatus_cell
 
   Crawler:
-    id:         831
     species:    crawler
     skill_list: crawler
     attributes:
@@ -761,7 +737,6 @@ templates:
         type: [scripted]
 
   Diremite:
-    id:         1040
     species:    diremite
     skill_list: diremite
     attributes:
@@ -781,7 +756,6 @@ templates:
         type: [scripted]
 
   Draco_Lizard:
-    id:         1098
     species:    hill_lizard
     skill_list: lizard
     attributes:
@@ -809,7 +783,6 @@ templates:
           item:   radiatus_cell
 
   Draco_Lizard_2:
-    id:           1098
     display_name: Draco_Lizard
     species:      hill_lizard
     skill_list:   lizard
@@ -830,7 +803,6 @@ templates:
         hp: 2830
 
   Draco_Lizard_3:
-    id:           1098
     display_name: Draco_Lizard
     species:      hill_lizard
     skill_list:   lizard
@@ -855,7 +827,6 @@ templates:
           item:   cirrocumulus_cell
 
   First_Rampart:
-    id:         1345
     species:    rampart
     skill_list: rampart
     attributes:
@@ -881,7 +852,6 @@ templates:
           item:   zhayolm_card
 
   Fourth_Rampart:
-    id:         1413
     species:    rampart
     skill_list: rampart
     attributes:
@@ -906,7 +876,6 @@ templates:
           item:   piece_of_alexandrite
 
   Greater_Manticore:
-    id:         1806
     species:    manticore
     skill_list: manticore
     attributes:
@@ -929,7 +898,6 @@ templates:
         type: [scripted]
 
   Hydra:
-    id:         2018
     species:    hydra
     type:       [notorious]
     skill_list: hydra
@@ -973,7 +941,6 @@ templates:
         type: [scripted]
 
   Jakko:
-    id:         2138
     species:    imp
     spell_list: imp
     type:       [battlefield]
@@ -1004,7 +971,6 @@ templates:
           item:   njords_jerkin
 
   Mamool_Ja_Bounder:
-    id:         2508
     species:    warrior
     skill_list: mamool_ja
     attributes:
@@ -1034,7 +1000,6 @@ templates:
           item:   cumulus_cell
 
   Mamool_Ja_Bounder_2:
-    id:           2508
     display_name: Mamool_Ja_Bounder
     species:      warrior
     skill_list:   mamool_ja
@@ -1071,7 +1036,6 @@ templates:
           item:   spissatus_cell
 
   Mamool_Ja_Bounder_3:
-    id:           2508
     display_name: Mamool_Ja_Bounder
     species:      warrior
     skill_list:   mamool_ja
@@ -1108,7 +1072,6 @@ templates:
           item:   spissatus_cell
 
   Mamool_Ja_Bounder_4:
-    id:           2508
     display_name: Mamool_Ja_Bounder
     species:      warrior
     skill_list:   mamool_ja
@@ -1151,7 +1114,6 @@ templates:
           one_of: [humilus_cell, spissatus_cell]
 
   Mamool_Ja_Bounder_5:
-    id:           2508
     display_name: Mamool_Ja_Bounder
     species:      warrior
     skill_list:   mamool_ja
@@ -1174,7 +1136,6 @@ templates:
         type: [scripted]
 
   Mamool_Ja_Mimicker:
-    id:         2526
     species:    warrior
     spell_list: beastmen_blu
     skill_list: mamool_ja
@@ -1199,7 +1160,6 @@ templates:
         hp: 2800
 
   Mamool_Ja_Mimicker_2:
-    id:           2526
     display_name: Mamool_Ja_Mimicker
     species:      warrior
     spell_list:   beastmen_blu
@@ -1225,7 +1185,6 @@ templates:
         hp: 4267
 
   Mamool_Ja_Mimicker_3:
-    id:           2526
     display_name: Mamool_Ja_Mimicker
     species:      warrior
     spell_list:   beastmen_blu
@@ -1257,7 +1216,6 @@ templates:
           item:   mediocris_cell
 
   Mamool_Ja_Mimicker_4:
-    id:           2526
     display_name: Mamool_Ja_Mimicker
     species:      warrior
     spell_list:   beastmen_blu
@@ -1289,7 +1247,6 @@ templates:
           item:   pileus_cell
 
   Mamool_Ja_Mimicker_5:
-    id:           2526
     display_name: Mamool_Ja_Mimicker
     species:      warrior
     spell_list:   beastmen_blu
@@ -1313,7 +1270,6 @@ templates:
         type: [scripted]
 
   Mamool_Ja_Savant:
-    id:         2533
     species:    sage
     spell_list: beastmen_whm
     skill_list: mamool_ja_mage
@@ -1342,7 +1298,6 @@ templates:
           item:   cirrocumulus_cell
 
   Mamool_Ja_Savant_2:
-    id:           2533
     display_name: Mamool_Ja_Savant
     species:      sage
     spell_list:   beastmen_whm
@@ -1369,7 +1324,6 @@ templates:
         mp: 9999
 
   Mamool_Ja_Savant_3:
-    id:           2533
     display_name: Mamool_Ja_Savant
     species:      sage
     spell_list:   beastmen_whm
@@ -1402,7 +1356,6 @@ templates:
           item:   humilus_cell
 
   Mamool_Ja_Savant_4:
-    id:           2533
     display_name: Mamool_Ja_Savant
     species:      sage
     spell_list:   beastmen_whm
@@ -1435,7 +1388,6 @@ templates:
           item:   nimbus_cell
 
   Mamool_Ja_Savant_5:
-    id:           2533
     display_name: Mamool_Ja_Savant
     species:      sage
     spell_list:   beastmen_whm
@@ -1462,7 +1414,6 @@ templates:
         mp: 9999
 
   Mamool_Ja_Savant_6:
-    id:           2533
     display_name: Mamool_Ja_Savant
     species:      sage
     spell_list:   beastmen_whm
@@ -1486,7 +1437,6 @@ templates:
         type: [scripted]
 
   Mamool_Ja_Sophist:
-    id:         2534
     species:    sage
     spell_list: beastmen_blm
     skill_list: mamool_ja_mage
@@ -1512,7 +1462,6 @@ templates:
         mp: 9999
 
   Mamool_Ja_Sophist_2:
-    id:           2534
     display_name: Mamool_Ja_Sophist
     species:      sage
     spell_list:   beastmen_blm
@@ -1544,7 +1493,6 @@ templates:
           item:   mediocris_cell
 
   Mamool_Ja_Sophist_3:
-    id:           2534
     display_name: Mamool_Ja_Sophist
     species:      sage
     spell_list:   beastmen_blm
@@ -1576,7 +1524,6 @@ templates:
           item:   pileus_cell
 
   Mamool_Ja_Sophist_4:
-    id:           2534
     display_name: Mamool_Ja_Sophist
     species:      sage
     spell_list:   beastmen_blm
@@ -1608,7 +1555,6 @@ templates:
           item:   humilus_cell
 
   Mamool_Ja_Sophist_5:
-    id:           2534
     display_name: Mamool_Ja_Sophist
     species:      sage
     spell_list:   beastmen_blm
@@ -1640,7 +1586,6 @@ templates:
           item:   nimbus_cell
 
   Mamool_Ja_Sophist_6:
-    id:           2534
     display_name: Mamool_Ja_Sophist
     species:      sage
     spell_list:   beastmen_blm
@@ -1664,7 +1609,6 @@ templates:
         type: [scripted]
 
   Mamool_Ja_Spearman:
-    id:         2535
     species:    warrior
     skill_list: mamool_ja
     attributes:
@@ -1694,7 +1638,6 @@ templates:
           item:   cumulus_cell
 
   Mamool_Ja_Spearman_2:
-    id:           2535
     display_name: Mamool_Ja_Spearman
     species:      warrior
     skill_list:   mamool_ja
@@ -1731,7 +1674,6 @@ templates:
           item:   spissatus_cell
 
   Mamool_Ja_Spearman_3:
-    id:           2535
     display_name: Mamool_Ja_Spearman
     species:      warrior
     skill_list:   mamool_ja
@@ -1768,7 +1710,6 @@ templates:
           item:   spissatus_cell
 
   Mamool_Ja_Spearman_4:
-    id:           2535
     display_name: Mamool_Ja_Spearman
     species:      warrior
     skill_list:   mamool_ja
@@ -1805,7 +1746,6 @@ templates:
           item:   spissatus_cell
 
   Mamool_Ja_Spearman_5:
-    id:           2535
     display_name: Mamool_Ja_Spearman
     species:      warrior
     skill_list:   mamool_ja
@@ -1842,7 +1782,6 @@ templates:
           item:   spissatus_cell
 
   Mamool_Ja_Spearman_6:
-    id:           2535
     display_name: Mamool_Ja_Spearman
     species:      warrior
     skill_list:   mamool_ja
@@ -1879,7 +1818,6 @@ templates:
           item:   spissatus_cell
 
   Mamool_Ja_Spearman_7:
-    id:           2535
     display_name: Mamool_Ja_Spearman
     species:      warrior
     skill_list:   mamool_ja
@@ -1922,7 +1860,6 @@ templates:
           one_of: [humilus_cell, spissatus_cell]
 
   Mamool_Ja_Strapper:
-    id:         2538
     species:    warrior
     skill_list: mamool_ja
     attributes:
@@ -1958,7 +1895,6 @@ templates:
           item:   spissatus_cell
 
   Mamool_Ja_Strapper_2:
-    id:           2538
     display_name: Mamool_Ja_Strapper
     species:      warrior
     skill_list:   mamool_ja
@@ -1995,7 +1931,6 @@ templates:
           item:   spissatus_cell
 
   Mamool_Ja_Strapper_3:
-    id:           2538
     display_name: Mamool_Ja_Strapper
     species:      warrior
     skill_list:   mamool_ja
@@ -2032,7 +1967,6 @@ templates:
           item:   spissatus_cell
 
   Mamool_Ja_Strapper_4:
-    id:           2538
     display_name: Mamool_Ja_Strapper
     species:      warrior
     skill_list:   mamool_ja
@@ -2069,7 +2003,6 @@ templates:
           item:   spissatus_cell
 
   Mamool_Ja_Strapper_5:
-    id:           2538
     display_name: Mamool_Ja_Strapper
     species:      warrior
     skill_list:   mamool_ja
@@ -2094,7 +2027,6 @@ templates:
         hp: 2280
 
   Mamool_Ja_Strapper_6:
-    id:           2538
     display_name: Mamool_Ja_Strapper
     species:      warrior
     skill_list:   mamool_ja
@@ -2137,7 +2069,6 @@ templates:
           one_of: [humilus_cell, spissatus_cell]
 
   Mamool_Ja_Strapper_7:
-    id:           2538
     display_name: Mamool_Ja_Strapper
     species:      warrior
     skill_list:   mamool_ja
@@ -2160,7 +2091,6 @@ templates:
         type: [scripted]
 
   Mamool_Ja_Zenist:
-    id:         2545
     species:    warrior
     spell_list: beastmen_nin
     skill_list: mamool_ja
@@ -2185,7 +2115,6 @@ templates:
         hp: 3960
 
   Mamool_Ja_Zenist_2:
-    id:           2545
     display_name: Mamool_Ja_Zenist
     species:      warrior
     spell_list:   beastmen_nin
@@ -2217,7 +2146,6 @@ templates:
           item:   cirrocumulus_cell
 
   Mamool_Ja_Zenist_3:
-    id:           2545
     display_name: Mamool_Ja_Zenist
     species:      warrior
     spell_list:   beastmen_nin
@@ -2255,7 +2183,6 @@ templates:
           item:   spissatus_cell
 
   Mamool_Ja_Zenist_4:
-    id:           2545
     display_name: Mamool_Ja_Zenist
     species:      warrior
     spell_list:   beastmen_nin
@@ -2293,7 +2220,6 @@ templates:
           item:   spissatus_cell
 
   Mamool_Ja_Zenist_5:
-    id:           2545
     display_name: Mamool_Ja_Zenist
     species:      warrior
     spell_list:   beastmen_nin
@@ -2331,7 +2257,6 @@ templates:
           item:   spissatus_cell
 
   Mamool_Ja_Zenist_6:
-    id:           2545
     display_name: Mamool_Ja_Zenist
     species:      warrior
     spell_list:   beastmen_nin
@@ -2357,7 +2282,6 @@ templates:
         hp: 2200
 
   Mamool_Ja_Zenist_7:
-    id:           2545
     display_name: Mamool_Ja_Zenist
     species:      warrior
     spell_list:   beastmen_nin
@@ -2395,7 +2319,6 @@ templates:
           item:   spissatus_cell
 
   Mamool_Ja_Zenist_8:
-    id:           2545
     display_name: Mamool_Ja_Zenist
     species:      warrior
     spell_list:   beastmen_nin
@@ -2439,7 +2362,6 @@ templates:
           one_of: [humilus_cell, spissatus_cell]
 
   Mamool_Ja_Zenist_9:
-    id:           2545
     display_name: Mamool_Ja_Zenist
     species:      warrior
     spell_list:   beastmen_nin
@@ -2463,7 +2385,6 @@ templates:
         type: [scripted]
 
   Mamool_Jas_Lizard:
-    id:         2539
     species:    hill_lizard
     skill_list: lizard
     attributes:
@@ -2485,7 +2406,6 @@ templates:
         hp: 2370
 
   Mamool_Jas_Lizard_2:
-    id:           2539
     display_name: Mamool_Jas_Lizard
     species:      hill_lizard
     skill_list:   lizard
@@ -2506,7 +2426,6 @@ templates:
         type: [scripted]
 
   Mamool_Jas_Wyvern:
-    id:         2541
     species:    blue_wyvern
     skill_list: mob_wyvern
     attributes:
@@ -2529,7 +2448,6 @@ templates:
         hp: 842
 
   Mamool_Jas_Wyvern_2:
-    id:           2541
     display_name: Mamool_Jas_Wyvern
     species:      blue_wyvern
     skill_list:   mob_wyvern
@@ -2553,7 +2471,6 @@ templates:
         hp: 657
 
   Mindgazer:
-    id:         2669
     species:    hecteye
     spell_list: hecteyes
     skill_list: hecteyes_expansion
@@ -2575,7 +2492,6 @@ templates:
         type: [scripted]
 
   Poroggo_Gent:
-    id:         3181
     species:    green_poroggo
     spell_list: beastmen_blm
     skill_list: poroggo
@@ -2606,7 +2522,6 @@ templates:
           item:   incus_cell
 
   Poroggo_Gent_10:
-    id:           3181
     display_name: Poroggo_Gent
     species:      green_poroggo
     spell_list:   beastmen_blm
@@ -2638,7 +2553,6 @@ templates:
           item:   spissatus_cell
 
   Poroggo_Gent_11:
-    id:           3181
     display_name: Poroggo_Gent
     species:      green_poroggo
     spell_list:   beastmen_blm
@@ -2670,7 +2584,6 @@ templates:
           item:   virga_cell
 
   Poroggo_Gent_12:
-    id:           3181
     display_name: Poroggo_Gent
     species:      green_poroggo
     spell_list:   beastmen_blm
@@ -2702,7 +2615,6 @@ templates:
           item:   cirrocumulus_cell
 
   Poroggo_Gent_2:
-    id:           3181
     display_name: Poroggo_Gent
     species:      green_poroggo
     spell_list:   beastmen_blm
@@ -2734,7 +2646,6 @@ templates:
           item:   praecipitatio_cell
 
   Poroggo_Gent_3:
-    id:           3181
     display_name: Poroggo_Gent
     species:      green_poroggo
     spell_list:   beastmen_blm
@@ -2766,7 +2677,6 @@ templates:
           item:   opacus_cell
 
   Poroggo_Gent_4:
-    id:           3181
     display_name: Poroggo_Gent
     species:      green_poroggo
     spell_list:   beastmen_blm
@@ -2798,7 +2708,6 @@ templates:
           item:   duplicatus_cell
 
   Poroggo_Gent_5:
-    id:           3181
     display_name: Poroggo_Gent
     species:      green_poroggo
     spell_list:   beastmen_blm
@@ -2824,7 +2733,6 @@ templates:
         mp: 9999
 
   Poroggo_Gent_6:
-    id:           3181
     display_name: Poroggo_Gent
     species:      green_poroggo
     spell_list:   beastmen_blm
@@ -2850,7 +2758,6 @@ templates:
         mp: 9999
 
   Poroggo_Gent_7:
-    id:           3181
     display_name: Poroggo_Gent
     species:      green_poroggo
     spell_list:   beastmen_blm
@@ -2882,7 +2789,6 @@ templates:
           item:   spissatus_cell
 
   Poroggo_Gent_8:
-    id:           3181
     display_name: Poroggo_Gent
     species:      green_poroggo
     spell_list:   beastmen_blm
@@ -2914,7 +2820,6 @@ templates:
           item:   virga_cell
 
   Poroggo_Gent_9:
-    id:           3181
     display_name: Poroggo_Gent
     species:      green_poroggo
     spell_list:   beastmen_blm
@@ -2946,7 +2851,6 @@ templates:
           item:   cirrocumulus_cell
 
   Poroggo_Madame:
-    id:         3183
     species:    green_poroggo
     spell_list: beastmen_blm
     skill_list: poroggo
@@ -2976,7 +2880,6 @@ templates:
           one_of: [enyos_gauntlets, nemains_cuffs, anus_brais, hoshikazu_kyahan, njords_mask]
 
   Poroggo_Madame_2:
-    id:           3183
     display_name: Poroggo_Madame
     species:      green_poroggo
     spell_list:   beastmen_blm
@@ -3003,7 +2906,6 @@ templates:
         mp: 9999
 
   Poroggo_Madame_3:
-    id:           3183
     display_name: Poroggo_Madame
     species:      green_poroggo
     spell_list:   beastmen_blm
@@ -3030,7 +2932,6 @@ templates:
         mp:  9999
 
   Poroggo_Madame_4:
-    id:           3183
     display_name: Poroggo_Madame
     species:      green_poroggo
     spell_list:   beastmen_blm
@@ -3057,7 +2958,6 @@ templates:
         mp:  9999
 
   Poroggo_Madame_5:
-    id:           3183
     display_name: Poroggo_Madame
     species:      green_poroggo
     spell_list:   beastmen_blm
@@ -3094,7 +2994,6 @@ templates:
           item:   cotton_coin_purse
 
   Poroggo_Madame_6:
-    id:           3183
     display_name: Poroggo_Madame
     species:      green_poroggo
     spell_list:   beastmen_blm
@@ -3121,7 +3020,6 @@ templates:
         mp:  9999
 
   Poroggo_Madame_7:
-    id:           3183
     display_name: Poroggo_Madame
     species:      green_poroggo
     spell_list:   beastmen_blm
@@ -3158,7 +3056,6 @@ templates:
           item:   cotton_coin_purse
 
   Poroggo_Madame_8:
-    id:           3183
     display_name: Poroggo_Madame
     species:      green_poroggo
     spell_list:   beastmen_blm
@@ -3193,7 +3090,6 @@ templates:
           item:   enlils_tiara
 
   Pugil:
-    id:         3221
     species:    pugil
     skill_list: pugil
     attributes:
@@ -3209,7 +3105,6 @@ templates:
         type: [scripted]
 
   Puk_WW:
-    id:         3223
     species:    puk
     skill_list: puk
     attributes:
@@ -3237,7 +3132,6 @@ templates:
           item:   duplicatus_cell
 
   Puk_WW_2:
-    id:           3223
     display_name: Puk_WW
     species:      puk
     skill_list:   puk
@@ -3266,7 +3160,6 @@ templates:
           item:   praecipitatio_cell
 
   Puk_WW_3:
-    id:           3223
     display_name: Puk_WW
     species:      puk
     skill_list:   puk
@@ -3289,7 +3182,6 @@ templates:
         hp: 1380
 
   Puk_WW_4:
-    id:           3223
     display_name: Puk_WW
     species:      puk
     skill_list:   puk
@@ -3316,7 +3208,6 @@ templates:
           item:   incus_cell
 
   Rogue_Marid:
-    id:         3383
     species:    marid
     skill_list: marid_1
     attributes:
@@ -3335,7 +3226,6 @@ templates:
         hp: 10135
 
   Second_Rampart:
-    id:         3526
     species:    rampart
     skill_list: rampart
     attributes:
@@ -3360,7 +3250,6 @@ templates:
           item:   zhayolm_card
 
   Slime_Mold:
-    id:         3670
     species:    slime
     skill_list: slime_2
     attributes:
@@ -3379,7 +3268,6 @@ templates:
         type: [scripted]
 
   Third_Rampart:
-    id:         3898
     species:    rampart
     skill_list: rampart
     attributes:
@@ -3404,7 +3292,6 @@ templates:
           item:   zhayolm_card
 
   Toad:
-    id:      3934
     species: toad
     attributes:
       combat:
@@ -3424,7 +3311,6 @@ templates:
         type: [scripted]
 
   Torama:
-    id:         3976
     species:    coeurl
     skill_list: coeurl
     attributes:
@@ -3443,7 +3329,6 @@ templates:
         type: [scripted]
 
   Vagrant_Lindwurm:
-    id:         4117
     species:    raptor
     skill_list: raptor_1
     attributes:
@@ -3471,7 +3356,6 @@ templates:
           item:   praecipitatio_cell
 
   Vagrant_Lindwurm_2:
-    id:           4117
     display_name: Vagrant_Lindwurm
     species:      raptor
     skill_list:   raptor_1
@@ -3500,7 +3384,6 @@ templates:
           item:   duplicatus_cell
 
   Vagrant_Lindwurm_3:
-    id:           4117
     display_name: Vagrant_Lindwurm
     species:      raptor
     skill_list:   raptor_1
@@ -3523,7 +3406,6 @@ templates:
         hp: 1400
 
   Vagrant_Lindwurm_4:
-    id:           4117
     display_name: Vagrant_Lindwurm
     species:      raptor
     skill_list:   raptor_1
@@ -3550,7 +3432,6 @@ templates:
           item:   opacus_cell
 
   Wajaom_Tiger:
-    id:         4275
     species:    tiger
     skill_list: tiger
     attributes:
@@ -3569,7 +3450,6 @@ templates:
         type: [scripted]
 
   Wyvern:
-    id:         4389
     species:    wyvern
     skill_list: wyvern
     attributes:
@@ -3598,7 +3478,6 @@ templates:
           item:   cumulus_cell
 
   Wyvern_2:
-    id:           4389
     display_name: Wyvern
     species:      wyvern
     skill_list:   wyvern
@@ -3620,7 +3499,6 @@ templates:
         hp: 4700
 
   Wyvern_3:
-    id:           4389
     display_name: Wyvern
     species:      wyvern
     skill_list:   wyvern
@@ -3650,7 +3528,6 @@ templates:
           item:   stratus_cell
 
   Ziz:
-    id:         4508
     species:    ziz
     skill_list: cockatrice
     attributes:
@@ -3678,7 +3555,6 @@ templates:
           item:   praecipitatio_cell
 
   Ziz_2:
-    id:           4508
     display_name: Ziz
     species:      cockatrice
     skill_list:   cockatrice
@@ -3701,7 +3577,6 @@ templates:
         hp: 2037
 
   Ziz_3:
-    id:           4508
     display_name: Ziz
     species:      cockatrice
     skill_list:   cockatrice
@@ -3724,7 +3599,6 @@ templates:
         hp: 1890
 
   Ziz_4:
-    id:           4508
     display_name: Ziz
     species:      cockatrice
     skill_list:   cockatrice

@@ -3,7 +3,6 @@
 templates:
 
   Shinryu:
-    id:         3604
     species:    shinryu
     type:       [notorious]
     skill_list: shinryu
@@ -113,7 +112,6 @@ templates:
             x_potion_p1:               2.5
 
   Shinryu_Star:
-    id:           3687
     display_name: Shinryu
     species:      shinryu
     type:         [notorious]

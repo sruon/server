@@ -3,7 +3,6 @@
 templates:
 
   Arch_Tzee_Xicu_Idol:
-    id:      6092
     species: yagudo_statue
     type:    [notorious]
     spells:
@@ -70,7 +69,6 @@ templates:
           item:   lungo_nango_jadeshell
 
   Avatar_Icon:
-    id:         294
     species:    yagudo_statue
     spell_list: beastmen_blm
     skill_list: dynamis_statue_yagudo
@@ -108,7 +106,6 @@ templates:
           item:   tukuku_whiteshell
 
   Avatar_Idol:
-    id:         295
     species:    yagudo_statue
     type:       [notorious]
     spell_list: beastmen_blm
@@ -140,7 +137,6 @@ templates:
         mp: 1000
 
   Fuu_Tzapo_the_Blessed:
-    id:         6089
     species:    dynamis_yagudo
     type:       [notorious]
     spell_list: beastmen_whm
@@ -187,7 +183,6 @@ templates:
           one_of: [mirage_charuqs, argute_loafers, pantin_dastanas, etoile_bangles]
 
   Haa_Pevi_the_Stentorian:
-    id:         1864
     species:    dynamis_yagudo
     type:       [notorious]
     spells:     [carbuncle, ifrit, titan, leviathan, garuda, shiva, ramuh]
@@ -234,7 +229,6 @@ templates:
       steal: tukuku_whiteshell
 
   Loo_Hepe_the_Eyepiercer:
-    id:         2437
     species:    dynamis_yagudo
     type:       [notorious]
     spell_list: beastmen_rdm
@@ -281,7 +275,6 @@ templates:
       steal: tukuku_whiteshell
 
   Maa_Febi_the_Steadfast:
-    id:         2464
     species:    dynamis_yagudo
     type:       [notorious]
     spell_list: beastmen_pld
@@ -308,7 +301,6 @@ templates:
         hp: 8000
 
   Muu_Febi_the_Steadfast:
-    id:         2777
     species:    dynamis_yagudo
     type:       [notorious]
     spell_list: beastmen_pld
@@ -335,7 +327,6 @@ templates:
         hp: 8000
 
   Naa_Yixo_the_Stillrage:
-    id:         6090
     species:    dynamis_yagudo
     type:       [notorious]
     spell_list: beastmen_rdm
@@ -382,7 +373,6 @@ templates:
           one_of: [mirage_charuqs, argute_loafers, pantin_dastanas, etoile_bangles]
 
   Tee_Zaksa_the_Ceaseless:
-    id:         6091
     species:    dynamis_yagudo
     type:       [notorious]
     spell_list: beastmen_pld
@@ -429,7 +419,6 @@ templates:
           one_of: [mirage_charuqs, argute_loafers, pantin_dastanas, etoile_bangles]
 
   Tzee_Xicu_Idol:
-    id:      4070
     species: yagudo_statue
     type:    [notorious]
     spells:
@@ -494,7 +483,6 @@ templates:
           item:   lungo_nango_jadeshell
 
   Vanguard_Assassin:
-    id:         4137
     species:    dynamis_yagudo
     spell_list: beastmen_nin
     skill_list: dynamis_yagudo
@@ -537,7 +525,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Assassin_2:
-    id:           4137
     display_name: Vanguard_Assassin
     species:      dynamis_yagudo
     spell_list:   beastmen_nin
@@ -583,7 +570,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Assassin_Large:
-    id:           7229
     display_name: Vanguard_Assassin
     species:      dynamis_yagudo
     spell_list:   beastmen_nin
@@ -627,7 +613,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Chanter:
-    id:         4141
     species:    dynamis_yagudo
     spell_list: beastmen_brd
     skill_list: dynamis_yagudo
@@ -670,7 +655,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Chanter_2:
-    id:           4141
     display_name: Vanguard_Chanter
     species:      dynamis_yagudo
     spell_list:   beastmen_brd
@@ -716,7 +700,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Chanter_Large:
-    id:           7237
     display_name: Vanguard_Chanter
     species:      dynamis_yagudo
     spell_list:   beastmen_brd
@@ -760,7 +743,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Exemplar:
-    id:         4148
     species:    dynamis_yagudo
     spell_list: beastmen_pld
     skill_list: dynamis_yagudo
@@ -803,7 +785,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Exemplar_2:
-    id:           4148
     display_name: Vanguard_Exemplar
     species:      dynamis_yagudo
     spell_list:   beastmen_pld
@@ -849,7 +830,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Exemplar_Large:
-    id:           7233
     display_name: Vanguard_Exemplar
     species:      dynamis_yagudo
     spell_list:   beastmen_pld
@@ -893,7 +873,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Inciter:
-    id:         4157
     species:    dynamis_yagudo
     spell_list: beastmen_drk
     skill_list: dynamis_yagudo
@@ -936,7 +915,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Inciter_2:
-    id:           4157
     display_name: Vanguard_Inciter
     species:      dynamis_yagudo
     spell_list:   beastmen_drk
@@ -982,7 +960,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Inciter_Large:
-    id:           7236
     display_name: Vanguard_Inciter
     species:      dynamis_yagudo
     spell_list:   beastmen_drk
@@ -1026,7 +1003,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Liberator:
-    id:         4159
     species:    dynamis_yagudo
     skill_list: dynamis_yagudo
     attributes:
@@ -1068,7 +1044,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Liberator_2:
-    id:           4159
     display_name: Vanguard_Liberator
     species:      dynamis_yagudo
     skill_list:   dynamis_yagudo
@@ -1113,7 +1088,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Liberator_Large:
-    id:           7232
     display_name: Vanguard_Liberator
     species:      dynamis_yagudo
     skill_list:   dynamis_yagudo
@@ -1156,7 +1130,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Ogresoother:
-    id:         4167
     species:    dynamis_yagudo
     skill_list: dynamis_yagudo
     attributes:
@@ -1198,7 +1171,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Ogresoother_2:
-    id:           4167
     display_name: Vanguard_Ogresoother
     species:      dynamis_yagudo
     skill_list:   dynamis_yagudo
@@ -1243,7 +1215,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Ogresoother_Large:
-    id:           7234
     display_name: Vanguard_Ogresoother
     species:      dynamis_yagudo
     skill_list:   dynamis_yagudo
@@ -1286,7 +1257,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Oracle:
-    id:         4168
     species:    dynamis_yagudo
     spells:     [carbuncle, ifrit, titan, leviathan, garuda, shiva, ramuh]
     skill_list: dynamis_yagudo
@@ -1328,7 +1298,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Oracle_2:
-    id:           4168
     display_name: Vanguard_Oracle
     species:      dynamis_yagudo
     spells:       [carbuncle, ifrit, titan, leviathan, garuda, shiva, ramuh]
@@ -1373,7 +1342,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Oracle_Large:
-    id:           7241
     display_name: Vanguard_Oracle
     species:      dynamis_yagudo
     spells:       [carbuncle, ifrit, titan, leviathan, garuda, shiva, ramuh]
@@ -1418,7 +1386,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Partisan:
-    id:         4169
     species:    dynamis_yagudo
     skill_list: dynamis_yagudo
     attributes:
@@ -1460,7 +1427,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Partisan_2:
-    id:           4169
     display_name: Vanguard_Partisan
     species:      dynamis_yagudo
     skill_list:   dynamis_yagudo
@@ -1505,7 +1471,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Partisan_Large:
-    id:           7239
     display_name: Vanguard_Partisan
     species:      dynamis_yagudo
     skill_list:   dynamis_yagudo
@@ -1548,7 +1513,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Persecutor:
-    id:         4171
     species:    dynamis_yagudo
     skill_list: dynamis_yagudo
     attributes:
@@ -1590,7 +1554,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Persecutor_2:
-    id:           4171
     display_name: Vanguard_Persecutor
     species:      dynamis_yagudo
     skill_list:   dynamis_yagudo
@@ -1635,7 +1598,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Persecutor_Large:
-    id:           7242
     display_name: Vanguard_Persecutor
     species:      dynamis_yagudo
     skill_list:   dynamis_yagudo
@@ -1678,7 +1640,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Prelate:
-    id:         4175
     species:    dynamis_yagudo
     spell_list: beastmen_blm
     skill_list: dynamis_yagudo
@@ -1719,7 +1680,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Prelate_2:
-    id:           4175
     display_name: Vanguard_Prelate
     species:      dynamis_yagudo
     spell_list:   beastmen_blm
@@ -1763,7 +1723,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Prelate_Large:
-    id:           7238
     display_name: Vanguard_Prelate
     species:      dynamis_yagudo
     spell_list:   beastmen_blm
@@ -1807,7 +1766,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Priest:
-    id:         4176
     species:    dynamis_yagudo
     spell_list: beastmen_whm
     skill_list: dynamis_yagudo
@@ -1848,7 +1806,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Priest_2:
-    id:           4176
     display_name: Vanguard_Priest
     species:      dynamis_yagudo
     spell_list:   beastmen_whm
@@ -1892,7 +1849,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Priest_Large:
-    id:           7235
     display_name: Vanguard_Priest
     species:      dynamis_yagudo
     spell_list:   beastmen_whm
@@ -1936,7 +1892,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Salvager:
-    id:         4180
     species:    dynamis_yagudo
     skill_list: dynamis_yagudo
     attributes:
@@ -1976,7 +1931,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Salvager_2:
-    id:           4180
     display_name: Vanguard_Salvager
     species:      dynamis_yagudo
     skill_list:   dynamis_yagudo
@@ -2019,7 +1973,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Salvager_Large:
-    id:           7240
     display_name: Vanguard_Salvager
     species:      dynamis_yagudo
     skill_list:   dynamis_yagudo
@@ -2062,7 +2015,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Sentinel:
-    id:         4181
     species:    dynamis_yagudo
     skill_list: dynamis_yagudo
     attributes:
@@ -2103,7 +2055,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Sentinel_2:
-    id:           4181
     display_name: Vanguard_Sentinel
     species:      dynamis_yagudo
     skill_list:   dynamis_yagudo
@@ -2147,7 +2098,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Sentinel_Large:
-    id:           7228
     display_name: Vanguard_Sentinel
     species:      dynamis_yagudo
     skill_list:   dynamis_yagudo
@@ -2191,7 +2141,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Skirmisher:
-    id:         4183
     species:    dynamis_yagudo
     skill_list: dynamis_yagudo
     attributes:
@@ -2232,7 +2181,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Skirmisher_2:
-    id:           4183
     display_name: Vanguard_Skirmisher
     species:      dynamis_yagudo
     skill_list:   dynamis_yagudo
@@ -2276,7 +2224,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Skirmisher_Large:
-    id:           7230
     display_name: Vanguard_Skirmisher
     species:      dynamis_yagudo
     skill_list:   dynamis_yagudo
@@ -2318,7 +2265,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Visionary:
-    id:         4198
     species:    dynamis_yagudo
     spell_list: beastmen_rdm
     skill_list: dynamis_yagudo
@@ -2361,7 +2307,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Visionary_2:
-    id:           4198
     display_name: Vanguard_Visionary
     species:      dynamis_yagudo
     spell_list:   beastmen_rdm
@@ -2407,7 +2352,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguard_Visionary_Large:
-    id:           7231
     display_name: Vanguard_Visionary
     species:      dynamis_yagudo
     spell_list:   beastmen_rdm
@@ -2451,7 +2395,6 @@ templates:
       steal: tukuku_whiteshell
 
   Vanguards_Avatar:
-    id:         4185
     species:    carbuncle
     type:       [called]
     skill_list: avatar_carbuncle
@@ -2472,7 +2415,6 @@ templates:
         hp: 2400
 
   Vanguards_Crow:
-    id:         4186
     species:    bird
     type:       [called]
     spells:     [silencega]
@@ -2510,7 +2452,6 @@ templates:
         chr: a
 
   Vanguards_Wyvern:
-    id:         4190
     species:    shadow_wyvern
     type:       [called]
     skill_list: mob_wyvern
@@ -2535,7 +2476,6 @@ templates:
         hp: 2400
 
   Wuu_Qoho_the_Razorclaw:
-    id:         4384
     species:    dynamis_yagudo
     type:       [notorious]
     skill_list: dynamis_yagudo_nm
@@ -2582,7 +2522,6 @@ templates:
       steal: tukuku_whiteshell
 
   Xoo_Kaza_the_Solemn:
-    id:         4399
     species:    dynamis_yagudo
     type:       [notorious]
     spell_list: beastmen_blm
@@ -2629,7 +2568,6 @@ templates:
       steal: tukuku_whiteshell
 
   Xuu_Bhoqa_the_Enigma:
-    id:         4896
     species:    dynamis_yagudo
     type:       [notorious]
     spells:     [carbuncle, ifrit, titan, leviathan, garuda, shiva, ramuh]
@@ -2676,7 +2614,6 @@ templates:
           one_of: [mirage_charuqs, argute_loafers, pantin_dastanas, etoile_bangles]
 
   Xuu_Bhoqas_Avatar:
-    id:         5732
     species:    carbuncle
     type:       [called]
     skill_list: avatar_carbuncle

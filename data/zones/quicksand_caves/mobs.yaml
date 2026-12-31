@@ -3,7 +3,6 @@
 templates:
 
   Ancient_Vessel:
-    id:         128
     species:    magic_pot
     type:       [notorious]
     spell_list: default_buff
@@ -31,7 +30,6 @@ templates:
         hp: 12000
 
   Antican_Aedilis:
-    id:         165
     species:    antica
     skill_list: antica
     attributes:
@@ -67,7 +65,6 @@ templates:
         chunk_of_iron_ore: 0
 
   Antican_Antesignanus:
-    id:         166
     species:    antica
     spell_list: beastmen_pld
     skill_list: antica
@@ -103,7 +100,6 @@ templates:
         chunk_of_iron_ore: 0
 
   Antican_Consul:
-    id:         169
     species:    antica
     type:       [notorious]
     skill_list: antica
@@ -141,7 +137,6 @@ templates:
       steal: platinum_beastcoin
 
   Antican_Hastatus:
-    id:         175
     species:    antica
     skill_list: antica
     attributes:
@@ -177,7 +172,6 @@ templates:
         chunk_of_iron_ore: 0
 
   Antican_Legatus:
-    id:         178
     species:    antica
     type:       [notorious]
     spell_list: beastmen_pld
@@ -216,7 +210,6 @@ templates:
       steal: gold_beastcoin
 
   Antican_Magister:
-    id:         179
     species:    antica
     type:       [notorious]
     skill_list: antica
@@ -249,7 +242,6 @@ templates:
       steal: gold_beastcoin
 
   Antican_Praefectus:
-    id:         180
     species:    antica
     type:       [notorious]
     spell_list: beastmen_pld
@@ -285,7 +277,6 @@ templates:
       steal: gold_beastcoin
 
   Antican_Praetor:
-    id:         181
     species:    antica
     type:       [notorious]
     spell_list: beastmen_blm
@@ -324,7 +315,6 @@ templates:
       steal: gold_beastcoin
 
   Antican_Princeps:
-    id:         182
     species:    antica
     spell_list: beastmen_pld
     skill_list: antica
@@ -362,7 +352,6 @@ templates:
         chunk_of_iron_ore: 0
 
   Antican_Proconsul:
-    id:         183
     species:    antica
     type:       [notorious]
     spell_list: beastmen_blm
@@ -397,7 +386,6 @@ templates:
           item:   scroll_of_stonega_iii
 
   Antican_Quaestor:
-    id:         184
     species:    antica
     spell_list: beastmen_blm
     skill_list: antica
@@ -437,7 +425,6 @@ templates:
         chunk_of_iron_ore: 0
 
   Antican_Signifer:
-    id:         188
     species:    antica
     spell_list: beastmen_blm
     skill_list: antica
@@ -477,7 +464,6 @@ templates:
         chunk_of_iron_ore: 0
 
   Antican_Triarius:
-    id:         190
     species:    antica
     skill_list: antica
     attributes:
@@ -511,7 +497,6 @@ templates:
         chunk_of_iron_ore: 0
 
   Antican_Tribunus:
-    id:         191
     species:    antica
     type:       [notorious]
     skill_list: antica
@@ -544,7 +529,6 @@ templates:
           item:   pharaohs_bow
 
   Centurio_IV-VII:
-    id:         672
     species:    antica
     type:       [notorious]
     skill_list: antica
@@ -566,7 +550,6 @@ templates:
         type: [scripted]
 
   Centurio_X-I:
-    id:         674
     species:    antica
     type:       [notorious]
     spell_list: beastmen_blm
@@ -617,7 +600,6 @@ templates:
           item:   chunk_of_adaman_ore
 
   Centurio_XX-I:
-    id:         6902
     species:    antica
     type:       [notorious]
     spell_list: beastmen_blm
@@ -641,7 +623,6 @@ templates:
         type: [scripted]
 
   Diamond_Daig:
-    id:         1033
     species:    beetle
     type:       [notorious]
     spell_list: beastmen_pld
@@ -678,7 +659,6 @@ templates:
           item:   insect_wing
 
   Girtab:
-    id:         1606
     species:    scorpion
     skill_list: scorpion
     attributes:
@@ -709,7 +689,6 @@ templates:
         scorpion_claw:  0
 
   Girtablulu:
-    id:         1607
     species:    scorpion
     type:       [notorious]
     skill_list: scorpion
@@ -732,7 +711,6 @@ templates:
         hp: 10000
 
   Hastatus_XI-XII:
-    id:         1894
     species:    antica
     type:       [notorious]
     skill_list: antica
@@ -761,7 +739,6 @@ templates:
           item:   xhifhut_head
 
   Helm_Beetle:
-    id:         1928
     species:    beetle
     skill_list: beetle
     attributes:
@@ -795,7 +772,6 @@ templates:
         beetle_jaw:   0
 
   Honor:
-    id:         1987
     species:    sea_monk
     type:       [notorious]
     spell_list: default_no_buff
@@ -819,7 +795,6 @@ templates:
         hp: 5400
 
   Malleator_Maurok:
-    id:         6900
     species:    scorpion
     type:       [notorious]
     skill_list: scorpion
@@ -841,7 +816,6 @@ templates:
         type: [scripted]
 
   Mimic:
-    id:         2664
     species:    mimic
     type:       [notorious]
     skill_list: mimic
@@ -873,7 +847,6 @@ templates:
           item:   quicksand_coffer_key
 
   Nussknacker:
-    id:         2923
     species:    ash_lizard
     type:       [notorious]
     skill_list: lizard
@@ -905,7 +878,6 @@ templates:
           item:   lizard_egg
 
   Oggbi_TVR:
-    id:           24
     display_name: Oggbi
     species:      galks
     attributes:
@@ -933,7 +905,6 @@ templates:
     allegiance: player
 
   Peon_Pounder:
-    id:         6901
     species:    scorpion
     type:       [notorious]
     skill_list: scorpion
@@ -954,7 +925,6 @@ templates:
         type: [scripted]
 
   Princeps_IV-XLV:
-    id:         3193
     species:    antica
     type:       [notorious]
     spell_list: beastmen_pld
@@ -978,7 +948,6 @@ templates:
         type: [scripted]
 
   Proconsul_XII:
-    id:         3201
     species:    antica
     type:       [notorious]
     spell_list: beastmen_pld
@@ -1025,7 +994,6 @@ templates:
           item:   dainslaif
 
   Sabotender_Bailaor:
-    id:         6898
     species:    sabotender
     skill_list: sabotender
     attributes:
@@ -1061,7 +1029,6 @@ templates:
         cactuar_needle: 0
 
   Sabotender_Bailarin:
-    id:         3428
     species:    sabotender
     type:       [notorious]
     skill_list: sabotender
@@ -1095,7 +1062,6 @@ templates:
           item:   bailathorn
 
   Sabotender_Bailarina:
-    id:         6899
     species:    sabotender
     type:       [notorious]
     skill_list: sabotender
@@ -1130,7 +1096,6 @@ templates:
           item:   cactuar_needle
 
   Sagittarius_X-XIII:
-    id:         3438
     species:    antica
     type:       [notorious]
     skill_list: antica
@@ -1177,7 +1142,6 @@ templates:
           item:   chunk_of_adaman_ore
 
   Sand_Digger:
-    id:         3453
     species:    worm
     roam:       [worm]
     spell_list: worm
@@ -1210,7 +1174,6 @@ templates:
         chunk_of_zinc_ore:   0
 
   Sand_Eater:
-    id:         3454
     species:    worm
     roam:       [worm]
     spell_list: worm
@@ -1249,7 +1212,6 @@ templates:
         chunk_of_zinc_ore:   0
 
   Sand_Lizard:
-    id:         3456
     species:    hill_lizard
     skill_list: lizard
     attributes:
@@ -1285,7 +1247,6 @@ templates:
         lizard_egg:  0
 
   Sand_Lizard_TVR:
-    id:           7069
     display_name: Sand_Lizard
     species:      hill_lizard
     type:         [notorious]
@@ -1306,7 +1267,6 @@ templates:
         type: [scripted]
 
   Sand_Spider:
-    id:         3459
     species:    spider
     skill_list: spider
     attributes:
@@ -1336,7 +1296,6 @@ templates:
         spider_web:              0
 
   Sand_Tarantula:
-    id:         3461
     species:    spider
     skill_list: spider
     attributes:
@@ -1365,7 +1324,6 @@ templates:
         spider_web:              0
 
   Sand_Tarantula_TVR:
-    id:           7055
     display_name: Sand_Tarantula
     species:      spider
     type:         [notorious]
@@ -1388,7 +1346,6 @@ templates:
         type: [scripted]
 
   Spelunking_Sabotender:
-    id:         3727
     species:    sabotender
     skill_list: sabotender
     attributes:
@@ -1421,7 +1378,6 @@ templates:
         cactuar_needle: 0
 
   Spelunking_Sabotender_TVR:
-    id:           6695
     display_name: Spelunking_Sabotender
     species:      sabotender
     type:         [notorious]
@@ -1444,7 +1400,6 @@ templates:
         type: [scripted]
 
   Triarius_IV-XIV:
-    id:         3999
     species:    antica
     type:       [notorious]
     spell_list: beastmen_blm
@@ -1468,7 +1423,6 @@ templates:
         type: [scripted]
 
   Triarius_X-XV:
-    id:         4001
     species:    antica
     type:       [notorious]
     skill_list: antica
@@ -1514,7 +1468,6 @@ templates:
           item:   chunk_of_adaman_ore
 
   Tribunus_VII-I:
-    id:         4003
     species:    antica
     type:       [notorious]
     skill_list: antica
@@ -1560,7 +1513,6 @@ templates:
           item:   chunk_of_adaman_ore
 
   Uran-Mafran_Quicksand:
-    id:           6692
     display_name: Uran-Mafran
     species:      tarutaru
     type:         [notorious]
@@ -1586,7 +1538,6 @@ templates:
         type: [scripted]
 
   Valor:
-    id:         4126
     species:    sea_monk
     type:       [notorious]
     skill_list: sea_monk

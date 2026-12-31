@@ -3,7 +3,6 @@
 templates:
 
   Bastion_Bats:
-    id:         355
     species:    flock_bat
     skill_list: bats
     attributes:
@@ -30,7 +29,6 @@ templates:
         bat_wing: 0
 
   Bulwark_Bat:
-    id:         582
     species:    bat
     skill_list: bat
     attributes:
@@ -60,7 +58,6 @@ templates:
         bat_wing: 0
 
   Cutter:
-    id:         872
     species:    crab
     skill_list: crab_3
     attributes:
@@ -96,7 +93,6 @@ templates:
         crab_shell:              0
 
   Earth_Elemental:
-    id:         1160
     species:    earth_elemental
     spell_list: elemental_earth
     attributes:
@@ -130,7 +126,6 @@ templates:
           item:   white_rock
 
   Fire_Elemental:
-    id:         1341
     species:    fire_elemental
     spell_list: elemental_fire
     attributes:
@@ -162,7 +157,6 @@ templates:
           item:   fire_cluster
 
   Huu_Xalmo_the_Savage:
-    id:         2016
     species:    yagudo
     type:       [notorious]
     skill_list: yagudo_nm
@@ -193,7 +187,6 @@ templates:
       steal: beastcoin
 
   Lii_Jixa_the_Somnolist:
-    id:         4573
     species:    yagudo
     type:       [notorious]
     spell_list: beastmen_whm
@@ -223,7 +216,6 @@ templates:
     content: wotg
 
   Meat_Maggot:
-    id:         2602
     species:    crawler
     skill_list: crawler
     attributes:
@@ -252,7 +244,6 @@ templates:
         crawler_egg:             0
 
   Mee_Deggi_the_Punisher:
-    id:         2607
     species:    yagudo
     type:       [notorious]
     skill_list: yagudo_nm
@@ -285,7 +276,6 @@ templates:
       steal: beastcoin
 
   Mimic:
-    id:         2664
     species:    mimic
     type:       [notorious]
     skill_list: mimic
@@ -317,7 +307,6 @@ templates:
           item:   oztroja_coffer_key
 
   Moo_Ouzi_the_Swiftblade:
-    id:         2737
     species:    yagudo
     type:       [notorious]
     skill_list: yagudo_nm
@@ -349,7 +338,6 @@ templates:
             demonic_sword:    10
 
   Odontotyrannus:
-    id:         2944
     species:    pugil
     type:       [notorious, fished]
     skill_list: pugil
@@ -372,7 +360,6 @@ templates:
           item:   odontotyrannus
 
   Ooze:
-    id:         2987
     species:    slime
     skill_list: slime_2
     attributes:
@@ -403,7 +390,6 @@ templates:
         vial_of_slime_oil: 0
 
   Quu_Domi_the_Gallant:
-    id:         3298
     species:    yagudo
     type:       [notorious]
     spell_list: beastmen_nin
@@ -435,7 +421,6 @@ templates:
             sarutobi_kyahan: 10
 
   Saa_Doyi_the_Fervid:
-    id:         4576
     species:    yagudo
     type:       [notorious]
     spells:     [katon_ichi]
@@ -464,7 +449,6 @@ templates:
     content: wotg
 
   Tzee_Xicu_the_Manifest:
-    id:         4072
     species:    manifest
     type:       [notorious]
     spells:     [fire_spirit, air_spirit, earth_spirit]
@@ -537,7 +521,6 @@ templates:
       steal: platinum_beastcoin
 
   Yaa_Haqa_the_Profane:
-    id:         4402
     species:    yagudo
     type:       [notorious]
     spell_list: beastmen_blm
@@ -567,7 +550,6 @@ templates:
             earth_doublet: 10
 
   Yagudo_Abbot:
-    id:         4404
     species:    yagudo
     spell_list: beastmen_whm
     skill_list: yagudo_nm
@@ -604,7 +586,6 @@ templates:
         boiled_tuna_head: 0
 
   Yagudo_Assassin:
-    id:         4407
     species:    yagudo
     spell_list: beastmen_nin
     skill_list: yagudo
@@ -645,7 +626,6 @@ templates:
         boiled_tuna_head: 0
 
   Yagudo_Avatar:
-    id:         4408
     species:    yagudo
     type:       [notorious]
     spells:     [fire_spirit, air_spirit, earth_spirit]
@@ -684,7 +664,6 @@ templates:
       steal: beastcoin
 
   Yagudo_Chanter:
-    id:         4410
     species:    yagudo
     spell_list: beastmen_brd
     skill_list: yagudo
@@ -719,7 +698,6 @@ templates:
         boiled_tuna_head: 0
 
   Yagudo_Conductor:
-    id:         4412
     species:    yagudo
     spell_list: beastmen_brd
     skill_list: yagudo
@@ -763,7 +741,6 @@ templates:
           item:   scroll_of_chocobo_mazurka
 
   Yagudo_Conquistador:
-    id:         4413
     species:    yagudo
     spell_list: beastmen_nin
     skill_list: yagudo
@@ -808,7 +785,6 @@ templates:
         boiled_tuna_head: 0
 
   Yagudo_Drummer:
-    id:         4416
     species:    yagudo
     spell_list: beastmen_brd
     skill_list: yagudo
@@ -843,7 +819,6 @@ templates:
         boiled_tuna_head: 0
 
   Yagudo_Flagellant:
-    id:         4418
     species:    yagudo
     skill_list: yagudo
     attributes:
@@ -881,7 +856,6 @@ templates:
           item:   raptor_ledelsens
 
   Yagudo_Herald:
-    id:         4423
     species:    yagudo
     spell_list: beastmen_nin
     skill_list: yagudo
@@ -914,7 +888,6 @@ templates:
         boiled_tuna_head: 0
 
   Yagudo_High_Priest:
-    id:         4425
     species:    yagudo
     type:       [notorious]
     spell_list: beastmen_whm
@@ -957,7 +930,6 @@ templates:
       steal: beastcoin
 
   Yagudo_Inquisitor:
-    id:         4427
     species:    yagudo
     skill_list: yagudo
     attributes:
@@ -993,7 +965,6 @@ templates:
         boiled_tuna_head: 0
 
   Yagudo_Interrogator:
-    id:         4428
     species:    yagudo
     skill_list: yagudo
     attributes:
@@ -1031,7 +1002,6 @@ templates:
         boiled_tuna_head: 0
 
   Yagudo_Lutenist:
-    id:         4431
     species:    yagudo
     spell_list: beastmen_brd
     skill_list: yagudo
@@ -1066,7 +1036,6 @@ templates:
         boiled_tuna_head: 0
 
   Yagudo_Muralist:
-    id:         4434
     species:    yagudo
     spell_list: beastmen_blm
     skill_list: yagudo
@@ -1086,7 +1055,6 @@ templates:
         type: [scripted]
 
   Yagudo_Oracle:
-    id:         4437
     species:    yagudo
     spells:     [fire_spirit, air_spirit, earth_spirit]
     skill_list: yagudo
@@ -1126,7 +1094,6 @@ templates:
         boiled_tuna_head: 0
 
   Yagudo_Parasite:
-    id:         4438
     species:    leech
     skill_list: leech_1
     attributes:
@@ -1158,7 +1125,6 @@ templates:
         vial_of_bird_blood:     0
 
   Yagudo_Prelate:
-    id:         5494
     species:    yagudo
     spell_list: beastmen_blm
     skill_list: yagudo
@@ -1207,7 +1173,6 @@ templates:
         boiled_tuna_head: 0
 
   Yagudo_Priest:
-    id:         4444
     species:    yagudo
     spell_list: beastmen_whm
     skill_list: yagudo
@@ -1252,7 +1217,6 @@ templates:
         boiled_tuna_head: 0
 
   Yagudo_Prior:
-    id:         4445
     species:    yagudo
     spell_list: beastmen_blm
     skill_list: yagudo
@@ -1289,7 +1253,6 @@ templates:
         boiled_tuna_head: 0
 
   Yagudo_Sentinel:
-    id:         4450
     species:    yagudo
     skill_list: yagudo
     attributes:
@@ -1326,7 +1289,6 @@ templates:
         boiled_tuna_head: 0
 
   Yagudo_Templar:
-    id:         4455
     species:    yagudo
     type:       [notorious]
     skill_list: yagudo
@@ -1354,7 +1316,6 @@ templates:
       steal: beastcoin
 
   Yagudo_Theologist:
-    id:         4456
     species:    yagudo
     spell_list: beastmen_blm
     skill_list: yagudo
@@ -1391,7 +1352,6 @@ templates:
         boiled_tuna_head: 0
 
   Yagudo_Votary:
-    id:         4459
     species:    yagudo
     skill_list: yagudo
     attributes:
@@ -1428,7 +1388,6 @@ templates:
         boiled_tuna_head: 0
 
   Yagudo_Zealot:
-    id:         4461
     species:    yagudo
     skill_list: yagudo
     attributes:
@@ -1467,7 +1426,6 @@ templates:
         boiled_tuna_head: 0
 
   Yagudos_Avatar:
-    id:         4453
     species:    carbuncle
     type:       [battlefield]
     skill_list: avatar_carbuncle
@@ -1486,7 +1444,6 @@ templates:
         type: [scripted]
 
   Yagudos_Elemental:
-    id:         4454
     species:    air_elemental
     spell_list: beastmen_blm
     attributes:

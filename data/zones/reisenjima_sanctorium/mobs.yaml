@@ -3,7 +3,6 @@
 templates:
 
   Cloud_of_Darkness:
-    id:      4819
     species: cloud_of_darkness
     type:    [notorious]
     attributes:
@@ -26,7 +25,6 @@ templates:
         mp: 20000
 
   Darkness:
-    id:      4821
     species: cloud_of_darkness
     type:    [notorious]
     attributes:

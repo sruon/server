@@ -3,7 +3,6 @@
 templates:
 
   Aerns_Elemental:
-    id:         54
     species:    dark_elemental
     type:       [called]
     spell_list: beastmen_drk
@@ -25,7 +24,6 @@ templates:
         type: [scripted]
 
   Aerns_Euvhi:
-    id:         55
     species:    euvhi
     type:       [called]
     skill_list: euvhi
@@ -45,7 +43,6 @@ templates:
         type: [scripted]
 
   Aerns_Wynav:
-    id:         56
     species:    wynav
     type:       [called]
     skill_list: mob_wyvern
@@ -68,7 +65,6 @@ templates:
         type: [scripted]
 
   Aweuvhi:
-    id:         299
     species:    euvhi
     skill_list: euvhi
     attributes:
@@ -101,7 +97,6 @@ templates:
         sample_of_luminian_tissue: 0
 
   Aweuvhi_closed:
-    id:           7092
     display_name: Aweuvhi
     species:      euvhi
     skill_list:   euvhi
@@ -134,7 +129,6 @@ templates:
         sample_of_luminian_tissue: 0
 
   Awghrah:
-    id:         300
     species:    bird_ghrah
     skill_list: ghrah_1
     attributes:
@@ -167,7 +161,6 @@ templates:
         luminion_chip: 0
 
   Awzdei:
-    id:         301
     species:    zdei
     skill_list: zdei
     attributes:
@@ -193,7 +186,6 @@ templates:
           item:   luminion_chip
 
   Awzdei_Fast:
-    id:           7097
     display_name: Awzdei
     species:      zdei
     skill_list:   zdei
@@ -220,7 +212,6 @@ templates:
           item:   luminion_chip
 
   Awzdei_Left:
-    id:           7096
     display_name: Awzdei
     species:      zdei
     skill_list:   zdei
@@ -247,7 +238,6 @@ templates:
           item:   luminion_chip
 
   Awzdei_LeftFast:
-    id:           7098
     display_name: Awzdei
     species:      zdei
     skill_list:   zdei
@@ -274,7 +264,6 @@ templates:
           item:   luminion_chip
 
   Indoor_aern_blm:
-    id:         6176
     species:    aern
     spell_list: beastmen_blm
     skill_list: aern_dagger
@@ -308,7 +297,6 @@ templates:
         aern_organ:                0
 
   Indoor_aern_brd:
-    id:         6182
     species:    aern
     spell_list: beastmen_brd
     skill_list: aern_dagger
@@ -341,7 +329,6 @@ templates:
         aern_organ:                0
 
   Indoor_aern_bst:
-    id:         6181
     species:    aern
     skill_list: aern_axe
     attributes:
@@ -373,7 +360,6 @@ templates:
         aern_organ:                0
 
   Indoor_aern_drg:
-    id:         6186
     species:    aern
     skill_list: aern_polearm
     attributes:
@@ -405,7 +391,6 @@ templates:
         aern_organ:                0
 
   Indoor_aern_drk:
-    id:         6180
     species:    aern
     spell_list: beastmen_drk
     skill_list: aern_sword
@@ -440,7 +425,6 @@ templates:
         aern_organ:                0
 
   Indoor_aern_mnk:
-    id:         6174
     species:    aern
     skill_list: aern
     attributes:
@@ -472,7 +456,6 @@ templates:
         aern_organ:                0
 
   Indoor_aern_nin:
-    id:         6185
     species:    aern
     spell_list: beastmen_nin
     skill_list: aern
@@ -504,7 +487,6 @@ templates:
         aern_organ:                0
 
   Indoor_aern_pld:
-    id:         6179
     species:    aern
     spell_list: beastmen_pld
     skill_list: aern_sword
@@ -539,7 +521,6 @@ templates:
         aern_organ:                0
 
   Indoor_aern_rdm:
-    id:         6177
     species:    aern
     spell_list: beastmen_rdm
     skill_list: aern_sword
@@ -574,7 +555,6 @@ templates:
         aern_organ:                0
 
   Indoor_aern_rng:
-    id:         6183
     species:    aern
     skill_list: aern_axe
     attributes:
@@ -606,7 +586,6 @@ templates:
         aern_organ:                0
 
   Indoor_aern_sam:
-    id:         6184
     species:    aern
     skill_list: aern_polearm
     attributes:
@@ -638,7 +617,6 @@ templates:
         aern_organ:                0
 
   Indoor_aern_smn:
-    id:         6187
     species:    aern
     skill_list: aern_staff
     attributes:
@@ -672,7 +650,6 @@ templates:
         aern_organ:                0
 
   Indoor_aern_thf:
-    id:         6178
     species:    aern
     skill_list: aern_dagger
     attributes:
@@ -703,7 +680,6 @@ templates:
         aern_organ:                0
 
   Indoor_aern_war:
-    id:         6173
     species:    aern
     skill_list: aern_axe
     attributes:
@@ -734,7 +710,6 @@ templates:
         aern_organ:                0
 
   Indoor_aern_whm:
-    id:         6175
     species:    aern
     spell_list: beastmen_whm
     skill_list: aern_staff
@@ -769,7 +744,6 @@ templates:
         aern_organ:                0
 
   Ixaern_drg:
-    id:         2112
     species:    aern
     type:       [notorious]
     skill_list: aern_polearm
@@ -800,7 +774,6 @@ templates:
             vice_of_aspersion:   15
 
   Ixaern_drgs_Wynav:
-    id:      5536
     species: wynav
     type:    [notorious, called]
     spells:
@@ -833,7 +806,6 @@ templates:
         type: [scripted]
 
   Ixaern_drk:
-    id:         4660
     species:    aern
     type:       [notorious]
     spell_list: beastmen_drk
@@ -865,7 +837,6 @@ templates:
             vice_of_avarice:    15
 
   Ixzdei_BLM:
-    id:           2114
     display_name: Ixzdei
     species:      zdei
     type:         [notorious]
@@ -903,7 +874,6 @@ templates:
         mp: 6500
 
   Ixzdei_RDM:
-    id:           7039
     display_name: Ixzdei
     species:      zdei
     type:         [notorious]
@@ -931,7 +901,6 @@ templates:
         mp: 6500
 
   Jailer_of_Faith:
-    id:         2130
     species:    euvhi
     type:       [notorious]
     spells:     [stone_iv, stonega_iii, slowga, breakga]
@@ -967,7 +936,6 @@ templates:
           item:   faith_torque
 
   Jailer_of_Fortitude:
-    id:         2131
     species:    bird_ghrah
     type:       [notorious]
     skill_list: ghrah_3
@@ -1008,7 +976,6 @@ templates:
           item:   fortitude_torque
 
   Kfghrah_blm:
-    id:      4659
     species: bird_ghrah
     type:    [notorious]
     spells:
@@ -1044,7 +1011,6 @@ templates:
         mp: 10000
 
   Kfghrah_whm:
-    id:      2215
     species: bird_ghrah
     type:    [notorious]
     spells:
@@ -1081,7 +1047,6 @@ templates:
         mp: 10000
 
   Qnaern_rng:
-    id:         5549
     species:    aern
     skill_list: aern_axe
     attributes:
@@ -1100,7 +1065,6 @@ templates:
         type: [scripted]
 
   Qnzdei:
-    id:         3272
     species:    zdei
     type:       [notorious]
     skill_list: zdei

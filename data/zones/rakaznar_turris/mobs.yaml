@@ -3,7 +3,6 @@
 templates:
 
   August_OB:
-    id:           7607
     display_name: August
     species:      humes
     type:         [battlefield]
@@ -28,7 +27,6 @@ templates:
         type: [scripted]
 
   Bztavian_OB:
-    id:           7600
     display_name: Bztavian
     species:      unclassified
     type:         [battlefield]
@@ -48,7 +46,6 @@ templates:
         type: [scripted]
 
   Cehuetzi_OB:
-    id:           7605
     display_name: Cehuetzi
     species:      unclassified
     type:         [battlefield]
@@ -68,7 +65,6 @@ templates:
         type: [scripted]
 
   Gabbrath_OB:
-    id:           7602
     display_name: Gabbrath
     species:      unclassified
     type:         [battlefield]
@@ -88,7 +84,6 @@ templates:
         type: [scripted]
 
   Rockfin_OB:
-    id:           7601
     display_name: Rockfin
     species:      unclassified
     type:         [battlefield]
@@ -108,7 +103,6 @@ templates:
         type: [scripted]
 
   Teodor_OB:
-    id:           7606
     display_name: Teodor
     species:      humes
     type:         [battlefield]
@@ -131,7 +125,6 @@ templates:
         type: [scripted]
 
   Waktza_OB:
-    id:           7604
     display_name: Waktza
     species:      unclassified
     type:         [battlefield]
@@ -151,7 +144,6 @@ templates:
         type: [scripted]
 
   Yggdreant_OB:
-    id:           7603
     display_name: Yggdreant
     species:      unclassified
     type:         [battlefield]

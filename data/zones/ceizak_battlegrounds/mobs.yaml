@@ -3,7 +3,6 @@
 templates:
 
   Appetent_Umbril:
-    id:         5006
     species:    umbril
     skill_list: quadav_nm
     attributes:
@@ -25,7 +24,6 @@ templates:
         type:    [at_night]
 
   Barnacled_Orobon:
-    id:         6964
     species:    orobon
     type:       [fished]
     skill_list: orobon
@@ -45,7 +43,6 @@ templates:
         type: [scripted]
 
   Belaboring_Wasp:
-    id:         5009
     species:    blue_bee
     skill_list: bee
     attributes:
@@ -81,7 +78,6 @@ templates:
         pot_of_honey:  0
 
   Bight_Uragnite:
-    id:         5002
     species:    uragnite
     skill_list: uragnite
     attributes:
@@ -101,7 +97,6 @@ templates:
         respawn: 300
 
   Blanched_Mandragora:
-    id:         5001
     species:    mandragora
     skill_list: mandragora
     attributes:
@@ -131,7 +126,6 @@ templates:
         ball_of_saruta_cotton:   0
 
   Bounding_Chapuli:
-    id:         4751
     species:    chapuli
     skill_list: chapuli
     attributes:
@@ -152,7 +146,6 @@ templates:
         hp: 19000
 
   Careening_Twitherym:
-    id:         5007
     species:    twitherym
     skill_list: twitherym
     attributes:
@@ -179,7 +172,6 @@ templates:
         twitherym_wing: 0
 
   Colkhab:
-    id:         4927
     species:    bztavian
     type:       [notorious]
     skill_list: colkhab
@@ -201,7 +193,6 @@ templates:
         mp: 9999
 
   Colossal_Spider:
-    id:         5016
     species:    attercop
     skill_list: spider
     attributes:
@@ -232,7 +223,6 @@ templates:
         spider_web:              0
 
   Cornered_Heartwing:
-    id:         5018
     species:    heartwing
     spell_list: beastmen_blm
     skill_list: heartwing
@@ -250,7 +240,6 @@ templates:
         respawn: 300
 
   Deathmaw_Orobon:
-    id:         5004
     species:    orobon
     skill_list: orobon
     attributes:
@@ -281,7 +270,6 @@ templates:
         chunk_of_orobon_meat: 0
 
   Downy_Emerald:
-    id:         5017
     species:    fly
     skill_list: fly_1
     attributes:
@@ -309,7 +297,6 @@ templates:
         insect_wing: 0
 
   Fernfelling_Chapuli:
-    id:         5005
     species:    chapuli
     skill_list: chapuli
     attributes:
@@ -341,7 +328,6 @@ templates:
         chapuli_horn: 0
 
   Floodplain_Spider:
-    id:         4750
     species:    spider
     skill_list: spider
     attributes:
@@ -364,7 +350,6 @@ templates:
         hp: 19000
 
   Fluffy_Sheep:
-    id:         5000
     species:    sheep
     skill_list: sheep
     attributes:
@@ -383,7 +368,6 @@ templates:
         respawn: 300
 
   Frenzied_Mantis:
-    id:         5008
     species:    green_mantid
     spell_list: beastmen_blm
     skill_list: mantis
@@ -414,7 +398,6 @@ templates:
           item:   celadon_yggrete_rock
 
   Irascible_Baelfyr:
-    id:         6696
     species:    baelfyr
     spell_list: beastmen_rdm
     attributes:
@@ -434,7 +417,6 @@ templates:
         type:    [weather]
 
   Knobby_Treant:
-    id:         5014
     species:    treant
     skill_list: treant
     attributes:
@@ -466,7 +448,6 @@ templates:
         bag_of_wildgrass_seeds: 0
 
   Knotted_Root_YHG_CB:
-    id:           5064
     display_name: Knotted_Root
     species:      unclassified
     type:         [event]
@@ -486,7 +467,6 @@ templates:
         hp: 20000
 
   Lavender_Twitherym:
-    id:         4749
     species:    twitherym
     skill_list: twitherym
     attributes:
@@ -509,7 +489,6 @@ templates:
         hp: 19000
 
   Lightfoot_Lapinion:
-    id:         4929
     species:    rabbit
     skill_list: rabbit
     attributes:
@@ -528,7 +507,6 @@ templates:
         hp: 15000
 
   Longclaw_Raptor:
-    id:         5011
     species:    raptor
     skill_list: raptor_1
     attributes:
@@ -556,7 +534,6 @@ templates:
         raptor_skin: 0
 
   Mastop:
-    id:      6912
     species: gnat
     type:    [notorious]
     spells:
@@ -597,7 +574,6 @@ templates:
         mp:  9999
 
   Mischievous_Leafkin:
-    id:         6922
     species:    leafkin
     skill_list: leafkin
     attributes:
@@ -617,7 +593,6 @@ templates:
         hp: 20000
 
   Molted_Mantis:
-    id:         6909
     species:    green_mantid
     type:       [notorious]
     spell_list: beastmen_blm
@@ -641,7 +616,6 @@ templates:
         type: [scripted]
 
   Numbing_Blossom:
-    id:      5013
     species: unclassified
     type:    [notorious]
     attributes:
@@ -662,7 +636,6 @@ templates:
         respawn: 300
 
   Prosperous_Luckybug:
-    id:         6910
     species:    ladybug
     type:       [notorious]
     skill_list: ladybug_day
@@ -696,7 +669,6 @@ templates:
         type: [scripted]
 
   Resplendent_Luckybug:
-    id:         5015
     species:    luckybug
     skill_list: ladybug_day
     attributes:
@@ -725,7 +697,6 @@ templates:
         ladybug_wing: 0
 
   Sedge_Scorpion:
-    id:         5012
     species:    scolopendrid
     skill_list: scorpion
     attributes:
@@ -754,7 +725,6 @@ templates:
         scorpion_claw:  0
 
   Supernal_Chapuli:
-    id:         4863
     species:    chapuli
     type:       [notorious]
     skill_list: chapuli
@@ -775,7 +745,6 @@ templates:
         type: [scripted]
 
   Taxet:
-    id:         4864
     species:    coral_wamoura
     type:       [notorious]
     skill_list: wamoura
@@ -798,7 +767,6 @@ templates:
         type: [scripted]
 
   Transcendent_Scorpion:
-    id:         6911
     species:    scorpion
     type:       [notorious]
     skill_list: transcendent_scorpion
@@ -823,7 +791,6 @@ templates:
         hp: 96500
 
   Truculent_Mantis:
-    id:         6965
     species:    green_mantid
     type:       [notorious]
     skill_list: mantis
@@ -846,7 +813,6 @@ templates:
         type: [scripted]
 
   Twigtrip_Lapinion:
-    id:         5003
     species:    lapinion
     skill_list: rabbit
     attributes:
@@ -864,7 +830,6 @@ templates:
         respawn: 300
 
   Unbridled_Ungeweder:
-    id:         2245
     species:    ungeweder
     spell_list: beastmen_rdm
     attributes:
@@ -885,7 +850,6 @@ templates:
         type:    [weather]
 
   Undergrowth_Hornet:
-    id:         5010
     species:    pephredo
     skill_list: bee
     attributes:
@@ -921,7 +885,6 @@ templates:
         pot_of_honey:  0
 
   Unfettered_Twitherym:
-    id:         4862
     species:    twitherym
     spells:     [graviga, paralyga, bindga, slowga, silencega, dispelga, aeroga_iv]
     skill_list: unfettered_twitherym
@@ -949,7 +912,6 @@ templates:
         mp:  9999
 
   Velkk_Torturer:
-    id:         5019
     species:    blue_velkk
     skill_list: velkk
     attributes:
@@ -979,7 +941,6 @@ templates:
         velkk_mask:     0
 
   Waggling_Wasp:
-    id:         5649
     species:    yellow_bee
     skill_list: bee
     attributes:
@@ -1002,7 +963,6 @@ templates:
         hp: 15000
 
   Waggling_Wasp_Small:
-    id:           7195
     display_name: Waggling_Wasp
     species:      yellow_bee
     skill_list:   bee
@@ -1025,7 +985,6 @@ templates:
         hp: 15000
 
   Wasp_Nest:
-    id:      4798
     species: unclassified
     type:    [event]
     attributes:

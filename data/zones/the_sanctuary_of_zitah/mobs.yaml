@@ -3,7 +3,6 @@
 templates:
 
   Ancient_Bat:
-    id:         120
     species:    bat
     skill_list: bat
     attributes:
@@ -35,7 +34,6 @@ templates:
         bat_wing: 0
 
   Apsaras:
-    id:         204
     species:    pugil
     type:       [fished]
     skill_list: pugil
@@ -60,7 +58,6 @@ templates:
         handful_of_fish_scales:  0
 
   Bastet:
-    id:      6841
     species: coeurl
     type:    [notorious]
     spells:  [thunder_ii, thundaga_ii, burst, shock, shock_spikes, stun]
@@ -91,7 +88,6 @@ templates:
     content: wotg
 
   Bigclaw_fished:
-    id:           1268
     display_name: Bigclaw
     species:      crab
     type:         [fished]
@@ -124,7 +120,6 @@ templates:
         crab_shell:              0
 
   Blest_Bones:
-    id:         4728
     species:    skeleton
     spell_list: beastmen_blm
     skill_list: skeleton
@@ -144,7 +139,6 @@ templates:
     content: asa
 
   Cath_Palug:
-    id:         4732
     species:    coeurl
     type:       [notorious]
     skill_list: coeurl
@@ -168,7 +162,6 @@ templates:
         mp: 9999
 
   Clipper_fished:
-    id:           6765
     display_name: Clipper
     species:      crab
     type:         [fished]
@@ -202,7 +195,6 @@ templates:
         crab_shell:              0
 
   Doomed_Pilgrims:
-    id:         1080
     species:    doomed
     type:       [notorious]
     skill_list: doomed
@@ -230,7 +222,6 @@ templates:
         hp: 20400
 
   Elusive_Edwin:
-    id:         1203
     species:    fly
     type:       [notorious]
     skill_list: demoiselle_desolee
@@ -258,7 +249,6 @@ templates:
     content: wotg
 
   Goblin_Bouncer:
-    id:         1641
     species:    goblin
     skill_list: goblin
     attributes:
@@ -284,7 +274,6 @@ templates:
           item:   mannequin_feet
 
   Goblin_Doyen:
-    id:         1651
     species:    goblin
     spell_list: beastmen_blm
     skill_list: goblin
@@ -310,7 +299,6 @@ templates:
           item:   mannequin_feet
 
   Goblin_Enchanter:
-    id:         1654
     species:    goblin
     spell_list: beastmen_rdm
     skill_list: goblin
@@ -338,7 +326,6 @@ templates:
           item:   mannequin_feet
 
   Goblin_Furrier:
-    id:         1665
     species:    goblin
     skill_list: goblin
     attributes:
@@ -381,7 +368,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Gambler:
-    id:         1666
     species:    goblin
     spell_list: beastmen_blm
     skill_list: goblin
@@ -417,7 +403,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Leecher:
-    id:         1683
     species:    goblin
     spell_list: beastmen_whm
     skill_list: goblin
@@ -469,7 +454,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Mugger:
-    id:         1690
     species:    goblin
     skill_list: goblin
     attributes:
@@ -504,7 +488,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Poacher:
-    id:         1701
     species:    goblin
     skill_list: goblin
     attributes:
@@ -541,7 +524,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Poacher_2:
-    id:           1701
     display_name: Goblin_Poacher
     species:      goblin
     skill_list:   goblin
@@ -569,7 +551,6 @@ templates:
           item:   mannequin_feet
 
   Goblin_Reaper:
-    id:         1705
     species:    armored_goblin
     spell_list: beastmen_drk
     skill_list: goblin
@@ -611,7 +592,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Reaper_2:
-    id:           1705
     display_name: Goblin_Reaper
     species:      armored_goblin
     spell_list:   beastmen_drk
@@ -640,7 +620,6 @@ templates:
           item:   mannequin_feet
 
   Goblin_Robber_SoZ:
-    id:         6669
     species:    goblin
     skill_list: goblin
     attributes:
@@ -679,7 +658,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Smithy:
-    id:         1715
     species:    armored_goblin
     skill_list: goblin
     attributes:
@@ -711,7 +689,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Trader:
-    id:         1741
     species:    goblin
     skill_list: goblin
     attributes:
@@ -748,7 +725,6 @@ templates:
         goblin_mushpot:            0
 
   Goblins_Leech_SoZT:
-    id:         6397
     species:    leech
     skill_list: leech_1
     attributes:
@@ -767,7 +743,6 @@ templates:
         type: [scripted]
 
   Goobbue_Gardener:
-    id:         1758
     species:    goobbue
     skill_list: goobbue
     attributes:
@@ -801,7 +776,6 @@ templates:
         bag_of_tree_cuttings:  0
 
   Goobbue_Parasite:
-    id:         1760
     species:    leech
     skill_list: leech_1
     attributes:
@@ -832,7 +806,6 @@ templates:
         vial_of_bird_blood:     0
 
   Greater_Pugil_fished:
-    id:           5868
     display_name: Greater_Pugil
     species:      pugil
     type:         [fished]
@@ -858,7 +831,6 @@ templates:
         handful_of_fish_scales:  0
 
   Greenman:
-    id:         1811
     species:    treant
     type:       [notorious]
     skill_list: treant
@@ -881,7 +853,6 @@ templates:
         hp: 9000
 
   Grwnan:
-    id:         4731
     species:    coeurl
     type:       [notorious]
     skill_list: coeurl
@@ -903,7 +874,6 @@ templates:
         mp: 9999
 
   Guardian_Treant:
-    id:         1832
     species:    treant
     type:       [notorious]
     skill_list: treant
@@ -926,7 +896,6 @@ templates:
         hp: 900
 
   Hell_Hound:
-    id:         1926
     species:    hound
     skill_list: hound_2
     attributes:
@@ -955,7 +924,6 @@ templates:
         revival_tree_root: 0
 
   Hobgoblin_Beastmaster:
-    id:         1971
     species:    goblin
     type:       [notorious]
     skill_list: goblin
@@ -977,7 +945,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Black_Mage:
-    id:         1972
     species:    goblin
     type:       [notorious]
     spell_list: beastmen_blm
@@ -1000,7 +967,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Dark_Knight:
-    id:         1974
     species:    goblin
     type:       [notorious]
     spell_list: beastmen_drk
@@ -1022,7 +988,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Ranger:
-    id:         1978
     species:    goblin
     type:       [notorious]
     skill_list: goblin
@@ -1044,7 +1009,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Red_Mage:
-    id:         1979
     species:    goblin
     type:       [notorious]
     spell_list: beastmen_rdm
@@ -1066,7 +1030,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Thief:
-    id:         1980
     species:    goblin
     type:       [notorious]
     skill_list: goblin
@@ -1088,7 +1051,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Warrior:
-    id:         1983
     species:    goblin
     type:       [notorious]
     skill_list: goblin
@@ -1109,7 +1071,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_White_Mage:
-    id:         1984
     species:    goblin
     type:       [notorious]
     spell_list: beastmen_whm
@@ -1132,7 +1093,6 @@ templates:
         type: [scripted]
 
   Holey_Horror:
-    id:         4730
     species:    ghost
     type:       [notorious]
     spell_list: undead
@@ -1155,7 +1115,6 @@ templates:
     content: asa
 
   Huwasi:
-    id:      4572
     species: golem
     type:    [notorious]
     skills:
@@ -1186,7 +1145,6 @@ templates:
     content: wotg
 
   Isonade:
-    id:         2108
     species:    pugil
     type:       [notorious]
     skill_list: pugil
@@ -1208,7 +1166,6 @@ templates:
         hp: 6100
 
   Keeper_of_Halidom:
-    id:         2203
     species:    goobbue
     type:       [notorious]
     skill_list: goobbue
@@ -1244,7 +1201,6 @@ templates:
           item:   daihannya
 
   Keeper_of_Heiligtum:
-    id:         4854
     species:    goobbue
     type:       [notorious]
     skill_list: goobbue
@@ -1268,7 +1224,6 @@ templates:
         base_damage_multiplier: 150
 
   Lesser_Gaylas:
-    id:         2397
     species:    flock_bat
     skill_list: bats
     attributes:
@@ -1303,7 +1258,6 @@ templates:
         bat_wing: 0
 
   Lost_Soul_blm:
-    id:         2442
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -1335,7 +1289,6 @@ templates:
         bone_chip: 0
 
   Master_Coeurl:
-    id:         2585
     species:    coeurl
     skill_list: coeurl
     attributes:
@@ -1366,7 +1319,6 @@ templates:
         slice_of_coeurl_meat: 0
 
   Myxomycete:
-    id:         2796
     species:    funguar
     skill_list: funguar
     attributes:
@@ -1398,7 +1350,6 @@ templates:
         agaricus_mushroom: 0
 
   Noble_Mold:
-    id:         2898
     species:    funguar
     type:       [notorious]
     spell_list: elemental_water
@@ -1428,7 +1379,6 @@ templates:
           item:   rain_hat
 
   Ogrefly:
-    id:         2953
     species:    fly
     skill_list: fly_1
     attributes:
@@ -1454,7 +1404,6 @@ templates:
         insect_wing: 0
 
   Puroboros:
-    id:         3232
     species:    bomb
     skill_list: bomb
     attributes:
@@ -1482,7 +1431,6 @@ templates:
         pinch_of_bomb_ash: 0
 
   Revenant_SoZ_ENS_FY:
-    id:         3358
     species:    ghost
     spell_list: undead
     skill_list: ghost
@@ -1512,7 +1460,6 @@ templates:
         square_of_cotton_cloth: 0
 
   Rock_Golem:
-    id:         3379
     species:    golem
     skill_list: golem
     attributes:
@@ -1544,7 +1491,6 @@ templates:
         golem_shard:          0
 
   Rot_Prowler:
-    id:         3398
     species:    skeleton
     spell_list: beastmen_drk
     skill_list: skeleton
@@ -1583,7 +1529,6 @@ templates:
         bone_chip: 0
 
   Ruebezahl:
-    id:         3411
     species:    golem
     type:       [notorious]
     skill_list: golem
@@ -1607,7 +1552,6 @@ templates:
         base_damage_multiplier: 150
 
   Skeleton_Scuffler:
-    id:         6842
     species:    skeleton
     type:       [notorious]
     skill_list: skeleton
@@ -1626,7 +1570,6 @@ templates:
     content: asa
 
   Thunder_Elemental:
-    id:         3912
     species:    thunder_elemental
     spell_list: elemental_thunder
     attributes:
@@ -1658,7 +1601,6 @@ templates:
           item:   lightning_cluster
 
   Water_Elemental:
-    id:         4309
     species:    water_elemental
     spell_list: elemental_water
     attributes:

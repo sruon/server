@@ -3,7 +3,6 @@
 templates:
 
   Abyss_Worm:
-    id:         28
     species:    worm
     roam:       [worm]
     spell_list: worm
@@ -44,7 +43,6 @@ templates:
         chunk_of_zinc_ore:   0
 
   Air_Elemental:
-    id:         71
     species:    air_elemental
     spell_list: elemental_air
     attributes:
@@ -78,7 +76,6 @@ templates:
           item:   shakhrami_chest_key
 
   Ancient_Bat_LDT_MoS:
-    id:         6450
     species:    bat
     skill_list: bat
     attributes:
@@ -106,7 +103,6 @@ templates:
         bat_wing: 0
 
   Argus:
-    id:         228
     species:    hecteye
     type:       [notorious]
     spell_list: hecteyes
@@ -142,7 +138,6 @@ templates:
           item:   peacock_amulet
 
   Aroma_Crawler:
-    id:         250
     species:    crawler
     type:       [notorious]
     skill_list: crawler
@@ -165,7 +160,6 @@ templates:
         hp: 3410
 
   Bleeder_Leech:
-    id:         6401
     species:    leech
     skill_list: leech_1
     attributes:
@@ -195,7 +189,6 @@ templates:
     content: abyssea
 
   Carnivorous_Crawler_MS:
-    id:           6313
     display_name: Carnivorous_Crawler
     species:      crawler
     skill_list:   crawler
@@ -224,7 +217,6 @@ templates:
         crawler_egg:             0
 
   Caterchipillar:
-    id:         658
     species:    crawler
     skill_list: crawler
     attributes:
@@ -256,7 +248,6 @@ templates:
         crawler_egg:             0
 
   Chaser_Bats:
-    id:         6437
     species:    flock_bat
     skill_list: bats
     attributes:
@@ -282,7 +273,6 @@ templates:
     content: abyssea
 
   Combat_MoS:
-    id:         6455
     species:    bat
     skill_list: bat
     attributes:
@@ -309,7 +299,6 @@ templates:
         bat_wing: 0
 
   Crypterpillar:
-    id:         6314
     species:    crawler
     skill_list: crawler
     attributes:
@@ -340,7 +329,6 @@ templates:
     content: abyssea
 
   Dark_Elemental_SA:
-    id:           5533
     display_name: Dark_Elemental
     species:      dark_elemental
     type:         [notorious]
@@ -370,7 +358,6 @@ templates:
           item:   dark_cluster
 
   Earth_Elemental:
-    id:         1160
     species:    earth_elemental
     spell_list: elemental_earth
     attributes:
@@ -404,7 +391,6 @@ templates:
           item:   shakhrami_chest_key
 
   Ghoul_war_GM_MoS:
-    id:         6551
     species:    skeleton
     skill_list: skeleton
     attributes:
@@ -431,7 +417,6 @@ templates:
         bone_chip: 0
 
   Gloombound_Lurker:
-    id:      5893
     species: shadow
     type:    [notorious]
     attributes:
@@ -472,7 +457,6 @@ templates:
     content: wotg
 
   Goblin_Ambusher:
-    id:         1635
     species:    goblin
     skill_list: goblin
     attributes:
@@ -511,7 +495,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Butcher:
-    id:         1643
     species:    armored_goblin
     skill_list: goblin
     attributes:
@@ -547,7 +530,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Furrier:
-    id:         1665
     species:    goblin
     skill_list: goblin
     attributes:
@@ -594,7 +576,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Gambler:
-    id:         1666
     species:    goblin
     spell_list: beastmen_blm
     skill_list: goblin
@@ -634,7 +615,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Leecher:
-    id:         1683
     species:    goblin
     spell_list: beastmen_whm
     skill_list: goblin
@@ -688,7 +668,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Mugger:
-    id:         1690
     species:    goblin
     skill_list: goblin
     attributes:
@@ -725,7 +704,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Pathfinder:
-    id:         1694
     species:    goblin
     skill_list: goblin
     attributes:
@@ -764,7 +742,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Shaman:
-    id:         1710
     species:    goblin
     spell_list: beastmen_blm
     skill_list: goblin
@@ -806,7 +783,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Smithy:
-    id:         1715
     species:    armored_goblin
     skill_list: goblin
     attributes:
@@ -846,7 +822,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Tinkerer:
-    id:         1738
     species:    armored_goblin
     spell_list: beastmen_drk
     skill_list: goblin
@@ -884,7 +859,6 @@ templates:
         goblin_mushpot:            0
 
   Goblins_Bat:
-    id:         1720
     species:    bat
     skill_list: bat
     attributes:
@@ -904,7 +878,6 @@ templates:
         type: [scripted]
 
   Ichorous_Ire:
-    id:         2046
     species:    slime
     type:       [notorious]
     skill_list: slime_2
@@ -934,7 +907,6 @@ templates:
           item:   vial_of_slime_oil
 
   Jelly_MS_OC:
-    id:         6408
     species:    slime
     skill_list: slime_2
     attributes:
@@ -958,7 +930,6 @@ templates:
         vial_of_slime_oil: 0
 
   Labyrinth_Scorpion:
-    id:         2313
     species:    scorpion
     skill_list: scorpion
     attributes:
@@ -990,7 +961,6 @@ templates:
         scorpion_claw: 0
 
   Leech_King:
-    id:         2386
     species:    leech
     type:       [notorious]
     skill_list: leech_1
@@ -1021,7 +991,6 @@ templates:
           item:   carbuncles_ruby
 
   Lesath:
-    id:      5894
     species: scorpion
     type:    [notorious]
     skills:
@@ -1052,7 +1021,6 @@ templates:
     content: wotg
 
   Lost_Soul_NM:
-    id:         4675
     species:    skeleton
     type:       [notorious]
     skill_list: skeleton
@@ -1075,7 +1043,6 @@ templates:
         hp: 5650
 
   Maze_Maker:
-    id:         2599
     species:    worm
     roam:       [worm]
     spell_list: worm
@@ -1112,7 +1079,6 @@ templates:
         chunk_of_zinc_ore:   0
 
   Maze_Scorpion:
-    id:         2600
     species:    scorpion
     skill_list: scorpion
     attributes:
@@ -1142,7 +1108,6 @@ templates:
         scorpion_claw:  0
 
   Ogbunabali:
-    id:         5161
     species:    formiceros
     type:       [notorious]
     skill_list: antlion
@@ -1167,7 +1132,6 @@ templates:
         type: [scripted]
 
   Poison_Leech:
-    id:         3165
     species:    leech
     skill_list: leech_1
     attributes:
@@ -1196,7 +1160,6 @@ templates:
         vial_of_bird_blood:     0
 
   Protozoan:
-    id:         3211
     species:    slime
     skill_list: slime_2
     attributes:
@@ -1225,7 +1188,6 @@ templates:
         vial_of_slime_oil: 0
 
   Seeker_Bats_MoS_Ord:
-    id:           3537
     display_name: Seeker_Bats
     species:      flock_bat
     skill_list:   bats
@@ -1254,7 +1216,6 @@ templates:
         bat_wing: 0
 
   Stink_Bats:
-    id:         3775
     species:    flock_bat
     skill_list: bats
     attributes:
@@ -1280,7 +1241,6 @@ templates:
         bat_wing: 0
 
   Trembler_Tabitha:
-    id:         5770
     species:    worm
     type:       [notorious]
     roam:       [worm]
@@ -1313,7 +1273,6 @@ templates:
     content: wotg
 
   Warren_Bat:
-    id:         6451
     species:    bat
     skill_list: bat
     attributes:
@@ -1340,7 +1299,6 @@ templates:
     content: abyssea
 
   Wendigo_blm_MoS:
-    id:         6568
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -1369,7 +1327,6 @@ templates:
         bone_chip: 0
 
   Wight_blm:
-    id:         6570
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -1409,7 +1366,6 @@ templates:
         bone_chip: 0
 
   Wight_war:
-    id:         4337
     species:    skeleton
     skill_list: skeleton
     attributes:
@@ -1447,7 +1403,6 @@ templates:
         bone_chip: 0
 
   Wyrmfly:
-    id:         4386
     species:    fly
     type:       [notorious]
     skill_list: fly_1

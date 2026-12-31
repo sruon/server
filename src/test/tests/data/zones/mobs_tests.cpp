@@ -125,11 +125,10 @@ TEST_CASE("mobs: every template a spawn names exists", "[data][mob]")
     }
 }
 
-TEST_CASE("mobs: a template keeps its pool id and respawn", "[data][mob]")
+TEST_CASE("mobs: a template keeps its respawn", "[data][mob]")
 {
     const auto& rabbit = templateNamed("Wild_Rabbit");
 
-    REQUIRE(rabbit.Id == 4343);
     REQUIRE(rabbit.Attributes.Respawn.value_or(0) == 60);
 }
 
@@ -224,7 +223,6 @@ TEST_CASE("mobs: a template keeps its resist ranks", "[data][mob]")
 
     const auto& fly = valkurm.Templates.at("Valkurm_Emperor");
 
-    REQUIRE(fly.Id == 4124);
     REQUIRE(fly.Attributes.Resists.empty());
 
     const auto& doman = valkurm.Templates.at("Doman");
@@ -247,7 +245,6 @@ TEST_CASE("mobs: a template names its own spells", "[data][mob]")
     constexpr auto named = R"(
 templates:
   Forest_Hare:
-    id:      1
     species: rabbit
     spells:  [stone, stone_ii, dia]
 spawns:
@@ -270,7 +267,6 @@ TEST_CASE("mobs: a template's own spells can have level ranges", "[data][mob]")
     constexpr auto ranged = R"(
 templates:
   Forest_Hare:
-    id:      1
     species: rabbit
     spells:
       cure:  {min_level: 3, max_level: 13}
@@ -294,7 +290,6 @@ TEST_CASE("mobs: a template names a spell list", "[data][mob]")
     constexpr auto listed = R"(
 templates:
   Forest_Hare:
-    id:         1
     species:    rabbit
     spell_list: beastmen_rdm
 spawns:
@@ -311,7 +306,6 @@ TEST_CASE("mobs: a template names spells or a spell list, never both", "[data][m
     constexpr auto both = R"(
 templates:
   Forest_Hare:
-    id:         1
     species:    rabbit
     spells:     [stone]
     spell_list: beastmen_rdm
@@ -327,7 +321,6 @@ TEST_CASE("mobs: a spells list naming nothing is rejected", "[data][mob]")
     constexpr auto empty = R"(
 templates:
   Forest_Hare:
-    id:      1
     species: rabbit
     spells:  []
 spawns:
@@ -342,7 +335,6 @@ TEST_CASE("mobs: a template names its own skills in order", "[data][mob]")
     constexpr auto named = R"(
 templates:
   Forest_Hare:
-    id:      1
     species: rabbit
     skills:  [whirl_claws_1, foot_kick_1, dust_cloud_1]
 spawns:
@@ -361,7 +353,6 @@ TEST_CASE("mobs: a template names skills or a skill list, never both", "[data][m
     constexpr auto both = R"(
 templates:
   Forest_Hare:
-    id:         1
     species:    rabbit
     skills:     [foot_kick_1]
     skill_list: rabbit
@@ -377,7 +368,6 @@ TEST_CASE("mobs: a template names its skill list", "[data][mob]")
     constexpr auto named = R"(
 templates:
   Forest_Hare:
-    id:         1
     species:    rabbit
     skill_list: rabbit
 spawns:
@@ -387,7 +377,6 @@ spawns:
     constexpr auto unknown = R"(
 templates:
   Forest_Hare:
-    id:         1
     species:    rabbit
     skill_list: not_a_skill_list
 spawns:
@@ -403,7 +392,6 @@ TEST_CASE("mobs: a skills list naming nothing or a skill twice is rejected", "[d
     constexpr auto empty = R"(
 templates:
   Forest_Hare:
-    id:      1
     species: rabbit
     skills:  []
 spawns:
@@ -413,7 +401,6 @@ spawns:
     constexpr auto twice = R"(
 templates:
   Forest_Hare:
-    id:      1
     species: rabbit
     skills:  [foot_kick_1, foot_kick_1]
 spawns:
@@ -429,11 +416,9 @@ TEST_CASE("mobs: a template names the title its kill grants", "[data][mob]")
     constexpr auto titled = R"(
 templates:
   Warchief_Vatgit:
-    id:      1
     species: orc
     title:   warchief_wrecker
   Forest_Hare:
-    id:      2
     species: rabbit
 spawns:
   17186822: { template: Warchief_Vatgit }
@@ -451,7 +436,6 @@ TEST_CASE("mobs: an unknown title is rejected", "[data][mob]")
     constexpr auto unknownTitle = R"(
 templates:
   Warchief_Vatgit:
-    id:      1
     species: orc
     title:   warchief_wreckers
 spawns:
@@ -491,7 +475,6 @@ TEST_CASE("mobs: a loot chance is a named rate or its own percentage", "[data][m
     constexpr auto rates = R"(
 templates:
   Forest_Hare:
-    id: 1
     species: rabbit
     loot:
       drops:
@@ -513,7 +496,6 @@ spawns: {}
     constexpr auto tooLikely = R"(
 templates:
   Forest_Hare:
-    id: 1
     species: rabbit
     loot:
       drops:
@@ -530,7 +512,6 @@ TEST_CASE("mobs: a one_of shares the roll evenly or by percentage", "[data][mob]
     constexpr auto both = R"(
 templates:
   Forest_Hare:
-    id: 1
     species: rabbit
     loot:
       drops:
@@ -555,7 +536,6 @@ spawns: {}
     constexpr auto shortOfWhole = R"(
 templates:
   Forest_Hare:
-    id: 1
     species: rabbit
     loot:
       drops:
@@ -614,7 +594,6 @@ TEST_CASE("mobs: a spawn overrides its template's attributes", "[data][mob]")
     constexpr auto perSpawn = R"(
 templates:
   Orcish_Fodder:
-    id: 1
     species: rabbit
     attributes:
       render:
@@ -653,7 +632,6 @@ TEST_CASE("mobs: a spawn names one region or several", "[data][mob]")
     constexpr auto regions = R"(
 templates:
   Wild_Rabbit:
-    id: 1
     species: rabbit
     attributes:
       render:
@@ -685,7 +663,6 @@ TEST_CASE("mobs: a spawn listing no regions is rejected", "[data][mob]")
     constexpr auto empty = R"(
 templates:
   Wild_Rabbit:
-    id:      1
     species: rabbit
 spawns:
   17186862: { template: Wild_Rabbit, region: [] }

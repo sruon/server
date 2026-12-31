@@ -3,7 +3,6 @@
 templates:
 
   Acerbic_Jagil:
-    id:         4951
     species:    pugil
     skill_list: jagil
     attributes:
@@ -21,7 +20,6 @@ templates:
         respawn: 300
 
   Achuka:
-    id:         4677
     species:    gabbrath
     skill_list: achuka
     attributes:
@@ -42,7 +40,6 @@ templates:
         mp: 5000
 
   Alpine_Eft:
-    id:         4776
     species:    eft
     skill_list: eft
     attributes:
@@ -61,7 +58,6 @@ templates:
         hp: 20000
 
   Animosiraptor:
-    id:         5099
     species:    ruby_raptors
     skill_list: raptor_1
     attributes:
@@ -81,7 +77,6 @@ templates:
         respawn: 300
 
   Anthousai:
-    id:         4952
     species:    ameretat
     skill_list: morbol
     attributes:
@@ -102,7 +97,6 @@ templates:
         respawn: 300
 
   Basalt_Lizard:
-    id:         4777
     species:    hill_lizard
     skill_list: lizard
     attributes:
@@ -123,7 +117,6 @@ templates:
         hp: 20000
 
   Bedrock_Crag:
-    id:      4950
     species: unclassified
     type:    [event]
     attributes:
@@ -140,7 +133,6 @@ templates:
         type: [scripted]
 
   Befuddled_Twitherym:
-    id:         4954
     species:    twitherym
     skill_list: twitherym
     attributes:
@@ -160,7 +152,6 @@ templates:
         respawn: 300
 
   Bumbling_Leafkin:
-    id:         4780
     species:    leafkin
     skill_list: leafkin
     attributes:
@@ -178,7 +169,6 @@ templates:
         respawn: 300
 
   Burgeoning_Flames:
-    id:         6930
     species:    fire_elemental
     type:       [notorious]
     spell_list: elemental_fire
@@ -196,7 +186,6 @@ templates:
         type: [scripted]
 
   Deranged_Ameretat:
-    id:         6931
     species:    morbol
     type:       [notorious]
     skill_list: morbol
@@ -217,7 +206,6 @@ templates:
         type: [scripted]
 
   Emberflash_Matamata:
-    id:      4781
     species: matamata
     attributes:
       combat:
@@ -238,7 +226,6 @@ templates:
         mp: 900
 
   Felsic_Eruca:
-    id:         4859
     species:    eruca
     spell_list: beastmen_blm
     skill_list: eruca_1
@@ -257,7 +244,6 @@ templates:
         respawn: 300
 
   Frosty_Twitherym:
-    id:         5100
     species:    twitherym
     skill_list: twitherym
     attributes:
@@ -276,7 +262,6 @@ templates:
         respawn: 300
 
   Grimy_Boulders:
-    id:         4865
     species:    rocks
     skill_list: geyser
     attributes:
@@ -296,7 +281,6 @@ templates:
         type: [scripted]
 
   Hoarfrost_Gefyrst:
-    id:         5105
     species:    gefyrst
     spell_list: elemental_ice
     attributes:
@@ -316,7 +300,6 @@ templates:
         type:    [weather]
 
   Kurma:
-    id:         6929
     species:    adamantoise
     type:       [notorious]
     spell_list: beastmen_blm
@@ -339,7 +322,6 @@ templates:
         type: [scripted]
 
   Lavawalker_Raptor:
-    id:         4953
     species:    ruby_raptors
     skill_list: raptor_1
     attributes:
@@ -360,7 +342,6 @@ templates:
         respawn: 300
 
   Maca_Maca:
-    id:         5102
     species:    korrigan
     skill_list: mandragora
     attributes:
@@ -378,7 +359,6 @@ templates:
         respawn: 300
 
   Mafic_Spider:
-    id:         4858
     species:    spider
     skill_list: spider
     attributes:
@@ -397,7 +377,6 @@ templates:
         respawn: 300
 
   Matamata:
-    id:      4778
     species: matamata
     type:    [notorious]
     attributes:
@@ -435,7 +414,6 @@ templates:
         type: [scripted]
 
   Mountain_Peiste:
-    id:         4956
     species:    peiste
     skill_list: peiste
     attributes:
@@ -453,7 +431,6 @@ templates:
         respawn: 300
 
   Outlands_Peiste:
-    id:         4866
     species:    peiste
     skill_list: peiste
     attributes:
@@ -476,7 +453,6 @@ templates:
         hp: 20000
 
   Perdurable_Raptor:
-    id:         4868
     species:    ruby_raptors
     skill_list: raptor_1
     attributes:
@@ -499,7 +475,6 @@ templates:
         hp: 20000
 
   Petrous_Lizard:
-    id:         4955
     species:    hill_lizard
     skill_list: lizard
     attributes:
@@ -518,7 +493,6 @@ templates:
         respawn: 300
 
   Qohanyk:
-    id:         5103
     species:    ameretat
     skill_list: morbol
     attributes:
@@ -538,7 +512,6 @@ templates:
         respawn: 300
 
   Shimmering_Tarichuk:
-    id:         6927
     species:    eft
     type:       [notorious]
     skill_list: eft
@@ -560,7 +533,6 @@ templates:
         type: [scripted]
 
   Sinewy_Matamata:
-    id:      5104
     species: matamata
     attributes:
       combat:
@@ -578,7 +550,6 @@ templates:
         respawn: 300
 
   Snaggletooth_Raptor:
-    id:         4775
     species:    ruby_raptors
     skill_list: raptor_1
     attributes:
@@ -601,7 +572,6 @@ templates:
         hp: 20000
 
   Snowcap_Umbril:
-    id:         4958
     species:    umbril
     skill_list: umbril
     attributes:
@@ -625,7 +595,6 @@ templates:
         mp: 999
 
   Steam_Spout:
-    id:         4959
     species:    unclassified
     type:       [notorious]
     skill_list: geyser
@@ -646,7 +615,6 @@ templates:
         respawn: 300
 
   Tephra_Lizard:
-    id:         5101
     species:    hill_lizard
     skill_list: lizard
     attributes:
@@ -664,7 +632,6 @@ templates:
         respawn: 300
 
   Tundra_Eft:
-    id:         4957
     species:    eft
     skill_list: eft
     attributes:
@@ -680,7 +647,6 @@ templates:
         respawn: 300
 
   Tutewehiwehi:
-    id:         6928
     species:    peiste
     type:       [notorious]
     skill_list: kukulkan
@@ -700,7 +666,6 @@ templates:
         type: [scripted]
 
   Twirling_Heartwing:
-    id:         4779
     species:    heartwing
     spell_list: beastmen_blm
     skill_list: heartwing
@@ -718,7 +683,6 @@ templates:
         respawn: 300
 
   Volatile_Matamata:
-    id:         4867
     species:    matamata
     spell_list: beastmen_pld
     attributes:
@@ -743,7 +707,6 @@ templates:
         hp: 20000
 
   Volcanic_Wivre:
-    id:         4960
     species:    unusual_wivre
     skill_list: wivre
     attributes:
@@ -762,7 +725,6 @@ templates:
         respawn: 300
 
   Wivre_Cragdweller:
-    id:         6926
     species:    wivre
     type:       [notorious]
     skill_list: wivre

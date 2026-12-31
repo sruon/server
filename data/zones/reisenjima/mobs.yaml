@@ -3,7 +3,6 @@
 templates:
 
   Agitated_Chapuli:
-    id:         5368
     species:    chapuli
     skill_list: chapuli
     attributes:
@@ -21,7 +20,6 @@ templates:
         respawn: 180
 
   Albumen:
-    id:         5605
     species:    adenium
     skill_list: mandragora
     attributes:
@@ -43,7 +41,6 @@ templates:
         type: [scripted]
 
   Albumens_Korrigan:
-    id:         5608
     species:    korrigan
     type:       [notorious]
     skill_list: mandragora
@@ -67,7 +64,6 @@ templates:
         type: [scripted]
 
   Albumens_Lycopodium:
-    id:         5607
     species:    mandragora
     type:       [notorious]
     skill_list: mandragora
@@ -90,7 +86,6 @@ templates:
         type: [scripted]
 
   Albumens_Mandragora:
-    id:         5606
     species:    mandragora
     skill_list: mandragora
     attributes:
@@ -113,7 +108,6 @@ templates:
         type: [scripted]
 
   Albumens_Pachypodium:
-    id:         5615
     species:    mandragora
     type:       [notorious]
     skill_list: mandragora
@@ -136,7 +130,6 @@ templates:
         type: [scripted]
 
   Arboreal_Chigoe:
-    id:      5385
     species: chigoe
     roam:    [stealth]
     attributes:
@@ -158,7 +151,6 @@ templates:
         respawn: 180
 
   Ascended_Beetle:
-    id:         5564
     species:    beetle
     type:       [notorious]
     skill_list: beetle
@@ -180,7 +172,6 @@ templates:
         type: [scripted]
 
   Ascended_Chapuli:
-    id:         5560
     species:    chapuli
     type:       [notorious]
     skill_list: chapuli
@@ -200,7 +191,6 @@ templates:
         type: [scripted]
 
   Ascended_Chigoe:
-    id:      5573
     species: chigoe
     type:    [notorious]
     roam:    [stealth]
@@ -222,7 +212,6 @@ templates:
         type: [scripted]
 
   Ascended_Cyhiraeth:
-    id:         5568
     species:    corpselight
     type:       [notorious]
     spell_list: beastmen_blm
@@ -241,7 +230,6 @@ templates:
         type: [scripted]
 
   Ascended_Faaz:
-    id:         5575
     species:    raaz
     type:       [notorious]
     skill_list: raaz
@@ -257,7 +245,6 @@ templates:
         type: [scripted]
 
   Ascended_Gefyrst:
-    id:         5576
     species:    gefyrst
     type:       [notorious]
     spell_list: beastmen_rdm
@@ -274,7 +261,6 @@ templates:
         type: [scripted]
 
   Ascended_Hippogryph:
-    id:         5574
     species:    hippogryph
     type:       [notorious]
     spell_list: beastmen_brd
@@ -304,7 +290,6 @@ templates:
         type: [scripted]
 
   Ascended_Lucani:
-    id:         5566
     species:    lucani
     type:       [notorious]
     skill_list: ladybug_day
@@ -339,7 +324,6 @@ templates:
         type: [scripted]
 
   Ascended_Luckybug:
-    id:         5565
     species:    ladybug
     type:       [notorious]
     skill_list: ladybug_day
@@ -373,7 +357,6 @@ templates:
         type: [scripted]
 
   Ascended_Mantis:
-    id:         5563
     species:    green_mantid
     type:       [notorious]
     skill_list: mantis
@@ -393,7 +376,6 @@ templates:
         type: [scripted]
 
   Ascended_Mosquito:
-    id:         5562
     species:    mosquito
     type:       [notorious]
     skill_list: bee
@@ -414,7 +396,6 @@ templates:
         type: [scripted]
 
   Ascended_Naraka:
-    id:         5570
     species:    naraka
     type:       [notorious]
     skill_list: skeleton
@@ -440,7 +421,6 @@ templates:
         type: [scripted]
 
   Ascended_Panopt:
-    id:         5571
     species:    panopt
     type:       [notorious]
     spell_list: worm
@@ -464,7 +444,6 @@ templates:
         type: [scripted]
 
   Ascended_Poroggo:
-    id:         5572
     species:    green_poroggo
     type:       [notorious]
     spell_list: beastmen_blm
@@ -486,7 +465,6 @@ templates:
         type: [scripted]
 
   Ascended_Porxie:
-    id:         5567
     species:    porxie
     type:       [notorious]
     skill_list: pixie
@@ -512,7 +490,6 @@ templates:
         type: [scripted]
 
   Ascended_Tiger:
-    id:         5569
     species:    tiger
     type:       [notorious]
     skill_list: tiger
@@ -533,7 +510,6 @@ templates:
         type: [scripted]
 
   Ascended_Ungeweder:
-    id:         5577
     species:    ungeweder
     type:       [notorious]
     spell_list: beastmen_rdm
@@ -552,7 +528,6 @@ templates:
         type: [scripted]
 
   Asphyxiating_Cyhiraeth:
-    id:         5380
     species:    corpselight
     spell_list: beastmen_blm
     attributes:
@@ -575,7 +550,6 @@ templates:
         mp: 9999
 
   Awoken_Stoorworm:
-    id:         6104
     species:    hydra
     type:       [notorious]
     spell_list: default_buff
@@ -619,7 +593,6 @@ templates:
         type: [scripted]
 
   Bashmu:
-    id:         5595
     species:    hydra
     type:       [notorious]
     skill_list: hydra
@@ -664,7 +637,6 @@ templates:
         type: [scripted]
 
   Belphegor:
-    id:         5584
     species:    corse
     type:       [notorious]
     spell_list: beastmen_blm
@@ -688,7 +660,6 @@ templates:
         type: [scripted]
 
   Boobrie:
-    id:         5612
     species:    amphiptere
     type:       [notorious]
     spell_list: beastmen_blm
@@ -712,7 +683,6 @@ templates:
         type: [scripted]
 
   Crom_Dubh:
-    id:         5579
     species:    dullahan
     type:       [notorious]
     skill_list: dullahan
@@ -739,7 +709,6 @@ templates:
         type: [scripted]
 
   Dazzling_Dolores:
-    id:         5582
     species:    purbol
     type:       [notorious]
     skill_list: morbol
@@ -761,7 +730,6 @@ templates:
         type: [scripted]
 
   Devouring_Mosquito:
-    id:         5369
     species:    mosquito
     skill_list: bee
     attributes:
@@ -781,7 +749,6 @@ templates:
         respawn: 180
 
   Erinys:
-    id:         5611
     species:    amphiptere
     type:       [notorious]
     skill_list: amphiptere
@@ -805,7 +772,6 @@ templates:
         type: [scripted]
 
   Gajasimha:
-    id:         5591
     species:    khimaira
     type:       [notorious]
     skill_list: khimaira
@@ -827,7 +793,6 @@ templates:
         type: [scripted]
 
   Glowering_Ladybug:
-    id:         5387
     species:    ladybug
     skill_list: ladybug_day
     attributes:
@@ -847,7 +812,6 @@ templates:
         respawn: 180
 
   Golden_Kist:
-    id:         5580
     species:    mimic
     type:       [notorious]
     skill_list: mimic
@@ -877,7 +841,6 @@ templates:
         type: [scripted]
 
   Heavenly_Veela:
-    id:         5578
     species:    veela
     type:       [notorious]
     skill_list: pixie
@@ -900,7 +863,6 @@ templates:
         type: [scripted]
 
   Ignoble_Skeleton:
-    id:         5384
     species:    skeleton
     skill_list: skeleton
     attributes:
@@ -922,7 +884,6 @@ templates:
         mp: 9999
 
   Indomitable_Faaz:
-    id:         5370
     species:    raaz
     skill_list: raaz
     attributes:
@@ -937,7 +898,6 @@ templates:
         respawn: 180
 
   Ironside:
-    id:         5592
     species:    iron_giant
     type:       [notorious]
     skill_list: iron_giant
@@ -959,7 +919,6 @@ templates:
         type: [scripted]
 
   Jeering_Pixie:
-    id:         5383
     species:    pixie
     spell_list: beastmen_whm
     skill_list: pixie
@@ -981,7 +940,6 @@ templates:
         mp: 9999
 
   Kabandha:
-    id:         5585
     species:    ahriman
     type:       [notorious]
     spell_list: beastmen_blm
@@ -1005,7 +963,6 @@ templates:
         type: [scripted]
 
   Lentic_Toad:
-    id:         5373
     species:    toad
     skill_list: poroggo
     attributes:
@@ -1025,7 +982,6 @@ templates:
         respawn: 180
 
   Lentic_Toad_fished:
-    id:           6943
     display_name: Lentic_Toad
     species:      toad
     type:         [fished]
@@ -1047,7 +1003,6 @@ templates:
         type: [scripted]
 
   Lucani:
-    id:         5386
     species:    lucani
     skill_list: ladybug_day
     attributes:
@@ -1073,7 +1028,6 @@ templates:
         mp: 9999
 
   Macabre_Skeleton:
-    id:         5377
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -1097,7 +1051,6 @@ templates:
         mp: 9999
 
   Maju:
-    id:         6793
     species:    peiste
     type:       [notorious]
     skill_list: peiste
@@ -1118,7 +1071,6 @@ templates:
         type: [scripted]
 
   Mauve-Wristed_Gomberry:
-    id:         5581
     species:    tonberry
     type:       [notorious]
     spell_list: beastmen_blm
@@ -1141,7 +1093,6 @@ templates:
         type: [scripted]
 
   Neak:
-    id:         6794
     species:    purple_dragon
     type:       [notorious]
     skill_list: dragon
@@ -1162,7 +1113,6 @@ templates:
         type: [scripted]
 
   Obstreperous_Panopt:
-    id:         5367
     species:    panopt
     spell_list: worm
     skill_list: raptor_2
@@ -1187,7 +1137,6 @@ templates:
         mp: 9999
 
   Officious_Unseelie:
-    id:         5376
     species:    pixie
     spell_list: beastmen_whm
     skill_list: pixie
@@ -1212,7 +1161,6 @@ templates:
         mp: 9999
 
   Old_Shuck:
-    id:         5594
     species:    cerberus
     type:       [notorious]
     spell_list: beastmen_drk
@@ -1244,7 +1192,6 @@ templates:
         type: [scripted]
 
   Onychophora:
-    id:         5609
     species:    sandworm
     skill_list: sandworm_1
     attributes:
@@ -1264,7 +1211,6 @@ templates:
         type: [scripted]
 
   Onycophoras_Sandworm:
-    id:         5610
     species:    sandworm
     type:       [notorious]
     spell_list: beastmen_blm
@@ -1287,7 +1233,6 @@ templates:
         type: [scripted]
 
   Oryx:
-    id:         6792
     species:    monoceros
     type:       [notorious]
     skill_list: ixion_melee
@@ -1310,7 +1255,6 @@ templates:
         type: [scripted]
 
   Perfervid_Naraka:
-    id:         5378
     species:    white_naraka
     skill_list: skeleton
     attributes:
@@ -1332,7 +1276,6 @@ templates:
         mp: 9999
 
   Porxie:
-    id:         5379
     species:    porxie
     skill_list: pixie
     attributes:
@@ -1353,7 +1296,6 @@ templates:
         mp: 9999
 
   Quarrelsome_Hippogryph:
-    id:         5382
     species:    hippogryph
     skill_list: hippogryph
     attributes:
@@ -1374,7 +1316,6 @@ templates:
         respawn: 180
 
   Quetzalcoatl:
-    id:         5613
     species:    black_wyrm
     type:       [notorious]
     spell_list: beastmen_blm
@@ -1399,7 +1340,6 @@ templates:
         type: [scripted]
 
   Quetzalcoatls_Sibilus:
-    id:         5614
     species:    peiste
     skill_list: peiste
     attributes:
@@ -1420,7 +1360,6 @@ templates:
         type: [scripted]
 
   Rampaging_Beetle:
-    id:         5372
     species:    beetle
     skill_list: beetle
     attributes:
@@ -1442,7 +1381,6 @@ templates:
         type:    [at_night]
 
   Sabotender_Royal:
-    id:         5588
     species:    sabotender
     type:       [notorious]
     skill_list: sabotender
@@ -1464,7 +1402,6 @@ templates:
         type: [scripted]
 
   Sang_Buaya:
-    id:         5587
     species:    abyssobugard
     type:       [notorious]
     skill_list: bugard
@@ -1487,7 +1424,6 @@ templates:
         type: [scripted]
 
   Sarsaok:
-    id:         5593
     species:    behemoth
     type:       [notorious]
     skill_list: behemoth
@@ -1506,7 +1442,6 @@ templates:
         type: [scripted]
 
   Schah:
-    id:      6795
     species: king
     type:    [notorious]
     attributes:
@@ -1528,7 +1463,6 @@ templates:
         type: [scripted]
 
   Schahs_Ashva:
-    id:      6799
     species: king
     type:    [notorious]
     attributes:
@@ -1549,7 +1483,6 @@ templates:
         type: [scripted]
 
   Schahs_Bhata:
-    id:      6800
     species: king
     type:    [notorious]
     attributes:
@@ -1570,7 +1503,6 @@ templates:
         type: [scripted]
 
   Schahs_Gaja:
-    id:      6798
     species: king
     type:    [notorious]
     attributes:
@@ -1592,7 +1524,6 @@ templates:
         type: [scripted]
 
   Schahs_Mantri:
-    id:      6796
     species: king
     type:    [notorious]
     attributes:
@@ -1614,7 +1545,6 @@ templates:
         type: [scripted]
 
   Schahs_Ratha:
-    id:      6797
     species: king
     type:    [notorious]
     attributes:
@@ -1636,7 +1566,6 @@ templates:
         type: [scripted]
 
   Selkit:
-    id:         5586
     species:    scolopendrid
     type:       [notorious]
     skill_list: scorpion
@@ -1657,7 +1586,6 @@ templates:
         type: [scripted]
 
   Snaggletoothed_Tiger:
-    id:         5366
     species:    tiger
     skill_list: tiger
     attributes:
@@ -1677,7 +1605,6 @@ templates:
         respawn: 180
 
   Strophadia:
-    id:         5590
     species:    harpeia
     type:       [notorious]
     spell_list: beastmen_blm
@@ -1705,7 +1632,6 @@ templates:
         type: [scripted]
 
   Taelmoth_the_Diremaw:
-    id:         5583
     species:    soulflayer
     type:       [notorious]
     spell_list: undead
@@ -1748,7 +1674,6 @@ templates:
         type: [scripted]
 
   Teles:
-    id:         5597
     species:    siren
     type:       [notorious]
     spell_list: beastmen_blm
@@ -1776,7 +1701,6 @@ templates:
         type: [scripted]
 
   Territorial_Mantis:
-    id:         5371
     species:    green_mantid
     skill_list: mantis
     attributes:
@@ -1794,7 +1718,6 @@ templates:
         respawn: 180
 
   Thunder_Elemental_R:
-    id:           5381
     display_name: Thunder_Elemental
     species:      thunder_elemental
     spell_list:   elemental_thunder
@@ -1820,7 +1743,6 @@ templates:
         mp: 9999
 
   Vinipata:
-    id:         5602
     species:    naraka
     type:       [notorious]
     spell_list: beastmen_blm
@@ -1849,7 +1771,6 @@ templates:
         type: [scripted]
 
   Vinipatas_Naraka_1:
-    id:         5603
     species:    naraka
     type:       [notorious]
     skill_list: naraka
@@ -1876,7 +1797,6 @@ templates:
         type: [scripted]
 
   Vinipatas_Naraka_2:
-    id:         5604
     species:    naraka
     type:       [notorious]
     spell_list: beastmen_blm
@@ -1905,7 +1825,6 @@ templates:
         type: [scripted]
 
   Wanton_Danaid:
-    id:         5388
     species:    danaid
     spell_list: beastmen_whm
     skill_list: pixie
@@ -1927,7 +1846,6 @@ templates:
         mp: 9999
 
   Water_Elemental_R:
-    id:           5374
     display_name: Water_Elemental
     species:      water_elemental
     spell_list:   elemental_water
@@ -1953,7 +1871,6 @@ templates:
         mp: 9999
 
   Wretched_Poroggo:
-    id:         5375
     species:    green_poroggo
     spell_list: beastmen_blm
     skill_list: poroggo
@@ -1979,7 +1896,6 @@ templates:
         mp: 9999
 
   Wretched_Poroggo_fished:
-    id:           6944
     display_name: Wretched_Poroggo
     species:      green_poroggo
     type:         [fished]
@@ -2006,7 +1922,6 @@ templates:
         mp: 9999
 
   Yakshi:
-    id:         5596
     species:    yggdreant
     skill_list: yumcax
     attributes:
@@ -2026,7 +1941,6 @@ templates:
         type: [scripted]
 
   Zduhac:
-    id:         5589
     species:    roc
     type:       [notorious]
     skill_list: giant_bird
@@ -2045,7 +1959,6 @@ templates:
         type: [scripted]
 
   Zerde:
-    id:         5598
     species:    botulus
     type:       [notorious]
     spell_list: beastmen_blm
@@ -2091,7 +2004,6 @@ templates:
         type: [scripted]
 
   Zerdes_Drisheen:
-    id:         5601
     species:    botulus
     type:       [notorious]
     spell_list: beastmen_blm
@@ -2140,7 +2052,6 @@ templates:
         type: [scripted]
 
   Zerdes_Haupia:
-    id:         5599
     species:    botulus
     type:       [notorious]
     spell_list: beastmen_whm
@@ -2189,7 +2100,6 @@ templates:
         type: [scripted]
 
   Zerdes_Kacamak:
-    id:         5600
     species:    botulus
     type:       [notorious]
     spell_list: beastmen_blm

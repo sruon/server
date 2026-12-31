@@ -3,7 +3,6 @@
 templates:
 
   Asb:
-    id:         4664
     species:    knight
     type:       [notorious, battlefield]
     spell_list: beastmen_blm
@@ -45,7 +44,6 @@ templates:
         mp:   9999
 
   Crystal_Fetter:
-    id:      5314
     species: unclassified
     type:    [notorious, battlefield]
     attributes:
@@ -62,7 +60,6 @@ templates:
         mp: 9999
 
   Pil_provenance:
-    id:           5315
     display_name: Pil
     species:      bishop
     type:         [notorious, battlefield]
@@ -88,7 +85,6 @@ templates:
         mp:   9999
 
   Provenance_Watcher:
-    id:         4654
     species:    provenance_watcher
     type:       [battlefield]
     spell_list: beastmen_blm
@@ -129,7 +125,6 @@ templates:
         mp:   9999
 
   Rukh:
-    id:         4663
     species:    rook
     type:       [notorious, battlefield]
     spell_list: beastmen_blm
@@ -171,7 +166,6 @@ templates:
         mp:   9999
 
   Sarbaz:
-    id:         4665
     species:    pawn
     type:       [notorious, battlefield]
     spell_list: beastmen_blm
@@ -213,7 +207,6 @@ templates:
         mp:   9999
 
   Shah:
-    id:         4667
     species:    king
     type:       [notorious, battlefield]
     spell_list: beastmen_blm
@@ -238,7 +231,6 @@ templates:
         mp:   9999
 
   Wazir:
-    id:         4666
     species:    queen
     type:       [notorious, battlefield]
     spell_list: beastmen_blm

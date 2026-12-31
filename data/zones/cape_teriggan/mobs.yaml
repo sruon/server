@@ -3,7 +3,6 @@
 templates:
 
   Air_Elemental:
-    id:         71
     species:    air_elemental
     spell_list: elemental_air
     attributes:
@@ -35,7 +34,6 @@ templates:
           item:   wind_cluster
 
   Axesarion_the_Wanderer:
-    id:         302
     species:    shadow
     type:       [notorious]
     skill_list: shadow_1
@@ -71,7 +69,6 @@ templates:
         hp: 8170
 
   Beach_Bunny:
-    id:         378
     species:    rabbit
     skill_list: rabbit
     attributes:
@@ -100,7 +97,6 @@ templates:
         slice_of_hare_meat: 0
 
   Devil_Manta_fished:
-    id:           6778
     display_name: Devil_Manta
     species:      sea_monk
     type:         [fished]
@@ -119,7 +115,6 @@ templates:
         type: [scripted]
 
   Doom_Mage:
-    id:         1083
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -152,7 +147,6 @@ templates:
         bone_chip: 0
 
   Doom_Soldier:
-    id:         1085
     species:    skeleton
     spell_list: beastmen_drk
     skill_list: skeleton
@@ -187,7 +181,6 @@ templates:
         bone_chip: 0
 
   Enna-enna:
-    id:         1235
     species:    bomb
     skill_list: bomb
     attributes:
@@ -216,7 +209,6 @@ templates:
         pinch_of_bomb_ash: 0
 
   Fantasma:
-    id:         1295
     species:    ghost
     spell_list: undead
     skill_list: ghost
@@ -246,7 +238,6 @@ templates:
         square_of_cotton_cloth: 0
 
   Fire_Elemental:
-    id:         1341
     species:    fire_elemental
     spell_list: elemental_fire
     attributes:
@@ -278,7 +269,6 @@ templates:
           item:   fire_cluster
 
   Frostmane:
-    id:         1429
     species:    manticore
     type:       [notorious]
     skill_list: manticore
@@ -318,7 +308,6 @@ templates:
           item:   lockheart
 
   Glazemane:
-    id:         6837
     species:    manticore
     type:       [notorious]
     skill_list: manticore
@@ -340,7 +329,6 @@ templates:
         type: [scripted]
 
   Goblin_Alchemist:
-    id:         1634
     species:    goblin
     spell_list: beastmen_whm
     skill_list: goblin
@@ -383,7 +371,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Bandit:
-    id:         1637
     species:    goblin
     skill_list: goblin
     attributes:
@@ -418,7 +405,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Boss:
-    id:         1640
     species:    goblin
     skill_list: goblin
     attributes:
@@ -444,7 +430,6 @@ templates:
           item:   mannequin_feet
 
   Goblin_Doctor:
-    id:         1649
     species:    goblin
     spell_list: beastmen_whm
     skill_list: goblin
@@ -472,7 +457,6 @@ templates:
           item:   mannequin_feet
 
   Goblin_Duelist:
-    id:         1653
     species:    goblin
     spell_list: beastmen_rdm
     skill_list: goblin
@@ -500,7 +484,6 @@ templates:
           item:   mannequin_feet
 
   Goblin_Mercenary:
-    id:         1687
     species:    armored_goblin
     skill_list: goblin
     attributes:
@@ -536,7 +519,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Pirate:
-    id:         1699
     species:    goblin
     skill_list: goblin
     attributes:
@@ -563,7 +545,6 @@ templates:
           item:   mannequin_feet
 
   Goblin_Professor:
-    id:         1704
     species:    goblin
     spell_list: beastmen_blm
     skill_list: goblin
@@ -591,7 +572,6 @@ templates:
           item:   mannequin_feet
 
   Goblin_Shepherd:
-    id:         1711
     species:    goblin
     skill_list: goblin
     attributes:
@@ -628,7 +608,6 @@ templates:
         goblin_mushpot:            0
 
   Goblins_Rabbit:
-    id:         1730
     species:    rabbit
     skill_list: rabbit
     attributes:
@@ -647,7 +626,6 @@ templates:
         type: [scripted]
 
   Greater_Manticore:
-    id:         1806
     species:    manticore
     skill_list: manticore
     attributes:
@@ -680,7 +658,6 @@ templates:
         lock_of_manticore_hair: 0
 
   Hobgoblin_Beastmaster:
-    id:         1971
     species:    goblin
     type:       [notorious]
     skill_list: goblin
@@ -702,7 +679,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Black_Mage:
-    id:         1972
     species:    goblin
     type:       [notorious]
     spell_list: beastmen_blm
@@ -725,7 +701,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Dark_Knight:
-    id:         1974
     species:    goblin
     type:       [notorious]
     spell_list: beastmen_drk
@@ -747,7 +722,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Ranger:
-    id:         1978
     species:    goblin
     type:       [notorious]
     skill_list: goblin
@@ -769,7 +743,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Red_Mage:
-    id:         1979
     species:    goblin
     type:       [notorious]
     spell_list: beastmen_rdm
@@ -791,7 +764,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Thief:
-    id:         1980
     species:    goblin
     type:       [notorious]
     skill_list: goblin
@@ -813,7 +785,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Warrior:
-    id:         1983
     species:    goblin
     type:       [notorious]
     skill_list: goblin
@@ -834,7 +805,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_White_Mage:
-    id:         1984
     species:    goblin
     type:       [notorious]
     spell_list: beastmen_whm
@@ -857,7 +827,6 @@ templates:
         type: [scripted]
 
   Kaneakeluh:
-    id:         2185
     species:    cockatrice
     type:       [notorious]
     skill_list: cockatrice
@@ -878,7 +847,6 @@ templates:
         type: [scripted]
 
   Killer_Jonny:
-    id:      5889
     species: cockatrice
     type:    [notorious]
     skills:
@@ -905,7 +873,6 @@ templates:
     content: wotg
 
   Kreutzet:
-    id:         2287
     species:    legendary_roc
     type:       [notorious]
     skill_list: nm_rocs
@@ -936,7 +903,6 @@ templates:
           item:   giant_bird_plume
 
   Razorjaw_Pugil_fished:
-    id:           6776
     display_name: Razorjaw_Pugil
     species:      pugil
     type:         [fished]
@@ -962,7 +928,6 @@ templates:
         handful_of_fish_scales:  0
 
   Robber_Crab:
-    id:         3375
     species:    crab
     skill_list: crab_3
     attributes:
@@ -992,7 +957,6 @@ templates:
         crab_shell:              0
 
   Rock_Crab_fished:
-    id:           6777
     display_name: Rock_Crab
     species:      crab
     type:         [fished]
@@ -1026,7 +990,6 @@ templates:
         crab_shell:              0
 
   Sand_Cockatrice:
-    id:         3451
     species:    cockatrice
     skill_list: cockatrice
     attributes:
@@ -1055,7 +1018,6 @@ templates:
         giant_bird_feather: 0
 
   Sand_Lizard_CT:
-    id:         5643
     species:    hill_lizard
     skill_list: lizard
     attributes:
@@ -1093,7 +1055,6 @@ templates:
         lizard_egg:  0
 
   Stolas:
-    id:         3777
     species:    bird
     type:       [notorious]
     skill_list: bird
@@ -1119,7 +1080,6 @@ templates:
         hp: 8500
 
   Stygian_Pugil_fished:
-    id:           6768
     display_name: Stygian_Pugil
     species:      pugil
     type:         [fished]
@@ -1145,7 +1105,6 @@ templates:
         handful_of_fish_scales:  0
 
   Tegmine:
-    id:      5425
     species: crab
     type:    [notorious]
     skills:
@@ -1179,7 +1138,6 @@ templates:
     content: wotg
 
   Terror_Pugil:
-    id:         3882
     species:    pugil
     skill_list: pugil
     attributes:
@@ -1206,7 +1164,6 @@ templates:
         handful_of_fish_scales:  0
 
   Vedrfolnir:
-    id:         6836
     species:    roc
     type:       [notorious]
     skill_list: giant_bird
@@ -1227,7 +1184,6 @@ templates:
         type: [scripted]
 
   Velociraptor:
-    id:         4218
     species:    raptor
     skill_list: raptor_1
     attributes:
@@ -1253,7 +1209,6 @@ templates:
         raptor_skin: 0
 
   Zmey_Gorynych:
-    id:      6835
     species: raptor
     type:    [notorious]
     skills:

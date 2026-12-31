@@ -3,7 +3,6 @@
 templates:
 
   Alraune:
-    id:         97
     species:    korrigan
     skill_list: mandragora
     attributes:
@@ -36,7 +35,6 @@ templates:
         ball_of_saruta_cotton:   0
 
   Apsaras:
-    id:         204
     species:    pugil
     type:       [fished]
     skill_list: pugil
@@ -61,7 +59,6 @@ templates:
         handful_of_fish_scales:  0
 
   Bight_Rarab:
-    id:         4085
     species:    rabbit
     skill_list: rabbit
     attributes:
@@ -89,7 +86,6 @@ templates:
     content: abyssea
 
   Bismarck:
-    id:         4669
     species:    pteraketo
     type:       [notorious]
     skill_list: pteraketos
@@ -118,7 +114,6 @@ templates:
         mp: 9999
 
   Camelopard:
-    id:         5136
     species:    dhalmel
     skill_list: dhalmel
     attributes:
@@ -150,7 +145,6 @@ templates:
     content: abyssea
 
   Catoblepas:
-    id:         660
     species:    dhalmel
     skill_list: dhalmel
     attributes:
@@ -183,7 +177,6 @@ templates:
         giant_femur:           0
 
   Coastal_Opo-opo:
-    id:         751
     species:    opo_opo
     skill_list: opo_opo
     attributes:
@@ -216,7 +209,6 @@ templates:
         bunch_of_pamamas: 0
 
   Coralline_Uragnite:
-    id:         793
     species:    uragnite
     skill_list: uragnite
     attributes:
@@ -243,7 +235,6 @@ templates:
           item:   uragnite_shell
 
   Dalham:
-    id:         895
     species:    sea_monk
     type:       [notorious]
     skill_list: sea_monk
@@ -268,7 +259,6 @@ templates:
         hp: 14000
 
   Eft:
-    id:         1181
     species:    eft
     skill_list: eft
     attributes:
@@ -300,7 +290,6 @@ templates:
         eft_skin:   0
 
   Ghost_Crab_fished:
-    id:           1516
     display_name: Ghost_Crab
     species:      crab
     type:         [fished]
@@ -332,7 +321,6 @@ templates:
       steal: chunk_of_rock_salt
 
   Goblin_Pathfinder:
-    id:         1694
     species:    goblin
     skill_list: goblin
     attributes:
@@ -369,7 +357,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Shaman:
-    id:         1710
     species:    goblin
     spell_list: beastmen_blm
     skill_list: goblin
@@ -405,7 +392,6 @@ templates:
         goblin_mushpot:            0
 
   Goblins_Rarab:
-    id:         1731
     species:    rabbit
     skill_list: cure_rabbit
     attributes:
@@ -425,7 +411,6 @@ templates:
         type: [scripted]
 
   Greater_Pugil_fished:
-    id:           5868
     display_name: Greater_Pugil
     species:      pugil
     type:         [fished]
@@ -446,7 +431,6 @@ templates:
         type: [scripted]
 
   Grindylow:
-    id:         1817
     species:    crab
     type:       [fished]
     skill_list: crab_3
@@ -476,7 +460,6 @@ templates:
       steal: chunk_of_rock_salt
 
   Hobgoblin_Alastor:
-    id:         1968
     species:    armored_goblin
     spell_list: beastmen_drk
     skill_list: goblin
@@ -496,7 +479,6 @@ templates:
         respawn: 300
 
   Hobgoblin_Angler:
-    id:         1969
     species:    goblin
     skill_list: goblin
     attributes:
@@ -514,7 +496,6 @@ templates:
         respawn: 300
 
   Hobgoblin_Animalier:
-    id:         1970
     species:    goblin
     skill_list: goblin
     attributes:
@@ -547,7 +528,6 @@ templates:
         goblin_mushpot:            0
 
   Hobgoblin_Blagger:
-    id:         1973
     species:    goblin
     skill_list: goblin
     attributes:
@@ -566,7 +546,6 @@ templates:
         respawn: 300
 
   Hobgoblin_Fascinator:
-    id:         1975
     species:    goblin
     spell_list: beastmen_blm
     skill_list: goblin
@@ -600,7 +579,6 @@ templates:
         goblin_mushpot:            0
 
   Hobgoblin_Martialist:
-    id:         1976
     species:    armored_goblin
     skill_list: goblin
     attributes:
@@ -632,7 +610,6 @@ templates:
         goblin_mushpot:            0
 
   Hobgoblin_Physician:
-    id:         1977
     species:    goblin
     spell_list: beastmen_whm
     skill_list: goblin
@@ -652,7 +629,6 @@ templates:
         respawn: 300
 
   Hobgoblin_Toreador:
-    id:         1981
     species:    goblin
     spell_list: beastmen_rdm
     skill_list: goblin
@@ -684,7 +660,6 @@ templates:
         goblin_mushpot:            0
 
   Hobgoblin_Venerer:
-    id:         1982
     species:    goblin
     skill_list: goblin
     attributes:
@@ -719,7 +694,6 @@ templates:
         goblin_mushpot:            0
 
   Hypnos_Eft:
-    id:         6172
     species:    eft
     skill_list: eft
     attributes:
@@ -750,7 +724,6 @@ templates:
     content: abyssea
 
   Ignis_Fatuus_Bibiki_Bay:
-    id:           7338
     display_name: Ignis_Fatuus
     species:      bomb
     skill_list:   bomb_cop
@@ -780,7 +753,6 @@ templates:
         pinch_of_bomb_ash: 0
 
   Intuila:
-    id:         6810
     species:    eft
     type:       [notorious]
     skill_list: eft
@@ -801,7 +773,6 @@ templates:
         type: [scripted]
 
   Intulo:
-    id:         2083
     species:    eft
     type:       [notorious]
     skill_list: eft
@@ -836,7 +807,6 @@ templates:
       steal: lizard_egg
 
   Island_Rarab:
-    id:         2107
     species:    onyx_rabbit
     skill_list: cure_rabbit
     attributes:
@@ -865,7 +835,6 @@ templates:
         slice_of_hare_meat: 0
 
   Jagil:
-    id:         2128
     species:    pugil
     skill_list: jagil
     attributes:
@@ -892,7 +861,6 @@ templates:
         handful_of_fish_scales:  0
 
   Kraken:
-    id:         2286
     species:    sea_monk
     skill_list: sea_monk
     attributes:
@@ -921,7 +889,6 @@ templates:
         seashell: 0
 
   Kraken_fished:
-    id:           6029
     display_name: Kraken
     species:      sea_monk
     type:         [fished]
@@ -950,7 +917,6 @@ templates:
         seashell: 0
 
   Lancet_Jagil:
-    id:         2371
     species:    pugil
     type:       [notorious, fished]
     skill_list: jagil
@@ -975,7 +941,6 @@ templates:
       steal: handful_of_fish_scales
 
   Locus_Bight_Rarab:
-    id:         7062
     species:    rabbit
     skill_list: rabbit
     attributes:
@@ -1010,7 +975,6 @@ templates:
     content: rov
 
   Locus_Camelopard:
-    id:         7063
     species:    dhalmel
     skill_list: dhalmel
     attributes:
@@ -1048,7 +1012,6 @@ templates:
     content: rov
 
   Locus_Fiddler_Crab:
-    id:         7357
     species:    crab
     type:       [fished]
     skill_list: crab_3
@@ -1076,7 +1039,6 @@ templates:
     content: rov
 
   Locus_Ghost_Crab:
-    id:         7061
     species:    crab
     skill_list: crab_3
     attributes:
@@ -1109,7 +1071,6 @@ templates:
     content: rov
 
   Locus_Hypnos_Eft:
-    id:         7064
     species:    eft
     skill_list: eft
     attributes:
@@ -1146,7 +1107,6 @@ templates:
     content: rov
 
   Marine_Dhalmel:
-    id:         2565
     species:    dhalmel
     skill_list: dhalmel
     attributes:
@@ -1183,7 +1143,6 @@ templates:
         giant_femur:           0
 
   Peerifool:
-    id:         3111
     species:    korrigan
     type:       [notorious]
     skill_list: mandragora
@@ -1211,7 +1170,6 @@ templates:
         base_damage_multiplier: 166
 
   Primordial_Pugil:
-    id:         4733
     species:    pugil
     type:       [notorious]
     skill_list: pugil
@@ -1231,7 +1189,6 @@ templates:
         type: [scripted]
 
   Raven:
-    id:         3330
     species:    bird
     skill_list: bird_expansion
     attributes:
@@ -1261,7 +1218,6 @@ templates:
         bird_egg:     0
 
   Rohemolipaud:
-    id:      3384
     species: elvaan
     type:    [notorious]
     attributes:
@@ -1292,7 +1248,6 @@ templates:
         type: [scripted]
 
   Serra:
-    id:         3551
     species:    pugil
     type:       [notorious]
     skill_list: jagil
@@ -1323,7 +1278,6 @@ templates:
           item:   shall_shell
 
   Shankha:
-    id:      5875
     species: uragnite
     type:    [notorious]
     skills:
@@ -1355,7 +1309,6 @@ templates:
     content: wotg
 
   Shen:
-    id:         3591
     species:    uragnite
     type:       [notorious]
     spell_list: default_no_buff
@@ -1386,7 +1339,6 @@ templates:
           item:   reverend_mail
 
   Shens_Filtrate:
-    id:         3592
     species:    water_elemental
     type:       [notorious]
     spell_list: default_no_buff
@@ -1409,7 +1361,6 @@ templates:
         hp: 2300
 
   Splacknuck:
-    id:         5762
     species:    eft
     type:       [notorious]
     skill_list: splacknuck
@@ -1440,7 +1391,6 @@ templates:
     content: wotg
 
   Tartarus_Eft:
-    id:         3848
     species:    eft
     skill_list: eft
     attributes:
@@ -1472,7 +1422,6 @@ templates:
         eft_skin:   0
 
   Teine_Sith:
-    id:         3860
     species:    bomb
     skill_list: bomb_cop
     attributes:
@@ -1493,7 +1442,6 @@ templates:
         type:    [fog]
 
   Toucan:
-    id:         3980
     species:    bird
     skill_list: bird_expansion
     attributes:
@@ -1519,7 +1467,6 @@ templates:
         bird_egg:     0
 
   Tragopan:
-    id:         3984
     species:    bird
     skill_list: bird_expansion
     attributes:
@@ -1549,7 +1496,6 @@ templates:
         bird_egg:     0
 
   Tropical_Rarab:
-    id:         4040
     species:    rabbit
     skill_list: cure_rabbit
     attributes:
@@ -1578,7 +1524,6 @@ templates:
         slice_of_hare_meat: 0
 
   Viscous_Clot:
-    id:         4240
     species:    clot
     skill_list: clot
     attributes:

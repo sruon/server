@@ -3,7 +3,6 @@
 templates:
 
   Sempurne:
-    id:         4914
     species:    shinryu
     type:       [notorious]
     skill_list: shinryu

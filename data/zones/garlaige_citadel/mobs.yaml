@@ -3,7 +3,6 @@
 templates:
 
   Acid_Grease:
-    id:         38
     species:    slime
     skill_list: slime_2
     attributes:
@@ -34,7 +33,6 @@ templates:
         vial_of_slime_oil: 0
 
   Bhuta:
-    id:         407
     species:    ghost
     spell_list: undead
     skill_list: ghost
@@ -66,7 +64,6 @@ templates:
         square_of_cotton_cloth: 0
 
   Borer_Beetle:
-    id:         512
     species:    beetle
     skill_list: beetle
     attributes:
@@ -100,7 +97,6 @@ templates:
         beetle_jaw:   0
 
   Chamber_Beetle:
-    id:         689
     species:    beetle
     skill_list: beetle
     attributes:
@@ -135,7 +131,6 @@ templates:
         beetle_jaw:   0
 
   Chandelier:
-    id:         692
     species:    bomb
     type:       [notorious]
     skill_list: bomb
@@ -162,7 +157,6 @@ templates:
           item:   lump_of_chandelier_coal
 
   Citadel_Bats:
-    id:         731
     species:    flock_bat
     skill_list: bats
     attributes:
@@ -194,7 +188,6 @@ templates:
         bat_wing: 0
 
   Clockwork_Pod_GC:
-    id:         6596
     species:    magic_pot
     spell_list: magicpot
     skill_list: magic_pot
@@ -226,7 +219,6 @@ templates:
         magic_pot_shard: 0
 
   Demonic_Weapon:
-    id:         980
     species:    evil_weapon
     skill_list: evil_weapon
     attributes:
@@ -246,7 +238,6 @@ templates:
         respawn: 300
 
   Donjon_Bat:
-    id:         6463
     species:    bat
     skill_list: bat
     attributes:
@@ -273,7 +264,6 @@ templates:
     content: abyssea
 
   Droma_GC:
-    id:         6597
     species:    magic_pot
     spell_list: magicpot
     skill_list: magic_pot
@@ -306,7 +296,6 @@ templates:
         magic_pot_shard: 0
 
   Earth_Elemental:
-    id:         1160
     species:    earth_elemental
     spell_list: elemental_earth
     attributes:
@@ -338,7 +327,6 @@ templates:
           item:   earth_cluster
 
   Explosure:
-    id:         1275
     species:    bomb
     skill_list: bomb
     attributes:
@@ -366,7 +354,6 @@ templates:
         pinch_of_bomb_ash: 0
 
   Fallen_Evacuee_blm:
-    id:         1283
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -401,7 +388,6 @@ templates:
         bone_chip: 0
 
   Fallen_Evacuee_war:
-    id:         6544
     species:    skeleton
     skill_list: skeleton
     attributes:
@@ -434,7 +420,6 @@ templates:
         bone_chip: 0
 
   Fallen_Mage:
-    id:         1288
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -466,7 +451,6 @@ templates:
         bone_chip: 0
 
   Fallen_Major:
-    id:         1289
     species:    skeleton
     skill_list: skeleton
     attributes:
@@ -492,7 +476,6 @@ templates:
         bone_chip: 0
 
   Fallen_Officer_blm:
-    id:         1290
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -528,7 +511,6 @@ templates:
         bone_chip: 0
 
   Fallen_Officer_war:
-    id:         6547
     species:    skeleton
     skill_list: skeleton
     attributes:
@@ -562,7 +544,6 @@ templates:
         bone_chip: 0
 
   Fallen_Soldier_blm:
-    id:         1291
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -598,7 +579,6 @@ templates:
         bone_chip: 0
 
   Fallen_Soldier_war:
-    id:         6548
     species:    skeleton
     skill_list: skeleton
     attributes:
@@ -632,7 +612,6 @@ templates:
         bone_chip: 0
 
   Fetid_Flesh:
-    id:         1328
     species:    doomed
     skill_list: doomed
     attributes:
@@ -663,7 +642,6 @@ templates:
         undead_skin: 0
 
   Fortalice_Bats:
-    id:         6425
     species:    flock_bat
     skill_list: bats
     attributes:
@@ -689,7 +667,6 @@ templates:
     content: abyssea
 
   Frogamander:
-    id:         5888
     species:    doomed
     type:       [notorious]
     skill_list: doomed
@@ -723,7 +700,6 @@ templates:
     content: wotg
 
   Funnel_Bats_GC:
-    id:         6424
     species:    flock_bat
     skill_list: bats
     attributes:
@@ -757,7 +733,6 @@ templates:
         bat_wing: 0
 
   Guardian_Statue:
-    id:         1831
     species:    doll
     type:       [notorious]
     skill_list: doll_3
@@ -784,7 +759,6 @@ templates:
           item:   nail_puller
 
   Hazmat:
-    id:      5767
     species: bomb
     type:    [notorious]
     # Bomb_Queen / Big Bomb / Friars Lantern
@@ -820,7 +794,6 @@ templates:
     content: wotg
 
   Hellmine:
-    id:         1922
     species:    bomb
     skill_list: bomb
     attributes:
@@ -844,7 +817,6 @@ templates:
           item:   garlaige_coffer_key
 
   Hovering_Hotpot:
-    id:         5841
     species:    magic_pot
     type:       [notorious]
     spell_list: magicpot
@@ -877,7 +849,6 @@ templates:
     content: wotg
 
   Kaboom:
-    id:         6588
     species:    bomb
     skill_list: bomb
     attributes:
@@ -905,7 +876,6 @@ templates:
     content: abyssea
 
   Light_Elemental_SA:
-    id:           5531
     display_name: Light_Elemental
     species:      light_elemental
     type:         [notorious]
@@ -935,7 +905,6 @@ templates:
           item:   light_cluster
 
   Magic_Jug:
-    id:         2478
     species:    magic_pot
     spell_list: magicpot
     skill_list: magic_pot
@@ -966,7 +935,6 @@ templates:
         magic_pot_shard: 0
 
   Mephitas:
-    id:         6891
     species:    scorpion
     type:       [notorious]
     skill_list: scorpion
@@ -991,7 +959,6 @@ templates:
         type: [scripted]
 
   Mimic:
-    id:         2664
     species:    mimic
     type:       [notorious]
     skill_list: mimic
@@ -1023,7 +990,6 @@ templates:
           item:   garlaige_coffer_key
 
   Oil_Spill:
-    id:         2958
     species:    slime
     skill_list: slime_2
     attributes:
@@ -1050,7 +1016,6 @@ templates:
         vial_of_slime_oil: 0
 
   Old_Two-Wings:
-    id:         2968
     species:    bat
     type:       [notorious]
     skill_list: bat
@@ -1081,7 +1046,6 @@ templates:
           item:   bat_cape
 
   Over_Weapon:
-    id:         3078
     species:    evil_weapon
     skill_list: evil_weapon
     attributes:
@@ -1105,7 +1069,6 @@ templates:
           item:   garlaige_coffer_key
 
   Puroboros_EN_GC:
-    id:         6589
     species:    bomb
     skill_list: bomb
     attributes:
@@ -1131,7 +1094,6 @@ templates:
         pinch_of_bomb_ash: 0
 
   Revenant_NGS_EN_GC:
-    id:         6511
     species:    ghost
     spell_list: undead
     skill_list: ghost
@@ -1162,7 +1124,6 @@ templates:
         square_of_silk_cloth: 0
 
   Roly-Poly:
-    id:         5147
     species:    flan
     type:       [notorious]
     spell_list: beastmen_whm
@@ -1192,7 +1153,6 @@ templates:
         mp: 9999
 
   Serket:
-    id:         3549
     species:    great_scorpion
     type:       [notorious]
     spell_list: serket
@@ -1238,7 +1198,6 @@ templates:
           item:   triple_dagger
 
   Siege_Bat:
-    id:         3619
     species:    bat
     skill_list: bat
     attributes:
@@ -1270,7 +1229,6 @@ templates:
         bat_wing: 0
 
   Skewer_Sam:
-    id:         3648
     species:    cockatrice
     type:       [notorious]
     skill_list: cockatrice
@@ -1305,7 +1263,6 @@ templates:
       steal: giant_bird_feather
 
   Tainted_Flesh_GC:
-    id:         6484
     species:    doomed
     skill_list: doomed
     attributes:
@@ -1335,7 +1292,6 @@ templates:
         undead_skin: 0
 
   Thunder_Elemental:
-    id:         3912
     species:    thunder_elemental
     spell_list: elemental_thunder
     attributes:
@@ -1369,7 +1325,6 @@ templates:
           item:   garlaige_chest_key
 
   Vault_Weapon:
-    id:         4207
     species:    evil_weapon
     spell_list: evilweapon
     skill_list: evil_weapon
@@ -1395,7 +1350,6 @@ templates:
           item:   garlaige_coffer_key
 
   Warden_Beetle:
-    id:         6072
     species:    beetle
     skill_list: beetle
     attributes:
@@ -1428,7 +1382,6 @@ templates:
     content: abyssea
 
   Wingrats_GC:
-    id:         6439
     species:    flock_bat
     skill_list: bats
     attributes:
@@ -1458,7 +1411,6 @@ templates:
         bat_wing: 0
 
   Wraith:
-    id:         4379
     species:    ghost
     spell_list: undead
     skill_list: ghost

@@ -3,7 +3,6 @@
 templates:
 
   Archaic_Chest:
-    id:         217
     species:    mimic
     skill_list: mimic
     attributes:
@@ -28,7 +27,6 @@ templates:
           item:   cyan_chip
 
   Avalanche:
-    id:         292
     species:    snoll
     skill_list: snoll
     attributes:
@@ -51,7 +49,6 @@ templates:
           item:   snoll_arm
 
   Blubber_Eyes_PX:
-    id:         6386
     species:    hecteye
     spell_list: hecteyes
     skill_list: hecteyes_expansion
@@ -82,7 +79,6 @@ templates:
         hecteyes_eye: 0
 
   Camazotz_PX:
-    id:         614
     species:    bat
     skill_list: bat_cop
     attributes:
@@ -115,7 +111,6 @@ templates:
         bat_wing: 0
 
   Cryptonberry_Cutter:
-    id:         849
     species:    tonberry
     spell_list: beastmen_nin
     skill_list: cryptonberry_cop
@@ -158,7 +153,6 @@ templates:
         bag_of_poison_flour:  0
 
   Cryptonberry_Harrier:
-    id:         852
     species:    tonberry
     spells:     [fire_spirit, water_spirit, light_spirit]
     skill_list: cryptonberry_cop
@@ -195,7 +189,6 @@ templates:
         bag_of_poison_flour:  0
 
   Cryptonberry_Plaguer:
-    id:         854
     species:    cryptonberry
     spell_list: beastmen_blm
     skill_list: cryptonberry_cop
@@ -232,7 +225,6 @@ templates:
         bag_of_poison_flour:  0
 
   Cryptonberry_Stalker:
-    id:         856
     species:    tonberry
     skill_list: cryptonberry_cop
     attributes:
@@ -271,7 +263,6 @@ templates:
         bag_of_poison_flour:  0
 
   Dark_Elemental:
-    id:         913
     species:    dark_elemental
     spell_list: elemental_dark
     attributes:
@@ -303,7 +294,6 @@ templates:
           item:   dark_cluster
 
   Demonic_Millstone:
-    id:         975
     species:    magic_pot
     spell_list: magicpot
     skill_list: magic_pot
@@ -332,7 +322,6 @@ templates:
         magic_pot_shard: 0
 
   Dire_Bat_PsoXja:
-    id:           7318
     display_name: Dire_Bat
     species:      bat
     skill_list:   bat_cop
@@ -365,7 +354,6 @@ templates:
         bat_wing: 0
 
   Diremite:
-    id:         1040
     species:    diremite
     skill_list: diremite
     attributes:
@@ -401,7 +389,6 @@ templates:
         spool_of_bloodthread:   0
 
   Diremite_Assaulter:
-    id:         1041
     species:    diremite
     skill_list: diremite
     attributes:
@@ -435,7 +422,6 @@ templates:
         spool_of_bloodthread:   0
 
   Diremite_Dominator:
-    id:         1042
     species:    diremite
     skill_list: diremite
     attributes:
@@ -469,7 +455,6 @@ templates:
         spool_of_bloodthread:   0
 
   Diremite_Stalker:
-    id:         1043
     species:    diremite
     skill_list: diremite
     attributes:
@@ -500,7 +485,6 @@ templates:
       steal: vial_of_fiend_blood
 
   Frost_Lizard:
-    id:         1432
     species:    snow_lizard
     skill_list: ice_lizard
     attributes:
@@ -532,7 +516,6 @@ templates:
         lizard_egg:  0
 
   Gargoyle-Iota:
-    id:         1464
     species:    gargoyles
     type:       [notorious]
     spell_list: beastmen_pld
@@ -555,7 +538,6 @@ templates:
         type: [scripted]
 
   Gargoyle-Kappa:
-    id:         1465
     species:    gargoyles
     type:       [notorious]
     spell_list: beastmen_pld
@@ -578,7 +560,6 @@ templates:
         type: [scripted]
 
   Gargoyle-Lambda:
-    id:         1466
     species:    gargoyles
     type:       [notorious]
     spell_list: beastmen_pld
@@ -601,7 +582,6 @@ templates:
         type: [scripted]
 
   Gargoyle-Mu:
-    id:         1467
     species:    gargoyles
     type:       [notorious]
     spell_list: beastmen_pld
@@ -624,7 +604,6 @@ templates:
         type: [scripted]
 
   Gargoyle_1463:
-    id:           1463
     display_name: Gargoyle
     species:      gargoyles
     skill_list:   doll_3
@@ -653,7 +632,6 @@ templates:
           item:   vial_of_mercury
 
   Gargoyle_5158:
-    id:           5158
     display_name: Gargoyle
     species:      doll
     type:         [notorious, event]
@@ -678,7 +656,6 @@ templates:
         hp: 2700
 
   Gargoyle_5158_10:
-    id:           5158
     display_name: Gargoyle
     species:      doll
     type:         [notorious, event]
@@ -703,7 +680,6 @@ templates:
         hp: 3600
 
   Gargoyle_5158_11:
-    id:           5158
     display_name: Gargoyle
     species:      doll
     type:         [notorious, event]
@@ -728,7 +704,6 @@ templates:
         hp: 3700
 
   Gargoyle_5158_12:
-    id:           5158
     display_name: Gargoyle
     species:      doll
     type:         [notorious, event]
@@ -753,7 +728,6 @@ templates:
         hp: 3800
 
   Gargoyle_5158_13:
-    id:           5158
     display_name: Gargoyle
     species:      doll
     type:         [notorious, event]
@@ -778,7 +752,6 @@ templates:
         hp: 3900
 
   Gargoyle_5158_14:
-    id:           5158
     display_name: Gargoyle
     species:      doll
     type:         [notorious, event]
@@ -803,7 +776,6 @@ templates:
         hp: 4000
 
   Gargoyle_5158_15:
-    id:           5158
     display_name: Gargoyle
     species:      doll
     type:         [notorious, event]
@@ -828,7 +800,6 @@ templates:
         hp: 4100
 
   Gargoyle_5158_16:
-    id:           5158
     display_name: Gargoyle
     species:      doll
     type:         [notorious, event]
@@ -853,7 +824,6 @@ templates:
         hp: 4200
 
   Gargoyle_5158_2:
-    id:           5158
     display_name: Gargoyle
     species:      doll
     type:         [notorious, event]
@@ -878,7 +848,6 @@ templates:
         hp: 2800
 
   Gargoyle_5158_3:
-    id:           5158
     display_name: Gargoyle
     species:      doll
     type:         [notorious, event]
@@ -903,7 +872,6 @@ templates:
         hp: 2900
 
   Gargoyle_5158_4:
-    id:           5158
     display_name: Gargoyle
     species:      doll
     type:         [notorious, event]
@@ -928,7 +896,6 @@ templates:
         hp: 3000
 
   Gargoyle_5158_5:
-    id:           5158
     display_name: Gargoyle
     species:      doll
     type:         [notorious, event]
@@ -953,7 +920,6 @@ templates:
         hp: 3100
 
   Gargoyle_5158_6:
-    id:           5158
     display_name: Gargoyle
     species:      doll
     type:         [notorious, event]
@@ -978,7 +944,6 @@ templates:
         hp: 3200
 
   Gargoyle_5158_7:
-    id:           5158
     display_name: Gargoyle
     species:      doll
     type:         [notorious, event]
@@ -1003,7 +968,6 @@ templates:
         hp: 3300
 
   Gargoyle_5158_8:
-    id:           5158
     display_name: Gargoyle
     species:      doll
     type:         [notorious, event]
@@ -1028,7 +992,6 @@ templates:
         hp: 3400
 
   Gargoyle_5158_9:
-    id:           5158
     display_name: Gargoyle
     species:      doll
     type:         [notorious, event]
@@ -1053,7 +1016,6 @@ templates:
         hp: 3500
 
   Gazer_PX:
-    id:         6387
     species:    hecteye
     spell_list: hecteyes
     skill_list: hecteyes_expansion
@@ -1082,7 +1044,6 @@ templates:
         hecteyes_eye: 0
 
   Goblin_Alchemist:
-    id:         1634
     species:    goblin
     spell_list: beastmen_whm
     skill_list: goblin
@@ -1126,7 +1087,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Bandit:
-    id:         1637
     species:    goblin
     skill_list: goblin
     attributes:
@@ -1161,7 +1121,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Bouncer:
-    id:         1641
     species:    goblin
     skill_list: goblin
     attributes:
@@ -1195,7 +1154,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Enchanter:
-    id:         1654
     species:    goblin
     spell_list: beastmen_rdm
     skill_list: goblin
@@ -1237,7 +1195,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Hunter:
-    id:         1677
     species:    goblin
     skill_list: goblin
     attributes:
@@ -1272,7 +1229,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Jeweler:
-    id:         1679
     species:    goblin
     skill_list: goblin
     attributes:
@@ -1311,7 +1267,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Mercenary:
-    id:         1687
     species:    armored_goblin
     skill_list: goblin
     attributes:
@@ -1347,7 +1302,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Veterinarian:
-    id:         1742
     species:    goblin
     skill_list: goblin
     attributes:
@@ -1384,7 +1338,6 @@ templates:
         goblin_mushpot:            0
 
   Goblins_Bat_PsoXja:
-    id:           7324
     display_name: Goblins_Bat
     species:      bat
     skill_list:   bat_cop
@@ -1405,7 +1358,6 @@ templates:
         type: [scripted]
 
   Golden-Tongued_Culberry:
-    id:         1750
     species:    tonberry
     type:       [notorious]
     spell_list: default_no_buff
@@ -1434,7 +1386,6 @@ templates:
         mp: 30000
 
   Gyre-Carlin_PX:
-    id:           6963
     display_name: Gyre-Carlin
     species:      diremite
     type:         [notorious]
@@ -1470,7 +1421,6 @@ templates:
           item:   bottle_of_avatar_blood
 
   Ice_Elemental:
-    id:         2043
     species:    ice_elemental
     spell_list: elemental_ice
     attributes:
@@ -1502,7 +1452,6 @@ templates:
           item:   ice_cluster
 
   Labyrinth_Lizard_PX:
-    id:           5548
     display_name: Labyrinth_Lizard
     species:      hill_lizard
     skill_list:   ice_lizard
@@ -1537,7 +1486,6 @@ templates:
         lizard_egg:  0
 
   Magic_Millstone:
-    id:         2479
     species:    magic_pot
     spell_list: magicpot
     skill_list: magic_pot
@@ -1567,7 +1515,6 @@ templates:
         magic_pot_shard: 0
 
   Maledict_Millstone:
-    id:         2495
     species:    magic_pot
     spell_list: magicpot
     skill_list: magic_pot
@@ -1598,7 +1545,6 @@ templates:
         magic_pot_shard: 0
 
   Maze_Lizard:
-    id:         5547
     species:    snow_lizard
     skill_list: ice_lizard
     attributes:
@@ -1629,7 +1575,6 @@ templates:
         lizard_egg:  0
 
   Million_Eyes_PX:
-    id:         6389
     species:    hecteye
     spell_list: hecteyes
     skill_list: hecteyes_expansion
@@ -1659,7 +1604,6 @@ templates:
         hecteyes_eye: 0
 
   Morozko:
-    id:         2750
     species:    snoll
     skill_list: snoll
     attributes:
@@ -1682,7 +1626,6 @@ templates:
           item:   snoll_arm
 
   Nunyunuwi:
-    id:         2922
     species:    golem
     type:       [notorious]
     skill_list: golem
@@ -1711,7 +1654,6 @@ templates:
         base_damage_multiplier: 150
 
   Purgatory_Bat_PsoXja:
-    id:           7329
     display_name: Purgatory_Bat
     species:      bat
     skill_list:   bat_cop
@@ -1745,7 +1687,6 @@ templates:
         bat_wing: 0
 
   Snoll:
-    id:         3683
     species:    snoll
     skill_list: snoll
     attributes:
@@ -1770,7 +1711,6 @@ templates:
         snoll_arm: 0
 
   Snow_Lizard:
-    id:         3689
     species:    snow_lizard
     skill_list: ice_lizard
     attributes:
@@ -1802,7 +1742,6 @@ templates:
         lizard_egg:  0
 
   Snowball:
-    id:         3685
     species:    snoll
     skill_list: snoll
     attributes:
@@ -1829,7 +1768,6 @@ templates:
         snoll_arm: 0
 
   Thousand_Eyes_PX:
-    id:         3900
     species:    hecteye
     spell_list: hecteyes
     skill_list: hecteyes_expansion
@@ -1861,7 +1799,6 @@ templates:
         hecteyes_eye: 0
 
   Tonberrys_Elemental:
-    id:         3971
     species:    fire_elemental
     type:       [called]
     spell_list: beastmen_blm
@@ -1884,7 +1821,6 @@ templates:
         type: [scripted]
 
   Treasure_Chest:
-    id:         3992
     species:    mimic
     skill_list: mimic
     attributes:
@@ -1905,7 +1841,6 @@ templates:
         type: [scripted]
 
   Vampire_Bat_PsoXja:
-    id:           7335
     display_name: Vampire_Bat
     species:      bat
     skill_list:   bat_cop

@@ -3,7 +3,6 @@
 templates:
 
   Abject_Acuex:
-    id:      8106
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -22,7 +21,6 @@ templates:
         type: [scripted]
 
   Abject_Hecteyes:
-    id:      8107
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -41,7 +39,6 @@ templates:
         type: [scripted]
 
   Abject_Leech:
-    id:      8108
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -60,7 +57,6 @@ templates:
         type: [scripted]
 
   Abject_Obdella:
-    id:      8109
     species: obdella
     type:    [battlefield]
     attributes:
@@ -79,7 +75,6 @@ templates:
         type: [scripted]
 
   Aita:
-    id:      8110
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -98,7 +93,6 @@ templates:
         type: [scripted]
 
   Aminon:
-    id:      8111
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -117,7 +111,6 @@ templates:
         type: [scripted]
 
   Biune_Air_Elemental:
-    id:      8112
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -136,7 +129,6 @@ templates:
         type: [scripted]
 
   Biune_Dark_Elemental:
-    id:      8113
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -155,7 +147,6 @@ templates:
         type: [scripted]
 
   Biune_Earth_Elemental:
-    id:      8114
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -174,7 +165,6 @@ templates:
         type: [scripted]
 
   Biune_Fire_Elemental:
-    id:      8115
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -193,7 +183,6 @@ templates:
         type: [scripted]
 
   Biune_Ice_Elemental:
-    id:      8116
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -212,7 +201,6 @@ templates:
         type: [scripted]
 
   Biune_Light_Elemental:
-    id:      8117
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -231,7 +219,6 @@ templates:
         type: [scripted]
 
   Biune_Porxie:
-    id:      8118
     species: porxie
     type:    [battlefield]
     attributes:
@@ -250,7 +237,6 @@ templates:
         type: [scripted]
 
   Biune_Thunder_Elemental:
-    id:      8119
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -269,7 +255,6 @@ templates:
         type: [scripted]
 
   Biune_Umbril:
-    id:      8120
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -288,7 +273,6 @@ templates:
         type: [scripted]
 
   Biune_Water_Elemental:
-    id:      8121
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -307,7 +291,6 @@ templates:
         type: [scripted]
 
   Cachaemic_Bhoot:
-    id:      8122
     species: bhoot
     type:    [battlefield]
     attributes:
@@ -326,7 +309,6 @@ templates:
         type: [scripted]
 
   Cachaemic_Corse:
-    id:      8123
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -345,7 +327,6 @@ templates:
         type: [scripted]
 
   Cachaemic_Ghost:
-    id:      8124
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -364,7 +345,6 @@ templates:
         type: [scripted]
 
   Cachaemic_Ghoul:
-    id:      8125
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -383,7 +363,6 @@ templates:
         type: [scripted]
 
   Cachaemic_Skeleton:
-    id:      8126
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -402,7 +381,6 @@ templates:
         type: [scripted]
 
   Degei:
-    id:      8127
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -421,7 +399,6 @@ templates:
         type: [scripted]
 
   Demisang_Black_Mage:
-    id:      8128
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -440,7 +417,6 @@ templates:
         type: [scripted]
 
   Demisang_Deleterious:
-    id:      8129
     species: fomor
     type:    [battlefield]
     attributes:
@@ -459,7 +435,6 @@ templates:
         type: [scripted]
 
   Demisang_Monk:
-    id:      8130
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -478,7 +453,6 @@ templates:
         type: [scripted]
 
   Demisang_Red_Mage:
-    id:      8131
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -497,7 +471,6 @@ templates:
         type: [scripted]
 
   Demisang_Thief:
-    id:      8132
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -516,7 +489,6 @@ templates:
         type: [scripted]
 
   Demisang_Warrior:
-    id:      8133
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -535,7 +507,6 @@ templates:
         type: [scripted]
 
   Demisang_White_Mage:
-    id:      8134
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -554,7 +525,6 @@ templates:
         type: [scripted]
 
   Dhartok:
-    id:      8135
     species: plovid
     type:    [battlefield]
     attributes:
@@ -573,7 +543,6 @@ templates:
         type: [scripted]
 
   Dinky_Beetle:
-    id:      7654
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -592,7 +561,6 @@ templates:
         type: [scripted]
 
   Dinky_Funguar:
-    id:      7655
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -611,7 +579,6 @@ templates:
         type: [scripted]
 
   Dinky_Spider:
-    id:      7656
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -630,7 +597,6 @@ templates:
         type: [scripted]
 
   Dinky_Worm:
-    id:      7657
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -649,7 +615,6 @@ templates:
         type: [scripted]
 
   Dreyruk:
-    id:      7658
     species: red_wyvern
     type:    [battlefield]
     attributes:
@@ -668,7 +633,6 @@ templates:
         type: [scripted]
 
   Esurient_Botulus:
-    id:      8136
     species: botulus
     type:    [battlefield]
     attributes:
@@ -687,7 +651,6 @@ templates:
         type: [scripted]
 
   Esurient_Flan:
-    id:      8137
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -706,7 +669,6 @@ templates:
         type: [scripted]
 
   Esurient_Slime:
-    id:      8138
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -725,7 +687,6 @@ templates:
         type: [scripted]
 
   Esurient_Slug:
-    id:      8139
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -744,7 +705,6 @@ templates:
         type: [scripted]
 
   Faulty_Mine:
-    id:      7659
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -763,7 +723,6 @@ templates:
         type: [scripted]
 
   Fetid_Baelfyr:
-    id:      8140
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -782,7 +741,6 @@ templates:
         type: [scripted]
 
   Fetid_Byrgen:
-    id:      8141
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -801,7 +759,6 @@ templates:
         type: [scripted]
 
   Fetid_Gefyrst:
-    id:      8142
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -820,7 +777,6 @@ templates:
         type: [scripted]
 
   Fetid_Ixion:
-    id:      8143
     species: monoceros
     type:    [battlefield]
     attributes:
@@ -839,7 +795,6 @@ templates:
         type: [scripted]
 
   Fetid_Ungeweder:
-    id:      8144
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -858,7 +813,6 @@ templates:
         type: [scripted]
 
   Fetid_Veela:
-    id:      8145
     species: veela
     type:    [battlefield]
     attributes:
@@ -877,7 +831,6 @@ templates:
         type: [scripted]
 
   Gartell:
-    id:      8146
     species: macuil
     type:    [battlefield]
     attributes:
@@ -896,7 +849,6 @@ templates:
         type: [scripted]
 
   Ghatjot:
-    id:      8147
     species: plovid
     type:    [battlefield]
     attributes:
@@ -915,7 +867,6 @@ templates:
         type: [scripted]
 
   Gyvewrapped_Dullahan:
-    id:      8148
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -934,7 +885,6 @@ templates:
         type: [scripted]
 
   Gyvewrapped_Hound:
-    id:      8149
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -953,7 +903,6 @@ templates:
         type: [scripted]
 
   Gyvewrapped_Naraka:
-    id:      8150
     species: naraka
     type:    [battlefield]
     attributes:
@@ -972,7 +921,6 @@ templates:
         type: [scripted]
 
   Gyvewrapped_Vampyr:
-    id:      8151
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -991,7 +939,6 @@ templates:
         type: [scripted]
 
   Haughty_Bard:
-    id:      8152
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -1010,7 +957,6 @@ templates:
         type: [scripted]
 
   Haughty_Beastmaster:
-    id:      8153
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -1029,7 +975,6 @@ templates:
         type: [scripted]
 
   Haughty_Dark_Knight:
-    id:      8154
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -1048,7 +993,6 @@ templates:
         type: [scripted]
 
   Haughty_Dragoon:
-    id:      8155
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -1067,7 +1011,6 @@ templates:
         type: [scripted]
 
   Haughty_Ninja:
-    id:      8156
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -1086,7 +1029,6 @@ templates:
         type: [scripted]
 
   Haughty_Paladin:
-    id:      8157
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -1105,7 +1047,6 @@ templates:
         type: [scripted]
 
   Haughty_Ranger:
-    id:      8158
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -1124,7 +1065,6 @@ templates:
         type: [scripted]
 
   Haughty_Samurai:
-    id:      8159
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -1143,7 +1083,6 @@ templates:
         type: [scripted]
 
   Haughty_Tulittia:
-    id:      8160
     species: tulittia
     type:    [battlefield]
     attributes:
@@ -1162,7 +1101,6 @@ templates:
         type: [scripted]
 
   Leshonn:
-    id:      8161
     species: macuil
     type:    [battlefield]
     attributes:
@@ -1181,7 +1119,6 @@ templates:
         type: [scripted]
 
   Malicious_Spire:
-    id:      8162
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -1200,7 +1137,6 @@ templates:
         type: [scripted]
 
   Poison_Mist:
-    id:      8163
     species: unclassified
     type:    [battlefield]
     attributes:
@@ -1219,7 +1155,6 @@ templates:
         type: [scripted]
 
   Skomora:
-    id:      8164
     species: defiant
     type:    [battlefield]
     attributes:
@@ -1238,7 +1173,6 @@ templates:
         type: [scripted]
 
   Triboulex:
-    id:      8165
     species: defiant
     type:    [battlefield]
     attributes:
@@ -1257,7 +1191,6 @@ templates:
         type: [scripted]
 
   Zisurru:
-    id:      8166
     species: unclassified
     type:    [battlefield]
     attributes:

@@ -3,7 +3,6 @@
 templates:
 
   Cogitator:
-    id:         760
     species:    thinker
     type:       [battlefield]
     skill_list: thinker_nm
@@ -28,7 +27,6 @@ templates:
         hp: 2500
 
   Weeper:
-    id:         4317
     species:    weeper
     type:       [battlefield]
     skill_list: weeper
@@ -53,7 +51,6 @@ templates:
         hp: 300
 
   Wreaker:
-    id:         4382
     species:    thinker
     type:       [battlefield]
     skill_list: thinker_nm

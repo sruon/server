@@ -3,7 +3,6 @@
 templates:
 
   Albino_Antlion:
-    id:         81
     species:    antlion
     type:       [notorious, battlefield]
     skill_list: antlion
@@ -23,7 +22,6 @@ templates:
         type: [scripted]
 
   Anguis:
-    id:         142
     species:    zilant
     type:       [notorious, battlefield]
     skill_list: yilbegan
@@ -46,7 +44,6 @@ templates:
         type: [scripted]
 
   Anhanguera:
-    id:         5278
     species:    amphiptere
     type:       [notorious, battlefield]
     roam:       [stealth]
@@ -69,7 +66,6 @@ templates:
         type: [scripted]
 
   Annihilative_Adenium:
-    id:         5280
     species:    mandragora
     type:       [notorious, battlefield]
     skill_list: mandragora
@@ -92,7 +88,6 @@ templates:
         type: [scripted]
 
   Anthracite_Antlion:
-    id:         164
     species:    antlion
     type:       [notorious, battlefield]
     spell_list: beastmen_blm
@@ -115,7 +110,6 @@ templates:
         type: [scripted]
 
   Barra_Edinazu:
-    id:         5296
     species:    behemoth
     type:       [notorious, battlefield]
     skill_list: behemoth
@@ -136,7 +130,6 @@ templates:
         type: [scripted]
 
   Bedraggled_Bale:
-    id:         5277
     species:    adamantoise
     type:       [notorious, battlefield]
     skill_list: adamantoise
@@ -159,7 +152,6 @@ templates:
         type: [scripted]
 
   Begrimed_Bale:
-    id:         5276
     species:    adamantoise
     type:       [notorious, battlefield]
     spell_list: beastmen_blm
@@ -195,7 +187,6 @@ templates:
         type: [scripted]
 
   Berry_Syrup:
-    id:         395
     species:    clot
     type:       [notorious, battlefield]
     skill_list: clot
@@ -233,7 +224,6 @@ templates:
         type: [scripted]
 
   Cait_Sith_Ceithir:
-    id:         609
     species:    cait_sith
     type:       [notorious, battlefield]
     spell_list: beastmen_rdm
@@ -256,7 +246,6 @@ templates:
         mp: 9999
 
   Caldera_Crab:
-    id:         610
     species:    crab
     type:       [notorious, battlefield]
     skill_list: crab_3
@@ -278,7 +267,6 @@ templates:
         type: [scripted]
 
   Canis_Dirus:
-    id:         621
     species:    cerberus
     type:       [notorious, battlefield]
     spell_list: beastmen_drk
@@ -311,7 +299,6 @@ templates:
         type: [scripted]
 
   Coeurl_Mystic:
-    id:         5297
     species:    coeurl
     type:       [notorious, battlefield]
     skill_list: coeurl
@@ -334,7 +321,6 @@ templates:
         type: [scripted]
 
   Coeurl_Prentice:
-    id:         5298
     species:    coeurl
     type:       [notorious, battlefield]
     skill_list: coeurl
@@ -355,7 +341,6 @@ templates:
         type: [scripted]
 
   Coeurl_Tiro:
-    id:         5299
     species:    coeurl
     type:       [notorious, battlefield]
     skill_list: coeurl
@@ -376,7 +361,6 @@ templates:
         type: [scripted]
 
   Cyanic_Crab:
-    id:         878
     species:    crab
     type:       [notorious, battlefield]
     skill_list: crab_3
@@ -397,7 +381,6 @@ templates:
         type: [scripted]
 
   Damask_Crab:
-    id:         897
     species:    crab
     type:       [notorious, battlefield]
     skill_list: crab_3
@@ -418,7 +401,6 @@ templates:
         type: [scripted]
 
   Electrified_Yanthu:
-    id:         5308
     species:    ungeweder
     type:       [notorious, battlefield]
     spell_list: beastmen_rdm
@@ -440,7 +422,6 @@ templates:
         type: [scripted]
 
   Elemental_Gyves:
-    id:      1197
     species: gyre
     type:    [notorious, battlefield]
     attributes:
@@ -456,7 +437,6 @@ templates:
         type: [scripted]
 
   Entombed_Yanthu:
-    id:         5309
     species:    byrgen
     type:       [battlefield]
     spell_list: beastmen_blm
@@ -478,7 +458,6 @@ templates:
         type: [scripted]
 
   Fourth_Spitewarden:
-    id:      1414
     species: humes
     type:    [battlefield]
     attributes:
@@ -491,7 +470,6 @@ templates:
         type: [scripted]
 
   Glaciated_Yanthu:
-    id:         5307
     species:    gefyrst
     type:       [battlefield]
     spell_list: beastmen_rdm
@@ -513,7 +491,6 @@ templates:
         type: [scripted]
 
   GloomScale:
-    id:         5464
     species:    zilant
     type:       [notorious, battlefield]
     skill_list: yilbegan
@@ -536,7 +513,6 @@ templates:
         type: [scripted]
 
   Gloomtalon:
-    id:         5463
     species:    gallu
     type:       [notorious, battlefield]
     skill_list: gallu
@@ -557,7 +533,6 @@ templates:
         type: [scripted]
 
   Grenade_Syrup:
-    id:         1813
     species:    clot
     type:       [notorious, battlefield]
     skill_list: clot
@@ -594,7 +569,6 @@ templates:
         type: [scripted]
 
   Harpimaira:
-    id:         1892
     species:    khimaira
     type:       [notorious, battlefield]
     spell_list: beastmen_rdm
@@ -619,7 +593,6 @@ templates:
         type: [scripted]
 
   Iron_CraniumV1:
-    id:         5287
     species:    iron_giant
     type:       [notorious, battlefield]
     spell_list: beastmen_blm
@@ -642,7 +615,6 @@ templates:
         type: [scripted]
 
   Iron_CraniumV2:
-    id:         5288
     species:    iron_giant
     type:       [notorious, battlefield]
     spell_list: beastmen_blm
@@ -665,7 +637,6 @@ templates:
         type: [scripted]
 
   Ironclad_Harbinger:
-    id:         5289
     species:    iron_giant
     type:       [notorious, battlefield]
     skill_list: iron_giant
@@ -686,7 +657,6 @@ templates:
         type: [scripted]
 
   Ironclad_Vaporizer:
-    id:         5290
     species:    iron_giant
     type:       [notorious, battlefield]
     skill_list: iron_giant
@@ -707,7 +677,6 @@ templates:
         type: [scripted]
 
   Jebutoise:
-    id:         5275
     species:    adamantoise
     type:       [notorious, battlefield]
     spell_list: beastmen_blm
@@ -731,7 +700,6 @@ templates:
         type: [scripted]
 
   Killer_Korrigan:
-    id:         5283
     species:    korrigan
     type:       [notorious, battlefield]
     skill_list: mandragora
@@ -754,7 +722,6 @@ templates:
         type: [scripted]
 
   Lady_Lilith:
-    id:      2316
     species: humes
     type:    [notorious, battlefield]
     skills:
@@ -788,7 +755,6 @@ templates:
         type: [scripted]
 
   Larzos:
-    id:      2378
     species: fomor
     type:    [notorious, battlefield]
     attributes:
@@ -816,7 +782,6 @@ templates:
         type: [scripted]
 
   Leucosia:
-    id:         5292
     species:    harpeia
     type:       [notorious, battlefield]
     spell_list: beastmen_blm
@@ -844,7 +809,6 @@ templates:
         type: [scripted]
 
   Ligeia:
-    id:         5291
     species:    harpeia
     type:       [notorious, battlefield]
     spell_list: beastmen_blm
@@ -872,7 +836,6 @@ templates:
         type: [scripted]
 
   Lilisette:
-    id:         2415
     species:    humes
     type:       [battlefield]
     skill_list: lilisette
@@ -890,7 +853,6 @@ templates:
         type: [scripted]
 
   Lilisette_WoE_2:
-    id:           7294
     display_name: Lilisette
     species:      humes
     type:         [battlefield]
@@ -909,7 +871,6 @@ templates:
         type: [scripted]
 
   Lilith_Ascendant:
-    id:         2416
     species:    humes
     type:       [notorious, battlefield]
     spell_list: beastmen_blm
@@ -947,7 +908,6 @@ templates:
         type: [scripted]
 
   Lunatic_Lycopodium:
-    id:         5282
     species:    mandragora
     type:       [notorious, battlefield]
     skill_list: mandragora
@@ -969,7 +929,6 @@ templates:
         type: [scripted]
 
   Malicious_Magpie:
-    id:         5295
     species:    bird
     type:       [notorious, battlefield]
     skill_list: bird
@@ -991,7 +950,6 @@ templates:
         type: [scripted]
 
   Mingyi:
-    id:         5300
     species:    king
     type:       [notorious, battlefield]
     spell_list: beastmen_blm
@@ -1014,7 +972,6 @@ templates:
         type: [scripted]
 
   Morbid_Molasses:
-    id:         2739
     species:    clot
     type:       [notorious, battlefield]
     skill_list: clot
@@ -1053,7 +1010,6 @@ templates:
         type: [scripted]
 
   Murderous_Mandragora:
-    id:         5284
     species:    mandragora
     type:       [notorious, battlefield]
     skill_list: mandragora
@@ -1075,7 +1031,6 @@ templates:
         type: [scripted]
 
   Myin:
-    id:         5303
     species:    knight
     type:       [notorious, battlefield]
     spell_list: beastmen_rdm
@@ -1115,7 +1070,6 @@ templates:
         type: [scripted]
 
   Myrmeleontide:
-    id:         2786
     species:    antlion
     type:       [notorious, battlefield]
     skill_list: antlion
@@ -1139,7 +1093,6 @@ templates:
         type: [scripted]
 
   Natrix:
-    id:         2812
     species:    hydra
     type:       [notorious, battlefield]
     skill_list: hydra
@@ -1182,7 +1135,6 @@ templates:
         type: [scripted]
 
   Ne:
-    id:         5305
     species:    pawn
     type:       [notorious, battlefield]
     skill_list: caturae
@@ -1222,7 +1174,6 @@ templates:
         type: [scripted]
 
   Pardus:
-    id:         3100
     species:    tiger
     type:       [notorious, battlefield]
     spell_list: beastmen_blm
@@ -1244,7 +1195,6 @@ templates:
         type: [scripted]
 
   Pernicious_Pachypodium:
-    id:         5281
     species:    mandragora
     type:       [notorious, battlefield]
     skill_list: mandragora
@@ -1267,7 +1217,6 @@ templates:
         type: [scripted]
 
   Portia:
-    id:      3189
     species: shadow
     type:    [notorious, battlefield]
     attributes:
@@ -1295,7 +1244,6 @@ templates:
         type: [scripted]
 
   Pteranodon:
-    id:         5279
     species:    amphiptere
     type:       [notorious, battlefield]
     roam:       [stealth]
@@ -1316,7 +1264,6 @@ templates:
         type: [scripted]
 
   Ragelise:
-    id:         3305
     species:    shadow
     type:       [notorious, battlefield]
     spell_list: beastmen_pld
@@ -1342,7 +1289,6 @@ templates:
         type: [scripted]
 
   Raidne:
-    id:         5293
     species:    harpeia
     type:       [notorious, battlefield]
     spell_list: beastmen_blm
@@ -1370,7 +1316,6 @@ templates:
         type: [scripted]
 
   Saltopus:
-    id:         3446
     species:    ajattara
     type:       [notorious, battlefield]
     skill_list: wyvern
@@ -1390,7 +1335,6 @@ templates:
         type: [scripted]
 
   Sanguine_Sapsucker:
-    id:         5294
     species:    bird
     type:       [notorious, battlefield]
     skill_list: bird
@@ -1412,7 +1356,6 @@ templates:
         type: [scripted]
 
   Scorched_Yanthu:
-    id:         5306
     species:    baelfyr
     type:       [notorious, battlefield]
     spell_list: beastmen_rdm
@@ -1434,7 +1377,6 @@ templates:
         type: [scripted]
 
   Sin:
-    id:         5302
     species:    bishop
     type:       [notorious, battlefield]
     spell_list: beastmen_blm
@@ -1457,7 +1399,6 @@ templates:
         type: [scripted]
 
   Sitke:
-    id:         5301
     species:    pawn
     type:       [notorious, battlefield]
     spell_list: beastmen_blm
@@ -1497,7 +1438,6 @@ templates:
         type: [scripted]
 
   Tapana:
-    id:         5286
     species:    naraka
     type:       [notorious, battlefield]
     spell_list: beastmen_blm
@@ -1526,7 +1466,6 @@ templates:
         type: [scripted]
 
   Tapanas_Minion:
-    id:         5285
     species:    skeleton
     type:       [notorious, battlefield]
     skill_list: skeleton
@@ -1547,7 +1486,6 @@ templates:
         type: [scripted]
 
   Varanus:
-    id:      4203
     species: unclassified
     type:    [notorious, battlefield]
     attributes:
@@ -1563,7 +1501,6 @@ templates:
         type: [scripted]
 
   Yahhta:
-    id:         5304
     species:    pawn
     type:       [notorious, battlefield]
     spell_list: beastmen_blm

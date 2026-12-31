@@ -3,7 +3,6 @@
 templates:
 
   Acolnahuacatl:
-    id:         5858
     species:    coeurl
     type:       [notorious]
     skill_list: acolnahuacatl
@@ -33,7 +32,6 @@ templates:
     content: wotg
 
   Anemone:
-    id:         136
     species:    morbol
     skill_list: morbol
     attributes:
@@ -69,7 +67,6 @@ templates:
       steal: malboro_vine
 
   Big_Jaw:
-    id:         5123
     species:    pugil
     skill_list: pugil
     attributes:
@@ -96,7 +93,6 @@ templates:
         handful_of_fish_scales:  0
 
   Bisque-heeled_Sunberry:
-    id:         423
     species:    tonberry
     type:       [notorious]
     skill_list: tonberry
@@ -125,7 +121,6 @@ templates:
           item:   rancor_handle
 
   Bright-handed_Kunberry:
-    id:         532
     species:    tonberry
     type:       [notorious]
     skill_list: tonberry
@@ -154,7 +149,6 @@ templates:
           item:   resentment_cape
 
   Clipper_fished:
-    id:           6765
     display_name: Clipper
     species:      crab
     type:         [fished]
@@ -192,7 +186,6 @@ templates:
         crab_shell:              0
 
   Edacious_Opo-opo:
-    id:         1174
     species:    opo_opo
     type:       [notorious]
     skill_list: opo_opo
@@ -222,7 +215,6 @@ templates:
           item:   nanban_kariginu
 
   Fire_Elemental:
-    id:         1341
     species:    fire_elemental
     spell_list: elemental_fire
     attributes:
@@ -254,7 +246,6 @@ templates:
           item:   fire_cluster
 
   Goblin_Bouncer:
-    id:         1641
     species:    goblin
     skill_list: goblin
     attributes:
@@ -288,7 +279,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Digger_jungle:
-    id:           6659
     display_name: Goblin_Digger
     species:      goblin
     skill_list:   goblin
@@ -322,7 +312,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Hunter:
-    id:         1677
     species:    goblin
     skill_list: goblin
     attributes:
@@ -357,7 +346,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Pathfinder:
-    id:         1694
     species:    goblin
     skill_list: goblin
     attributes:
@@ -394,7 +382,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Poacher:
-    id:         1701
     species:    goblin
     skill_list: goblin
     attributes:
@@ -429,7 +416,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Reaper:
-    id:         1705
     species:    armored_goblin
     spell_list: beastmen_drk
     skill_list: goblin
@@ -471,7 +457,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Robber:
-    id:         1709
     species:    goblin
     skill_list: goblin
     attributes:
@@ -506,7 +491,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Shaman:
-    id:         1710
     species:    goblin
     spell_list: beastmen_blm
     skill_list: goblin
@@ -542,7 +526,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Smithy:
-    id:         1715
     species:    armored_goblin
     skill_list: goblin
     attributes:
@@ -574,7 +557,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Trader:
-    id:         1741
     species:    goblin
     skill_list: goblin
     attributes:
@@ -609,7 +591,6 @@ templates:
         goblin_mushpot:            0
 
   Goblins_Bee_jungle:
-    id:         6303
     species:    yellow_bee
     skill_list: bee
     attributes:
@@ -628,7 +609,6 @@ templates:
         type: [scripted]
 
   Greater_Pugil_fished:
-    id:           5868
     display_name: Greater_Pugil
     species:      pugil
     type:         [fished]
@@ -654,7 +634,6 @@ templates:
         handful_of_fish_scales:  0
 
   Hoar-knuckled_Rimberry:
-    id:      5857
     species: tonberry
     type:    [notorious]
     spells:  [hyoton_ni, jubaku_ni]
@@ -683,7 +662,6 @@ templates:
     content: wotg
 
   Hobgoblin_Beastmaster:
-    id:         1971
     species:    goblin
     type:       [notorious]
     skill_list: goblin
@@ -705,7 +683,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Black_Mage:
-    id:         1972
     species:    goblin
     type:       [notorious]
     spell_list: beastmen_blm
@@ -728,7 +705,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Dark_Knight:
-    id:         1974
     species:    goblin
     type:       [notorious]
     spell_list: beastmen_drk
@@ -750,7 +726,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Ranger:
-    id:         1978
     species:    goblin
     type:       [notorious]
     skill_list: goblin
@@ -772,7 +747,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Red_Mage:
-    id:         1979
     species:    goblin
     type:       [notorious]
     spell_list: beastmen_rdm
@@ -794,7 +768,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Thief:
-    id:         1980
     species:    goblin
     type:       [notorious]
     skill_list: goblin
@@ -816,7 +789,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Warrior:
-    id:         1983
     species:    goblin
     type:       [notorious]
     skill_list: goblin
@@ -837,7 +809,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_White_Mage:
-    id:         1984
     species:    goblin
     type:       [notorious]
     spell_list: beastmen_whm
@@ -860,7 +831,6 @@ templates:
         type: [scripted]
 
   Kappa_Akuso:
-    id:         2186
     species:    blue_sahagin
     type:       [notorious]
     skill_list: sahagin
@@ -885,7 +855,6 @@ templates:
         hp: 6100
 
   Kappa_Biwa:
-    id:         2187
     species:    yellow_sahagin
     type:       [notorious]
     spell_list: beastmen_brd
@@ -910,7 +879,6 @@ templates:
         hp: 5200
 
   Kappa_Bonze:
-    id:         2188
     species:    yellow_sahagin
     type:       [notorious]
     spell_list: beastmen_whm
@@ -937,7 +905,6 @@ templates:
         mp: 5900
 
   Kedgebelly_Kate:
-    id:         2201
     species:    morbol
     skill_list: morbol
     attributes:
@@ -957,7 +924,6 @@ templates:
         base_damage_multiplier: 150
 
   Makara_fished:
-    id:           6779
     display_name: Makara
     species:      pugil
     type:         [fished]
@@ -983,7 +949,6 @@ templates:
         handful_of_fish_scales:  0
 
   Master_Coeurl:
-    id:         2585
     species:    coeurl
     skill_list: coeurl
     attributes:
@@ -1014,7 +979,6 @@ templates:
         slice_of_coeurl_meat: 0
 
   Noctonberry_Black_Mage:
-    id:         2899
     species:    tonberry
     type:       [notorious]
     spell_list: beastmen_blm
@@ -1037,7 +1001,6 @@ templates:
         type: [scripted]
 
   Noctonberry_Ninja:
-    id:         2900
     species:    tonberry
     type:       [notorious]
     spell_list: beastmen_nin
@@ -1060,7 +1023,6 @@ templates:
         type: [scripted]
 
   Noctonberry_Summoner:
-    id:         2901
     species:    tonberry
     type:       [notorious]
     spells:     [fire_spirit, water_spirit, light_spirit]
@@ -1083,7 +1045,6 @@ templates:
         type: [scripted]
 
   Noctonberry_Thief:
-    id:         2902
     species:    tonberry
     type:       [notorious]
     skill_list: tonberry
@@ -1105,7 +1066,6 @@ templates:
         type: [scripted]
 
   Powderer_Penny:
-    id:      5856
     species: yellow_bee
     type:    [notorious]
     skills:
@@ -1135,7 +1095,6 @@ templates:
     content: wotg
 
   Puroboros:
-    id:         3232
     species:    bomb
     skill_list: bomb
     attributes:
@@ -1163,7 +1122,6 @@ templates:
         pinch_of_bomb_ash: 0
 
   Tonberry_Chopper:
-    id:         3950
     species:    tonberry
     spell_list: beastmen_nin
     skill_list: tonberry
@@ -1206,7 +1164,6 @@ templates:
         bag_of_poison_flour:  0
 
   Tonberry_Creeper:
-    id:         3951
     species:    tonberry
     skill_list: tonberry
     attributes:
@@ -1240,7 +1197,6 @@ templates:
         bag_of_poison_flour:  0
 
   Tonberry_Creeper_2:
-    id:           3951
     display_name: Tonberry_Creeper
     species:      tonberry
     skill_list:   tonberry
@@ -1268,7 +1224,6 @@ templates:
           item:   mannequin_feet
 
   Tonberry_Decimator:
-    id:         3954
     species:    tonberry
     spell_list: beastmen_nin
     skill_list: tonberry
@@ -1294,7 +1249,6 @@ templates:
           item:   mannequin_feet
 
   Tonberry_Harasser:
-    id:         3956
     species:    tonberry
     spells:     [fire_spirit, water_spirit, light_spirit]
     skill_list: tonberry
@@ -1331,7 +1285,6 @@ templates:
         bag_of_poison_flour:  0
 
   Tonberry_Harasser_2:
-    id:           3956
     display_name: Tonberry_Harasser
     species:      tonberry
     spells:       [fire_spirit, water_spirit, light_spirit]
@@ -1369,7 +1322,6 @@ templates:
         bag_of_poison_flour:  0
 
   Tonberry_Hexer:
-    id:         3958
     species:    tonberry
     spell_list: beastmen_blm
     skill_list: tonberry
@@ -1406,7 +1358,6 @@ templates:
         bag_of_poison_flour:  0
 
   Tonberry_Hexer_2:
-    id:           3958
     display_name: Tonberry_Hexer
     species:      tonberry
     spell_list:   beastmen_blm
@@ -1435,7 +1386,6 @@ templates:
           item:   mannequin_feet
 
   Tonberry_Hexer_3:
-    id:           3958
     display_name: Tonberry_Hexer
     species:      tonberry
     spell_list:   beastmen_blm
@@ -1473,7 +1423,6 @@ templates:
         bag_of_poison_flour:  0
 
   Tonberry_Jinxer:
-    id:         3960
     species:    tonberry
     spell_list: beastmen_blm
     skill_list: tonberry
@@ -1512,7 +1461,6 @@ templates:
         bag_of_poison_flour:  0
 
   Tonberry_Shadower:
-    id:         3966
     species:    tonberry
     skill_list: tonberry
     attributes:
@@ -1548,7 +1496,6 @@ templates:
         bag_of_poison_flour:  0
 
   Tonberrys_Avatar:
-    id:         3970
     species:    carbuncle
     type:       [called, battlefield]
     skill_list: avatar_carbuncle
@@ -1568,7 +1515,6 @@ templates:
         type: [scripted]
 
   Tonberrys_Elemental:
-    id:         3971
     species:    fire_elemental
     type:       [called]
     spell_list: beastmen_blm
@@ -1591,7 +1537,6 @@ templates:
         type: [scripted]
 
   Vepar:
-    id:         4220
     species:    pugil
     type:       [fished]
     skill_list: pugil
@@ -1616,7 +1561,6 @@ templates:
         handful_of_fish_scales:  0
 
   Water_Elemental:
-    id:         4309
     species:    water_elemental
     spell_list: elemental_water
     attributes:
@@ -1648,7 +1592,6 @@ templates:
           item:   water_cluster
 
   White_Lizard:
-    id:         4334
     species:    ash_lizard
     skill_list: lizard
     attributes:
@@ -1683,7 +1626,6 @@ templates:
         lizard_egg:  0
 
   Woodland_Sage:
-    id:         4361
     species:    treant
     type:       [notorious]
     skill_list: treant
@@ -1729,7 +1671,6 @@ templates:
             petrified_log: 30
 
   Worker_Crawler:
-    id:         4375
     species:    crawler
     skill_list: crawler
     attributes:
@@ -1759,7 +1700,6 @@ templates:
         crawler_egg:             0
 
   Yhoator_Mandragora:
-    id:         4470
     species:    mandragora
     skill_list: mandragora
     attributes:
@@ -1788,7 +1728,6 @@ templates:
         ball_of_saruta_cotton:   0
 
   Yhoator_Wasp:
-    id:         4471
     species:    yellow_bee
     skill_list: bee
     attributes:
@@ -1823,7 +1762,6 @@ templates:
         pot_of_honey:  0
 
   Young_Opo-opo:
-    id:         4476
     species:    opo_opo
     skill_list: opo_opo
     attributes:

@@ -3,7 +3,6 @@
 templates:
 
   Ash_Dragon:
-    id:         265
     species:    dragon
     type:       [notorious]
     skill_list: flame_dragon
@@ -39,7 +38,6 @@ templates:
           item:   murasame
 
   Ash_Lizard:
-    id:         266
     species:    ash_lizard
     skill_list: lizard
     attributes:
@@ -72,7 +70,6 @@ templates:
         lizard_egg:  0
 
   Bomb_Bastard:
-    id:         494
     species:    bomb
     type:       [notorious]
     skill_list: bomb
@@ -94,7 +91,6 @@ templates:
         hp: 1120
 
   Bomb_Prince:
-    id:         496
     species:    bomb
     type:       [notorious]
     skill_list: bomb
@@ -117,7 +113,6 @@ templates:
         hp: 1120
 
   Bomb_Princess:
-    id:         497
     species:    bomb
     type:       [notorious]
     skill_list: bomb
@@ -140,7 +135,6 @@ templates:
         hp: 1120
 
   Bomb_Queen:
-    id:      498
     species: bomb
     type:    [notorious]
     # Bomb_Queen / Big Bomb / Friars Lantern
@@ -182,7 +176,6 @@ templates:
       steal: bomb_arm
 
   Cailleach_Bheur:
-    id:         607
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -206,7 +199,6 @@ templates:
         mp: 9300
 
   Coca:
-    id:         6897
     species:    wyvern
     type:       [notorious]
     skill_list: blizzard_wyvern
@@ -228,7 +220,6 @@ templates:
         type: [scripted]
 
   Dire_Bat:
-    id:         1044
     species:    bat
     skill_list: bat
     attributes:
@@ -264,7 +255,6 @@ templates:
         bat_wing: 0
 
   Dodomeki:
-    id:         1073
     species:    hecteye
     spell_list: hecteyes
     skill_list: hecteyes
@@ -298,7 +288,6 @@ templates:
         hecteyes_eye: 0
 
   Eotyrannus:
-    id:         1238
     species:    raptor
     skill_list: raptor_1
     attributes:
@@ -324,7 +313,6 @@ templates:
         raptor_skin: 0
 
   Foreseer_Oramix:
-    id:         1401
     species:    goblin
     type:       [notorious]
     spell_list: beastmen_whm
@@ -367,7 +355,6 @@ templates:
           item:   scroll_of_shellra_iv
 
   Goblin_Alchemist:
-    id:         1634
     species:    goblin
     spell_list: beastmen_whm
     skill_list: goblin
@@ -411,7 +398,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Bandit:
-    id:         1637
     species:    goblin
     skill_list: goblin
     attributes:
@@ -446,7 +432,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Mercenary:
-    id:         1687
     species:    armored_goblin
     skill_list: goblin
     attributes:
@@ -480,7 +465,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Shepherd:
-    id:         1711
     species:    goblin
     skill_list: goblin
     attributes:
@@ -517,7 +501,6 @@ templates:
         goblin_mushpot:            0
 
   Goblins_Bats:
-    id:         1721
     species:    flock_bat
     skill_list: bats
     attributes:
@@ -538,7 +521,6 @@ templates:
         type: [scripted]
 
   Hraun_Dragon:
-    id:      5176
     species: dragon
     type:    [notorious]
     skills:
@@ -561,7 +543,6 @@ templates:
         type: [scripted]
 
   Hurricane_Wyvern:
-    id:         2015
     species:    wyvern
     skill_list: wyvern
     attributes:
@@ -590,7 +571,6 @@ templates:
         handful_of_wyvern_scales: 0
 
   Ildebrann:
-    id:         5175
     species:    earth_wyrm
     type:       [notorious]
     spell_list: beastmen_blm
@@ -628,7 +608,6 @@ templates:
         mp: 9999
 
   Lindwurm:
-    id:         2420
     species:    raptor
     type:       [notorious]
     skill_list: raptor_1
@@ -661,7 +640,6 @@ templates:
           item:   raptor_skin
 
   Magma:
-    id:         2484
     species:    bomb
     type:       [notorious]
     skill_list: bomb
@@ -697,7 +675,6 @@ templates:
           item:   frag_rock
 
   Mimic:
-    id:         2664
     species:    mimic
     type:       [notorious]
     skill_list: mimic
@@ -729,7 +706,6 @@ templates:
           item:   cauldron_coffer_key
 
   Nightmare_Bats_Ifrits_Cauldron:
-    id:           2842
     display_name: Nightmare_Bats
     species:      flock_bat
     skill_list:   bats
@@ -764,7 +740,6 @@ templates:
         bat_wing: 0
 
   Old_Opo-opo:
-    id:         2963
     species:    opo_opo
     skill_list: opo_opo
     attributes:
@@ -799,7 +774,6 @@ templates:
         bunch_of_pamamas: 0
 
   Salamander:
-    id:         3444
     species:    ash_lizard
     type:       [notorious]
     skill_list: lizard
@@ -823,7 +797,6 @@ templates:
         hp: 8000
 
   Sulfur_Scorpion:
-    id:         3808
     species:    scorpion
     skill_list: scorpion
     attributes:
@@ -854,7 +827,6 @@ templates:
         scorpion_claw:  0
 
   Tarasque:
-    id:         3844
     species:    hill_lizard
     type:       [notorious]
     skill_list: lizard
@@ -887,7 +859,6 @@ templates:
           item:   tarasque_skin
 
   Tyrannic_Tunnok:
-    id:         4066
     species:    scorpion
     type:       [notorious]
     skill_list: scorpion
@@ -919,7 +890,6 @@ templates:
           item:   venomous_claw
 
   Volcanic_Bomb:
-    id:         4245
     species:    bomb
     skill_list: bomb
     attributes:
@@ -952,7 +922,6 @@ templates:
       steal: bomb_arm
 
   Volcanic_Gas:
-    id:         4246
     species:    bomb
     skill_list: bomb
     attributes:
@@ -986,7 +955,6 @@ templates:
           item:   pinch_of_bomb_queen_ash
 
   Volcano_Wasp:
-    id:         4248
     species:    yellow_bee
     skill_list: bee
     attributes:
@@ -1022,7 +990,6 @@ templates:
         pot_of_honey:  0
 
   Vouivre:
-    id:         4258
     species:    wyvern
     type:       [notorious]
     skill_list: wyvern

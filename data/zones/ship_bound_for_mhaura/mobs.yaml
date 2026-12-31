@@ -3,7 +3,6 @@
 templates:
 
   Ocean_Crab:
-    id:         2934
     species:    crab
     type:       [fished]
     skill_list: crab_3
@@ -30,7 +29,6 @@ templates:
       steal: chunk_of_rock_salt
 
   Ocean_Pugil:
-    id:         2937
     species:    pugil
     type:       [fished]
     skill_list: pugil
@@ -55,7 +53,6 @@ templates:
         handful_of_fish_scales:  0
 
   Phantom:
-    id:         3127
     species:    ghost
     spell_list: undead
     skill_list: ghost
@@ -89,7 +86,6 @@ templates:
         square_of_cotton_cloth: 0
 
   Pirate_Pugil:
-    id:         3138
     species:    pugil
     type:       [fished]
     skill_list: pugil
@@ -114,7 +110,6 @@ templates:
         handful_of_fish_scales:  0
 
   Sea_Crab:
-    id:         3520
     species:    crab
     skill_list: crab_3
     attributes:
@@ -140,7 +135,6 @@ templates:
       steal: chunk_of_rock_salt
 
   Sea_Horror:
-    id:         3522
     species:    sea_monk
     type:       [notorious]
     skill_list: sea_monk
@@ -172,7 +166,6 @@ templates:
           item:   monsoon_kyahan
 
   Sea_Monk:
-    id:         3523
     species:    sea_monk
     skill_list: sea_monk
     attributes:
@@ -199,7 +192,6 @@ templates:
         seashell: 0
 
   Sea_Monk_fished:
-    id:           6791
     display_name: Sea_Monk
     species:      sea_monk
     type:         [fished]
@@ -228,7 +220,6 @@ templates:
         seashell: 0
 
   Sea_Pugil:
-    id:         3524
     species:    pugil
     skill_list: pugil
     attributes:
@@ -253,7 +244,6 @@ templates:
         handful_of_fish_scales:  0
 
   Sea_Pugil_fished:
-    id:           6790
     display_name: Sea_Pugil
     species:      pugil
     type:         [fished]
@@ -282,7 +272,6 @@ templates:
         handful_of_fish_scales:  0
 
   Thunder_Elemental:
-    id:         3912
     species:    thunder_elemental
     spell_list: elemental_thunder
     attributes:
@@ -313,7 +302,6 @@ templates:
           item:   lightning_cluster
 
   Water_Elemental:
-    id:         4309
     species:    water_elemental
     spell_list: elemental_water
     attributes:

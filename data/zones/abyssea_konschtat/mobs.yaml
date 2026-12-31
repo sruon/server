@@ -3,7 +3,6 @@
 templates:
 
   Abxzomit:
-    id:         29
     species:    xzomit
     skill_list: xzomit
     attributes:
@@ -27,7 +26,6 @@ templates:
           item:   forbidden_key
 
   Alkonost:
-    id:         86
     species:    hippogryph
     type:       [notorious]
     skill_list: hippogryph
@@ -60,7 +58,6 @@ templates:
           item:   mesmeric_cape
 
   Arimaspi:
-    id:      232
     species: ahriman
     type:    [notorious]
     spells:
@@ -105,7 +102,6 @@ templates:
           item:   bottle_of_ahriman_tears
 
   Ashtaerh_the_Gallvexed:
-    id:         261
     species:    soulflayer
     type:       [notorious]
     spells:     [thunder_iv, thunder_v, thundaga_iii, thundaga_iv, waterga_iii, waterga_iv]
@@ -124,7 +120,6 @@ templates:
         hp: 25500
 
   Bakka:
-    id:      326
     species: imp
     type:    [notorious]
     spells:  [blizzard_iv, blizzard_v, blizzaga_iii, blizzaga_iv, freeze, frost, paralyga, bindga]
@@ -165,7 +160,6 @@ templates:
           item:   goetia_chain
 
   Balaur:
-    id:         330
     species:    wyvern
     type:       [notorious]
     skill_list: balaur_pre_50
@@ -210,7 +204,6 @@ templates:
           item:   ravagers_gorget
 
   Bloodeye_Vileberry:
-    id:      457
     species: tonberry
     type:    [notorious]
     spells:
@@ -271,7 +264,6 @@ templates:
           item:   tonberry_lantern
 
   Bloodguzzler:
-    id:         458
     species:    leech
     type:       [notorious]
     spell_list: beastmen_drk
@@ -298,7 +290,6 @@ templates:
           item:   graiai_earring
 
   Bombadeel:
-    id:      491
     species: goobbue
     type:    [notorious]
     skills:
@@ -324,7 +315,6 @@ templates:
           item:   thiazis_belt
 
   Clingy_Clare:
-    id:      742
     species: morbol
     type:    [notorious]
     skills:
@@ -356,7 +346,6 @@ templates:
           item:   salvus_mantle
 
   Cryptonberry_Occultist:
-    id:         853
     species:    tonberry
     spell_list: beastmen_blm
     skill_list: tonberry
@@ -392,7 +381,6 @@ templates:
         bag_of_poison_flour:  0
 
   Cryptonberry_Occultist_Small:
-    id:           7132
     display_name: Cryptonberry_Occultist
     species:      tonberry
     spell_list:   beastmen_blm
@@ -428,7 +416,6 @@ templates:
         bag_of_poison_flour:  0
 
   Dapifer_Imp:
-    id:         902
     species:    imp
     spell_list: imp
     skill_list: imp
@@ -459,7 +446,6 @@ templates:
         imp_wing: 0
 
   Dapifer_Imp_Small:
-    id:           7130
     display_name: Dapifer_Imp
     species:      imp
     spell_list:   imp
@@ -490,7 +476,6 @@ templates:
         imp_wing: 0
 
   Deep_Eye:
-    id:         951
     species:    ahriman
     spell_list: ahriman
     skill_list: ahriman
@@ -524,7 +509,6 @@ templates:
         ahriman_wing:            0
 
   Deep_Eye_Small:
-    id:           7126
     display_name: Deep_Eye
     species:      ahriman
     spell_list:   ahriman
@@ -558,7 +542,6 @@ templates:
         ahriman_wing:            0
 
   Depths_Digester:
-    id:         1001
     species:    gorger
     type:       [notorious]
     spell_list: beastmen_blm
@@ -581,7 +564,6 @@ templates:
           item:   susurrus_gauntlets
 
   Dybbuk:
-    id:         1150
     species:    psychopomp
     spell_list: beastmen_blm
     skill_list: pandemonium_lamp
@@ -606,7 +588,6 @@ templates:
           item:   forbidden_key
 
   Dybbuk_Small:
-    id:           7128
     display_name: Dybbuk
     species:      corpselight
     spell_list:   beastmen_blm
@@ -631,7 +612,6 @@ templates:
           item:   forbidden_key
 
   Eccentric_Eve:
-    id:      1171
     species: morbol
     type:    [notorious]
     skills:
@@ -678,7 +658,6 @@ templates:
           item:   spool_of_malboro_fiber
 
   Ephemeral_Clionid:
-    id:         1244
     species:    clionid
     spell_list: beastmen_blm
     skill_list: clionid
@@ -709,7 +688,6 @@ templates:
         clionid_wing: 0
 
   Ephemeral_Clionid_Large:
-    id:           7109
     display_name: Ephemeral_Clionid
     species:      clionid
     spell_list:   beastmen_blm
@@ -741,7 +719,6 @@ templates:
         clionid_wing: 0
 
   Ephemeral_Clionid_Small:
-    id:           7108
     display_name: Ephemeral_Clionid
     species:      clionid
     spell_list:   beastmen_blm
@@ -772,7 +749,6 @@ templates:
         clionid_wing: 0
 
   Ephemeral_Clionid_XLarge:
-    id:           7110
     display_name: Ephemeral_Clionid
     species:      clionid
     spell_list:   beastmen_blm
@@ -804,7 +780,6 @@ templates:
         clionid_wing: 0
 
   Ephemeral_Limule:
-    id:         1245
     species:    limule
     spell_list: beastmen_blm
     skill_list: limule
@@ -837,7 +812,6 @@ templates:
         limule_pincer: 0
 
   Ephemeral_Limule_Large:
-    id:           7113
     display_name: Ephemeral_Limule
     species:      limule
     spell_list:   beastmen_blm
@@ -871,7 +845,6 @@ templates:
         limule_pincer: 0
 
   Ephemeral_Limule_Small:
-    id:           7112
     display_name: Ephemeral_Limule
     species:      limule
     spell_list:   beastmen_blm
@@ -904,7 +877,6 @@ templates:
         limule_pincer: 0
 
   Ephemeral_Limule_XLarge:
-    id:           7114
     display_name: Ephemeral_Limule
     species:      limule
     spell_list:   beastmen_blm
@@ -938,7 +910,6 @@ templates:
         limule_pincer: 0
 
   Fear_Gorta:
-    id:      1312
     species: bhoot
     type:    [notorious]
     skills:
@@ -965,7 +936,6 @@ templates:
           item:   hecates_crown
 
   Fistule:
-    id:      1348
     species: clot
     type:    [notorious]
     skills:
@@ -1025,7 +995,6 @@ templates:
           item:   scathacha
 
   Gangly_Gean:
-    id:      1457
     species: treant
     type:    [notorious]
     spells:  [thunder_iv, water_iv, thundaga_iii, waterga_iii, poisonga_ii, stun, sleepga_ii]
@@ -1055,7 +1024,6 @@ templates:
           item:   iga_erimaki
 
   Gneiss_Leech:
-    id:         1630
     species:    leech
     skill_list: leech_1
     attributes:
@@ -1086,7 +1054,6 @@ templates:
         vial_of_bird_blood:     0
 
   Gneiss_Leech_Small:
-    id:           7121
     display_name: Gneiss_Leech
     species:      leech
     skill_list:   leech_1
@@ -1117,7 +1084,6 @@ templates:
         vial_of_bird_blood:     0
 
   Guimauve:
-    id:         1840
     species:    flan
     spells:     [blizzard_iv, aeroga, stonega_iii, paralyga, slowga, silencega]
     skill_list: dextrose
@@ -1147,7 +1113,6 @@ templates:
           item:   savants_treatise
 
   Gunge_Slug:
-    id:         1848
     species:    slug
     spell_list: beastmen_blm
     skill_list: slug
@@ -1177,7 +1142,6 @@ templates:
         slug_eye: 0
 
   Gunge_Slug_Small:
-    id:           7120
     display_name: Gunge_Slug
     species:      slug
     spell_list:   beastmen_blm
@@ -1207,7 +1171,6 @@ templates:
         slug_eye: 0
 
   Hadal_Mirror:
-    id:         1868
     species:    gorger
     type:       [notorious]
     skill_list: gorger
@@ -1228,7 +1191,6 @@ templates:
         type: [scripted]
 
   Hadal_Satiator:
-    id:         1869
     species:    gorger
     type:       [notorious]
     spell_list: beastmen_blm
@@ -1257,7 +1219,6 @@ templates:
           item:   stone_of_vision
 
   Hexenpilz:
-    id:      1939
     species: funguar
     type:    [notorious]
     skills:
@@ -1285,7 +1246,6 @@ templates:
           item:   sunbeam_cape
 
   Highland_Rafflesia:
-    id:         1942
     species:    rafflesia
     skill_list: rafflesia
     attributes:
@@ -1318,7 +1278,6 @@ templates:
         rafflesia_petal: 0
 
   Highland_Rafflesia_Small:
-    id:           7118
     display_name: Highland_Rafflesia
     species:      rafflesia
     skill_list:   rafflesia
@@ -1351,7 +1310,6 @@ templates:
         rafflesia_petal: 0
 
   Highland_Treant:
-    id:         1943
     species:    treant
     skill_list: treant
     attributes:
@@ -1388,7 +1346,6 @@ templates:
         bag_of_wildgrass_seeds: 0
 
   Highland_Treant_Small:
-    id:           7124
     display_name: Highland_Treant
     species:      treant
     skill_list:   treant
@@ -1425,7 +1382,6 @@ templates:
         bag_of_wildgrass_seeds: 0
 
   Hoary_Ragwort:
-    id:         1967
     species:    goobbue
     skill_list: goobbue
     attributes:
@@ -1452,7 +1408,6 @@ templates:
         bag_of_tree_cuttings:  0
 
   Hoary_Ragwort_Small:
-    id:           7116
     display_name: Hoary_Ragwort
     species:      goobbue
     skill_list:   goobbue
@@ -1479,7 +1434,6 @@ templates:
         bag_of_tree_cuttings:  0
 
   Keratyrannos:
-    id:      2209
     species: wivre
     type:    [notorious]
     skills:
@@ -1508,7 +1462,6 @@ templates:
           item:   odium_ring
 
   Khalamari:
-    id:      2217
     species: xzomit
     type:    [notorious]
     skills:
@@ -1538,7 +1491,6 @@ templates:
           item:   charis_necklace
 
   Kukulkan:
-    id:         2294
     species:    peiste
     type:       [notorious]
     skill_list: kukulkan
@@ -1578,7 +1530,6 @@ templates:
           item:   jewel_of_vision
 
   Lentor:
-    id:      2389
     species: slug
     type:    [notorious]
     spells:  [water_v, waterga_iii, waterga_iv]
@@ -1607,7 +1558,6 @@ templates:
           item:   missile_boots
 
   Lesser_Arimaspi:
-    id:      2395
     species: ahriman
     type:    [notorious]
     spells:
@@ -1644,7 +1594,6 @@ templates:
         type: [scripted]
 
   Ley_Clionid:
-    id:         2404
     species:    clionid
     spell_list: beastmen_blm
     skill_list: clionid
@@ -1676,7 +1625,6 @@ templates:
         clionid_wing: 0
 
   Ley_Clionid_Small:
-    id:           7107
     display_name: Ley_Clionid
     species:      clionid
     spell_list:   beastmen_blm
@@ -1708,7 +1656,6 @@ templates:
         clionid_wing: 0
 
   Licorice:
-    id:         2409
     species:    flan
     spell_list: beastmen_blm
     skill_list: flan
@@ -1737,7 +1684,6 @@ templates:
           item:   forbidden_key
 
   Licorice_Small:
-    id:           7122
     display_name: Licorice
     species:      flan
     spell_list:   beastmen_blm
@@ -1766,7 +1712,6 @@ templates:
           item:   forbidden_key
 
   Meanderer:
-    id:         2601
     species:    wanderer
     type:       [notorious]
     skill_list: wanderer
@@ -1793,7 +1738,6 @@ templates:
           item:   forbidden_key
 
   Mesa_Wivre:
-    id:         2632
     species:    wivre
     skill_list: wivre
     attributes:
@@ -1824,7 +1768,6 @@ templates:
         wivre_horn: 0
 
   Mesa_Wivre_Small:
-    id:           7119
     display_name: Mesa_Wivre
     species:      wivre
     skill_list:   wivre
@@ -1855,7 +1798,6 @@ templates:
         wivre_horn: 0
 
   Morboling:
-    id:         2743
     species:    morbol
     skill_list: morbol
     attributes:
@@ -1878,7 +1820,6 @@ templates:
           item:   tiny_morbol_vine
 
   Morboling_Small:
-    id:           7123
     display_name: Morboling
     species:      morbol
     skill_list:   morbol
@@ -1901,7 +1842,6 @@ templates:
           item:   tiny_morbol_vine
 
   Pavan:
-    id:         3107
     species:    garuda
     type:       [notorious]
     skill_list: avatar_garuda_tbw
@@ -1935,7 +1875,6 @@ templates:
         hp: 5500
 
   Pavan_Large:
-    id:           7104
     display_name: Pavan
     species:      garuda
     type:         [notorious]
@@ -1970,7 +1909,6 @@ templates:
         hp: 5500
 
   Pavan_Small:
-    id:           7103
     display_name: Pavan
     species:      garuda
     type:         [notorious]
@@ -2004,7 +1942,6 @@ templates:
         hp: 5500
 
   Pustule:
-    id:         3235
     species:    slime
     type:       [notorious]
     skill_list: slime_1
@@ -2026,7 +1963,6 @@ templates:
         type: [scripted]
 
   Qaitu:
-    id:         3244
     species:    ghost
     spell_list: undead
     skill_list: ghost
@@ -2059,7 +1995,6 @@ templates:
         square_of_cotton_cloth: 0
 
   Qaitu_Small:
-    id:           7129
     display_name: Qaitu
     species:      ghost
     spell_list:   undead
@@ -2092,7 +2027,6 @@ templates:
         square_of_cotton_cloth: 0
 
   Raskovnik:
-    id:      3326
     species: rafflesia
     type:    [notorious]
     skills:
@@ -2127,7 +2061,6 @@ templates:
           item:   ferine_mantle
 
   Razorback:
-    id:         3334
     species:    eft
     skill_list: eft
     attributes:
@@ -2157,7 +2090,6 @@ templates:
         eft_skin:   0
 
   Razorback_Small:
-    id:           7115
     display_name: Razorback
     species:      eft
     skill_list:   eft
@@ -2187,7 +2119,6 @@ templates:
         eft_skin:   0
 
   Sarcophilus:
-    id:         3466
     species:    eft
     type:       [notorious]
     skill_list: eft
@@ -2210,7 +2141,6 @@ templates:
           item:   bersail_cap
 
   Shadow_Funguar:
-    id:         3577
     species:    funguar
     skill_list: funguar
     attributes:
@@ -2242,7 +2172,6 @@ templates:
         agaricus_mushroom: 0
 
   Shadow_Funguar_Small:
-    id:           7117
     display_name: Shadow_Funguar
     species:      funguar
     skill_list:   funguar
@@ -2274,7 +2203,6 @@ templates:
         agaricus_mushroom: 0
 
   Shadow_Lizard:
-    id:         3578
     species:    ash_lizard
     skill_list: lizard
     attributes:
@@ -2301,7 +2229,6 @@ templates:
         lizard_egg:  0
 
   Shadow_Lizard_Small:
-    id:           7105
     display_name: Shadow_Lizard
     species:      hill_lizard
     skill_list:   lizard
@@ -2328,7 +2255,6 @@ templates:
         lizard_egg:  0
 
   Siranpa-kamuy:
-    id:      3633
     species: treant
     type:    [notorious]
     spells:  [aero_iv, stone_iv, aeroga_iii, stonega_iii, silencega]
@@ -2348,7 +2274,6 @@ templates:
         hp: 24100
 
   Sods_Limule:
-    id:         3696
     species:    limule
     spell_list: beastmen_blm
     skill_list: limule
@@ -2381,7 +2306,6 @@ templates:
         limule_pincer: 0
 
   Sods_Limule_Small:
-    id:           7111
     display_name: Sods_Limule
     species:      limule
     spell_list:   beastmen_blm
@@ -2414,7 +2338,6 @@ templates:
         limule_pincer: 0
 
   Sturdy_Pyxis:
-    id:      3798
     species: mimic
     attributes:
       combat:
@@ -2434,7 +2357,6 @@ templates:
         hp: 60000
 
   Tonberry_Bedeviler:
-    id:         3948
     species:    tonberry
     skill_list: tonberry
     attributes:
@@ -2471,7 +2393,6 @@ templates:
         bag_of_poison_flour:  0
 
   Tonberry_Bedeviler_Small:
-    id:           7131
     display_name: Tonberry_Bedeviler
     species:      tonberry
     skill_list:   tonberry
@@ -2508,7 +2429,6 @@ templates:
         bag_of_poison_flour:  0
 
   Tonberry_Lieje:
-    id:         3962
     species:    tonberry
     type:       [notorious]
     spells:     [fire_iv, fire_v, firaga_iii, firaga_iv, flare, flare_ii]
@@ -2543,7 +2463,6 @@ templates:
           item:   callers_sash
 
   Trotting_Sapling:
-    id:         4042
     species:    sapling
     skill_list: sapling
     attributes:
@@ -2576,7 +2495,6 @@ templates:
         bag_of_wildgrass_seeds: 0
 
   Trotting_Sapling_Small:
-    id:           7106
     display_name: Trotting_Sapling
     species:      sapling
     skill_list:   sapling
@@ -2609,7 +2527,6 @@ templates:
         bag_of_wildgrass_seeds: 0
 
   Turul:
-    id:         4054
     species:    amphiptere
     type:       [notorious]
     roam:       [stealth]
@@ -2658,7 +2575,6 @@ templates:
           item:   jewel_of_vision
 
   Viridis_Wyvern:
-    id:         4236
     species:    ajattara
     skill_list: wyvern
     attributes:
@@ -2688,7 +2604,6 @@ templates:
         handful_of_wyvern_scales: 0
 
   Viridis_Wyvern_Small:
-    id:           7127
     display_name: Viridis_Wyvern
     species:      ajattara
     skill_list:   wyvern
@@ -2718,7 +2633,6 @@ templates:
         handful_of_wyvern_scales: 0
 
   Ypotryll:
-    id:         4480
     species:    bugard
     skill_list: bugard
     attributes:
@@ -2744,7 +2658,6 @@ templates:
         bugard_tusk: 0
 
   Ypotryll_Small:
-    id:           7125
     display_name: Ypotryll
     species:      bugard
     skill_list:   bugard

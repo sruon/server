@@ -3,7 +3,6 @@
 templates:
 
   Awoken_Andhrimnir:
-    id:         6109
     species:    corse
     type:       [notorious]
     spell_list: default_buff
@@ -30,7 +29,6 @@ templates:
         type: [scripted]
 
   Bugbear_Deathsman:
-    id:         561
     species:    bugbear
     skill_list: bugbear
     attributes:
@@ -69,7 +67,6 @@ templates:
         bugbear_mask: 0
 
   Bugbear_Matman:
-    id:         562
     species:    bugbear
     type:       [notorious]
     skill_list: bugbear
@@ -106,7 +103,6 @@ templates:
           item:   bugbear_mask
 
   Bugbear_Trashman:
-    id:         567
     species:    bugbear
     skill_list: bugbear
     attributes:
@@ -143,7 +139,6 @@ templates:
         bugbear_mask: 0
 
   Bugbear_Watchman:
-    id:         568
     species:    bugbear
     roam:       [scripted]
     skill_list: bugbear
@@ -183,7 +178,6 @@ templates:
         bugbear_mask: 0
 
   Dire_Bat_Newton_Movalpolos:
-    id:           7317
     display_name: Dire_Bat
     species:      bat
     skill_list:   bat_cop
@@ -216,7 +210,6 @@ templates:
         bat_wing: 0
 
   Earth_Elemental:
-    id:         1160
     species:    earth_elemental
     spell_list: elemental_earth
     attributes:
@@ -248,7 +241,6 @@ templates:
           item:   earth_cluster
 
   Goblin_Collector:
-    id:      1645
     species: goblin
     type:    [notorious]
     spells:
@@ -284,7 +276,6 @@ templates:
           item:   barbarian_mittens
 
   Goblin_Fireman:
-    id:         1658
     species:    armored_goblin
     skill_list: goblin
     attributes:
@@ -318,7 +309,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Foreman:
-    id:         1661
     species:    goblin
     skill_list: goblin
     attributes:
@@ -353,7 +343,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Hangman:
-    id:         1675
     species:    goblin
     spell_list: beastmen_drk
     skill_list: goblin
@@ -389,7 +378,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Headman:
-    id:         1676
     species:    goblin
     skill_list: goblin
     attributes:
@@ -424,7 +412,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Junkman:
-    id:         1680
     species:    goblin
     skill_list: goblin
     attributes:
@@ -460,7 +447,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Lengthman:
-    id:         1684
     species:    goblin
     skill_list: goblin
     attributes:
@@ -495,7 +481,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Marksman:
-    id:         1685
     species:    goblin
     skill_list: goblin
     attributes:
@@ -530,7 +515,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Packman:
-    id:         1692
     species:    goblin
     spell_list: beastmen_drk
     skill_list: goblin
@@ -566,7 +550,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Swordsman:
-    id:         1719
     species:    goblin
     skill_list: goblin
     attributes:
@@ -601,7 +584,6 @@ templates:
         goblin_mushpot:            0
 
   Goblins_Bat_Tier1_Newton Movalpo:
-    id:           7322
     display_name: Goblins_Bat
     species:      bat
     skill_list:   bat_cop
@@ -622,7 +604,6 @@ templates:
         type: [scripted]
 
   Goblins_Bat_Tier2_Newton Movalpo:
-    id:           7323
     display_name: Goblins_Bat
     species:      bat
     skill_list:   bat_cop
@@ -643,7 +624,6 @@ templates:
         type: [scripted]
 
   Mimic:
-    id:         2664
     species:    mimic
     type:       [notorious]
     skill_list: mimic
@@ -675,7 +655,6 @@ templates:
           item:   newton_coffer_key
 
   Moblin_Aidman:
-    id:         2684
     species:    moblin
     spell_list: beastmen_whm
     skill_list: moblin
@@ -713,7 +692,6 @@ templates:
         goblin_mushpot:            0
 
   Moblin_Aidman_2:
-    id:           2684
     display_name: Moblin_Aidman
     species:      moblin
     spell_list:   beastmen_whm
@@ -752,7 +730,6 @@ templates:
         goblin_mushpot:            0
 
   Moblin_Draftsman:
-    id:         2690
     species:    moblin
     spell_list: beastmen_blm
     skill_list: moblin
@@ -796,7 +773,6 @@ templates:
         goblin_mushpot:            0
 
   Moblin_Engineman:
-    id:         2692
     species:    moblin
     spell_list: beastmen_blm
     skill_list: moblin
@@ -842,7 +818,6 @@ templates:
         goblin_mushpot:            0
 
   Moblin_Engineman_2:
-    id:           2692
     display_name: Moblin_Engineman
     species:      moblin
     spell_list:   beastmen_blm
@@ -889,7 +864,6 @@ templates:
         goblin_mushpot:            0
 
   Moblin_Groundman:
-    id:         2695
     species:    moblin
     spell_list: beastmen_rdm
     skill_list: moblin
@@ -924,7 +898,6 @@ templates:
         goblin_mushpot:            0
 
   Moblin_Roadman:
-    id:         2702
     species:    moblin
     skill_list: moblin
     attributes:
@@ -961,7 +934,6 @@ templates:
         goblin_mushpot:            0
 
   Moblin_Scalpelman:
-    id:         2704
     species:    moblin
     spell_list: beastmen_whm
     skill_list: moblin
@@ -995,7 +967,6 @@ templates:
         goblin_mushpot:            0
 
   Moblin_Tankman:
-    id:         2705
     species:    moblin
     spell_list: beastmen_whm
     skill_list: moblin
@@ -1033,7 +1004,6 @@ templates:
         goblin_mushpot:            0
 
   Moblin_Topsman:
-    id:         2706
     species:    moblin
     spell_list: beastmen_rdm
     skill_list: moblin
@@ -1069,7 +1039,6 @@ templates:
         goblin_mushpot:            0
 
   Moblin_Topsman_2:
-    id:           2706
     display_name: Moblin_Topsman
     species:      moblin
     spell_list:   beastmen_rdm
@@ -1106,7 +1075,6 @@ templates:
         goblin_mushpot:            0
 
   Moblin_Workman:
-    id:         2709
     species:    moblin
     spell_list: beastmen_rdm
     skill_list: moblin
@@ -1142,7 +1110,6 @@ templates:
         goblin_mushpot:            0
 
   Moblin_Yardman:
-    id:         2710
     species:    moblin
     skill_list: moblin
     attributes:
@@ -1177,7 +1144,6 @@ templates:
         goblin_mushpot:            0
 
   Nightmare_Bats_Newton_Movalpolos:
-    id:           7352
     display_name: Nightmare_Bats
     species:      flock_bat
     skill_list:   bats_cop
@@ -1213,7 +1179,6 @@ templates:
         bat_wing: 0
 
   Purgatory_Bat_Newton_Movapolos:
-    id:           7328
     display_name: Purgatory_Bat
     species:      bat
     skill_list:   bat_cop
@@ -1248,7 +1213,6 @@ templates:
         bat_wing: 0
 
   Succubus_Bats_Newton_Movalpolos:
-    id:           7350
     display_name: Succubus_Bats
     species:      flock_bat
     skill_list:   bats_cop
@@ -1282,7 +1246,6 @@ templates:
         bat_wing: 0
 
   Swashstox_Beadblinker:
-    id:         3824
     species:    goblin
     type:       [notorious]
     skill_list: goblin
@@ -1317,7 +1280,6 @@ templates:
           item:   pachamacs_collar
 
   Sword_Sorcerer_Solisoq:
-    id:      6718
     species: goblin
     type:    [notorious]
     spells:
@@ -1354,7 +1316,6 @@ templates:
     content: wotg
 
   Thunder_Elemental:
-    id:         3912
     species:    thunder_elemental
     spell_list: elemental_thunder
     attributes:

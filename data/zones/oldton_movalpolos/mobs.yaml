@@ -3,7 +3,6 @@
 templates:
 
   Amoebic_Nodule:
-    id:         111
     species:    slime
     type:       [fished]
     skill_list: slime_2
@@ -30,7 +29,6 @@ templates:
         vial_of_slime_oil: 0
 
   Ancient_Bomb:
-    id:         121
     species:    bomb
     skill_list: bomb_cop
     attributes:
@@ -64,7 +62,6 @@ templates:
         pinch_of_bomb_ash: 0
 
   Blind_Crab:
-    id:         451
     species:    crab
     type:       [fished]
     skill_list: crab_3
@@ -95,7 +92,6 @@ templates:
         crab_shell:              0
 
   Bugallug:
-    id:         556
     species:    bugbear
     type:       [notorious]
     skill_list: bugbear
@@ -123,7 +119,6 @@ templates:
         base_damage_multiplier: 166
 
   Bugbear_Bondman:
-    id:         560
     species:    bugbear
     skill_list: bugbear
     attributes:
@@ -160,7 +155,6 @@ templates:
         bugbear_mask: 0
 
   Bugbear_Bondman_noroam:
-    id:         560
     species:    bugbear
     roam:       [scripted]
     skill_list: bugbear
@@ -198,7 +192,6 @@ templates:
         bugbear_mask: 0
 
   Bugbear_Muscleman:
-    id:      563
     species: bugbear
     type:    [notorious]
     skills:
@@ -231,7 +224,6 @@ templates:
     content: wotg
 
   Bugbear_Porterman:
-    id:         564
     species:    bugbear
     type:       [notorious]
     skill_list: bugbear
@@ -255,7 +247,6 @@ templates:
         base_damage_multiplier: 166
 
   Bugbear_Servingman:
-    id:         565
     species:    bugbear
     skill_list: bugbear
     attributes:
@@ -290,7 +281,6 @@ templates:
         bugbear_mask: 0
 
   Bugbear_Servingman_2:
-    id:           565
     display_name: Bugbear_Servingman
     species:      bugbear
     skill_list:   bugbear
@@ -326,7 +316,6 @@ templates:
         bugbear_mask: 0
 
   Bugbear_Strongman:
-    id:         566
     species:    bugbear
     type:       [notorious]
     roam:       [scripted]
@@ -362,7 +351,6 @@ templates:
           item:   bugbear_mask
 
   Cutter_fished:
-    id:           5864
     display_name: Cutter
     species:      crab
     type:         [fished]
@@ -396,7 +384,6 @@ templates:
         crab_shell:              0
 
   Dark_Bats_Oldton_Movalpolos:
-    id:           7342
     display_name: Dark_Bats
     species:      flock_bat
     skill_list:   bats_cop
@@ -430,7 +417,6 @@ templates:
         bat_wing: 0
 
   Dread_Dealing_Dredodak:
-    id:         1114
     species:    moblin
     spell_list: beastmen_drk
     skill_list: moblin
@@ -453,7 +439,6 @@ templates:
         type: [scripted]
 
   Earth_Elemental:
-    id:         1160
     species:    earth_elemental
     spell_list: elemental_earth
     attributes:
@@ -485,7 +470,6 @@ templates:
           item:   earth_cluster
 
   Ghost_Crab_fished:
-    id:           1516
     display_name: Ghost_Crab
     species:      crab
     type:         [fished]
@@ -520,7 +504,6 @@ templates:
         crab_shell:              0
 
   Goblin_Craftsman:
-    id:         1647
     species:    goblin
     skill_list: goblin
     attributes:
@@ -552,7 +535,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Doorman:
-    id:         1650
     species:    goblin
     skill_list: goblin
     attributes:
@@ -586,7 +568,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Freelance:
-    id:         1663
     species:    goblin
     skill_list: goblin
     attributes:
@@ -622,7 +603,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Gutterman:
-    id:         1673
     species:    goblin
     skill_list: goblin
     attributes:
@@ -655,7 +635,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Hammerman:
-    id:         1674
     species:    goblin
     spell_list: beastmen_drk
     skill_list: goblin
@@ -691,7 +670,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Leadman:
-    id:         1682
     species:    goblin
     skill_list: goblin
     attributes:
@@ -726,7 +704,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Oilman:
-    id:         1691
     species:    goblin
     spell_list: beastmen_drk
     skill_list: goblin
@@ -764,7 +741,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Preceptor:
-    id:         1703
     species:    goblin
     type:       [notorious]
     spell_list: beastmen_rdm
@@ -787,7 +763,6 @@ templates:
         type: [scripted]
 
   Goblin_Shovelman:
-    id:         1712
     species:    goblin
     skill_list: goblin
     attributes:
@@ -822,7 +797,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Tollman:
-    id:         1739
     species:    goblin
     skill_list: goblin
     attributes:
@@ -859,7 +833,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Wolfman:
-    id:      1746
     species: goblin
     type:    [notorious]
     spells:
@@ -903,7 +876,6 @@ templates:
           item:   goblin_helm
 
   Goblins_Bat_Tier1_Oldton_Movalpo:
-    id:           7320
     display_name: Goblins_Bat
     species:      bat
     skill_list:   bat_cop
@@ -924,7 +896,6 @@ templates:
         type: [scripted]
 
   Goblins_Bat_Tier2_Oldton_Movalpo:
-    id:           7321
     display_name: Goblins_Bat
     species:      bat
     skill_list:   bat_cop
@@ -945,7 +916,6 @@ templates:
         type: [scripted]
 
   Grimoire_Guru_Grimogek:
-    id:         1816
     species:    moblin
     spell_list: beastmen_blm
     skill_list: moblin
@@ -968,7 +938,6 @@ templates:
         type: [scripted]
 
   Moblin_Ashman:
-    id:         2685
     species:    moblin
     spell_list: beastmen_rdm
     skill_list: moblin
@@ -1007,7 +976,6 @@ templates:
         goblin_mushpot:            0
 
   Moblin_Chapman:
-    id:         2687
     species:    moblin
     spell_list: beastmen_blm
     skill_list: moblin
@@ -1045,7 +1013,6 @@ templates:
         goblin_mushpot:            0
 
   Moblin_Coalman:
-    id:         2689
     species:    moblin
     spell_list: beastmen_blm
     skill_list: moblin
@@ -1081,7 +1048,6 @@ templates:
         goblin_mushpot:            0
 
   Moblin_Coalman_2:
-    id:           2689
     display_name: Moblin_Coalman
     species:      moblin
     spell_list:   beastmen_blm
@@ -1118,7 +1084,6 @@ templates:
         goblin_mushpot:            0
 
   Moblin_Gasman:
-    id:         2694
     species:    moblin
     spell_list: beastmen_whm
     skill_list: moblin
@@ -1154,7 +1119,6 @@ templates:
         goblin_mushpot:            0
 
   Moblin_Gasman_2:
-    id:           2694
     display_name: Moblin_Gasman
     species:      moblin
     spell_list:   beastmen_whm
@@ -1191,7 +1155,6 @@ templates:
         goblin_mushpot:            0
 
   Moblin_Gurneyman:
-    id:         2696
     species:    moblin
     spell_list: beastmen_whm
     skill_list: moblin
@@ -1225,7 +1188,6 @@ templates:
         goblin_mushpot:            0
 
   Moblin_Pickman:
-    id:         2698
     species:    moblin
     spell_list: beastmen_rdm
     skill_list: moblin
@@ -1259,7 +1221,6 @@ templates:
         goblin_mushpot:            0
 
   Moblin_Pikeman:
-    id:         2699
     species:    moblin
     spell_list: beastmen_rdm
     skill_list: moblin
@@ -1295,7 +1256,6 @@ templates:
         goblin_mushpot:            0
 
   Moblin_Pikeman_2:
-    id:           2699
     display_name: Moblin_Pikeman
     species:      moblin
     spell_list:   beastmen_rdm
@@ -1332,7 +1292,6 @@ templates:
         goblin_mushpot:            0
 
   Moblin_Ragman:
-    id:         2700
     species:    moblin
     skill_list: moblin
     attributes:
@@ -1365,7 +1324,6 @@ templates:
         goblin_mushpot:            0
 
   Moblin_Repairman:
-    id:         2701
     species:    moblin
     skill_list: moblin
     attributes:
@@ -1400,7 +1358,6 @@ templates:
         goblin_mushpot:            0
 
   Moblin_Rodman:
-    id:         2703
     species:    moblin
     skill_list: moblin
     attributes:
@@ -1433,7 +1390,6 @@ templates:
         goblin_mushpot:            0
 
   Moblin_Witchman:
-    id:         2708
     species:    moblin
     spell_list: beastmen_whm
     skill_list: moblin
@@ -1471,7 +1427,6 @@ templates:
         goblin_mushpot:            0
 
   Snipper_fished:
-    id:           3682
     display_name: Snipper
     species:      crab
     type:         [fished]
@@ -1503,7 +1458,6 @@ templates:
         crab_shell:              0
 
   Stirge_Oldton_Movalpolos:
-    id:           7330
     display_name: Stirge
     species:      bat
     skill_list:   bat_cop
@@ -1536,7 +1490,6 @@ templates:
         bat_wing: 0
 
   Thunder_Elemental:
-    id:         3912
     species:    thunder_elemental
     spell_list: elemental_thunder
     attributes:

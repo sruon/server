@@ -3,7 +3,6 @@
 templates:
 
   Accursed_Soldier:
-    id:         6532
     species:    skeleton
     skill_list: skeleton
     attributes:
@@ -32,7 +31,6 @@ templates:
     content: abyssea
 
   Accursed_Sorcerer:
-    id:         6537
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -61,7 +59,6 @@ templates:
     content: abyssea
 
   Amphisbaena:
-    id:         113
     species:    worm
     roam:       [worm]
     spell_list: worm
@@ -102,7 +99,6 @@ templates:
         chunk_of_zinc_ore:   0
 
   Aroma_Fly:
-    id:         251
     species:    fly
     type:       [notorious]
     skill_list: fly_1
@@ -125,7 +121,6 @@ templates:
         hp: 2550
 
   Asphyxiated_Amsel:
-    id:         267
     species:    ghost
     type:       [notorious]
     spell_list: undead
@@ -161,7 +156,6 @@ templates:
       steal: square_of_cotton_cloth
 
   Bandersnatch:
-    id:         335
     species:    hound
     skill_list: hound_2
     attributes:
@@ -189,7 +183,6 @@ templates:
         revival_tree_root: 0
 
   Banshee_GM:
-    id:         6502
     species:    ghost
     spell_list: undead
     skill_list: ghost
@@ -226,7 +219,6 @@ templates:
         square_of_cotton_cloth: 0
 
   Blind_Moby:
-    id:         452
     species:    pugil
     type:       [notorious]
     skill_list: pugil
@@ -253,7 +245,6 @@ templates:
           item:   handful_of_pugil_scales
 
   Bogy:
-    id:         485
     species:    ghost
     spell_list: undead
     skill_list: ghost
@@ -285,7 +276,6 @@ templates:
         square_of_cotton_cloth: 0
 
   Burned_Bergmann:
-    id:         585
     species:    ghost
     type:       [notorious]
     spell_list: undead
@@ -321,7 +311,6 @@ templates:
       steal: square_of_cotton_cloth
 
   Crushed_Krause:
-    id:         845
     species:    ghost
     type:       [notorious]
     spell_list: undead
@@ -357,7 +346,6 @@ templates:
       steal: square_of_cotton_cloth
 
   Earth_Elemental:
-    id:         1160
     species:    earth_elemental
     spell_list: elemental_earth
     attributes:
@@ -391,7 +379,6 @@ templates:
           item:   gusgen_chest_key
 
   Earth_Elemental_SA:
-    id:           5530
     display_name: Earth_Elemental
     species:      earth_elemental
     type:         [notorious]
@@ -423,7 +410,6 @@ templates:
           item:   earth_cluster
 
   Feu_Follet:
-    id:         1329
     species:    bomb
     skill_list: bomb
     attributes:
@@ -454,7 +440,6 @@ templates:
         pinch_of_bomb_ash: 0
 
   Fly_Agaric_GM:
-    id:         1376
     species:    funguar
     skill_list: funguar
     attributes:
@@ -484,7 +469,6 @@ templates:
         agaricus_mushroom: 0
 
   Foul_Meat:
-    id:         1412
     species:    doomed
     skill_list: doomed
     attributes:
@@ -515,7 +499,6 @@ templates:
           item:   clay_amulet
 
   Gallinipper_GM:
-    id:         4943
     species:    fly
     skill_list: fly_1
     attributes:
@@ -544,7 +527,6 @@ templates:
         insect_wing: 0
 
   Ghast_blm_GM:
-    id:         6550
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -576,7 +558,6 @@ templates:
         bone_chip: 0
 
   Ghoul_blm_GM:
-    id:         6552
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -609,7 +590,6 @@ templates:
         bone_chip: 0
 
   Ghoul_war_GM_MoS:
-    id:         6551
     species:    skeleton
     skill_list: skeleton
     attributes:
@@ -640,7 +620,6 @@ templates:
         bone_chip: 0
 
   Greater_Pugil_KT_GM:
-    id:           1797
     display_name: Greater_Pugil
     species:      pugil
     skill_list:   pugil
@@ -670,7 +649,6 @@ templates:
         handful_of_fish_scales:  0
 
   Greater_Pugil_fished:
-    id:           5868
     display_name: Greater_Pugil
     species:      pugil
     type:         [fished]
@@ -701,7 +679,6 @@ templates:
         handful_of_fish_scales:  0
 
   Jelly_KT_GM:
-    id:         2146
     species:    slime
     skill_list: slime_2
     attributes:
@@ -726,7 +703,6 @@ templates:
         vial_of_slime_oil: 0
 
   Juggler_Hecatomb:
-    id:         2165
     species:    evil_weapon
     type:       [notorious]
     spell_list: evilweapon
@@ -754,7 +730,6 @@ templates:
           item:   heavy_halberd
 
   Lorbulcrud:
-    id:         5311
     species:    boil
     type:       [notorious]
     skill_list: clot
@@ -776,7 +751,6 @@ templates:
         mp: 99999
 
   Madfly:
-    id:         6802
     species:    fly
     skill_list: fly_1
     attributes:
@@ -801,7 +775,6 @@ templates:
     content: abyssea
 
   Mauthe_Doog_GM:
-    id:         6528
     species:    hound
     skill_list: hound_2
     attributes:
@@ -831,7 +804,6 @@ templates:
         revival_tree_root: 0
 
   Mush:
-    id:         2774
     species:    slime
     type:       [fished]
     skill_list: slime_2
@@ -857,7 +829,6 @@ templates:
         vial_of_slime_oil: 0
 
   Myconid:
-    id:         2783
     species:    funguar
     skill_list: funguar
     attributes:
@@ -890,7 +861,6 @@ templates:
         agaricus_mushroom: 0
 
   Ooze_fished:
-    id:           6789
     display_name: Ooze
     species:      slime
     type:         [fished]
@@ -917,7 +887,6 @@ templates:
         vial_of_slime_oil: 0
 
   Ore_Eater:
-    id:         3050
     species:    worm
     roam:       [worm]
     spell_list: worm
@@ -955,7 +924,6 @@ templates:
         chunk_of_zinc_ore:   0
 
   Pirate_Pugil:
-    id:         3138
     species:    pugil
     type:       [fished]
     skill_list: pugil
@@ -980,7 +948,6 @@ templates:
         handful_of_fish_scales:  0
 
   Pudding:
-    id:         3218
     species:    slime
     type:       [notorious]
     skill_list: slime_2
@@ -1002,7 +969,6 @@ templates:
         hp: 700
 
   Pulverized_Pfeffer:
-    id:         3226
     species:    ghost
     type:       [notorious]
     spell_list: undead
@@ -1038,7 +1004,6 @@ templates:
       steal: square_of_cotton_cloth
 
   Rancid_Ooze:
-    id:         3320
     species:    slime
     skill_list: slime_2
     attributes:
@@ -1067,7 +1032,6 @@ templates:
         vial_of_slime_oil: 0
 
   Rockmill:
-    id:         6416
     species:    worm
     roam:       [worm]
     spell_list: worm
@@ -1105,7 +1069,6 @@ templates:
     content: abyssea
 
   Sadfly:
-    id:         3435
     species:    fly
     skill_list: fly_1
     attributes:
@@ -1132,7 +1095,6 @@ templates:
         insect_wing: 0
 
   Skeleton_Warrior_GM:
-    id:         6565
     species:    skeleton
     skill_list: skeleton
     attributes:
@@ -1157,7 +1119,6 @@ templates:
         bone_chip: 0
 
   Smothered_Schmidt:
-    id:         3680
     species:    ghost
     type:       [notorious]
     spell_list: undead
@@ -1190,7 +1151,6 @@ templates:
           item:   luminicloth
 
   Spunkie_GM:
-    id:         6590
     species:    bomb
     skill_list: bomb
     attributes:
@@ -1218,7 +1178,6 @@ templates:
         pinch_of_bomb_ash: 0
 
   Thunder_Elemental:
-    id:         3912
     species:    thunder_elemental
     spell_list: elemental_thunder
     attributes:
@@ -1252,7 +1211,6 @@ templates:
           item:   gusgen_chest_key
 
   Wandering_Ghost:
-    id:         4284
     species:    ghost
     type:       [notorious]
     spell_list: undead
@@ -1281,7 +1239,6 @@ templates:
           item:   miners_pendant
 
   Wendigo_war:
-    id:         4319
     species:    skeleton
     skill_list: skeleton
     attributes:
@@ -1311,7 +1268,6 @@ templates:
         bone_chip: 0
 
   Wight_blm:
-    id:         6570
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -1351,7 +1307,6 @@ templates:
         bone_chip: 0
 
   Wight_war_GM:
-    id:         6572
     species:    skeleton
     skill_list: skeleton
     attributes:
@@ -1389,7 +1344,6 @@ templates:
         bone_chip: 0
 
   Wounded_Wurfel:
-    id:         4378
     species:    ghost
     type:       [notorious]
     spell_list: undead

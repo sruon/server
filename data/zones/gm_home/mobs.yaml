@@ -3,7 +3,6 @@
 templates:
 
   Garrison:
-    id:         7071
     species:    elvaan
     allegiance: player
     attributes:

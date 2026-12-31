@@ -3,7 +3,6 @@
 templates:
 
   Aa_Nawu_the_Thunderblade:
-    id:         15
     species:    yagudo
     type:       [battlefield]
     skill_list: yagudo_nm
@@ -28,7 +27,6 @@ templates:
         hp: 4200
 
   Aa_Nawu_the_Thunderblade_2:
-    id:           15
     display_name: Aa_Nawu_the_Thunderblade
     species:      yagudo
     type:         [battlefield]
@@ -52,7 +50,6 @@ templates:
         type: [scripted]
 
   Atori-Tutori_qm:
-    id:           6642
     display_name: Atori-Tutori_???
     species:      tarutaru
     type:         [notorious, battlefield]
@@ -87,7 +84,6 @@ templates:
         hp: 27000
 
   Bitoso:
-    id:         425
     species:    crawler
     type:       [notorious, battlefield]
     spell_list: default_no_buff
@@ -114,7 +110,6 @@ templates:
         mp: 1200
 
   Black_Dragon:
-    id:      435
     species: dragon
     type:    [notorious, battlefield]
     skills:
@@ -142,7 +137,6 @@ templates:
         hp: 1250
 
   Buu_Xolo_the_Bloodfaced:
-    id:         588
     species:    yagudo
     type:       [notorious, battlefield]
     skill_list: yagudo_nm
@@ -168,7 +162,6 @@ templates:
         hp: 3100
 
   Chaa_Paqa_the_Profound:
-    id:         684
     species:    yagudo
     type:       [battlefield]
     spells:     [fire_spirit, air_spirit, earth_spirit]
@@ -196,7 +189,6 @@ templates:
         mp:  310
 
   Chest_OPlenty:
-    id:      6868
     species: mimic
     type:    [notorious, battlefield]
     spells:
@@ -244,7 +236,6 @@ templates:
         hp: 2500000 # Capture needed
 
   Coffer_OPlenty:
-    id:      6869
     species: mimic
     type:    [notorious, battlefield]
     spells:
@@ -292,7 +283,6 @@ templates:
         hp: 2500000 # Capture needed
 
   Cuu_Doko_the_Blizzard:
-    id:         874
     species:    yagudo
     type:       [battlefield]
     spell_list: beastmen_whm
@@ -319,7 +309,6 @@ templates:
         mp: 5100
 
   Cuu_Doko_the_Blizzard_2:
-    id:           874
     display_name: Cuu_Doko_the_Blizzard
     species:      yagudo
     type:         [battlefield]
@@ -344,7 +333,6 @@ templates:
         type: [scripted]
 
   Domovoi:
-    id:         1078
     species:    mandragora
     type:       [battlefield]
     skill_list: mandragora
@@ -369,7 +357,6 @@ templates:
         hp: 2700
 
   Domovoi_2:
-    id:           1078
     display_name: Domovoi
     species:      mandragora
     type:         [battlefield]
@@ -393,7 +380,6 @@ templates:
         type: [scripted]
 
   Dromiceiomimus:
-    id:         1121
     species:    raptor
     type:       [notorious, battlefield]
     skill_list: raptor_1
@@ -415,7 +401,6 @@ templates:
         hp: 3000
 
   Dvorovoi:
-    id:         1149
     species:    korrigan
     type:       [battlefield]
     spell_list: default_no_buff
@@ -444,7 +429,6 @@ templates:
         base_damage_multiplier: 166
 
   Dvorovoi_2:
-    id:           1149
     display_name: Dvorovoi
     species:      korrigan
     type:         [battlefield]
@@ -471,7 +455,6 @@ templates:
         base_damage_multiplier: 166
 
   Giant_Moa:
-    id:         1532
     species:    cockatrice
     type:       [notorious, battlefield]
     skill_list: cockatrice
@@ -496,7 +479,6 @@ templates:
         hp: 8000
 
   Gii_Jaha_the_Raucous:
-    id:         1601
     species:    yagudo
     type:       [battlefield]
     spell_list: beastmen_brd
@@ -522,7 +504,6 @@ templates:
         hp: 3600
 
   Gii_Jaha_the_Raucous_2:
-    id:           1601
     display_name: Gii_Jaha_the_Raucous
     species:      yagudo
     type:         [battlefield]
@@ -547,7 +528,6 @@ templates:
         type: [scripted]
 
   Gilagoge_Tlugvi:
-    id:         1602
     species:    treant
     type:       [battlefield]
     spell_list: default_buff
@@ -571,7 +551,6 @@ templates:
         mp: 5000
 
   Goga_Tlugvi:
-    id:         1747
     species:    treant
     type:       [battlefield]
     skill_list: treant
@@ -594,7 +573,6 @@ templates:
         hp: 8250
 
   Gola_Tlugvi:
-    id:         1748
     species:    treant
     type:       [battlefield]
     spell_list: default_no_buff
@@ -618,7 +596,6 @@ templates:
         mp: 5000
 
   Juu_Zeni_the_Poisonmist:
-    id:         2171
     species:    yagudo
     type:       [notorious, battlefield]
     spell_list: beastmen_nin
@@ -645,7 +622,6 @@ templates:
         hp: 3100
 
   Kaa_Xehi_the_Doomsayer:
-    id:         6875
     species:    yagudo
     type:       [notorious, battlefield]
     spell_list: beastmen_brd
@@ -670,7 +646,6 @@ templates:
         type: [scripted]
 
   King_of_Batons:
-    id:         2258
     species:    batons
     type:       [notorious, battlefield]
     spell_list: beastmen_blm
@@ -696,7 +671,6 @@ templates:
         mp: 11000
 
   King_of_Coins:
-    id:         2259
     species:    coins
     type:       [notorious, battlefield]
     spell_list: beastmen_rdm
@@ -722,7 +696,6 @@ templates:
         mp: 11000
 
   King_of_Cups:
-    id:         2260
     species:    cups
     type:       [notorious, battlefield]
     spell_list: beastmen_whm
@@ -748,7 +721,6 @@ templates:
         mp: 11000
 
   King_of_Swords:
-    id:         2261
     species:    swords
     type:       [notorious, battlefield]
     spell_list: beastmen_pld
@@ -774,7 +746,6 @@ templates:
         mp: 11000
 
   Kutkha:
-    id:         6870
     species:    bird
     type:       [notorious, battlefield]
     skill_list: bird
@@ -797,7 +768,6 @@ templates:
         type: [scripted]
 
   Kutkhas_Get:
-    id:         6871
     species:    bird
     type:       [battlefield]
     skill_list: bird
@@ -820,7 +790,6 @@ templates:
         type: [scripted]
 
   Large_Box:
-    id:         2376
     species:    mimic
     type:       [notorious, battlefield]
     skill_list: mimic
@@ -847,7 +816,6 @@ templates:
         hp: 3200
 
   Maat_mnk:
-    id:           2460
     display_name: Maat
     species:      humes
     type:         [notorious, battlefield]
@@ -873,7 +841,6 @@ templates:
         hp: 3500
 
   Maat_smn:
-    id:           5274
     display_name: Maat
     species:      humes
     type:         [notorious, battlefield]
@@ -899,7 +866,6 @@ templates:
         mp: 1000
 
   Maat_whm:
-    id:           5232
     display_name: Maat
     species:      humes
     type:         [notorious, battlefield]
@@ -926,7 +892,6 @@ templates:
         mp: 2000
 
   Maats_Avatar:
-    id:         2461
     species:    carbuncle
     type:       [notorious, called, battlefield]
     skill_list: avatar_carbuncle
@@ -948,7 +913,6 @@ templates:
         hp: 375
 
   Macan_Gadangan:
-    id:         2467
     species:    coeurl
     type:       [notorious, battlefield]
     spell_list: default_no_buff
@@ -976,7 +940,6 @@ templates:
         mp: 8000
 
   Medium_Box:
-    id:         2605
     species:    mimic
     type:       [notorious, battlefield]
     skill_list: mimic
@@ -1003,7 +966,6 @@ templates:
         hp: 3200
 
   Myrmidon_Apu-apu:
-    id:         2787
     species:    opo_opo
     type:       [battlefield]
     skill_list: opo_opo
@@ -1026,7 +988,6 @@ templates:
         hp: 1200
 
   Myrmidon_Epa-epa:
-    id:         2788
     species:    opo_opo
     type:       [battlefield]
     skill_list: opo_opo
@@ -1048,7 +1009,6 @@ templates:
         hp: 1200
 
   Myrmidon_Spo-spo:
-    id:         2789
     species:    opo_opo
     type:       [battlefield]
     skill_list: opo_opo
@@ -1070,7 +1030,6 @@ templates:
         hp: 1200
 
   Nenaunir:
-    id:         2822
     species:    dhalmel
     type:       [battlefield]
     spell_list: default_no_buff
@@ -1098,7 +1057,6 @@ templates:
         mp: 1800
 
   Nenaunirs_Wife:
-    id:         2823
     species:    dhalmel
     type:       [battlefield]
     skill_list: dhalmel
@@ -1119,7 +1077,6 @@ templates:
         hp: 1200
 
   Nuu_Kofu_the_Gentle:
-    id:         2927
     species:    yagudo
     type:       [battlefield]
     spell_list: beastmen_whm
@@ -1147,7 +1104,6 @@ templates:
         mp:  310
 
   Opo-opo_Heir:
-    id:         2989
     species:    opo_opo
     type:       [battlefield]
     skill_list: opo_opo
@@ -1171,7 +1127,6 @@ templates:
         hp: 2300
 
   Opo-opo_Monarch:
-    id:         2990
     species:    opo_opo
     type:       [battlefield]
     spell_list: default_buff
@@ -1198,7 +1153,6 @@ templates:
         hp: 2300
 
   Pepper:
-    id:         3116
     species:    leech
     type:       [battlefield]
     spell_list: default_no_buff
@@ -1224,7 +1178,6 @@ templates:
         hp: 600
 
   Pha_Groxo_the_Aloof:
-    id:         6872
     species:    yagudo
     type:       [notorious, battlefield]
     skill_list: yagudo_nm
@@ -1248,7 +1201,6 @@ templates:
         type: [scripted]
 
   Phoedme:
-    id:         3132
     species:    leech
     type:       [battlefield]
     spell_list: default_no_buff
@@ -1274,7 +1226,6 @@ templates:
         hp: 600
 
   Prune:
-    id:         3214
     species:    leech
     type:       [battlefield]
     spell_list: default_no_buff
@@ -1300,7 +1251,6 @@ templates:
         hp: 600
 
   Queen_of_Batons:
-    id:         3283
     species:    batons
     type:       [notorious, battlefield]
     spell_list: beastmen_blm
@@ -1330,7 +1280,6 @@ templates:
           item:   queen_of_batons_card
 
   Queen_of_Cups:
-    id:         3285
     species:    cups
     type:       [notorious, battlefield]
     spell_list: beastmen_whm
@@ -1362,7 +1311,6 @@ templates:
           item:   queen_of_cups_card
 
   Searcher:
-    id:         3515
     species:    ahriman
     type:       [notorious, battlefield]
     spell_list: ahriman
@@ -1387,7 +1335,6 @@ templates:
         hp: 575
 
   Small_Box:
-    id:         3675
     species:    mimic
     type:       [notorious, battlefield]
     skill_list: mimic
@@ -1413,7 +1360,6 @@ templates:
         hp: 3200
 
   Ulagohvsdi_Tlugvi:
-    id:         4077
     species:    treant
     type:       [battlefield]
     spell_list: default_buff
@@ -1437,7 +1383,6 @@ templates:
         hp: 8000
 
   Voo_Tolu_the_Ghostfist:
-    id:         4254
     species:    yagudo
     type:       [battlefield]
     skill_list: yagudo_nm
@@ -1463,7 +1408,6 @@ templates:
         hp: 3700
 
   Voo_Tolu_the_Ghostfist_2:
-    id:           4254
     display_name: Voo_Tolu_the_Ghostfist
     species:      yagudo
     type:         [battlefield]
@@ -1488,7 +1432,6 @@ templates:
         type: [scripted]
 
   Wyrm:
-    id:      4385
     species: black_wyrm
     type:    [notorious, battlefield]
     skills:
@@ -1520,7 +1463,6 @@ templates:
         mp: 15000
 
   Xee_Khoyi_the_Shrouded:
-    id:         6874
     species:    yagudo
     type:       [notorious, battlefield]
     spell_list: beastmen_nin
@@ -1544,7 +1486,6 @@ templates:
         type: [scripted]
 
   Yagudos_Avatar:
-    id:         4453
     species:    carbuncle
     type:       [battlefield]
     skill_list: avatar_carbuncle
@@ -1563,7 +1504,6 @@ templates:
         type: [scripted]
 
   Yagudos_Elemental:
-    id:         4454
     species:    air_elemental
     spell_list: beastmen_blm
     attributes:
@@ -1584,7 +1524,6 @@ templates:
         type: [scripted]
 
   Yoo_Mihi_the_Haze:
-    id:         4474
     species:    yagudo
     type:       [battlefield]
     spell_list: beastmen_nin
@@ -1610,7 +1549,6 @@ templates:
         hp: 4200
 
   Yoo_Mihi_the_Haze_2:
-    id:           4474
     display_name: Yoo_Mihi_the_Haze
     species:      yagudo
     type:         [battlefield]
@@ -1635,7 +1573,6 @@ templates:
         type: [scripted]
 
   Zuu_Feya_the_Impassive:
-    id:         6873
     species:    yagudo
     type:       [notorious, battlefield]
     skill_list: yagudo_nm
@@ -1659,7 +1596,6 @@ templates:
         type: [scripted]
 
   Zuu_Xowu_the_Darksmoke:
-    id:         4526
     species:    yagudo
     type:       [battlefield]
     spell_list: beastmen_blm
@@ -1686,7 +1622,6 @@ templates:
         mp: 3900
 
   Zuu_Xowu_the_Darksmoke_2:
-    id:           4526
     display_name: Zuu_Xowu_the_Darksmoke
     species:      yagudo
     type:         [battlefield]

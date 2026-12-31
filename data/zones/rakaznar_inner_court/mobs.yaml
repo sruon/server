@@ -3,7 +3,6 @@
 templates:
 
   Apex_Bats:
-    id:         5389
     species:    flock_bat
     skill_list: bats
     attributes:
@@ -23,7 +22,6 @@ templates:
         respawn: 300
 
   Apex_Bhoot:
-    id:         4829
     species:    bhoot
     spell_list: undead
     skill_list: bhoot
@@ -45,7 +43,6 @@ templates:
         respawn: 300
 
   Apex_Cyhiraeth:
-    id:         4827
     species:    corpselight
     spell_list: beastmen_blm
     attributes:
@@ -65,7 +62,6 @@ templates:
         respawn: 300
 
   Apex_Draugar_blm:
-    id:           4824
     display_name: Apex_Draugar
     species:      draugar
     type:         [battlefield]
@@ -88,7 +84,6 @@ templates:
         respawn: 300
 
   Apex_Draugar_drg:
-    id:           4825
     display_name: Apex_Draugar
     species:      draugar
     skill_list:   bloody_bones_2
@@ -110,7 +105,6 @@ templates:
         respawn: 300
 
   Apex_Draugar_drk:
-    id:           4826
     display_name: Apex_Draugar
     species:      draugar
     spell_list:   beastmen_drk
@@ -133,7 +127,6 @@ templates:
         respawn: 300
 
   Apex_Poxhound:
-    id:         4828
     species:    hound
     skill_list: hound_2
     attributes:
@@ -152,7 +145,6 @@ templates:
         respawn: 300
 
   Apex_Umbril:
-    id:         4822
     species:    umbril
     skill_list: umbril
     attributes:
@@ -173,7 +165,6 @@ templates:
         respawn: 300
 
   Apex_Vodoriga:
-    id:         4823
     species:    gargouille
     spell_list: beastmen_drk
     skill_list: gargoyle_2
@@ -197,7 +188,6 @@ templates:
         respawn: 300
 
   Bilespouting_Acuex:
-    id:         5448
     species:    acuex
     skill_list: bloated_acuex
     attributes:
@@ -216,7 +206,6 @@ templates:
         respawn: 300
 
   Boilridden_Umbril:
-    id:         5446
     species:    umbril
     skill_list: umbril
     attributes:
@@ -239,7 +228,6 @@ templates:
         mp: 9000
 
   Conniving_Unseelie:
-    id:         5451
     species:    pixie
     spell_list: beastmen_whm
     skill_list: pixie
@@ -263,7 +251,6 @@ templates:
         mp: 9000
 
   Deserter_Draugar_blm:
-    id:           6580
     display_name: Deserter_Draugar
     species:      draugar
     spell_list:   beastmen_blm
@@ -288,7 +275,6 @@ templates:
         mp: 9999
 
   Deserter_Draugar_drg:
-    id:           6579
     display_name: Deserter_Draugar
     species:      draugar
     skill_list:   bloody_bones_2
@@ -310,7 +296,6 @@ templates:
         respawn: 300
 
   Deserter_Draugar_drk:
-    id:           6578
     display_name: Deserter_Draugar
     species:      draugar
     spell_list:   beastmen_drk
@@ -335,7 +320,6 @@ templates:
         mp: 9999
 
   Dimensional_Tether:
-    id:      5261
     species: unclassified
     type:    [notorious]
     attributes:
@@ -353,7 +337,6 @@ templates:
         respawn: 300
 
   Disheveled_Naraka:
-    id:         5450
     species:    naraka
     spell_list: beastmen_blm
     skill_list: naraka
@@ -375,7 +358,6 @@ templates:
         mp: 9000
 
   Distraught_Draugar_4843:
-    id:           4843
     display_name: Distraught_Draugar
     species:      draugar
     type:         [notorious]
@@ -400,7 +382,6 @@ templates:
         respawn: 3600
 
   Distraught_Draugar_6577:
-    id:           6577
     display_name: Distraught_Draugar
     species:      draugar
     type:         [notorious]
@@ -425,7 +406,6 @@ templates:
         respawn: 3600
 
   Dolorous_Cyhiraeth:
-    id:         5434
     species:    corpselight
     spell_list: beastmen_blm
     attributes:
@@ -447,7 +427,6 @@ templates:
         mp: 9000
 
   Draftdance_Fluturini:
-    id:         6329
     species:    fluturini
     skill_list: fluturini
     attributes:
@@ -466,7 +445,6 @@ templates:
         respawn: 300
 
   Dullahan_generic:
-    id:         5250
     species:    dullahan
     skill_list: dullahan
     attributes:
@@ -485,7 +463,6 @@ templates:
         respawn: 300
 
   Enigmatic_Vampyr:
-    id:         5444
     species:    vampyr
     spell_list: beastmen_drk
     skill_list: vampyr
@@ -509,7 +486,6 @@ templates:
         mp: 9000
 
   Heliotrope_Barrier:
-    id:      5455
     species: unclassified
     type:    [notorious]
     attributes:
@@ -525,7 +501,6 @@ templates:
         type: [scripted]
 
   Indomitable_Spurned_1:
-    id:         5456
     species:    fomor
     type:       [notorious]
     spell_list: beastmen_rdm
@@ -548,7 +523,6 @@ templates:
         type: [scripted]
 
   Indomitable_Spurned_2:
-    id:         5457
     species:    fomor
     type:       [notorious]
     spell_list: beastmen_rdm
@@ -571,7 +545,6 @@ templates:
         type: [scripted]
 
   Indomitable_Spurned_3:
-    id:         5458
     species:    fomor
     type:       [notorious]
     spell_list: beastmen_rdm
@@ -594,7 +567,6 @@ templates:
         type: [scripted]
 
   Indomitable_Spurned_4:
-    id:         5459
     species:    fomor
     type:       [notorious]
     spell_list: beastmen_rdm
@@ -617,7 +589,6 @@ templates:
         type: [scripted]
 
   Indomitable_Spurned_4840:
-    id:           4840
     display_name: Indomitable_Spurned
     species:      fomor
     type:         [notorious]
@@ -641,7 +612,6 @@ templates:
         type: [scripted]
 
   Indomitable_Spurned_4841:
-    id:           4841
     display_name: Indomitable_Spurned
     species:      fomor
     type:         [notorious]
@@ -665,7 +635,6 @@ templates:
         type: [scripted]
 
   Indomitable_Spurned_4842:
-    id:           4842
     display_name: Indomitable_Spurned
     species:      fomor
     type:         [notorious]
@@ -689,7 +658,6 @@ templates:
         type: [scripted]
 
   Indomitable_Spurned_5:
-    id:         5460
     species:    fomor
     type:       [notorious]
     spell_list: beastmen_rdm
@@ -712,7 +680,6 @@ templates:
         type: [scripted]
 
   Inimical_Corse:
-    id:         5462
     species:    corse
     spell_list: undead
     skill_list: corse
@@ -733,7 +700,6 @@ templates:
         respawn: 300
 
   Ironclad_Animus:
-    id:         5453
     species:    iron_giant
     type:       [notorious]
     skill_list: iron_giant
@@ -755,7 +721,6 @@ templates:
         mp: 9000
 
   Ironclad_Wrecker:
-    id:         5461
     species:    iron_giant
     type:       [notorious]
     skill_list: iron_giant
@@ -777,7 +742,6 @@ templates:
         respawn: 300
 
   Powercrazed_Dvergr:
-    id:         5447
     species:    dvergr
     spell_list: beastmen_blm
     skill_list: pandemonium
@@ -800,7 +764,6 @@ templates:
         mp: 9000
 
   Poxhound:
-    id:         5432
     species:    hound
     skill_list: hound_2
     attributes:
@@ -819,7 +782,6 @@ templates:
         respawn: 300
 
   Scowling_Vodoriga:
-    id:         5445
     species:    gargouille
     spell_list: beastmen_drk
     skill_list: gargoyle_2
@@ -845,7 +807,6 @@ templates:
         mp: 9000
 
   Slimeskin_Obdella:
-    id:         5449
     species:    leech
     skill_list: leech_1
     attributes:
@@ -864,7 +825,6 @@ templates:
         respawn: 300
 
   Spurned_Deeparrow:
-    id:         5438
     species:    fomor
     spell_list: beastmen_rdm
     skill_list: fomor_1
@@ -888,7 +848,6 @@ templates:
         mp: 9000
 
   Spurned_Elementalist:
-    id:         5439
     species:    fomor
     spell_list: beastmen_rdm
     skill_list: fomor_1
@@ -912,7 +871,6 @@ templates:
         mp: 9000
 
   Spurned_Engraver:
-    id:         5440
     species:    fomor
     spell_list: beastmen_rdm
     skill_list: fomor_1
@@ -936,7 +894,6 @@ templates:
         mp: 9000
 
   Spurned_Fluteslinger:
-    id:         5436
     species:    fomor
     spell_list: beastmen_rdm
     skill_list: fomor_1
@@ -960,7 +917,6 @@ templates:
         mp: 9000
 
   Spurned_Hexer:
-    id:         5442
     species:    fomor
     spell_list: beastmen_rdm
     skill_list: fomor_1
@@ -984,7 +940,6 @@ templates:
         mp: 9000
 
   Spurned_Nightstalker:
-    id:         5437
     species:    fomor
     spell_list: beastmen_rdm
     skill_list: fomor_1
@@ -1008,7 +963,6 @@ templates:
         mp: 9000
 
   Spurned_Saboteur:
-    id:         5435
     species:    fomor
     spell_list: beastmen_rdm
     skill_list: fomor_1
@@ -1032,7 +986,6 @@ templates:
         mp: 9000
 
   Spurned_Valiant:
-    id:         5441
     species:    fomor
     spell_list: beastmen_rdm
     skill_list: fomor_1
@@ -1056,7 +1009,6 @@ templates:
         mp: 9000
 
   Suspended_Sculpture:
-    id:         5247
     species:    sculptures
     type:       [notorious]
     skill_list: geyser
@@ -1074,7 +1026,6 @@ templates:
         respawn: 300
 
   Unrepentant_Byrgen:
-    id:         5452
     species:    byrgen
     spell_list: beastmen_blm
     attributes:
@@ -1094,7 +1045,6 @@ templates:
         mp: 9000
 
   Wayward_Bhoot:
-    id:         5433
     species:    bhoot
     spell_list: undead
     skill_list: bhoot
@@ -1118,7 +1068,6 @@ templates:
         mp: 9000
 
   Whitenoise_Bats:
-    id:         5443
     species:    flock_bat
     skill_list: bats
     attributes:
@@ -1138,7 +1087,6 @@ templates:
         respawn: 300
 
   Wretched_Umbril:
-    id:         5454
     species:    umbril
     skill_list: umbril
     attributes:

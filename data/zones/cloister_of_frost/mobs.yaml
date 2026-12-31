@@ -3,7 +3,6 @@
 templates:
 
   Dryad:
-    id:         1126
     species:    sapling
     type:       [battlefield]
     skill_list: sapling
@@ -26,7 +25,6 @@ templates:
         hp: 1960
 
   Ice_Elemental_T:
-    id:           6138
     display_name: Ice_Elemental
     species:      ice_elemental
     type:         [battlefield]
@@ -56,7 +54,6 @@ templates:
         hp: 3000
 
   Shiva_Prime_ASA:
-    id:           7046
     display_name: Shiva_Prime
     species:      shiva
     type:         [notorious, battlefield]
@@ -85,7 +82,6 @@ templates:
     content: asa
 
   Shiva_Prime_TBI:
-    id:           4642
     display_name: Shiva_Prime
     species:      shiva
     type:         [notorious, battlefield]
@@ -113,7 +109,6 @@ templates:
         hp: 8000
 
   Shiva_Prime_TBI_2:
-    id:           4642
     display_name: Shiva_Prime
     species:      shiva
     type:         [notorious, battlefield]
@@ -139,7 +134,6 @@ templates:
         type: [scripted]
 
   Shiva_Prime_TSTBI:
-    id:           7051
     display_name: Shiva_Prime
     species:      shiva
     type:         [notorious, battlefield]
@@ -167,7 +161,6 @@ templates:
         hp: 700
 
   Shiva_Prime_WTB:
-    id:           3607
     display_name: Shiva_Prime
     species:      shiva
     type:         [notorious, battlefield]

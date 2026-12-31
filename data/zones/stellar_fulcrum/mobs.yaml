@@ -3,7 +3,6 @@
 templates:
 
   Ajido-Marujido:
-    id:         75
     species:    tarutaru
     type:       [battlefield]
     spell_list: ajido_marujido
@@ -28,7 +27,6 @@ templates:
         type: [scripted]
 
   Aldo:
-    id:      6948
     species: humes
     type:    [battlefield]
     attributes:
@@ -46,7 +44,6 @@ templates:
         type: [scripted]
 
   Ayame:
-    id:         305
     species:    humes
     type:       [battlefield]
     skill_list: humanoid_hume
@@ -66,7 +63,6 @@ templates:
         type: [scripted]
 
   Counselor_Gadalar:
-    id:         806
     species:    humes
     type:       [notorious, battlefield]
     spell_list: beastmen_blm
@@ -89,7 +85,6 @@ templates:
         type: [scripted]
 
   Counselor_Mihli:
-    id:         807
     species:    mithra
     type:       [battlefield]
     spell_list: beastmen_whm
@@ -112,7 +107,6 @@ templates:
         type: [scripted]
 
   Counselor_Najelith:
-    id:         808
     species:    humes
     type:       [notorious, battlefield]
     skill_list: humanoid_hume
@@ -134,7 +128,6 @@ templates:
         type: [scripted]
 
   Counselor_Rughadjeen:
-    id:         809
     species:    elvaan
     type:       [notorious, battlefield]
     spell_list: beastmen_pld
@@ -156,7 +149,6 @@ templates:
         type: [scripted]
 
   Counselor_Zazarg:
-    id:      810
     species: galks
     type:    [notorious, battlefield]
     attributes:
@@ -178,7 +170,6 @@ templates:
         type: [scripted]
 
   Curilla:
-    id:         862
     species:    elvaan
     type:       [battlefield]
     spell_list: beastmen_pld
@@ -200,7 +191,6 @@ templates:
         type: [scripted]
 
   Esoteric_Scrivening:
-    id:      6945
     species: unclassified
     type:    [notorious, battlefield]
     attributes:
@@ -218,7 +208,6 @@ templates:
         type: [scripted]
 
   Kamlanaut:
-    id:         2184
     species:    humes
     type:       [notorious, battlefield]
     spell_list: default_no_buff
@@ -263,7 +252,6 @@ templates:
         hp: 13500
 
   Kamlanaut_2:
-    id:           2184
     display_name: Kamlanaut
     species:      humes
     type:         [notorious, battlefield]
@@ -307,7 +295,6 @@ templates:
         type: [scripted]
 
   Lion:
-    id:         6946
     species:    humes
     type:       [battlefield]
     skill_list: trust_lion_ii
@@ -327,7 +314,6 @@ templates:
         type: [scripted]
 
   Prishe:
-    id:         3199
     species:    elvaan
     type:       [battlefield]
     spell_list: prishe
@@ -351,7 +337,6 @@ templates:
         type: [scripted]
 
   Seed_Crystal:
-    id:         3529
     species:    belfrys
     type:       [battlefield]
     spell_list: beastmen_blm
@@ -374,7 +359,6 @@ templates:
         type: [scripted]
 
   Seed_Goblin:
-    id:      200
     species: goblin
     type:    [battlefield]
     attributes:
@@ -393,7 +377,6 @@ templates:
         type: [scripted]
 
   Seed_Orc:
-    id:      201
     species: orc
     type:    [battlefield]
     attributes:
@@ -412,7 +395,6 @@ templates:
         type: [scripted]
 
   Seed_Quadav:
-    id:      202
     species: quadav
     type:    [battlefield]
     attributes:
@@ -431,7 +413,6 @@ templates:
         type: [scripted]
 
   Seed_Thrall:
-    id:         3534
     species:    humes
     type:       [battlefield]
     skill_list: humanoid_hume
@@ -461,7 +442,6 @@ templates:
         type: [scripted]
 
   Seed_Yagudo:
-    id:      203
     species: yagudo
     type:    [battlefield]
     attributes:
@@ -480,7 +460,6 @@ templates:
         type: [scripted]
 
   Shantotto:
-    id:         3584
     species:    tarutaru
     type:       [battlefield]
     spell_list: beastmen_blm
@@ -499,7 +478,6 @@ templates:
         type: [scripted]
 
   Trion:
-    id:         4006
     species:    elvaan
     type:       [battlefield]
     skill_list: trion
@@ -521,7 +499,6 @@ templates:
         type: [scripted]
 
   Volker:
-    id:         4249
     species:    humes
     type:       [battlefield]
     skill_list: volker
@@ -542,7 +519,6 @@ templates:
         type: [scripted]
 
   Zeid:
-    id:         6947
     species:    galks
     type:       [battlefield]
     spell_list: trust_zeid

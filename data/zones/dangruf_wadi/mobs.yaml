@@ -3,7 +3,6 @@
 templates:
 
   Celaeno:
-    id:         6890
     species:    harpeia
     type:       [notorious]
     spell_list: beastmen_blm
@@ -34,7 +33,6 @@ templates:
         type: [scripted]
 
   Chocoboleech:
-    id:         724
     species:    leech
     type:       [notorious]
     skill_list: leech_1
@@ -62,7 +60,6 @@ templates:
           item:   gassan
 
   Coral_Crab_Dangruf:
-    id:           7300
     display_name: Coral_Crab
     species:      crab
     type:         [fished]
@@ -95,7 +92,6 @@ templates:
         crab_shell:              0
 
   Couloir_Leech:
-    id:         6398
     species:    leech
     skill_list: leech_1
     attributes:
@@ -123,7 +119,6 @@ templates:
     content: abyssea
 
   Fire_Elemental_SA:
-    id:           5528
     display_name: Fire_Elemental
     species:      fire_elemental
     type:         [notorious]
@@ -155,7 +150,6 @@ templates:
           item:   fire_cluster
 
   Fume_Lizard:
-    id:         5644
     species:    hill_lizard
     skill_list: lizard
     attributes:
@@ -185,7 +179,6 @@ templates:
     content: abyssea
 
   Geyser_Lizard:
-    id:         1508
     species:    hill_lizard
     type:       [notorious]
     skill_list: lizard
@@ -215,7 +208,6 @@ templates:
       steal: lizard_egg
 
   Goblin_Ambusher:
-    id:         1635
     species:    goblin
     skill_list: goblin
     attributes:
@@ -258,7 +250,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Bladesmith:
-    id:         6660
     species:    armored_goblin
     spell_list: beastmen_drk
     skill_list: goblin
@@ -300,7 +291,6 @@ templates:
     content: abyssea
 
   Goblin_Brigand:
-    id:         6666
     species:    goblin
     skill_list: goblin
     attributes:
@@ -338,7 +328,6 @@ templates:
     content: abyssea
 
   Goblin_Bushwhacker:
-    id:         6665
     species:    goblin
     skill_list: goblin
     attributes:
@@ -381,7 +370,6 @@ templates:
     content: abyssea
 
   Goblin_Butcher:
-    id:         1643
     species:    armored_goblin
     skill_list: goblin
     attributes:
@@ -421,7 +409,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Conjurer:
-    id:         6670
     species:    goblin
     spell_list: beastmen_blm
     skill_list: goblin
@@ -463,7 +450,6 @@ templates:
     content: abyssea
 
   Goblin_Fisher:
-    id:         1659
     species:    armored_goblin
     skill_list: goblin
     attributes:
@@ -506,7 +492,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Headsman:
-    id:         6671
     species:    armored_goblin
     skill_list: goblin
     attributes:
@@ -543,7 +528,6 @@ templates:
     content: abyssea
 
   Goblin_Healer:
-    id:         6664
     species:    goblin
     spell_list: beastmen_whm
     skill_list: goblin
@@ -581,7 +565,6 @@ templates:
     content: abyssea
 
   Goblin_Thug:
-    id:         1737
     species:    goblin
     skill_list: goblin
     attributes:
@@ -619,7 +602,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Tinkerer:
-    id:         1738
     species:    armored_goblin
     spell_list: beastmen_drk
     skill_list: goblin
@@ -659,7 +641,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Weaver:
-    id:         1744
     species:    goblin
     spell_list: beastmen_rdm
     skill_list: goblin
@@ -704,7 +685,6 @@ templates:
         goblin_mushpot:            0
 
   Hoarder_Hare:
-    id:         1965
     species:    rabbit
     skill_list: rabbit
     attributes:
@@ -732,7 +712,6 @@ templates:
         slice_of_hare_meat: 0
 
   Land_Crab_fished:
-    id:           6771
     display_name: Land_Crab
     species:      crab
     type:         [fished]
@@ -766,7 +745,6 @@ templates:
         crab_shell:              0
 
   Natty_Gibbon:
-    id:         5352
     species:    opo_opo
     skill_list: opo_opo
     attributes:
@@ -797,7 +775,6 @@ templates:
     content: abyssea
 
   Prim_Pika:
-    id:         5354
     species:    rabbit
     skill_list: rabbit
     attributes:
@@ -825,7 +802,6 @@ templates:
     content: abyssea
 
   Rock_Lizard:
-    id:         3381
     species:    hill_lizard
     skill_list: lizard
     attributes:
@@ -852,7 +828,6 @@ templates:
         lizard_egg:  0
 
   Steam_Lizard:
-    id:         3764
     species:    hill_lizard
     skill_list: lizard
     attributes:
@@ -884,7 +859,6 @@ templates:
         lizard_egg:  0
 
   Stone_Eater:
-    id:         3780
     species:    worm
     roam:       [worm]
     spell_list: worm
@@ -919,7 +893,6 @@ templates:
         chunk_of_zinc_ore:   0
 
   Teporingo:
-    id:         4830
     species:    rabbit
     type:       [notorious]
     skill_list: teporingo
@@ -948,7 +921,6 @@ templates:
     content: wotg
 
   Thread_Leech_fished:
-    id:           5133
     display_name: Thread_Leech
     species:      leech
     type:         [fished]
@@ -977,7 +949,6 @@ templates:
         vial_of_bird_blood:     0
 
   Trimmer:
-    id:         6367
     species:    crab
     skill_list: crab_3
     attributes:
@@ -1013,7 +984,6 @@ templates:
     content: abyssea
 
   Wadi_Crab:
-    id:         4271
     species:    crab
     skill_list: crab_3
     attributes:
@@ -1041,7 +1011,6 @@ templates:
         crab_shell:              0
 
   Wadi_Hare:
-    id:         4272
     species:    rabbit
     skill_list: rabbit
     attributes:
@@ -1070,7 +1039,6 @@ templates:
         slice_of_hare_meat: 0
 
   Wadi_Leech:
-    id:         4273
     species:    leech
     skill_list: leech_1
     attributes:
@@ -1097,7 +1065,6 @@ templates:
         vial_of_bird_blood:     0
 
   Wadi_Leech_fished:
-    id:           6786
     display_name: Wadi_Leech
     species:      leech
     type:         [fished]
@@ -1127,7 +1094,6 @@ templates:
         vial_of_bird_blood:     0
 
   Witchetty_Grub:
-    id:         6415
     species:    worm
     roam:       [worm]
     spell_list: worm

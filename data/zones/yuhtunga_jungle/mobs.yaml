@@ -3,7 +3,6 @@
 templates:
 
   Bayawak:
-    id:         6846
     species:    ash_lizard
     type:       [notorious]
     skill_list: bayawak
@@ -31,7 +30,6 @@ templates:
     content: wotg
 
   Bigclaw_fished:
-    id:           1268
     display_name: Bigclaw
     species:      crab
     type:         [fished]
@@ -62,7 +60,6 @@ templates:
       steal: chunk_of_rock_salt
 
   Bloodsucker_fished_Yuhtunga:
-    id:           7313
     display_name: Bloodsucker
     species:      leech
     type:         [fished]
@@ -95,7 +92,6 @@ templates:
         vial_of_bird_blood:     0
 
   Brook_Sahagin:
-    id:         541
     species:    blue_sahagin
     skill_list: sahagin_drg
     attributes:
@@ -122,7 +118,6 @@ templates:
           item:   mannequin_feet
 
   Carthi:
-    id:         657
     species:    opo_opo
     type:       [notorious]
     skill_list: opo_opo
@@ -148,7 +143,6 @@ templates:
         hp: 5800
 
   Creek_Sahagin:
-    id:         833
     species:    blue_sahagin
     skill_list: sahagin
     attributes:
@@ -183,7 +177,6 @@ templates:
         coral_butterfly: 0
 
   Creek_Sahagin_2:
-    id:           833
     display_name: Creek_Sahagin
     species:      blue_sahagin
     skill_list:   sahagin
@@ -219,7 +212,6 @@ templates:
         coral_butterfly: 0
 
   Death_Jacket_jungle:
-    id:         6307
     species:    yellow_bee
     skill_list: bee
     attributes:
@@ -254,7 +246,6 @@ templates:
         pot_of_honey:  0
 
   Demisahagin_Bard:
-    id:         969
     species:    blue_sahagin
     type:       [notorious]
     spell_list: beastmen_brd
@@ -277,7 +268,6 @@ templates:
         type: [scripted]
 
   Demisahagin_Dragoon:
-    id:         970
     species:    blue_sahagin
     type:       [notorious]
     skill_list: sahagin_drg
@@ -299,7 +289,6 @@ templates:
         type: [scripted]
 
   Demisahagin_Monk:
-    id:         971
     species:    blue_sahagin
     type:       [notorious]
     skill_list: sahagin
@@ -322,7 +311,6 @@ templates:
         type: [scripted]
 
   Demishagin_White_Mage:
-    id:         972
     species:    blue_sahagin
     type:       [notorious]
     spell_list: beastmen_whm
@@ -345,7 +333,6 @@ templates:
         type: [scripted]
 
   Fire_Elemental:
-    id:         1341
     species:    fire_elemental
     spell_list: elemental_fire
     attributes:
@@ -377,7 +364,6 @@ templates:
           item:   fire_cluster
 
   Goblin_Digger_jungle:
-    id:           6659
     display_name: Goblin_Digger
     species:      goblin
     skill_list:   goblin
@@ -411,7 +397,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Furrier:
-    id:         1665
     species:    goblin
     skill_list: goblin
     attributes:
@@ -454,7 +439,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Poacher:
-    id:         1701
     species:    goblin
     skill_list: goblin
     attributes:
@@ -489,7 +473,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Reaper:
-    id:         1705
     species:    armored_goblin
     spell_list: beastmen_drk
     skill_list: goblin
@@ -531,7 +514,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Robber:
-    id:         1709
     species:    goblin
     skill_list: goblin
     attributes:
@@ -566,7 +548,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Smithy:
-    id:         1715
     species:    armored_goblin
     skill_list: goblin
     attributes:
@@ -598,7 +579,6 @@ templates:
         goblin_mushpot:            0
 
   Goblins_Bee_jungle:
-    id:         6303
     species:    yellow_bee
     skill_list: bee
     attributes:
@@ -617,7 +597,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Beastmaster:
-    id:         1971
     species:    goblin
     type:       [notorious]
     skill_list: goblin
@@ -639,7 +618,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Black_Mage:
-    id:         1972
     species:    goblin
     type:       [notorious]
     spell_list: beastmen_blm
@@ -662,7 +640,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Dark_Knight:
-    id:         1974
     species:    goblin
     type:       [notorious]
     spell_list: beastmen_drk
@@ -684,7 +661,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Ranger:
-    id:         1978
     species:    goblin
     type:       [notorious]
     skill_list: goblin
@@ -706,7 +682,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Red_Mage:
-    id:         1979
     species:    goblin
     type:       [notorious]
     spell_list: beastmen_rdm
@@ -728,7 +703,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Thief:
-    id:         1980
     species:    goblin
     type:       [notorious]
     skill_list: goblin
@@ -750,7 +724,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Warrior:
-    id:         1983
     species:    goblin
     type:       [notorious]
     skill_list: goblin
@@ -771,7 +744,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_White_Mage:
-    id:         1984
     species:    goblin
     type:       [notorious]
     spell_list: beastmen_whm
@@ -794,7 +766,6 @@ templates:
         type: [scripted]
 
   Holy_Moly:
-    id:         6847
     species:    mitrastema
     type:       [notorious]
     skill_list: rafflesia
@@ -816,7 +787,6 @@ templates:
         type: [scripted]
 
   Ironshell_fished:
-    id:           5865
     display_name: Ironshell
     species:      crab
     type:         [fished]
@@ -850,7 +820,6 @@ templates:
         crab_shell:              0
 
   Ivory_Lizard:
-    id:         2110
     species:    ash_lizard
     skill_list: lizard
     attributes:
@@ -883,7 +852,6 @@ templates:
         lizard_egg:  0
 
   Jungle_Coeurl:
-    id:         2168
     species:    coeurl
     skill_list: coeurl
     attributes:
@@ -914,7 +882,6 @@ templates:
         slice_of_coeurl_meat: 0
 
   Koropokkur:
-    id:         5736
     species:    mandragora
     type:       [notorious]
     skill_list: koropkkur
@@ -944,7 +911,6 @@ templates:
     content: wotg
 
   Lake_Sahagin:
-    id:         2321
     species:    yellow_sahagin
     spell_list: beastmen_brd
     skill_list: sahagin
@@ -971,7 +937,6 @@ templates:
           item:   mannequin_feet
 
   Lava_Bomb:
-    id:         2379
     species:    bomb
     skill_list: bomb
     attributes:
@@ -1000,7 +965,6 @@ templates:
         pinch_of_bomb_ash: 0
 
   Makara:
-    id:         2491
     species:    pugil
     skill_list: pugil
     attributes:
@@ -1027,7 +991,6 @@ templates:
         handful_of_fish_scales:  0
 
   Meww_the_Turtlerider:
-    id:         2647
     species:    yellow_sahagin
     type:       [notorious]
     spell_list: beastmen_whm
@@ -1058,7 +1021,6 @@ templates:
           item:   oliphant
 
   Mischievous_Micholas:
-    id:         2677
     species:    opo_opo
     type:       [notorious]
     skill_list: opo_opo
@@ -1103,7 +1065,6 @@ templates:
       steal: bunch_of_pamamas
 
   Moly:
-    id:         6848
     species:    rafflesia
     type:       [notorious]
     skill_list: rafflesia
@@ -1123,7 +1084,6 @@ templates:
         type: [scripted]
 
   Nasus:
-    id:         2811
     species:    yellow_bee
     type:       [notorious]
     skill_list: bee
@@ -1143,7 +1103,6 @@ templates:
         hp: 2800
 
   Nutcracker:
-    id:         2924
     species:    opo_opo
     skill_list: opo_opo
     attributes:
@@ -1160,7 +1119,6 @@ templates:
         type: [scripted]
 
   Overgrown_Rose:
-    id:         3073
     species:    morbol
     skill_list: morbol
     attributes:
@@ -1194,7 +1152,6 @@ templates:
       steal: malboro_vine
 
   Pyuu_the_Spatemaker:
-    id:         6845
     species:    blue_sahagin
     type:       [notorious]
     spells:     [water_iv, waterga_iii]
@@ -1227,7 +1184,6 @@ templates:
     content: wotg
 
   River_Sahagin:
-    id:         3373
     species:    yellow_sahagin
     spell_list: beastmen_whm
     skill_list: sahagin
@@ -1262,7 +1218,6 @@ templates:
         coral_butterfly: 0
 
   Rivulet_Sahagin:
-    id:         3374
     species:    yellow_sahagin
     spell_list: beastmen_whm
     skill_list: sahagin
@@ -1290,7 +1245,6 @@ templates:
           item:   mannequin_feet
 
   Rose_Garden:
-    id:         3393
     species:    morbol
     type:       [notorious]
     skill_list: morbol
@@ -1327,7 +1281,6 @@ templates:
           item:   lacquer_tree_log
 
   Sahagin_Patriarch:
-    id:         3441
     species:    yellow_sahagin
     skill_list: sahagin
     attributes:
@@ -1353,7 +1306,6 @@ templates:
           item:   mannequin_feet
 
   Sahagins_Wyvern:
-    id:         3442
     species:    blue_wyvern
     type:       [battlefield]
     skill_list: mob_wyvern
@@ -1372,7 +1324,6 @@ templates:
         type: [scripted]
 
   Siren:
-    id:      6170
     species: garuda
     skills:
       - lunatic_voice
@@ -1401,7 +1352,6 @@ templates:
         type: [scripted]
 
   Soldier_Crawler:
-    id:         7034
     species:    crawler
     skill_list: crawler
     attributes:
@@ -1431,7 +1381,6 @@ templates:
         crawler_egg:             0
 
   Stream_Sahagin:
-    id:         3788
     species:    yellow_sahagin
     spell_list: beastmen_brd
     skill_list: sahagin
@@ -1466,7 +1415,6 @@ templates:
         coral_butterfly: 0
 
   Stream_Sahagin_2:
-    id:           3788
     display_name: Stream_Sahagin
     species:      yellow_sahagin
     spell_list:   beastmen_brd
@@ -1502,7 +1450,6 @@ templates:
         coral_butterfly: 0
 
   Tipha:
-    id:         3925
     species:    opo_opo
     type:       [notorious]
     skill_list: opo_opo
@@ -1529,7 +1476,6 @@ templates:
         hp: 5800
 
   Voluptuous_Vilma:
-    id:         4252
     species:    morbol
     type:       [notorious]
     skill_list: morbol
@@ -1567,7 +1513,6 @@ templates:
           item:   lacquer_tree_log
 
   Water_Elemental:
-    id:         4309
     species:    water_elemental
     spell_list: elemental_water
     attributes:
@@ -1599,7 +1544,6 @@ templates:
           item:   water_cluster
 
   Young_Opo-opo:
-    id:         4476
     species:    opo_opo
     skill_list: opo_opo
     attributes:
@@ -1632,7 +1576,6 @@ templates:
         bunch_of_pamamas: 0
 
   Yuhtunga_Mandragora:
-    id:         4482
     species:    mandragora
     skill_list: mandragora
     attributes:

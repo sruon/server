@@ -3,7 +3,6 @@
 templates:
 
   Battrap:
-    id:         371
     species:    flytrap
     skill_list: flytrap
     attributes:
@@ -28,7 +27,6 @@ templates:
         flytrap_leaf: 0
 
   Beady_Beetle:
-    id:         382
     species:    beetle
     skill_list: beetle
     attributes:
@@ -58,7 +56,6 @@ templates:
         beetle_jaw:   0
 
   Birdtrap:
-    id:         421
     species:    flytrap
     skill_list: flytrap
     attributes:
@@ -83,7 +80,6 @@ templates:
         flytrap_leaf: 0
 
   Bulldog_Bats:
-    id:         575
     species:    flock_bat
     skill_list: bats_cop
     attributes:
@@ -111,7 +107,6 @@ templates:
         bat_wing: 0
 
   Bullheaded_Grosvez:
-    id:         576
     species:    orc
     skill_list: orc
     attributes:
@@ -134,7 +129,6 @@ templates:
         hp: 5000
 
   Clipper_fished:
-    id:           6765
     display_name: Clipper
     species:      crab
     type:         [fished]
@@ -168,7 +162,6 @@ templates:
         crab_shell:              0
 
   Cryptonberry_Assassin_4833:
-    id:           4833
     display_name: Cryptonberry_Assassin
     species:      tonberry
     type:         [notorious]
@@ -195,7 +188,6 @@ templates:
         hp: 4500
 
   Cryptonberry_Assassin_4834:
-    id:           4834
     display_name: Cryptonberry_Assassin
     species:      tonberry
     type:         [notorious]
@@ -221,7 +213,6 @@ templates:
         hp: 4500
 
   Cryptonberry_Assassin_847:
-    id:           847
     display_name: Cryptonberry_Assassin
     species:      tonberry
     type:         [notorious]
@@ -247,7 +238,6 @@ templates:
         hp: 4500
 
   Cryptonberry_Executor:
-    id:         851
     species:    tonberry
     type:       [notorious]
     spell_list: beastmen_nin
@@ -273,7 +263,6 @@ templates:
         hp: 5000
 
   Digger_Wasp:
-    id:         1036
     species:    yellow_bee
     skill_list: bee
     attributes:
@@ -303,7 +292,6 @@ templates:
         pot_of_honey:  0
 
   Diving_Beetle:
-    id:         1065
     species:    beetle
     skill_list: beetle
     attributes:
@@ -333,7 +321,6 @@ templates:
         beetle_jaw:   0
 
   Fishtrap:
-    id:         1347
     species:    flytrap
     type:       [fished]
     skill_list: flytrap
@@ -360,7 +347,6 @@ templates:
           item:   flytrap_leaf
 
   Flytrap:
-    id:         1375
     species:    flytrap
     skill_list: flytrap
     attributes:
@@ -385,7 +371,6 @@ templates:
         flytrap_leaf: 0
 
   Forest_Tiger:
-    id:         1406
     species:    tiger
     skill_list: tiger
     attributes:
@@ -414,7 +399,6 @@ templates:
         black_tiger_hide: 0
 
   Fosse_Pugil:
-    id:         1409
     species:    pugil
     skill_list: pugil
     attributes:
@@ -439,7 +423,6 @@ templates:
         handful_of_fish_scales:  0
 
   Ghoul_blm:
-    id:         1518
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -470,7 +453,6 @@ templates:
         bone_chip: 0
 
   Ghoul_war:
-    id:         1517
     species:    skeleton
     skill_list: skeleton
     attributes:
@@ -499,7 +481,6 @@ templates:
         bone_chip: 0
 
   Glide_Bomb:
-    id:         1622
     species:    bomb
     skill_list: bomb_cop
     attributes:
@@ -528,7 +509,6 @@ templates:
         pinch_of_bomb_ash: 0
 
   Greater_Pugil_fished:
-    id:           5868
     display_name: Greater_Pugil
     species:      pugil
     type:         [fished]
@@ -554,7 +534,6 @@ templates:
         handful_of_fish_scales:  0
 
   Hercules_Beetle:
-    id:         1934
     species:    beetle
     type:       [notorious]
     skill_list: beetle
@@ -585,7 +564,6 @@ templates:
           item:   insect_wing
 
   Land_Pugil:
-    id:         2373
     species:    pugil
     skill_list: pugil
     attributes:
@@ -610,7 +588,6 @@ templates:
         handful_of_fish_scales:  0
 
   Marsh_Funguar:
-    id:         5135
     species:    funguar
     skill_list: funguar
     attributes:
@@ -642,7 +619,6 @@ templates:
         agaricus_mushroom: 0
 
   Mycophile:
-    id:         2784
     species:    funguar
     type:       [notorious]
     spell_list: mycophile
@@ -671,7 +647,6 @@ templates:
       steal: sleepshroom
 
   Orcfeltrap:
-    id:         6809
     species:    flytrap
     type:       [notorious]
     skill_list: flytrap
@@ -691,7 +666,6 @@ templates:
         type: [scripted]
 
   Orcish_Cursemaker:
-    id:         3004
     species:    orc
     spell_list: beastmen_blm
     skill_list: orc
@@ -719,7 +693,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Fighter:
-    id:         3009
     species:    orc
     skill_list: orc
     attributes:
@@ -745,7 +718,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Grunt:
-    id:         3017
     species:    orc
     skill_list: orc_drg
     attributes:
@@ -772,7 +744,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Neckchopper:
-    id:         3023
     species:    orc
     spell_list: beastmen_drk
     skill_list: orc
@@ -800,7 +771,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Serjeant:
-    id:         3032
     species:    orc
     spell_list: beastmen_pld
     skill_list: orc
@@ -828,7 +798,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Stonechucker:
-    id:         3033
     species:    orc
     skill_list: orc
     attributes:
@@ -855,7 +824,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orctrap:
-    id:         3047
     species:    flytrap
     type:       [notorious]
     skill_list: flytrap
@@ -886,7 +854,6 @@ templates:
           item:   hojutsu_belt
 
   Overgrown_Ivy:
-    id:         3072
     species:    morbol
     skill_list: morbol
     attributes:
@@ -911,7 +878,6 @@ templates:
         base_damage_multiplier: 150
 
   Para:
-    id:         3097
     species:    funguar
     type:       [notorious]
     skill_list: funguar
@@ -934,7 +900,6 @@ templates:
         hp: 2800
 
   Poison_Funguar_Carpenters:
-    id:           3160
     display_name: Poison_Funguar
     species:      funguar
     skill_list:   funguar
@@ -966,7 +931,6 @@ templates:
         agaricus_mushroom: 0
 
   Sabertooth_Tiger_CL_BD:
-    id:           3424
     display_name: Sabertooth_Tiger
     species:      tiger
     skill_list:   tiger
@@ -996,7 +960,6 @@ templates:
         black_tiger_hide: 0
 
   Shrieker_Carpenters_Landing:
-    id:           3614
     display_name: Shrieker
     species:      funguar
     skill_list:   funguar
@@ -1028,7 +991,6 @@ templates:
         agaricus_mushroom: 0
 
   Snipper_fished:
-    id:           3682
     display_name: Snipper
     species:      crab
     type:         [fished]
@@ -1062,7 +1024,6 @@ templates:
         crab_shell:              0
 
   Specter_Bat:
-    id:         3724
     species:    bat
     skill_list: bat_cop
     attributes:
@@ -1092,7 +1053,6 @@ templates:
         bat_wing: 0
 
   Spider_Wasp:
-    id:         3728
     species:    yellow_bee
     skill_list: bee
     attributes:
@@ -1123,7 +1083,6 @@ templates:
         pot_of_honey:  0
 
   Spinous_Pugil:
-    id:         3733
     species:    pugil
     skill_list: pugil
     attributes:
@@ -1150,7 +1109,6 @@ templates:
         handful_of_fish_scales:  0
 
   Spunkie_Carpenters_Landing:
-    id:           3747
     display_name: Spunkie_CL
     species:      bomb
     skill_list:   bomb_cop
@@ -1179,7 +1137,6 @@ templates:
         pinch_of_bomb_ash: 0
 
   Stag_Beetle:
-    id:         3752
     species:    beetle
     skill_list: beetle
     attributes:
@@ -1209,7 +1166,6 @@ templates:
         beetle_jaw:   0
 
   Tempest_Tigon:
-    id:         4528
     species:    tiger
     type:       [notorious]
     skill_list: tiger
@@ -1239,7 +1195,6 @@ templates:
     content: wotg
 
   Thunder_Elemental:
-    id:         3912
     species:    thunder_elemental
     spell_list: elemental_thunder
     attributes:
@@ -1271,7 +1226,6 @@ templates:
           item:   lightning_cluster
 
   Tonberrys_Avatar:
-    id:         3970
     species:    carbuncle
     type:       [called, battlefield]
     skill_list: avatar_carbuncle
@@ -1291,7 +1245,6 @@ templates:
         type: [scripted]
 
   Tonberrys_Elemental:
-    id:         3971
     species:    fire_elemental
     type:       [called]
     spell_list: beastmen_blm
@@ -1314,7 +1267,6 @@ templates:
         type: [scripted]
 
   Triangle_Crab:
-    id:         3998
     species:    crab
     type:       [fished]
     skill_list: crab_3
@@ -1345,7 +1297,6 @@ templates:
         crab_shell:              0
 
   Water_Elemental:
-    id:         4309
     species:    water_elemental
     spell_list: elemental_water
     attributes:
@@ -1377,7 +1328,6 @@ templates:
           item:   water_cluster
 
   Wendigo_war:
-    id:         4319
     species:    skeleton
     skill_list: skeleton
     attributes:
@@ -1406,7 +1356,6 @@ templates:
         bone_chip: 0
 
   Wight_blm:
-    id:         6570
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -1437,7 +1386,6 @@ templates:
         bone_chip: 0
 
   Will-o-the-Wisp_Carpenters_Landi:
-    id:           7337
     display_name: Will-o-the-Wisp
     species:      bomb
     skill_list:   bomb_cop

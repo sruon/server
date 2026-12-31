@@ -198,11 +198,6 @@ auto convertLoot(const std::optional<wire::Loot>& source, const std::string_view
 
 auto convertTemplate(const std::string& key, const wire::Template& source) -> MobTemplateData
 {
-    if (source.id == 0)
-    {
-        throw std::runtime_error(fmt::format("template '{}' declares reserved pool id 0", key));
-    }
-
     if (source.spells && source.spell_list)
     {
         throw std::runtime_error(fmt::format("template '{}' sets both spells and spell_list", key));
@@ -258,7 +253,6 @@ auto convertTemplate(const std::string& key, const wire::Template& source) -> Mo
     }
 
     return {
-        .Id           = source.id,
         .Name         = key,
         .DisplayName  = source.display_name.value_or(key),
         .Species      = yaml::resolveEnum(source.species),

@@ -3,7 +3,6 @@
 templates:
 
   Bloody_Vrukwuk:
-    id:         468
     species:    orc
     spell_list: beastmen_pld
     skill_list: orc
@@ -27,7 +26,6 @@ templates:
       steal: beastcoin
 
   Carrion_Dragon:
-    id:         651
     species:    dragon
     type:       [notorious]
     skill_list: wind_dragon
@@ -47,7 +45,6 @@ templates:
         type: [scripted]
 
   Cheiroptera_GO:
-    id:         706
     species:    bat
     skill_list: bat
     attributes:
@@ -74,7 +71,6 @@ templates:
         bat_wing: 0
 
   Colo-colo:
-    id:         766
     species:    bat
     type:       [notorious, battlefield]
     spell_list: default_no_buff
@@ -103,7 +99,6 @@ templates:
         hp: 1000
 
   Cyranuce_M_Cutauleon:
-    id:      884
     species: wyvern
     type:    [notorious, battlefield, event]
     skills:
@@ -134,7 +129,6 @@ templates:
         hp: 1000
 
   Fodderchief_Vokdek:
-    id:         1377
     species:    orc
     type:       [notorious, battlefield, event]
     skill_list: orc
@@ -158,7 +152,6 @@ templates:
       steal: beastcoin
 
   Fogweaver_Mozzfuzz:
-    id:         1378
     species:    orc
     spell_list: beastmen_blm
     skill_list: orc
@@ -183,7 +176,6 @@ templates:
       steal: beastcoin
 
   Furies:
-    id:         1441
     species:    flock_bat
     type:       [battlefield]
     spell_list: default_no_buff
@@ -208,7 +200,6 @@ templates:
         hp: 700
 
   Ghelsba_Pugil:
-    id:         1513
     species:    pugil
     skill_list: pugil
     attributes:
@@ -234,7 +225,6 @@ templates:
         handful_of_fish_scales:  0
 
   Giant_Pugil_fished:
-    id:           6766
     display_name: Giant_Pugil
     species:      pugil
     type:         [fished]
@@ -260,7 +250,6 @@ templates:
         handful_of_fish_scales:  0
 
   Kalamainu:
-    id:         2181
     species:    hill_lizard
     type:       [notorious, battlefield]
     skill_list: lizard
@@ -287,7 +276,6 @@ templates:
         hp: 1550
 
   Kilioa:
-    id:         2227
     species:    hill_lizard
     type:       [notorious, battlefield]
     skill_list: lizard
@@ -314,7 +302,6 @@ templates:
         hp: 1550
 
   Orcish_Barricader:
-    id:         2995
     species:    orcish_warmachine
     skill_list: orcish_warmachine
     attributes:
@@ -340,7 +327,6 @@ templates:
           item:   lantern_shield
 
   Orcish_Fodder:
-    id:         3013
     species:    orc
     skill_list: orc
     attributes:
@@ -376,7 +362,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Grappler:
-    id:         3016
     species:    orc
     skill_list: orc
     attributes:
@@ -412,7 +397,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Grunt:
-    id:         3017
     species:    orc
     skill_list: orc_drg
     attributes:
@@ -448,7 +432,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Mesmerizer:
-    id:         3022
     species:    orc
     spell_list: beastmen_blm
     skill_list: orc
@@ -488,7 +471,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Neckchopper:
-    id:         3023
     species:    orc
     spell_list: beastmen_drk
     skill_list: orc
@@ -525,7 +507,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Stonechucker:
-    id:         3033
     species:    orc
     skill_list: orc
     attributes:
@@ -561,7 +542,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Stonelauncher:
-    id:         3034
     species:    orcish_warmachine
     skill_list: orcish_warmachine
     attributes:
@@ -589,7 +569,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Wallbreacher:
-    id:         3042
     species:    orcish_warmachine
     skill_list: orcish_warmachine
     attributes:
@@ -619,7 +598,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Puffer_Pugil:
-    id:         3220
     species:    pugil
     type:       [fished]
     skill_list: pugil
@@ -647,7 +625,6 @@ templates:
         handful_of_fish_scales:  0
 
   Pug_Pugil_fished:
-    id:           6769
     display_name: Pug_Pugil
     species:      pugil
     type:         [fished]
@@ -675,7 +652,6 @@ templates:
         handful_of_fish_scales:  0
 
   Pugil_fished:
-    id:           6773
     display_name: Pugil
     species:      pugil
     type:         [fished]
@@ -703,7 +679,6 @@ templates:
         handful_of_fish_scales:  0
 
   Spectacled_Bats_GO:
-    id:           3918
     display_name: Spectacled_Bats
     species:      flock_bat
     skill_list:   bats
@@ -729,7 +704,6 @@ templates:
         bat_wing: 0
 
   Strongarm_Zodvad:
-    id:         3793
     species:    orc
     type:       [notorious, battlefield, event]
     skill_list: orc
@@ -752,7 +726,6 @@ templates:
         type: [scripted]
 
   Sureshot_Snatgat:
-    id:         3811
     species:    orc
     type:       [notorious, battlefield, event]
     skill_list: orc
@@ -775,7 +748,6 @@ templates:
         type: [scripted]
 
   Thousandarm_Deshglesh:
-    id:         3899
     species:    orc
     type:       [notorious]
     spell_list: beastmen_pld
@@ -808,7 +780,6 @@ templates:
       steal: beastcoin
 
   Toadbolster:
-    id:      3935
     species: funguar
     type:    [battlefield]
     skills:
@@ -837,7 +808,6 @@ templates:
         hp: 1400
 
   Toadcushion:
-    id:      3936
     species: funguar
     type:    [battlefield]
     skills:
@@ -866,7 +836,6 @@ templates:
         hp: 1400
 
   Toadpillow:
-    id:      3937
     species: funguar
     type:    [battlefield]
     skills:
@@ -895,7 +864,6 @@ templates:
         hp: 1400
 
   Toadsquab:
-    id:      3938
     species: funguar
     type:    [battlefield]
     skills:
@@ -924,7 +892,6 @@ templates:
         hp: 1400
 
   Toadstool:
-    id:         3939
     species:    funguar
     skill_list: funguar
     attributes:
@@ -952,7 +919,6 @@ templates:
         agaricus_mushroom: 0
 
   Warchief_Vatgit:
-    id:         4290
     species:    orc
     type:       [notorious]
     skill_list: orc
@@ -979,7 +945,6 @@ templates:
       steal: beastcoin
 
   Watch_Lizard:
-    id:         4306
     species:    hill_lizard
     skill_list: lizard
     attributes:

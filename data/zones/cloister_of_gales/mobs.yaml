@@ -3,7 +3,6 @@
 templates:
 
   Air_Elemental_T:
-    id:           6139
     display_name: Air_Elemental
     species:      air_elemental
     type:         [battlefield]
@@ -33,7 +32,6 @@ templates:
         hp: 3000
 
   Garuda_Prime_ASA:
-    id:           7045
     display_name: Garuda_Prime
     species:      garuda
     type:         [notorious, battlefield]
@@ -79,7 +77,6 @@ templates:
     content: asa
 
   Garuda_Prime_TBW:
-    id:           4647
     display_name: Garuda_Prime
     species:      garuda
     type:         [notorious, battlefield]
@@ -118,7 +115,6 @@ templates:
         hp: 8000
 
   Garuda_Prime_TBW_2:
-    id:           4647
     display_name: Garuda_Prime
     species:      garuda
     type:         [notorious, battlefield]
@@ -155,7 +151,6 @@ templates:
         type: [scripted]
 
   Garuda_Prime_TSTBW:
-    id:           7049
     display_name: Garuda_Prime
     species:      garuda
     type:         [notorious, battlefield]
@@ -194,7 +189,6 @@ templates:
         hp: 700
 
   Garuda_Prime_WTB:
-    id:           1473
     display_name: Garuda_Prime
     species:      garuda
     type:         [notorious, battlefield]
@@ -233,7 +227,6 @@ templates:
         hp: 25000
 
   Ogmios:
-    id:         2951
     species:    manticore
     type:       [battlefield]
     spell_list: default_no_buff

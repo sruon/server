@@ -3,7 +3,6 @@
 templates:
 
   Acrophies:
-    id:         40
     species:    leech
     skill_list: leech_1
     attributes:
@@ -32,7 +31,6 @@ templates:
         vial_of_bird_blood:     0
 
   Ancient_Bat_Qufim:
-    id:           53
     display_name: Ancient_Bat
     species:      bat
     skill_list:   bat
@@ -62,7 +60,6 @@ templates:
         bat_wing: 0
 
   Atkorkamuy:
-    id:      6854
     species: sea_monk
     type:    [notorious]
     skills:
@@ -94,7 +91,6 @@ templates:
     content: wotg
 
   Awoken_Tanngrisnir:
-    id:         6113
     species:    dragon
     type:       [notorious]
     spell_list: default_buff
@@ -116,7 +112,6 @@ templates:
         type: [scripted]
 
   Banshee:
-    id:         338
     species:    ghost
     spell_list: undead
     skill_list: ghost
@@ -152,7 +147,6 @@ templates:
         square_of_cotton_cloth: 0
 
   Clipper:
-    id:         743
     species:    crab
     skill_list: crab_3
     attributes:
@@ -182,7 +176,6 @@ templates:
         crab_shell:              0
 
   Dancing_Weapon:
-    id:         900
     species:    evil_weapon
     skill_list: evil_weapon
     attributes:
@@ -206,7 +199,6 @@ templates:
           item:   kaiser_sword
 
   Dark_Bats:
-    id:         909
     species:    flock_bat
     skill_list: bats
     attributes:
@@ -234,7 +226,6 @@ templates:
         bat_wing: 0
 
   Dazbog_Qufim:
-    id:           6146
     display_name: Dazbog
     species:      meeble
     type:         [notorious]
@@ -256,7 +247,6 @@ templates:
     allegiance: player
 
   Dosetsu_Tree:
-    id:         1093
     species:    treant
     type:       [notorious]
     skill_list: treant
@@ -280,7 +270,6 @@ templates:
           item:   raikiri
 
   Echion:
-    id:      6143
     species: gigas
     type:    [notorious]
     attributes:
@@ -301,7 +290,6 @@ templates:
         type: [scripted]
 
   Giant_Ascetic:
-    id:         1521
     species:    gigas
     skill_list: gigas_unarmed_lightning
     attributes:
@@ -330,7 +318,6 @@ templates:
         square_of_wool_cloth: 0
 
   Giant_Beastmaster:
-    id:         1523
     species:    gigas
     type:       [notorious]
     skill_list: gigas_armed_lightning
@@ -352,7 +339,6 @@ templates:
         type: [scripted]
 
   Giant_High_Ranger:
-    id:         1529
     species:    gigas
     type:       [notorious]
     skill_list: gigas_unarmed_lightning
@@ -373,7 +359,6 @@ templates:
         type: [scripted]
 
   Giant_Hunter:
-    id:         1530
     species:    gigas
     skill_list: gigas_unarmed_lightning
     attributes:
@@ -401,7 +386,6 @@ templates:
         square_of_wool_cloth: 0
 
   Giant_Hunter_2:
-    id:           1530
     display_name: Giant_Hunter
     species:      gigas
     skill_list:   gigas_unarmed_lightning
@@ -429,7 +413,6 @@ templates:
           item:   mannequin_feet
 
   Giant_Monk:
-    id:         1533
     species:    gigas
     type:       [notorious]
     skill_list: gigas_unarmed_lightning
@@ -452,7 +435,6 @@ templates:
         type: [scripted]
 
   Giant_Ranger:
-    id:         1536
     species:    gigas
     skill_list: gigas_armed_lightning
     attributes:
@@ -479,7 +461,6 @@ templates:
         square_of_wool_cloth: 0
 
   Giant_Ranger_2:
-    id:           1536
     display_name: Giant_Ranger
     species:      gigas
     skill_list:   gigas_armed_lightning
@@ -506,7 +487,6 @@ templates:
           item:   mannequin_feet
 
   Giant_Trapper:
-    id:         1540
     species:    gigas
     skill_list: gigas_armed_lightning
     attributes:
@@ -534,7 +514,6 @@ templates:
         square_of_wool_cloth: 0
 
   Giant_Warrior:
-    id:         1541
     species:    gigas
     type:       [notorious]
     skill_list: gigas_armed_lightning
@@ -555,7 +534,6 @@ templates:
         type: [scripted]
 
   Gigass_Leech:
-    id:         1591
     species:    leech
     skill_list: leech_1
     attributes:
@@ -574,7 +552,6 @@ templates:
         type: [scripted]
 
   Gloom_Phantom_Qufim:
-    id:           6144
     display_name: Gloom_Phantom
     species:      goblin
     type:         [notorious]
@@ -596,7 +573,6 @@ templates:
     allegiance: player
 
   Glow_Bat:
-    id:         1625
     species:    bat
     skill_list: bat
     attributes:
@@ -625,7 +601,6 @@ templates:
         bat_wing: 0
 
   Goblin_Bounty_Hunter:
-    id:         1642
     species:    armored_goblin
     roam:       [scripted]
     skill_list: goblin
@@ -659,7 +634,6 @@ templates:
         goblin_mushpot:            0
 
   Goblins_Leech:
-    id:         1728
     species:    leech
     skill_list: leech_1
     attributes:
@@ -678,7 +652,6 @@ templates:
         type: [scripted]
 
   Greater_Pugil_QI:
-    id:           1807
     display_name: Greater_Pugil
     species:      pugil
     skill_list:   pugil
@@ -708,7 +681,6 @@ templates:
         handful_of_fish_scales:  0
 
   Greater_Pugil_fished:
-    id:           5868
     display_name: Greater_Pugil
     species:      pugil
     type:         [fished]
@@ -739,7 +711,6 @@ templates:
         handful_of_fish_scales:  0
 
   Hobgoblin_Beastmaster:
-    id:         1971
     species:    goblin
     type:       [notorious]
     skill_list: goblin
@@ -761,7 +732,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Black_Mage:
-    id:         1972
     species:    goblin
     type:       [notorious]
     spell_list: beastmen_blm
@@ -784,7 +754,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Dark_Knight:
-    id:         1974
     species:    goblin
     type:       [notorious]
     spell_list: beastmen_drk
@@ -806,7 +775,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Ranger:
-    id:         1978
     species:    goblin
     type:       [notorious]
     skill_list: goblin
@@ -828,7 +796,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Red_Mage:
-    id:         1979
     species:    goblin
     type:       [notorious]
     spell_list: beastmen_rdm
@@ -850,7 +817,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Thief:
-    id:         1980
     species:    goblin
     type:       [notorious]
     skill_list: goblin
@@ -872,7 +838,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Warrior:
-    id:         1983
     species:    goblin
     type:       [notorious]
     skill_list: goblin
@@ -893,7 +858,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_White_Mage:
-    id:         1984
     species:    goblin
     type:       [notorious]
     spell_list: beastmen_whm
@@ -916,7 +880,6 @@ templates:
         type: [scripted]
 
   Hunting_Chief:
-    id:         2012
     species:    gigas
     skill_list: gigas_unarmed_lightning
     attributes:
@@ -942,7 +905,6 @@ templates:
           item:   mannequin_feet
 
   Ingaevon:
-    id:         2079
     species:    gigas
     type:       [notorious]
     skill_list: gigas_armed_lightning
@@ -966,7 +928,6 @@ templates:
         type: [scripted]
 
   Jester_Malatrix:
-    id:         4855
     species:    evil_weapon
     type:       [notorious]
     skill_list: evil_weapon
@@ -987,7 +948,6 @@ templates:
         type: [scripted]
 
   Kaggen:
-    id:         4694
     species:    green_mantid
     type:       [notorious]
     spell_list: beastmen_blm
@@ -1013,7 +973,6 @@ templates:
         mp: 9999
 
   Kraken:
-    id:         2286
     species:    sea_monk
     skill_list: sea_monk
     attributes:
@@ -1042,7 +1001,6 @@ templates:
         seashell: 0
 
   Kraken_fished_NM:
-    id:           6030
     display_name: Kraken
     species:      sea_monk
     type:         [notorious, fished]
@@ -1075,7 +1033,6 @@ templates:
           item:   blue_rock
 
   Land_Worm_Qufim:
-    id:           2374
     display_name: Land_Worm
     species:      worm
     roam:         [worm]
@@ -1114,7 +1071,6 @@ templates:
         chunk_of_zinc_ore:   0
 
   Light_Elemental:
-    id:         2413
     species:    light_elemental
     spell_list: elemental_light
     attributes:
@@ -1144,7 +1100,6 @@ templates:
           item:   light_cluster
 
   Magh_Bihu_Qufim:
-    id:           6145
     display_name: Magh_Bihu
     species:      citrullus
     type:         [notorious]
@@ -1166,7 +1121,6 @@ templates:
     allegiance: player
 
   Malefic_Fencer:
-    id:         2496
     species:    evil_weapon
     type:       [notorious]
     spell_list: beastmen_rdm
@@ -1188,7 +1142,6 @@ templates:
         type: [scripted]
 
   Ophiotaurus:
-    id:      6169
     species: red_yztarg
     skills:
       - soulshattering_roar
@@ -1218,7 +1171,6 @@ templates:
         type: [scripted]
 
   Qoofim:
-    id:         6024
     species:    pugil
     type:       [notorious]
     skill_list: pugil
@@ -1247,7 +1199,6 @@ templates:
     content: wotg
 
   Qufim_Pugil:
-    id:         3287
     species:    pugil
     type:       [fished]
     skill_list: pugil
@@ -1272,7 +1223,6 @@ templates:
         handful_of_fish_scales:  0
 
   Sea_Bishop:
-    id:         3518
     species:    sea_monk
     type:       [fished]
     skill_list: sea_monk
@@ -1300,7 +1250,6 @@ templates:
           item:   blue_rock
 
   Seed_Mandragora:
-    id:      3531
     species: mandragora
     type:    [notorious]
     skills:
@@ -1324,7 +1273,6 @@ templates:
         type: [scripted]
 
   Seeker_Bats_KT_RP_Qufim:
-    id:           3642
     display_name: Seeker_Bats
     species:      flock_bat
     skill_list:   bats
@@ -1352,7 +1300,6 @@ templates:
         bat_wing: 0
 
   Slippery_Sucker:
-    id:         5848
     species:    leech
     type:       [notorious]
     skill_list: leech_1
@@ -1381,7 +1328,6 @@ templates:
     content: wotg
 
   Thunder_Elemental:
-    id:         3912
     species:    thunder_elemental
     spell_list: elemental_thunder
     attributes:
@@ -1413,7 +1359,6 @@ templates:
           item:   lightning_cluster
 
   Trickster_Kinetix:
-    id:         4004
     species:    evil_weapon
     type:       [notorious]
     skill_list: evil_weapon
@@ -1438,7 +1383,6 @@ templates:
           item:   tabar
 
   Vepar:
-    id:         4220
     species:    pugil
     type:       [fished]
     skill_list: pugil
@@ -1463,7 +1407,6 @@ templates:
         handful_of_fish_scales:  0
 
   Wight_blm:
-    id:         6570
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -1494,7 +1437,6 @@ templates:
         bone_chip: 0
 
   Wight_war:
-    id:         4337
     species:    skeleton
     skill_list: skeleton
     attributes:

@@ -3,7 +3,6 @@
 templates:
 
   Bigclaw_aggro:
-    id:           413
     display_name: Bigclaw
     species:      crab
     skill_list:   crab_3
@@ -37,7 +36,6 @@ templates:
         crab_shell:              0
 
   Bigclaw_fished:
-    id:           1268
     display_name: Bigclaw
     species:      crab
     type:         [fished]
@@ -72,7 +70,6 @@ templates:
         crab_shell:              0
 
   Blackwater_Pugil:
-    id:         619
     species:    pugil
     skill_list: pugil
     attributes:
@@ -99,7 +96,6 @@ templates:
     content: abyssea
 
   Bloodsucker_TC:
-    id:           6394
     display_name: Bloodsucker
     species:      leech
     skill_list:   leech_1
@@ -130,7 +126,6 @@ templates:
         vial_of_bird_blood:     0
 
   Bloodsucker_fished:
-    id:           6770
     display_name: Bloodsucker
     species:      leech
     type:         [fished]
@@ -162,7 +157,6 @@ templates:
         vial_of_bird_blood:     0
 
   Bouncing_Ball:
-    id:         514
     species:    leech
     skill_list: leech_1
     attributes:
@@ -196,7 +190,6 @@ templates:
         vial_of_bird_blood:     0
 
   Brazen_Bones:
-    id:      5757
     species: skeleton
     type:    [notorious]
     attributes:
@@ -223,7 +216,6 @@ templates:
     content: wotg
 
   Canal_Bats_TC:
-    id:         617
     species:    flock_bat
     skill_list: bats
     attributes:
@@ -255,7 +247,6 @@ templates:
         bat_wing: 0
 
   Canal_Leech:
-    id:         618
     species:    leech
     type:       [fished]
     skill_list: leech_1
@@ -273,7 +264,6 @@ templates:
         type: [scripted]
 
   Canal_Moocher:
-    id:         5859
     species:    leech
     type:       [notorious]
     skill_list: leech_1
@@ -305,7 +295,6 @@ templates:
     content: wotg
 
   Dark_Aspic:
-    id:         908
     species:    slime
     skill_list: slime_2
     attributes:
@@ -334,7 +323,6 @@ templates:
         vial_of_slime_oil: 0
 
   Deviling_Bats:
-    id:           6426
     display_name: Impish_Bats
     species:      flock_bat
     skill_list:   bats
@@ -367,7 +355,6 @@ templates:
     content: abyssea
 
   Dire_Bat_UDT_TC_SSG:
-    id:         6456
     species:    bat
     skill_list: bat
     attributes:
@@ -402,7 +389,6 @@ templates:
         bat_wing: 0
 
   Doom_Mage_TC:
-    id:         6539
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -436,7 +422,6 @@ templates:
         bone_chip: 0
 
   Doom_Soldier_TC:
-    id:         6540
     species:    skeleton
     spell_list: beastmen_drk
     skill_list: skeleton
@@ -470,7 +455,6 @@ templates:
         bone_chip: 0
 
   Drowned_Bones:
-    id:         6534
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -501,7 +485,6 @@ templates:
     content: abyssea
 
   Fallen_Knight:
-    id:         1287
     species:    skeleton
     spell_list: beastmen_drk
     skill_list: skeleton
@@ -535,7 +518,6 @@ templates:
         bone_chip: 0
 
   Fleshcraver:
-    id:         1366
     species:    skeleton
     skill_list: skeleton
     attributes:
@@ -565,7 +547,6 @@ templates:
         bone_chip: 0
 
   Flume_Toad:
-    id:      6378
     species: toad
     attributes:
       combat:
@@ -591,7 +572,6 @@ templates:
     content: abyssea
 
   Girtab:
-    id:         1606
     species:    scorpion
     skill_list: scorpion
     attributes:
@@ -626,7 +606,6 @@ templates:
         scorpion_claw:  0
 
   Hell_Bat_TC:
-    id:         5130
     species:    bat
     skill_list: bat
     attributes:
@@ -657,7 +636,6 @@ templates:
         bat_wing: 0
 
   Hinge_Oil:
-    id:         1958
     species:    slime
     skill_list: slime_2
     attributes:
@@ -678,7 +656,6 @@ templates:
         hp: 5800
 
   Impish_Bats:
-    id:         2070
     species:    flock_bat
     skill_list: bats
     attributes:
@@ -714,7 +691,6 @@ templates:
         bat_wing: 0
 
   Konjac:
-    id:      5552
     species: slime
     type:    [notorious]
     skills:
@@ -743,7 +719,6 @@ templates:
     content: wotg
 
   Lich:
-    id:         2407
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -773,7 +748,6 @@ templates:
         bone_chip: 0
 
   Magic_Sludge:
-    id:         2482
     species:    dark_elemental
     type:       [notorious]
     spell_list: elemental_dark
@@ -799,7 +773,6 @@ templates:
         mp: 6000
 
   Makara:
-    id:         2491
     species:    pugil
     skill_list: pugil
     attributes:
@@ -826,7 +799,6 @@ templates:
         handful_of_fish_scales:  0
 
   Mimic:
-    id:         2664
     species:    mimic
     type:       [notorious]
     skill_list: mimic
@@ -858,7 +830,6 @@ templates:
           item:   toraimarai_coffer_key
 
   Mindcraver:
-    id:         2667
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -892,7 +863,6 @@ templates:
         bone_chip: 0
 
   Mousse_SSG:
-    id:           2764
     display_name: Mousse
     species:      slime
     skill_list:   slime_2
@@ -922,7 +892,6 @@ templates:
         vial_of_slime_oil: 0
 
   Mousse_fished:
-    id:           6784
     display_name: Mousse
     species:      slime
     type:         [fished]
@@ -954,7 +923,6 @@ templates:
         vial_of_slime_oil: 0
 
   Oni_Carcass:
-    id:         2982
     species:    doomed
     type:       [notorious]
     skill_list: doomed
@@ -993,7 +961,6 @@ templates:
           item:   revival_tree_root
 
   Plunderer_Crab:
-    id:         6366
     species:    crab
     skill_list: crab_3
     attributes:
@@ -1030,7 +997,6 @@ templates:
     content: abyssea
 
   Poroggo_Excavator:
-    id:         6377
     species:    green_poroggo
     spell_list: beastmen_blm
     skill_list: poroggo
@@ -1061,7 +1027,6 @@ templates:
     content: abyssea
 
   Rapier_Scorpion:
-    id:         6335
     species:    scorpion
     skill_list: scorpion
     attributes:
@@ -1097,7 +1062,6 @@ templates:
     content: abyssea
 
   Rock_Crab_fished:
-    id:           6777
     display_name: Rock_Crab
     species:      crab
     type:         [fished]
@@ -1131,7 +1095,6 @@ templates:
         crab_shell:              0
 
   Rotten_Sod:
-    id:         3396
     species:    doomed
     skill_list: doomed
     attributes:
@@ -1159,7 +1122,6 @@ templates:
           item:   toraimarai_coffer_key
 
   Scavenger_Crab:
-    id:         3496
     species:    crab
     skill_list: crab_3
     attributes:
@@ -1194,7 +1156,6 @@ templates:
         crab_shell:              0
 
   Sodden_Bones:
-    id:         6541
     species:    skeleton
     skill_list: skeleton
     attributes:
@@ -1225,7 +1186,6 @@ templates:
     content: abyssea
 
   Starborer:
-    id:         6073
     species:    beetle
     skill_list: beetle
     attributes:
@@ -1258,7 +1218,6 @@ templates:
     content: abyssea
 
   Starmite:
-    id:         3755
     species:    beetle
     skill_list: beetle
     attributes:
@@ -1293,7 +1252,6 @@ templates:
         beetle_jaw:   0
 
   Stygian_Pugil:
-    id:         3803
     species:    pugil
     skill_list: pugil
     attributes:

@@ -3,7 +3,6 @@
 templates:
 
   Bakru:
-    id:         327
     species:    mandragora
     skill_list: mandragora
     attributes:
@@ -22,7 +21,6 @@ templates:
         type: [scripted]
 
   Balloon:
-    id:         332
     species:    bomb
     skill_list: bomb
     attributes:
@@ -50,7 +48,6 @@ templates:
         pinch_of_bomb_ash: 0
 
   Bull_[Herd1]:
-    id:         579
     species:    sheep
     skill_list: sheep
     attributes:
@@ -65,7 +62,6 @@ templates:
         type: [scripted]
 
   Bull_[Herd2]:
-    id:         580
     species:    sheep
     skill_list: sheep
     attributes:
@@ -80,7 +76,6 @@ templates:
         type: [scripted]
 
   Bull_[Herd3]:
-    id:         581
     species:    sheep
     skill_list: sheep
     attributes:
@@ -95,7 +90,6 @@ templates:
         type: [scripted]
 
   Bumblebee:
-    id:         583
     species:    yellow_bee
     skill_list: bee
     attributes:
@@ -125,7 +119,6 @@ templates:
         pot_of_honey:  0
 
   Calf_[Herd1]:
-    id:         611
     species:    sheep
     skill_list: sheep
     attributes:
@@ -142,7 +135,6 @@ templates:
         type: [scripted]
 
   Calf_[Herd2]:
-    id:         612
     species:    sheep
     skill_list: sheep
     attributes:
@@ -158,7 +150,6 @@ templates:
         type: [scripted]
 
   Calf_[Herd3]:
-    id:         613
     species:    sheep
     skill_list: sheep
     attributes:
@@ -174,7 +165,6 @@ templates:
         type: [scripted]
 
   Carrion_Crow:
-    id:         650
     species:    bird
     skill_list: bird
     attributes:
@@ -201,7 +191,6 @@ templates:
         bird_egg:     0
 
   Chepelle:
-    id:      7065
     species: tarutaru
     type:    [notorious]
     attributes:
@@ -229,7 +218,6 @@ templates:
         type: [scripted]
 
   Chepelles_Hare:
-    id:         7068
     species:    rabbit
     type:       [called]
     skill_list: rabbit
@@ -248,7 +236,6 @@ templates:
         type: [scripted]
 
   Chepelles_Sheep:
-    id:         7067
     species:    sheep
     type:       [called]
     skill_list: sheep
@@ -267,7 +254,6 @@ templates:
         type: [scripted]
 
   Chepelles_Tiger:
-    id:         7066
     species:    tiger
     type:       [called]
     skill_list: tiger
@@ -286,7 +272,6 @@ templates:
         type: [scripted]
 
   Cow_[Herd1]:
-    id:         821
     species:    sheep
     skill_list: sheep
     attributes:
@@ -302,7 +287,6 @@ templates:
         type: [scripted]
 
   Cow_[Herd2]:
-    id:         822
     species:    sheep
     skill_list: sheep
     attributes:
@@ -318,7 +302,6 @@ templates:
         type: [scripted]
 
   Cow_[Herd3]:
-    id:         823
     species:    sheep
     skill_list: sheep
     attributes:
@@ -334,7 +317,6 @@ templates:
         type: [scripted]
 
   Crawler:
-    id:         831
     species:    crawler
     skill_list: crawler
     attributes:
@@ -363,7 +345,6 @@ templates:
         crawler_egg:             0
 
   Crawler_2:
-    id:           831
     display_name: Crawler
     species:      crawler
     skill_list:   crawler
@@ -395,7 +376,6 @@ templates:
         crawler_egg:             0
 
   Farruca_Fly:
-    id:         7009
     species:    fly
     type:       [notorious]
     spells:     [blink, aero_iv, aeroga_iii, silencega, graviga]
@@ -421,7 +401,6 @@ templates:
     content: wotg
 
   Giant_Bee:
-    id:         1524
     species:    yellow_bee
     skill_list: bee
     attributes:
@@ -453,7 +432,6 @@ templates:
         pot_of_honey:  0
 
   Goblin_Digger_near:
-    id:           1648
     display_name: Goblin_Digger
     species:      goblin
     skill_list:   goblin
@@ -490,7 +468,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Fisher:
-    id:         1659
     species:    armored_goblin
     skill_list: goblin
     attributes:
@@ -531,7 +508,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Thug:
-    id:         1737
     species:    goblin
     skill_list: goblin
     attributes:
@@ -567,7 +543,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Weaver:
-    id:         1744
     species:    goblin
     spell_list: beastmen_rdm
     skill_list: goblin
@@ -610,7 +585,6 @@ templates:
         goblin_mushpot:            0
 
   Jyeshtha:
-    id:         7008
     species:    scorpion
     type:       [notorious]
     skill_list: scorpion
@@ -637,7 +611,6 @@ templates:
     content: wotg
 
   Land_Crab_fished:
-    id:           6771
     display_name: Land_Crab
     species:      crab
     type:         [fished]
@@ -669,7 +642,6 @@ templates:
         crab_shell:              0
 
   Mad_Fox:
-    id:         2472
     species:    hound
     skill_list: hound_2
     attributes:
@@ -697,7 +669,6 @@ templates:
         revival_tree_root: 0
 
   Magicked_Bones_blm:
-    id:         6562
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -725,7 +696,6 @@ templates:
         bone_chip: 0
 
   Magicked_Bones_club:
-    id:         2475
     species:    skeleton
     skill_list: skeleton
     attributes:
@@ -751,7 +721,6 @@ templates:
         bone_chip: 0
 
   Mandragora:
-    id:         2546
     species:    mandragora
     skill_list: mandragora
     attributes:
@@ -784,7 +753,6 @@ templates:
         ball_of_saruta_cotton:   0
 
   Mugger_Crab:
-    id:         2769
     species:    crab
     type:       [fished]
     skill_list: crab_3
@@ -814,7 +782,6 @@ templates:
         crab_shell:              0
 
   Numbing_Norman:
-    id:         5737
     species:    yellow_bee
     type:       [notorious]
     skill_list: bee
@@ -843,7 +810,6 @@ templates:
     content: wotg
 
   Nunyenunc:
-    id:         2921
     species:    bird
     type:       [notorious]
     skill_list: bird
@@ -872,7 +838,6 @@ templates:
           item:   pilgrims_wand
 
   Orcus:
-    id:      7010
     species: antlion
     type:    [notorious]
     title:   orcus_trophy_hunter
@@ -1022,7 +987,6 @@ templates:
     content: wotg
 
   Palm_Crab:
-    id:         3088
     species:    crab
     type:       [fished]
     skill_list: crab_3
@@ -1053,7 +1017,6 @@ templates:
         crab_shell:              0
 
   Passage_Crab:
-    id:         3102
     species:    crab
     type:       [fished]
     skill_list: crab_3
@@ -1087,7 +1050,6 @@ templates:
         crab_shell:              0
 
   Passage_Crab_Small:
-    id:           7289
     display_name: Passage_Crab
     species:      crab
     type:         [fished]
@@ -1121,7 +1083,6 @@ templates:
         crab_shell:              0
 
   Pixie:
-    id:         3148
     species:    pixie
     spell_list: beastmen_whm
     skill_list: pixie
@@ -1144,7 +1105,6 @@ templates:
           item:   pinch_of_stygian_ash
 
   Pyracmon:
-    id:         3241
     species:    ahriman
     spell_list: ahriman
     skill_list: ahriman
@@ -1168,7 +1128,6 @@ templates:
           one_of: [kingdom_stables_collar, republic_stables_medal, federation_stables_scarf]
 
   Raker_Bee:
-    id:         7006
     species:    yellow_bee
     type:       [notorious]
     skill_list: bee
@@ -1187,7 +1146,6 @@ templates:
     content: wotg
 
   River_Crab:
-    id:         3371
     species:    crab
     skill_list: crab_3
     attributes:
@@ -1215,7 +1173,6 @@ templates:
         crab_shell:              0
 
   Rummager_Beetle:
-    id:         7007
     species:    beetle
     type:       [notorious]
     skill_list: beetle
@@ -1235,7 +1192,6 @@ templates:
     content: wotg
 
   Savanna_Crab:
-    id:         3488
     species:    crab
     type:       [fished]
     skill_list: crab_3
@@ -1266,7 +1222,6 @@ templates:
         crab_shell:              0
 
   Savanna_Rarab:
-    id:         3490
     species:    rabbit
     skill_list: rabbit
     attributes:
@@ -1292,7 +1247,6 @@ templates:
         slice_of_hare_meat: 0
 
   Tiny_Mandragora:
-    id:         3924
     species:    mandragora
     skill_list: mandragora
     attributes:
@@ -1321,7 +1275,6 @@ templates:
         ball_of_saruta_cotton:   0
 
   Tom_Tit_Tat:
-    id:         3947
     species:    mandragora
     type:       [notorious]
     skill_list: mandragora
@@ -1357,7 +1310,6 @@ templates:
       steal: four_leaf_mandragora_bud
 
   Virvatuli:
-    id:         5148
     species:    corpselight
     type:       [notorious]
     spell_list: beastmen_blm
@@ -1381,7 +1333,6 @@ templates:
         mp: 9999
 
   Wraith_Bat:
-    id:         4381
     species:    bat
     skill_list: bat
     attributes:
@@ -1396,7 +1347,6 @@ templates:
         type: [scripted]
 
   Yagudo_Acolyte:
-    id:         4405
     species:    yagudo
     spell_list: beastmen_whm
     skill_list: yagudo
@@ -1442,7 +1392,6 @@ templates:
         boiled_tuna_head: 0
 
   Yagudo_Condottiere_G:
-    id:           6979
     display_name: Yagudo_Condottiere
     species:      yagudo
     spell_list:   beastmen_nin
@@ -1469,7 +1418,6 @@ templates:
           item:   mannequin_feet
 
   Yagudo_Follower:
-    id:         4419
     species:    yagudo
     skill_list: yagudo
     attributes:
@@ -1494,7 +1442,6 @@ templates:
           item:   mannequin_feet
 
   Yagudo_Initiate:
-    id:         4426
     species:    yagudo
     skill_list: yagudo
     attributes:
@@ -1534,7 +1481,6 @@ templates:
         boiled_tuna_head: 0
 
   Yagudo_Priest_G:
-    id:           6978
     display_name: Yagudo_Priest
     species:      yagudo
     spell_list:   beastmen_whm
@@ -1561,7 +1507,6 @@ templates:
           item:   mannequin_feet
 
   Yagudo_Scribe:
-    id:         4448
     species:    yagudo
     spell_list: beastmen_blm
     skill_list: yagudo
@@ -1603,7 +1548,6 @@ templates:
         boiled_tuna_head: 0
 
   Yagudo_Theologist_G:
-    id:           6972
     display_name: Yagudo_Theologist
     species:      yagudo
     spell_list:   beastmen_blm
@@ -1630,7 +1574,6 @@ templates:
           item:   mannequin_feet
 
   Yagudo_Votary_G:
-    id:           6971
     display_name: Yagudo_Votary
     species:      yagudo
     skill_list:   yagudo
@@ -1659,7 +1602,6 @@ templates:
           item:   mannequin_feet
 
   Yilbegan:
-    id:      6999
     species: zilant
     type:    [notorious]
     spells:

@@ -3,7 +3,6 @@
 templates:
 
   Apocalyptic_Weapon:
-    id:         199
     species:    evil_weapon
     skill_list: evil_weapon
     attributes:
@@ -24,7 +23,6 @@ templates:
         respawn: 300
 
   Cannonball:
-    id:         623
     species:    bomb
     skill_list: bomb
     attributes:
@@ -53,7 +51,6 @@ templates:
         pinch_of_bomb_ash: 0
 
   Cursed_Puppet:
-    id:         867
     species:    doll
     skill_list: doll_3
     attributes:
@@ -83,7 +80,6 @@ templates:
         doll_shard: 0
 
   Darksteel_Golem:
-    id:         906
     species:    golem
     skill_list: golem
     attributes:
@@ -115,7 +111,6 @@ templates:
         golem_shard:          0
 
   Douma_Weapon:
-    id:         6843
     species:    evil_weapon
     type:       [notorious]
     spell_list: beastmen_rdm
@@ -139,7 +134,6 @@ templates:
         type: [scripted]
 
   Eldhrimnir:
-    id:         1194
     species:    magic_pot
     type:       [notorious]
     spell_list: magicpot
@@ -168,7 +162,6 @@ templates:
         mp: 8000
 
   Fired_Urn:
-    id:         4723
     species:    magic_pot
     type:       [notorious]
     skill_list: magic_pot
@@ -189,7 +182,6 @@ templates:
     content: asa
 
   Infernal_Weapon:
-    id:         2077
     species:    evil_weapon
     spell_list: evilweapon
     skill_list: evil_weapon
@@ -214,7 +206,6 @@ templates:
         hp: 9600
 
   Jackpot:
-    id:         2117
     species:    magic_pot
     spell_list: magicpot
     skill_list: magic_pot
@@ -231,7 +222,6 @@ templates:
         type: [scripted]
 
   Katashiro_Weapon:
-    id:         6844
     species:    evil_weapon
     type:       [notorious]
     spell_list: beastmen_rdm
@@ -255,7 +245,6 @@ templates:
         type: [scripted]
 
   Killing_Weapon:
-    id:         2231
     species:    evil_weapon
     skill_list: evil_weapon
     attributes:
@@ -276,7 +265,6 @@ templates:
         respawn: 300
 
   Lode_Golem:
-    id:         4722
     species:    doll
     type:       [notorious]
     skill_list: golem
@@ -300,7 +288,6 @@ templates:
     content: asa
 
   Magic_Flagon:
-    id:         2476
     species:    magic_pot
     spell_list: magicpot
     skill_list: magic_pot
@@ -343,7 +330,6 @@ templates:
         magic_pot_shard: 0
 
   Martinet:
-    id:      5426
     species: doll
     type:    [notorious]
     skills:
@@ -374,7 +360,6 @@ templates:
     content: wotg
 
   Mimic_Jester:
-    id:         4726
     species:    mimic
     type:       [notorious]
     skill_list: mimic
@@ -405,7 +390,6 @@ templates:
         mp: 9999
 
   Mimic_King:
-    id:         4727
     species:    mimic
     type:       [notorious]
     skill_list: mimic
@@ -437,7 +421,6 @@ templates:
         mp: 9999
 
   Mimic_Mage:
-    id:         4725
     species:    mimic
     type:       [notorious]
     spell_list: beastmen_blm
@@ -470,7 +453,6 @@ templates:
         mp: 9999
 
   Mokkurkalfi:
-    id:         2717
     species:    golem
     type:       [notorious]
     skill_list: golem
@@ -493,7 +475,6 @@ templates:
         base_damage_multiplier: 150
 
   Mythril_Golem:
-    id:         2793
     species:    golem
     skill_list: golem
     attributes:
@@ -525,7 +506,6 @@ templates:
         golem_shard:          0
 
   Nargun:
-    id:      5842
     species: golem
     type:    [notorious]
     skills:
@@ -559,7 +539,6 @@ templates:
     content: wotg
 
   Nightmare_Vase:
-    id:         2873
     species:    magic_pot
     type:       [notorious]
     spell_list: magicpot
@@ -606,7 +585,6 @@ templates:
       steal: magic_pot_shard
 
   Ominous_Weapon:
-    id:         2974
     species:    evil_weapon
     spell_list: evilweapon
     skill_list: evil_weapon
@@ -629,7 +607,6 @@ templates:
         respawn: 300
 
   Rogue_Receptacle:
-    id:         3420
     species:    magic_pot
     type:       [notorious]
     skill_list: rogue_receptacle
@@ -661,7 +638,6 @@ templates:
     content: wotg
 
   Shikigami_Weapon:
-    id:         3603
     species:    evil_weapon
     type:       [notorious]
     spell_list: evilweapon
@@ -690,7 +666,6 @@ templates:
           item:   yinyang_robe
 
   Steely_Weapon:
-    id:         4724
     species:    evil_weapon
     type:       [notorious]
     skill_list: evil_weapon
@@ -712,7 +687,6 @@ templates:
     content: asa
 
   Thunder_Elemental:
-    id:         3912
     species:    thunder_elemental
     spell_list: elemental_thunder
     attributes:
@@ -744,7 +718,6 @@ templates:
           item:   lightning_cluster
 
   Water_Elemental:
-    id:         4309
     species:    water_elemental
     spell_list: elemental_water
     attributes:

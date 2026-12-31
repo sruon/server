@@ -3,7 +3,6 @@
 templates:
 
   Armored_Hunter:
-    id:         247
     species:    antlion
     type:       [notorious, battlefield]
     roam:       [ambush]
@@ -27,7 +26,6 @@ templates:
         hp: 5000
 
   Bladmall:
-    id:      444
     species: uragnite
     type:    [battlefield]
     spells:
@@ -60,7 +58,6 @@ templates:
         mp: 5000
 
   Cadaver_Warrior:
-    id:         598
     species:    skeleton
     type:       [battlefield]
     skill_list: skeleton
@@ -80,7 +77,6 @@ templates:
         type: [scripted]
 
   Cadaver_Witch:
-    id:         599
     species:    skeleton
     type:       [battlefield]
     spell_list: undead
@@ -102,7 +98,6 @@ templates:
         type: [scripted]
 
   Erdgeist:
-    id:         1250
     species:    ghost
     type:       [battlefield]
     spell_list: undead
@@ -124,7 +119,6 @@ templates:
         type: [scripted]
 
   Gwyn_Ap_Knudd:
-    id:         1860
     species:    corse
     type:       [notorious, battlefield]
     spell_list: beastmen_blm
@@ -153,7 +147,6 @@ templates:
         base_damage_multiplier: 150
 
   Nepionic_Bladmall:
-    id:      2832
     species: uragnite
     type:    [battlefield]
     spells:
@@ -183,7 +176,6 @@ templates:
         mp: 2100
 
   Nepionic_Parata:
-    id:         2833
     species:    uragnite
     type:       [battlefield]
     skill_list: uragnite
@@ -207,7 +199,6 @@ templates:
         hp: 2500
 
   Parata:
-    id:         3099
     species:    uragnite
     type:       [battlefield]
     skill_list: uragnite
@@ -233,7 +224,6 @@ templates:
         hp: 9500
 
   Race_Runner:
-    id:         3301
     species:    eft
     type:       [notorious, battlefield]
     roam:       [scripted]
@@ -260,7 +250,6 @@ templates:
         mp: 2000
 
   Shikaree_X:
-    id:      3598
     species: mithra
     type:    [notorious, battlefield]
     spells:
@@ -297,7 +286,6 @@ templates:
         mp: 2000
 
   Shikaree_X_2:
-    id:           3598
     display_name: Shikaree_X
     species:      mithra
     type:         [notorious, battlefield]
@@ -335,7 +323,6 @@ templates:
         mp: 4000
 
   Shikaree_Xs_Rabbit:
-    id:         3599
     species:    rabbit
     type:       [notorious, battlefield]
     skill_list: rabbit
@@ -356,7 +343,6 @@ templates:
         hp: 1000
 
   Shikaree_Xs_Rabbit_2:
-    id:           3599
     display_name: Shikaree_Xs_Rabbit
     species:      rabbit
     type:         [notorious, battlefield]
@@ -378,7 +364,6 @@ templates:
         hp: 4500
 
   Shikaree_Y:
-    id:      3600
     species: mithra
     type:    [battlefield]
     spells:
@@ -423,7 +408,6 @@ templates:
         mp: 2000
 
   Shikaree_Y_2:
-    id:           3600
     display_name: Shikaree_Y
     species:      mithra
     type:         [battlefield]
@@ -469,7 +453,6 @@ templates:
         mp: 4000
 
   Shikaree_Z:
-    id:         3601
     species:    mithra
     type:       [notorious, battlefield]
     spells:     [poisona, paralyna, dia, banish, diaga, banishga, blink, aquaveil]
@@ -496,7 +479,6 @@ templates:
         mp: 2000
 
   Shikaree_Z_2:
-    id:           3601
     display_name: Shikaree_Z
     species:      mithra
     type:         [notorious, battlefield]
@@ -524,7 +506,6 @@ templates:
         mp: 4000
 
   Shikaree_Zs_Wyvern:
-    id:         3602
     species:    blue_wyvern
     type:       [notorious, battlefield]
     skill_list: mob_wyvern
@@ -547,7 +528,6 @@ templates:
         mp:  100
 
   Shikaree_Zs_Wyvern_2:
-    id:           3602
     display_name: Shikaree_Zs_Wyvern
     species:      blue_wyvern
     type:         [notorious, battlefield]
@@ -571,7 +551,6 @@ templates:
         mp:  100
 
   Shrewd_Hunter:
-    id:         3613
     species:    antlion
     type:       [notorious, battlefield]
     roam:       [ambush]
@@ -595,7 +574,6 @@ templates:
         hp: 5000
 
   Swift_Hunter:
-    id:         3827
     species:    antlion
     type:       [notorious, battlefield]
     roam:       [ambush]
@@ -620,7 +598,6 @@ templates:
         hp: 5000
 
   Tuchulcha:
-    id:         4046
     species:    antlion
     type:       [battlefield]
     roam:       [ambush]

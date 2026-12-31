@@ -3,7 +3,6 @@
 templates:
 
   Adamastor:
-    id:      47
     species: gigas
     type:    [notorious]
     skills:
@@ -31,7 +30,6 @@ templates:
           item:   nifty_mantle
 
   Akash:
-    id:      76
     species: carbuncle
     type:    [notorious]
     skills:
@@ -57,7 +55,6 @@ templates:
           item:   forbidden_key
 
   Angler_Tiger:
-    id:         140
     species:    tiger
     skill_list: tiger
     attributes:
@@ -87,7 +84,6 @@ templates:
         black_tiger_hide: 0
 
   Baba_Yaga:
-    id:      319
     species: pixie
     type:    [notorious]
     spells:  [aeroga_iii, silencega, graviga]
@@ -123,7 +119,6 @@ templates:
           item:   aristo_belt
 
   Bathyal_Gigas:
-    id:         358
     species:    gigas
     skill_list: gigas_armed_lightning
     attributes:
@@ -154,7 +149,6 @@ templates:
         square_of_wool_cloth: 0
 
   Black_Merino:
-    id:         436
     species:    karakul
     skill_list: karakul
     attributes:
@@ -185,7 +179,6 @@ templates:
         sheep_tooth: 0
 
   Brae_Opo-Opo:
-    id:         520
     species:    opo_opo
     skill_list: opo_opo
     attributes:
@@ -217,7 +210,6 @@ templates:
         bunch_of_pamamas: 0
 
   Briareus:
-    id:      530
     species: gigas
     type:    [notorious]
     skills:
@@ -267,7 +259,6 @@ templates:
           item:   briareuss_sash
 
   Brooder:
-    id:         540
     species:    thinker
     type:       [notorious]
     skill_list: thinker
@@ -293,7 +284,6 @@ templates:
           item:   serpentes_sabots
 
   Cankercap:
-    id:         622
     species:    funguar
     skill_list: funguar
     attributes:
@@ -323,7 +313,6 @@ templates:
         agaricus_mushroom: 0
 
   Carabosse:
-    id:         633
     species:    pixie
     type:       [notorious]
     spells:     [cure_v, cure_vi, protect_v, shell_v, stoneskin]
@@ -367,7 +356,6 @@ templates:
           item:   teutates_subligar
 
   Chasmic_Hornet:
-    id:      699
     species: yellow_bee
     type:    [notorious]
     skills:
@@ -405,7 +393,6 @@ templates:
           item:   lancers_torque
 
   Crapaudy:
-    id:      828
     species: toad
     attributes:
       combat:
@@ -430,7 +417,6 @@ templates:
         poroggo_hat: 0
 
   Crepuscule_Puk:
-    id:         834
     species:    puk
     skill_list: puk
     attributes:
@@ -463,7 +449,6 @@ templates:
         revival_tree_root:     0
 
   Demersal_Gigas:
-    id:         968
     species:    gigas
     skill_list: gigas_armed_lightning
     attributes:
@@ -495,7 +480,6 @@ templates:
         square_of_wool_cloth: 0
 
   Dozing_Dorian:
-    id:      1095
     species: karakul
     type:    [notorious]
     skills:
@@ -524,7 +508,6 @@ templates:
           item:   ultion_mantle
 
   Ephemeral_Clionid:
-    id:         1244
     species:    clionid
     spell_list: beastmen_blm
     skill_list: clionid
@@ -554,7 +537,6 @@ templates:
         clionid_wing: 0
 
   Ephemeral_Clionid_Large:
-    id:           7109
     display_name: Ephemeral_Clionid
     species:      clionid
     spell_list:   beastmen_blm
@@ -585,7 +567,6 @@ templates:
         clionid_wing: 0
 
   Ephemeral_Clionid_Small:
-    id:           7108
     display_name: Ephemeral_Clionid
     species:      clionid
     spell_list:   beastmen_blm
@@ -615,7 +596,6 @@ templates:
         clionid_wing: 0
 
   Ephemeral_Clionid_XLarge:
-    id:           7110
     display_name: Ephemeral_Clionid
     species:      clionid
     spell_list:   beastmen_blm
@@ -646,7 +626,6 @@ templates:
         clionid_wing: 0
 
   Ephemeral_Limule:
-    id:         1245
     species:    limule
     spell_list: beastmen_blm
     skill_list: limule
@@ -678,7 +657,6 @@ templates:
         limule_pincer: 0
 
   Ephemeral_Limule_Large:
-    id:           7113
     display_name: Ephemeral_Limule
     species:      limule
     spell_list:   beastmen_blm
@@ -711,7 +689,6 @@ templates:
         limule_pincer: 0
 
   Ephemeral_Limule_Small:
-    id:           7112
     display_name: Ephemeral_Limule
     species:      limule
     spell_list:   beastmen_blm
@@ -743,7 +720,6 @@ templates:
         limule_pincer: 0
 
   Ephemeral_Limule_XLarge:
-    id:           7114
     display_name: Ephemeral_Limule
     species:      limule
     spell_list:   beastmen_blm
@@ -776,7 +752,6 @@ templates:
         limule_pincer: 0
 
   Farfadet:
-    id:         1301
     species:    pixie
     spell_list: beastmen_whm
     skill_list: pixie
@@ -804,7 +779,6 @@ templates:
           item:   lambent_scale
 
   Geier:
-    id:         1488
     species:    bird
     skill_list: bird
     attributes:
@@ -834,7 +808,6 @@ templates:
         bird_egg:     0
 
   Gigadaphnia:
-    id:         1548
     species:    limule
     spell_list: beastmen_blm
     skill_list: limule
@@ -865,7 +838,6 @@ templates:
         limule_pincer: 0
 
   Gigadaphnia_HI:
-    id:           6708
     display_name: Gigadaphnia
     species:      limule
     spell_list:   beastmen_blm
@@ -898,7 +870,6 @@ templates:
         limule_pincer: 0
 
   Grandgousier:
-    id:      1785
     species: gigas
     type:    [notorious]
     skills:
@@ -930,7 +901,6 @@ templates:
           item:   cognition_belt
 
   Great_Wasp:
-    id:         1810
     species:    yellow_bee
     skill_list: bee
     attributes:
@@ -966,7 +936,6 @@ templates:
         pot_of_honey:  0
 
   Hadal_Gigas:
-    id:         1867
     species:    gigas
     skill_list: gigas_unarmed_lightning
     attributes:
@@ -999,7 +968,6 @@ templates:
         square_of_wool_cloth: 0
 
   Hadhayosh:
-    id:      1872
     species: elasmoth
     type:    [notorious]
     skills:
@@ -1039,7 +1007,6 @@ templates:
           item:   jewel_of_voyage
 
   Hammering_Ram:
-    id:         1888
     species:    ram
     skill_list: ram
     attributes:
@@ -1082,7 +1049,6 @@ templates:
         ram_horn: 0
 
   Irate_Sheep:
-    id:         2088
     species:    sheep
     skill_list: sheep
     attributes:
@@ -1114,7 +1080,6 @@ templates:
         sheep_tooth: 50
 
   Irrlicht:
-    id:         2104
     species:    corpselight
     type:       [notorious]
     spells:     [blizzaga_ii, sleepga_ii, dispelga, bindga]
@@ -1143,7 +1108,6 @@ templates:
           item:   raiders_belt
 
   Karkinos:
-    id:         2196
     species:    crab
     type:       [notorious, fished]
     skill_list: crab_3
@@ -1176,7 +1140,6 @@ templates:
           item:   tyrfing
 
   Keesha_Poppo:
-    id:      2204
     species: opo_opo
     type:    [notorious]
     # NOTE: "Meteor" is spell not skill (verified via youtube video) and is cast at 20% and 5% (via script, not spell-List)
@@ -1212,7 +1175,6 @@ templates:
           item:   cirque_necklace
 
   La_Theine_Liege:
-    id:         2380
     species:    fly
     type:       [notorious]
     spells:     [aeroga]
@@ -1238,7 +1200,6 @@ templates:
           item:   sharpeye_mantle
 
   Lugarhoo:
-    id:      2446
     species: gnole
     type:    [notorious]
     skills:
@@ -1267,7 +1228,6 @@ templates:
           item:   poise_shoes
 
   Luison:
-    id:         2448
     species:    gnole
     skill_list: gnole
     attributes:
@@ -1298,7 +1258,6 @@ templates:
         gnole_claw: 0
 
   Mangy-tailed_Marvin:
-    id:      2549
     species: rabbit
     type:    [notorious]
     skills:
@@ -1335,7 +1294,6 @@ templates:
           item:   orison_cape
 
   Meditator:
-    id:         2604
     species:    seether
     type:       [notorious]
     skill_list: seether
@@ -1357,7 +1315,6 @@ templates:
           item:   forbidden_key
 
   Megamaw_Mikey:
-    id:      2610
     species: worm
     type:    [notorious]
     roam:    [worm]
@@ -1394,7 +1351,6 @@ templates:
           item:   aoidos_belt
 
   Megantereon:
-    id:      2611
     species: tiger
     type:    [notorious]
     skills:
@@ -1419,7 +1375,6 @@ templates:
           item:   tumbler_trunks
 
   Nahn:
-    id:         2798
     species:    crab
     type:       [notorious, fished]
     skill_list: crab_3
@@ -1448,7 +1403,6 @@ templates:
           item:   mavi_scarf
 
   Nguruvilu:
-    id:      2836
     species: puk
     type:    [notorious]
     skills:
@@ -1479,7 +1433,6 @@ templates:
           item:   ruffian_leggings
 
   Ovni:
-    id:         3080
     species:    yovra
     type:       [notorious]
     spell_list: beastmen_pld
@@ -1526,7 +1479,6 @@ templates:
           item:   yovra_organ
 
   Pantagruel:
-    id:      3091
     species: gigas
     type:    [notorious]
     skills:
@@ -1558,7 +1510,6 @@ templates:
           item:   arctiers_torque
 
   Pasture_Funguar:
-    id:         3103
     species:    funguar
     skill_list: funguar
     attributes:
@@ -1592,7 +1543,6 @@ templates:
         agaricus_mushroom: 0
 
   Piasa:
-    id:      3134
     species: bird
     type:    [notorious]
     skills:
@@ -1619,7 +1569,6 @@ templates:
           item:   navarchs_choker
 
   Plateau_Glider:
-    id:         3154
     species:    fly
     skill_list: fly_1
     attributes:
@@ -1646,7 +1595,6 @@ templates:
         insect_wing: 0
 
   Plateau_Hare:
-    id:         3155
     species:    rabbit
     skill_list: rabbit
     attributes:
@@ -1676,7 +1624,6 @@ templates:
         slice_of_hare_meat: 0
 
   Poroggo_Dom_Juan:
-    id:      3180
     species: green_poroggo
     type:    [notorious]
     spells:  [waterga_iii, poisonga_ii]
@@ -1709,7 +1656,6 @@ templates:
           item:   barcarolle_medal
 
   Poroggo_Seducteur:
-    id:         3185
     species:    green_poroggo
     spell_list: beastmen_blm
     skill_list: poroggo
@@ -1738,7 +1684,6 @@ templates:
         poroggo_hat: 0
 
   Psychopomp:
-    id:         3216
     species:    corpselight
     spell_list: beastmen_blm
     skill_list: pandemonium_lamp
@@ -1763,7 +1708,6 @@ templates:
           item:   forbidden_key
 
   Rock_Grinder:
-    id:         3380
     species:    worm
     roam:       [worm]
     spell_list: worm
@@ -1802,7 +1746,6 @@ templates:
         chunk_of_zinc_ore:   0
 
   Ruminator:
-    id:         3416
     species:    thinker
     type:       [notorious]
     skill_list: thinker
@@ -1835,7 +1778,6 @@ templates:
           item:   card_of_voyage
 
   Sentinel_Crab:
-    id:         3543
     species:    crab
     type:       [fished]
     skill_list: crab_3
@@ -1864,7 +1806,6 @@ templates:
           item:   crab_shell
 
   Sturdy_Pyxis:
-    id:      3798
     species: mimic
     attributes:
       combat:
@@ -1882,7 +1823,6 @@ templates:
         type: [scripted]
 
   Sturdy_Pyxis_Small:
-    id:           7102
     display_name: Sturdy_Pyxis
     species:      mimic
     attributes:
@@ -1900,7 +1840,6 @@ templates:
         type: [scripted]
 
   Toppling_Tuber:
-    id:         3975
     species:    funguar
     type:       [notorious]
     spell_list: beastmen_drk
@@ -1931,7 +1870,6 @@ templates:
           item:   cognizant_belt
 
   Trudging_Thomas:
-    id:      4043
     species: ram
     type:    [notorious]
     skills:
@@ -1956,7 +1894,6 @@ templates:
           item:   fortis_mantle
 
   Veld_Clionid:
-    id:         4216
     species:    clionid
     spell_list: beastmen_blm
     skill_list: clionid
@@ -1984,7 +1921,6 @@ templates:
         clionid_wing: 0
 
   Veld_Clionid_HI:
-    id:           6707
     display_name: Veld_Clionid
     species:      clionid
     spell_list:   beastmen_blm

@@ -3,7 +3,6 @@
 templates:
 
   Acro_Bat:
-    id:         41
     species:    bat
     skill_list: bat
     attributes:
@@ -30,7 +29,6 @@ templates:
         bat_wing: 0
 
   Air_Elemental:
-    id:         71
     species:    air_elemental
     spell_list: elemental_air
     attributes:
@@ -62,7 +60,6 @@ templates:
           item:   wind_cluster
 
   Akbaba_LTP:
-    id:         77
     species:    bird
     skill_list: bird
     attributes:
@@ -92,7 +89,6 @@ templates:
         bird_egg:     0
 
   Battering_Ram:
-    id:         362
     species:    ram
     skill_list: ram
     attributes:
@@ -139,7 +135,6 @@ templates:
         ram_horn: 0
 
   Bloodtear_Baldurf:
-    id:         462
     species:    ram
     type:       [notorious]
     skill_list: ram
@@ -187,7 +182,6 @@ templates:
           item:   ram_skin
 
   Chesma:
-    id:         7018
     species:    coeurl
     type:       [notorious]
     skill_list: coeurl_cop
@@ -213,7 +207,6 @@ templates:
     content: wotg
 
   Coral_Crab:
-    id:         794
     species:    crab
     type:       [fished]
     skill_list: crab_3
@@ -244,7 +237,6 @@ templates:
         crab_shell:              0
 
   Dawon:
-    id:         7020
     species:    tiger
     type:       [notorious]
     spells:     [haste, aeroga_iii, silencega, graviga]
@@ -390,7 +382,6 @@ templates:
     content: wotg
 
   Gale_Bats:
-    id:         1450
     species:    flock_bat
     skill_list: bats
     attributes:
@@ -416,7 +407,6 @@ templates:
         bat_wing: 0
 
   Ghost:
-    id:         1514
     species:    ghost
     spell_list: undead
     skill_list: ghost
@@ -449,7 +439,6 @@ templates:
         square_of_cotton_cloth: 0
 
   Giant_Pugil_fished:
-    id:           6766
     display_name: Giant_Pugil
     species:      pugil
     type:         [fished]
@@ -475,7 +464,6 @@ templates:
         handful_of_fish_scales:  0
 
   Goblin_Ambusher:
-    id:         1635
     species:    goblin
     skill_list: goblin
     attributes:
@@ -512,7 +500,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Archaeologist:
-    id:         1636
     species:    goblin
     type:       [notorious]
     skill_list: goblin
@@ -574,7 +561,6 @@ templates:
       steal: gold_beastcoin
 
   Goblin_Butcher:
-    id:         1643
     species:    armored_goblin
     skill_list: goblin
     attributes:
@@ -608,7 +594,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Digger_far:
-    id:           6658
     display_name: Goblin_Digger
     species:      goblin
     skill_list:   goblin
@@ -642,7 +627,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Fisher:
-    id:         1659
     species:    armored_goblin
     skill_list: goblin
     attributes:
@@ -683,7 +667,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Thug:
-    id:         1737
     species:    goblin
     skill_list: goblin
     attributes:
@@ -719,7 +702,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Tinkerer:
-    id:         1738
     species:    armored_goblin
     spell_list: beastmen_drk
     skill_list: goblin
@@ -755,7 +737,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Weaver:
-    id:         1744
     species:    goblin
     spell_list: beastmen_rdm
     skill_list: goblin
@@ -798,7 +779,6 @@ templates:
         goblin_mushpot:            0
 
   Grass_Funguar:
-    id:         1791
     species:    funguar
     skill_list: funguar
     attributes:
@@ -827,7 +807,6 @@ templates:
         agaricus_mushroom: 0
 
   Grenade:
-    id:         1812
     species:    bomb
     skill_list: bomb
     attributes:
@@ -856,7 +835,6 @@ templates:
         pinch_of_bomb_ash: 0
 
   Huge_Wasp:
-    id:         2003
     species:    yellow_bee
     skill_list: bee
     attributes:
@@ -887,7 +865,6 @@ templates:
       steal: pot_of_honey
 
   Ironhorn_Baldurno:
-    id:         6826
     species:    ram
     type:       [notorious]
     skill_list: ram
@@ -906,7 +883,6 @@ templates:
         type: [scripted]
 
   Lumbering_Lambert:
-    id:         2449
     species:    ram
     type:       [notorious]
     skill_list: ram
@@ -952,7 +928,6 @@ templates:
       steal: clump_of_sheep_wool
 
   Mad_Sheep:
-    id:         2473
     species:    sheep
     skill_list: sheep
     attributes:
@@ -983,7 +958,6 @@ templates:
         sheep_tooth: 50
 
   Nihniknoovi:
-    id:         2880
     species:    bird
     type:       [notorious]
     skill_list: bird
@@ -1010,7 +984,6 @@ templates:
           item:   van_pendant
 
   Orcish_Fodder:
-    id:         3013
     species:    orc
     skill_list: orc
     attributes:
@@ -1038,7 +1011,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Grappler:
-    id:         3016
     species:    orc
     skill_list: orc
     attributes:
@@ -1065,7 +1037,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Grunt:
-    id:         3017
     species:    orc
     skill_list: orc_drg
     attributes:
@@ -1092,7 +1063,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Mesmerizer:
-    id:         3022
     species:    orc
     spell_list: beastmen_blm
     skill_list: orc
@@ -1124,7 +1094,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Neckchopper:
-    id:         3023
     species:    orc
     spell_list: beastmen_drk
     skill_list: orc
@@ -1152,7 +1121,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Stonechucker:
-    id:         3033
     species:    orc
     skill_list: orc
     attributes:
@@ -1179,7 +1147,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Otherworldly_Rimester:
-    id:         6827
     species:    ghost
     type:       [notorious]
     skill_list: ghost
@@ -1200,7 +1167,6 @@ templates:
         type: [scripted]
 
   Pixie:
-    id:         3148
     species:    pixie
     spell_list: beastmen_whm
     skill_list: pixie
@@ -1223,7 +1189,6 @@ templates:
           item:   pinch_of_stygian_ash
 
   Plague_Bats:
-    id:         3152
     species:    flock_bat
     skill_list: bats
     attributes:
@@ -1251,7 +1216,6 @@ templates:
         bat_wing: 0
 
   Poison_Bat:
-    id:         3163
     species:    bat
     skill_list: bat
     attributes:
@@ -1280,7 +1244,6 @@ templates:
         bat_wing: 0
 
   Poison_Funguar_LTP:
-    id:           3164
     display_name: Poison_Funguar
     species:      funguar
     skill_list:   funguar
@@ -1312,7 +1275,6 @@ templates:
         agaricus_mushroom: 0
 
   Poltergeist:
-    id:         3170
     species:    evil_weapon
     skill_list: evil_weapon
     attributes:
@@ -1331,7 +1293,6 @@ templates:
         respawn: 300
 
   Prickly_Sheep:
-    id:         7016
     species:    sheep
     type:       [notorious]
     skill_list: sheep
@@ -1352,7 +1313,6 @@ templates:
     content: wotg
 
   Puffer_Pugil:
-    id:         3220
     species:    pugil
     type:       [fished]
     skill_list: pugil
@@ -1380,7 +1340,6 @@ templates:
         handful_of_fish_scales:  0
 
   Pug_Pugil_fished:
-    id:           6769
     display_name: Pug_Pugil
     species:      pugil
     type:         [fished]
@@ -1408,7 +1367,6 @@ templates:
         handful_of_fish_scales:  0
 
   Rock_Eater:
-    id:         3378
     species:    worm
     roam:       [worm]
     spell_list: worm
@@ -1446,7 +1404,6 @@ templates:
         chunk_of_zinc_ore:   0
 
   Skeleton_Sorcerer:
-    id:         3646
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -1475,7 +1432,6 @@ templates:
         bone_chip: 0
 
   Skeleton_Warrior:
-    id:         3647
     species:    skeleton
     skill_list: skeleton
     attributes:
@@ -1502,7 +1458,6 @@ templates:
         bone_chip: 0
 
   Slumbering_Samwell:
-    id:         5422
     species:    sheep
     type:       [notorious]
     skill_list: slumbering_samwell
@@ -1530,7 +1485,6 @@ templates:
     content: wotg
 
   Stachysaurus:
-    id:         5167
     species:    wivre
     type:       [notorious]
     skill_list: wivre
@@ -1550,7 +1504,6 @@ templates:
         type: [scripted]
 
   Steppe_Hare:
-    id:         3771
     species:    rabbit
     skill_list: rabbit
     attributes:
@@ -1581,7 +1534,6 @@ templates:
         slice_of_hare_meat: 0
 
   Strolling_Sapling_LTP_KH:
-    id:           3895
     display_name: Strolling_Sapling
     species:      sapling
     skill_list:   sapling
@@ -1612,7 +1564,6 @@ templates:
         bag_of_wildgrass_seeds: 0
 
   Tammuz:
-    id:         7019
     species:    ram
     type:       [notorious]
     skill_list: ram
@@ -1640,7 +1591,6 @@ templates:
     content: wotg
 
   Thickshell:
-    id:         3896
     species:    crab
     skill_list: crab_3
     attributes:
@@ -1671,7 +1621,6 @@ templates:
         crab_shell:              0
 
   Thickshell_fished:
-    id:           6774
     display_name: Thickshell
     species:      crab
     type:         [fished]
@@ -1706,7 +1655,6 @@ templates:
         crab_shell:              0
 
   Tumbling_Truffle:
-    id:         4049
     species:    funguar
     type:       [notorious]
     skill_list: funguar
@@ -1740,7 +1688,6 @@ templates:
       steal: sleepshroom
 
   Void_Hare:
-    id:         7017
     species:    rabbit
     type:       [notorious]
     skill_list: rabbit
@@ -1759,7 +1706,6 @@ templates:
     content: wotg
 
   Water_Elemental:
-    id:         4309
     species:    water_elemental
     spell_list: elemental_water
     attributes:
@@ -1791,7 +1737,6 @@ templates:
           item:   water_cluster
 
   Wolf_Zombie:
-    id:         4359
     species:    hound
     skill_list: hound_2
     attributes:
@@ -1820,7 +1765,6 @@ templates:
         revival_tree_root: 0
 
   Yilbegan:
-    id:      6999
     species: zilant
     type:    [notorious]
     spells:
@@ -1983,7 +1927,6 @@ templates:
     content: wotg
 
   Zagh:
-    id:         4488
     species:    bird
     type:       [notorious]
     skill_list: bird

@@ -3,7 +3,6 @@
 templates:
 
   Acrolith:
-    id:      39
     species: acrolith
     type:    [event]
     attributes:
@@ -25,7 +24,6 @@ templates:
         type: [scripted]
 
   Aht_Urhgan_Attercop:
-    id:         67
     species:    spider
     skill_list: spider
     attributes:
@@ -54,7 +52,6 @@ templates:
         spider_web:              0
 
   Air_Elemental:
-    id:         71
     species:    air_elemental
     spell_list: elemental_air
     attributes:
@@ -86,7 +83,6 @@ templates:
           item:   wind_cluster
 
   Akhty:
-    id:         7370
     species:    apkallu
     type:       [notorious]
     skill_list: apkallu
@@ -110,7 +106,6 @@ templates:
         type: [scripted]
 
   Ameretat:
-    id:         106
     species:    ameretat
     skill_list: morbol_toau
     attributes:
@@ -141,7 +136,6 @@ templates:
           item:   lacquer_tree_log
 
   Assault_Bhoot:
-    id:         272
     species:    bhoot
     spell_list: undead
     skill_list: bhoot
@@ -163,7 +157,6 @@ templates:
         type: [scripted]
 
   Assault_Bhoot_Small:
-    id:           7162
     display_name: Assault_Bhoot
     species:      bhoot
     spell_list:   undead
@@ -185,7 +178,6 @@ templates:
         type: [scripted]
 
   Assault_Draugar_blm:
-    id:           1520
     display_name: Assault_Draugar
     species:      draugar
     spell_list:   undead
@@ -209,7 +201,6 @@ templates:
         type: [scripted]
 
   Assault_Draugar_drg:
-    id:           273
     display_name: Assault_Draugar
     species:      draugar
     skill_list:   bloody_bones_2
@@ -233,7 +224,6 @@ templates:
         type: [scripted]
 
   Assault_Draugar_drk:
-    id:           6721
     display_name: Assault_Draugar
     species:      draugar
     spell_list:   beastmen_drk
@@ -257,7 +247,6 @@ templates:
         type: [scripted]
 
   Assault_Draugar_thf:
-    id:           6719
     display_name: Assault_Draugar
     species:      draugar
     skill_list:   bloody_bones_2
@@ -280,7 +269,6 @@ templates:
         type: [scripted]
 
   Azoth_Apsaras:
-    id:         313
     species:    pugil
     type:       [fished]
     skill_list: pugil
@@ -300,7 +288,6 @@ templates:
         type: [scripted]
 
   Berried_Chigoe:
-    id:      393
     species: chigoe
     type:    [notorious]
     roam:    [stealth]
@@ -329,7 +316,6 @@ templates:
           item:   philosophers_stone
 
   Chigoe:
-    id:      714
     species: chigoe
     roam:    [stealth]
     attributes:
@@ -356,7 +342,6 @@ templates:
           item:   vial_of_demon_blood
 
   Chigoe_Small:
-    id:           7188
     display_name: Chigoe
     species:      chigoe
     roam:         [stealth]
@@ -384,7 +369,6 @@ templates:
           item:   vial_of_demon_blood
 
   Chigoes_Nit:
-    id:      716
     species: chigoe
     type:    [notorious]
     roam:    [stealth]
@@ -406,7 +390,6 @@ templates:
         type: [scripted]
 
   Colibri:
-    id:         765
     species:    colibri
     skill_list: colibri
     attributes:
@@ -435,7 +418,6 @@ templates:
         colibri_beak:    0
 
   Colorful_Treant:
-    id:         768
     species:    treant
     skill_list: treant
     attributes:
@@ -461,7 +443,6 @@ templates:
         bag_of_wildgrass_seeds: 0
 
   Dark_Bugler:
-    id:         910
     species:    imp
     spell_list: imp
     skill_list: imp
@@ -485,7 +466,6 @@ templates:
         type: [scripted]
 
   Dark_Esquire:
-    id:         914
     species:    kindred
     skill_list: kindred_1
     attributes:
@@ -513,7 +493,6 @@ templates:
         pinch_of_bomb_ash: 0
 
   Dark_Rider:
-    id:         916
     species:    odin
     type:       [notorious]
     roam:       [scripted]
@@ -536,7 +515,6 @@ templates:
         type: [scripted]
 
   Date_Eruca:
-    id:         923
     species:    eruca
     skill_list: eruca_1
     attributes:
@@ -567,7 +545,6 @@ templates:
         crawler_egg:             0
 
   Dea:
-    id:      930
     species: wivre
     type:    [notorious]
     attributes:
@@ -603,7 +580,6 @@ templates:
           one_of: [cletine, enkidus_subligar, oracles_pigaches]
 
   Draugars_Wyvern:
-    id:         1112
     species:    shadow_wyvern
     skill_list: mob_wyvern
     attributes:
@@ -621,7 +597,6 @@ templates:
         type: [scripted]
 
   Emergent_Elm:
-    id:         1208
     species:    treant
     type:       [notorious]
     skill_list: treant
@@ -651,7 +626,6 @@ templates:
           item:   arborist_nails
 
   Expunger:
-    id:         1276
     species:    doomed
     type:       [event]
     skill_list: doomed
@@ -674,7 +648,6 @@ templates:
         type: [scripted]
 
   Expunger_Small:
-    id:           7165
     display_name: Expunger
     species:      doomed
     type:         [event]
@@ -697,7 +670,6 @@ templates:
         type: [scripted]
 
   Festering_Orobon:
-    id:         7366
     species:    orobon
     skill_list: orobon
     attributes:
@@ -716,7 +688,6 @@ templates:
         type: [scripted]
 
   Fomor_Bard_WW_BT:
-    id:         6516
     species:    fomor
     spell_list: beastmen_brd
     skill_list: fomor_1
@@ -739,7 +710,6 @@ templates:
         type:    [at_night]
 
   Fomor_Beastmaster_WW_BT:
-    id:         6518
     species:    fomor
     skill_list: fomor_1
     attributes:
@@ -761,7 +731,6 @@ templates:
         type:    [at_night]
 
   Fomor_Paladin_WW_BT:
-    id:         6524
     species:    fomor
     spell_list: beastmen_pld
     skill_list: fomor_1
@@ -784,7 +753,6 @@ templates:
         type:    [at_night]
 
   Fomor_Thief:
-    id:         4650
     species:    fomor
     skill_list: fomor_1
     attributes:
@@ -806,7 +774,6 @@ templates:
         type:    [at_night]
 
   Fomors_Bats_Bhaflau_Thickets:
-    id:           7348
     display_name: Fomors_Bats
     species:      flock_bat
     skill_list:   bats_cop
@@ -828,7 +795,6 @@ templates:
         type: [scripted]
 
   Gespenst:
-    id:         1505
     species:    ghost
     spell_list: undead
     skill_list: ghost
@@ -850,7 +816,6 @@ templates:
         type: [scripted]
 
   Gespenst_Small:
-    id:           7160
     display_name: Gespenst
     species:      ghost
     spell_list:   undead
@@ -872,7 +837,6 @@ templates:
         type: [scripted]
 
   Grand_Marid:
-    id:         1787
     species:    marid
     skill_list: marid_1
     attributes:
@@ -904,7 +868,6 @@ templates:
         marid_hide: 0
 
   Harvestman:
-    id:         5137
     species:    spider
     type:       [notorious]
     spell_list: beastmen_drk
@@ -937,7 +900,6 @@ templates:
     content: wotg
 
   Haunt:
-    id:         1900
     species:    ghost
     spell_list: undead
     skill_list: ghost
@@ -968,7 +930,6 @@ templates:
         square_of_cotton_cloth: 0
 
   Ikatere:
-    id:         7368
     species:    orobon
     type:       [notorious]
     skill_list: orobon
@@ -990,7 +951,6 @@ templates:
         type: [scripted]
 
   Incubus_Bats_BT:
-    id:         2073
     species:    flock_bat
     skill_list: bats_cop
     attributes:
@@ -1024,7 +984,6 @@ templates:
         bat_wing: 0
 
   Kissing_Leech:
-    id:         2269
     species:    leech
     type:       [fished]
     skill_list: leech_1
@@ -1056,7 +1015,6 @@ templates:
         vial_of_bird_blood:     0
 
   Lamia_Commandress:
-    id:         2327
     species:    lamiae
     spell_list: lamiae_smn
     skill_list: lamiae
@@ -1079,7 +1037,6 @@ templates:
         type: [scripted]
 
   Lamia_Commandress_Small:
-    id:           7155
     display_name: Lamia_Commandress
     species:      lamiae
     spell_list:   lamiae_smn
@@ -1102,7 +1059,6 @@ templates:
         type: [scripted]
 
   Lamia_Immolator:
-    id:         2336
     species:    lamiae
     spell_list: undead
     skill_list: lamiae
@@ -1125,7 +1081,6 @@ templates:
         type: [scripted]
 
   Lamia_Jaeger:
-    id:         2337
     species:    lamiae
     skill_list: lamiae
     attributes:
@@ -1147,7 +1102,6 @@ templates:
         type: [scripted]
 
   Lamia_No15:
-    id:         2342
     species:    lamiae
     skill_list: lamiae
     attributes:
@@ -1171,7 +1125,6 @@ templates:
         type: [scripted]
 
   Lamia_No2:
-    id:         2346
     species:    lamiae
     skill_list: lamiae
     attributes:
@@ -1195,7 +1148,6 @@ templates:
         type: [scripted]
 
   Lamia_No21:
-    id:         2347
     species:    lamiae
     spell_list: undead
     skill_list: lamiae
@@ -1220,7 +1172,6 @@ templates:
         type: [scripted]
 
   Lamia_No3:
-    id:         2350
     species:    lamiae
     spell_list: undead
     skill_list: lamiae
@@ -1245,7 +1196,6 @@ templates:
         type: [scripted]
 
   Lamia_No34:
-    id:         2351
     species:    lamiae
     skill_list: lamiae
     attributes:
@@ -1269,7 +1219,6 @@ templates:
         type: [scripted]
 
   Lamia_No9:
-    id:         2353
     species:    lamiae
     type:       [notorious]
     spell_list: lamiae_smn
@@ -1295,7 +1244,6 @@ templates:
         type: [scripted]
 
   Lamia_Rover:
-    id:         2356
     species:    lamiae
     skill_list: lamiae
     attributes:
@@ -1317,7 +1265,6 @@ templates:
         type: [scripted]
 
   Lamia_Rover_Small:
-    id:           7156
     display_name: Lamia_Rover
     species:      lamiae
     skill_list:   lamiae
@@ -1339,7 +1286,6 @@ templates:
         type: [scripted]
 
   Lamias_Avatar:
-    id:         2358
     species:    carbuncle
     skill_list: avatar_carbuncle
     attributes:
@@ -1359,7 +1305,6 @@ templates:
         type: [scripted]
 
   Lamias_Elemental:
-    id:         2359
     species:    dark_elemental
     spell_list: beastmen_drk
     attributes:
@@ -1378,7 +1323,6 @@ templates:
         type: [scripted]
 
   Lesser_Colibri:
-    id:         2396
     species:    colibri
     skill_list: colibri
     attributes:
@@ -1406,7 +1350,6 @@ templates:
         colibri_beak:    0
 
   Lividroot_Amooshah:
-    id:      2423
     species: ameretat
     type:    [notorious]
     skills:
@@ -1446,7 +1389,6 @@ templates:
       steal: malboro_vine
 
   Locus_Colibri:
-    id:         1802
     species:    colibri
     skill_list: colibri
     attributes:
@@ -1480,7 +1422,6 @@ templates:
     content: rov
 
   Locus_Wivre:
-    id:         4355
     species:    wivre
     skill_list: wivre
     attributes:
@@ -1510,7 +1451,6 @@ templates:
     content: rov
 
   Mahishasura:
-    id:         5139
     species:    marid
     type:       [notorious]
     skill_list: marid_2
@@ -1539,7 +1479,6 @@ templates:
     content: wotg
 
   Mamool_Ja_Blusterer:
-    id:         2507
     species:    sage
     spell_list: beastmen_whm
     skill_list: mamool_ja_mage
@@ -1572,7 +1511,6 @@ templates:
         tariqah_m1: 0
 
   Mamool_Ja_Infiltrator:
-    id:         2522
     species:    warrior
     spell_list: beastmen_nin
     skill_list: mamool_ja
@@ -1606,7 +1544,6 @@ templates:
         tariqah_m1: 0
 
   Mamool_Ja_Lurker:
-    id:         2523
     species:    warrior
     skill_list: mamool_ja
     attributes:
@@ -1640,7 +1577,6 @@ templates:
         tariqah_m1: 0
 
   Mamool_Ja_Mimer:
-    id:         2525
     species:    warrior
     spell_list: beastmen_blu
     skill_list: mamool_ja
@@ -1675,7 +1611,6 @@ templates:
         tariqah_m1: 0
 
   Mamool_Ja_Philosopher:
-    id:         2528
     species:    sage
     spell_list: beastmen_blm
     skill_list: mamool_ja_mage
@@ -1708,7 +1643,6 @@ templates:
         tariqah_m1: 0
 
   Mamool_Ja_Pikeman:
-    id:         2529
     species:    warrior
     skill_list: mamool_ja
     attributes:
@@ -1740,7 +1674,6 @@ templates:
         tariqah_m1: 0
 
   Mamool_Ja_Stabler:
-    id:         2537
     species:    warrior
     skill_list: mamool_ja
     attributes:
@@ -1774,7 +1707,6 @@ templates:
         tariqah_m1: 0
 
   Mamool_Jas_Raptor:
-    id:         2540
     species:    raptor
     skill_list: raptor_1
     attributes:
@@ -1796,7 +1728,6 @@ templates:
         type: [scripted]
 
   Mamool_Jas_Wyvern:
-    id:         2541
     species:    blue_wyvern
     skill_list: mob_wyvern
     attributes:
@@ -1817,7 +1748,6 @@ templates:
         type: [scripted]
 
   Marid:
-    id:         2562
     species:    marid
     skill_list: marid_1
     attributes:
@@ -1846,7 +1776,6 @@ templates:
         marid_hide: 0
 
   Medusa:
-    id:         2606
     species:    medusa
     type:       [notorious]
     skill_list: medusa
@@ -1892,7 +1821,6 @@ templates:
         type: [scripted]
 
   Medusa_Besieged:
-    id:           7166
     display_name: Medusa
     species:      medusa
     type:         [notorious]
@@ -1939,7 +1867,6 @@ templates:
         type: [scripted]
 
   Mercurial_Makara:
-    id:         2616
     species:    pugil
     type:       [fished]
     skill_list: pugil
@@ -1967,7 +1894,6 @@ templates:
         handful_of_fish_scales:  0
 
   Merrow_Cantatrice:
-    id:         2618
     species:    merrow
     spell_list: beastmen_brd
     skill_list: merrow
@@ -1990,7 +1916,6 @@ templates:
         type: [scripted]
 
   Merrow_Cantatrice_Small:
-    id:           7158
     display_name: Merrow_Cantatrice
     species:      merrow
     spell_list:   beastmen_brd
@@ -2013,7 +1938,6 @@ templates:
         type: [scripted]
 
   Merrow_No11:
-    id:         2622
     species:    merrow
     skill_list: merrow
     attributes:
@@ -2037,7 +1961,6 @@ templates:
         type: [scripted]
 
   Merrow_No12:
-    id:         2623
     species:    merrow
     spell_list: beastmen_brd
     skill_list: merrow
@@ -2062,7 +1985,6 @@ templates:
         type: [scripted]
 
   Merrow_Seafarer:
-    id:         2626
     species:    merrow
     spell_list: beastmen_rdm
     skill_list: merrow
@@ -2085,7 +2007,6 @@ templates:
         type: [scripted]
 
   Merrow_Seafarer_Small:
-    id:           7157
     display_name: Merrow_Seafarer
     species:      merrow
     spell_list:   beastmen_rdm
@@ -2108,7 +2029,6 @@ templates:
         type: [scripted]
 
   Merrow_Shiranuhi:
-    id:         2628
     species:    merrow
     skill_list: merrow
     attributes:
@@ -2130,7 +2050,6 @@ templates:
         type: [scripted]
 
   Merrow_Shiranuhi_Small:
-    id:           7159
     display_name: Merrow_Shiranuhi
     species:      merrow
     skill_list:   merrow
@@ -2152,7 +2071,6 @@ templates:
         type: [scripted]
 
   Nis_Puk:
-    id:         5140
     species:    puk
     type:       [notorious]
     skill_list: puk
@@ -2186,7 +2104,6 @@ templates:
     content: wotg
 
   Olden_Treant:
-    id:         2961
     species:    treant
     skill_list: treant
     attributes:
@@ -2223,7 +2140,6 @@ templates:
         bag_of_wildgrass_seeds: 0
 
   Plague_Chigoe:
-    id:      3153
     species: chigoe
     type:    [notorious]
     roam:    [stealth]
@@ -2248,7 +2164,6 @@ templates:
         hp: 4500
 
   Qutrub_Extortionist:
-    id:         3295
     species:    qutrub
     spell_list: beastmen_drk
     skill_list: qutrub_1
@@ -2271,7 +2186,6 @@ templates:
         type: [scripted]
 
   Qutrub_Extortionist_Small:
-    id:           7163
     display_name: Qutrub_Extortionist
     species:      qutrub
     spell_list:   beastmen_drk
@@ -2294,7 +2208,6 @@ templates:
         type: [scripted]
 
   Qutrub_Wastrel:
-    id:         3297
     species:    qutrub
     spell_list: beastmen_blm
     skill_list: qutrub_3
@@ -2317,7 +2230,6 @@ templates:
         type: [scripted]
 
   Qutrub_Wastrel_Small:
-    id:           7164
     display_name: Qutrub_Wastrel
     species:      qutrub
     spell_list:   beastmen_blm
@@ -2340,7 +2252,6 @@ templates:
         type: [scripted]
 
   Red_Kisser:
-    id:         3343
     species:    leech
     skill_list: leech_1
     attributes:
@@ -2371,7 +2282,6 @@ templates:
         vial_of_bird_blood:     0
 
   Red_Osculator:
-    id:         3344
     species:    leech
     type:       [fished]
     skill_list: leech_1
@@ -2404,7 +2314,6 @@ templates:
         vial_of_bird_blood:     0
 
   Red_Smoocher:
-    id:         3346
     species:    leech
     type:       [fished]
     skill_list: leech_1
@@ -2437,7 +2346,6 @@ templates:
         vial_of_bird_blood:     0
 
   Restless_Apkallu:
-    id:         7371
     species:    apkallu
     type:       [notorious]
     skill_list: apkallu
@@ -2460,7 +2368,6 @@ templates:
         type: [scripted]
 
   Sea_Puk_BT:
-    id:         3525
     species:    puk
     skill_list: puk
     attributes:
@@ -2493,7 +2400,6 @@ templates:
         vial_of_chimera_blood: 0
 
   Skoffin:
-    id:         3652
     species:    wyvern
     skill_list: wyvern
     attributes:
@@ -2521,7 +2427,6 @@ templates:
         handful_of_wyvern_scales: 0
 
   Treant_Sapling_WW_BT:
-    id:         3991
     species:    sapling
     skill_list: sapling
     attributes:
@@ -2552,7 +2457,6 @@ templates:
         bag_of_wildgrass_seeds: 0
 
   Troll_Sabreur:
-    id:         4027
     species:    light_troll
     spell_list: beastmen_rdm
     skill_list: troll
@@ -2587,7 +2491,6 @@ templates:
         jadagna_m1: 0
 
   Troll_Shieldbearer:
-    id:         4029
     species:    heavy_troll
     spell_list: beastmen_pld
     skill_list: armored_troll
@@ -2622,7 +2525,6 @@ templates:
         jadagna_m1: 0
 
   Troll_Surveillant:
-    id:         4034
     species:    light_troll
     skill_list: troll
     attributes:
@@ -2656,7 +2558,6 @@ templates:
         jadagna_m1: 0
 
   Trolls_Automaton:
-    id:         4035
     species:    automaton
     spell_list: harlequin_frame
     skill_list: automaton_harlequin
@@ -2678,7 +2579,6 @@ templates:
         type: [scripted]
 
   Wajaom_Tiger:
-    id:         4275
     species:    tiger
     skill_list: tiger
     attributes:

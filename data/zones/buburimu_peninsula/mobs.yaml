@@ -3,7 +3,6 @@
 templates:
 
   Abyssdiver:
-    id:         4853
     species:    bird
     type:       [notorious]
     skill_list: bird
@@ -24,7 +23,6 @@ templates:
         type: [scripted]
 
   Air_Elemental:
-    id:         71
     species:    air_elemental
     spell_list: elemental_air
     attributes:
@@ -56,7 +54,6 @@ templates:
           item:   wind_cluster
 
   Backoo:
-    id:         5344
     species:    mandragora
     type:       [notorious]
     skill_list: mandragora
@@ -83,7 +80,6 @@ templates:
     content: wotg
 
   Bogy:
-    id:         485
     species:    ghost
     spell_list: undead
     skill_list: ghost
@@ -116,7 +112,6 @@ templates:
         square_of_cotton_cloth: 0
 
   Botulus_Rex:
-    id:         4734
     species:    botulus
     type:       [notorious]
     spell_list: beastmen_blm
@@ -164,7 +159,6 @@ templates:
         mp: 9999
 
   Buburimboo:
-    id:         552
     species:    pugil
     type:       [notorious]
     skill_list: pugil
@@ -193,7 +187,6 @@ templates:
       steal: handful_of_fish_scales
 
   Bull_Dhalmel:
-    id:         578
     species:    dhalmel
     skill_list: dhalmel
     attributes:
@@ -234,7 +227,6 @@ templates:
         giant_femur:           0
 
   Carnivorous_Crawler:
-    id:         646
     species:    crawler
     skill_list: crawler
     attributes:
@@ -260,7 +252,6 @@ templates:
         crawler_egg:             0
 
   Clipper_fished:
-    id:           6765
     display_name: Clipper
     species:      crab
     type:         [fished]
@@ -292,7 +283,6 @@ templates:
         crab_shell:              0
 
   Ghoul_blm:
-    id:         1518
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -323,7 +313,6 @@ templates:
         bone_chip: 0
 
   Goblin_Ambusher:
-    id:         1635
     species:    goblin
     skill_list: goblin
     attributes:
@@ -360,7 +349,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Bounty_Hunter:
-    id:         1642
     species:    armored_goblin
     roam:       [scripted]
     skill_list: goblin
@@ -394,7 +382,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Butcher:
-    id:         1643
     species:    armored_goblin
     skill_list: goblin
     attributes:
@@ -428,7 +415,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Digger_far:
-    id:           6658
     display_name: Goblin_Digger
     species:      goblin
     skill_list:   goblin
@@ -462,7 +448,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Furrier:
-    id:         1665
     species:    goblin
     skill_list: goblin
     attributes:
@@ -489,7 +474,6 @@ templates:
           item:   mannequin_feet
 
   Goblin_Gambler:
-    id:         1666
     species:    goblin
     spell_list: beastmen_blm
     skill_list: goblin
@@ -525,7 +509,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Guide:
-    id:         1672
     species:    armored_goblin
     spell_list: beastmen_drk
     skill_list: goblin
@@ -552,7 +535,6 @@ templates:
           item:   mannequin_feet
 
   Goblin_Leecher:
-    id:         1683
     species:    goblin
     spell_list: beastmen_whm
     skill_list: goblin
@@ -604,7 +586,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Mugger:
-    id:         1690
     species:    goblin
     skill_list: goblin
     attributes:
@@ -639,7 +620,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Shaman:
-    id:         1710
     species:    goblin
     spell_list: beastmen_blm
     skill_list: goblin
@@ -667,7 +647,6 @@ templates:
           item:   mannequin_feet
 
   Goblin_Swordmaker:
-    id:         1718
     species:    goblin
     skill_list: goblin
     attributes:
@@ -693,7 +672,6 @@ templates:
           item:   mannequin_feet
 
   Goblin_Thespian:
-    id:         1735
     species:    goblin
     spell_list: beastmen_rdm
     skill_list: goblin
@@ -721,7 +699,6 @@ templates:
           item:   mannequin_feet
 
   Goblin_Tinkerer:
-    id:         1738
     species:    armored_goblin
     spell_list: beastmen_drk
     skill_list: goblin
@@ -757,7 +734,6 @@ templates:
         goblin_mushpot:            0
 
   Goblins_Rabbit:
-    id:         1730
     species:    rabbit
     skill_list: rabbit
     attributes:
@@ -776,7 +752,6 @@ templates:
         type: [scripted]
 
   Helldiver:
-    id:         1919
     species:    bird
     type:       [notorious]
     skill_list: bird
@@ -805,7 +780,6 @@ templates:
       steal: bird_feather
 
   Hobgoblin_Beastmaster:
-    id:         1971
     species:    goblin
     type:       [notorious]
     skill_list: goblin
@@ -827,7 +801,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Black_Mage:
-    id:         1972
     species:    goblin
     type:       [notorious]
     spell_list: beastmen_blm
@@ -850,7 +823,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Dark_Knight:
-    id:         1974
     species:    goblin
     type:       [notorious]
     spell_list: beastmen_drk
@@ -872,7 +844,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Ranger:
-    id:         1978
     species:    goblin
     type:       [notorious]
     skill_list: goblin
@@ -894,7 +865,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Red_Mage:
-    id:         1979
     species:    goblin
     type:       [notorious]
     spell_list: beastmen_rdm
@@ -916,7 +886,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Thief:
-    id:         1980
     species:    goblin
     type:       [notorious]
     skill_list: goblin
@@ -938,7 +907,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Warrior:
-    id:         1983
     species:    goblin
     type:       [notorious]
     skill_list: goblin
@@ -959,7 +927,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_White_Mage:
-    id:         1984
     species:    goblin
     type:       [notorious]
     spell_list: beastmen_whm
@@ -982,7 +949,6 @@ templates:
         type: [scripted]
 
   Ketos:
-    id:         2213
     species:    pugil
     skill_list: pugil
     attributes:
@@ -1001,7 +967,6 @@ templates:
         type: [scripted]
 
   Mighty_Rarab:
-    id:         2652
     species:    rabbit
     skill_list: rabbit
     attributes:
@@ -1030,7 +995,6 @@ templates:
         slice_of_hare_meat: 0
 
   Pixie:
-    id:         3148
     species:    pixie
     spell_list: beastmen_whm
     skill_list: pixie
@@ -1053,7 +1017,6 @@ templates:
           item:   pinch_of_stygian_ash
 
   Poison_Leech:
-    id:         3165
     species:    leech
     skill_list: leech_1
     attributes:
@@ -1086,7 +1049,6 @@ templates:
         vial_of_bird_blood:     0
 
   Puffer_Pugil:
-    id:         3220
     species:    pugil
     type:       [fished]
     skill_list: pugil
@@ -1114,7 +1076,6 @@ templates:
         handful_of_fish_scales:  0
 
   Shoal_Pugil_3608:
-    id:           3608
     display_name: Shoal_Pugil
     species:      pugil
     skill_list:   pugil
@@ -1142,7 +1103,6 @@ templates:
         handful_of_fish_scales:  0
 
   Shoal_Pugil_6780:
-    id:           6780
     display_name: Shoal_Pugil
     species:      pugil
     type:         [fished]
@@ -1173,7 +1133,6 @@ templates:
         handful_of_fish_scales:  0
 
   Snipper:
-    id:         5733
     species:    crab
     skill_list: crab_3
     attributes:
@@ -1203,7 +1162,6 @@ templates:
         crab_shell:              0
 
   Snipper_fished:
-    id:           3682
     display_name: Snipper
     species:      crab
     type:         [fished]
@@ -1237,7 +1195,6 @@ templates:
         crab_shell:              0
 
   Stag_Crab:
-    id:         3753
     species:    crab
     type:       [fished]
     skill_list: crab_3
@@ -1270,7 +1227,6 @@ templates:
         crab_shell:              0
 
   Sylvestre:
-    id:         3830
     species:    mandragora
     skill_list: mandragora
     attributes:
@@ -1303,7 +1259,6 @@ templates:
         ball_of_saruta_cotton:   0
 
   Theoyagudo_Bard:
-    id:         3887
     species:    yagudo
     type:       [notorious]
     spell_list: beastmen_brd
@@ -1326,7 +1281,6 @@ templates:
         type: [scripted]
 
   Theoyagudo_Black_Mage:
-    id:         3888
     species:    yagudo
     type:       [notorious]
     spell_list: beastmen_blm
@@ -1349,7 +1303,6 @@ templates:
         type: [scripted]
 
   Theoyagudo_Monk:
-    id:         3889
     species:    yagudo
     type:       [notorious]
     skill_list: yagudo_nm
@@ -1372,7 +1325,6 @@ templates:
         type: [scripted]
 
   Theoyagudo_Ninja:
-    id:         3890
     species:    yagudo
     type:       [notorious]
     spell_list: beastmen_nin
@@ -1395,7 +1347,6 @@ templates:
         type: [scripted]
 
   Theoyagudo_Samurai:
-    id:         3891
     species:    yagudo
     type:       [notorious]
     skill_list: yagudo_nm
@@ -1417,7 +1368,6 @@ templates:
         type: [scripted]
 
   Theoyagudo_Summoner:
-    id:         3892
     species:    yagudo
     type:       [notorious]
     spells:     [fire_spirit, air_spirit, earth_spirit]
@@ -1440,7 +1390,6 @@ templates:
         type: [scripted]
 
   Theoyagudo_White_Mage:
-    id:         3893
     species:    yagudo
     type:       [notorious]
     spell_list: beastmen_whm
@@ -1463,7 +1412,6 @@ templates:
         type: [scripted]
 
   Wake_Warder_Wanda:
-    id:         5741
     species:    crab
     type:       [notorious]
     spell_list: wake_warder_wanda
@@ -1495,7 +1443,6 @@ templates:
     content: wotg
 
   Water_Elemental:
-    id:         4309
     species:    water_elemental
     spell_list: elemental_water
     attributes:
@@ -1527,7 +1474,6 @@ templates:
           item:   water_cluster
 
   Will-o-the-Wisp:
-    id:         4345
     species:    bomb
     skill_list: bomb
     attributes:
@@ -1555,7 +1501,6 @@ templates:
         pinch_of_bomb_ash: 0
 
   Yagudos_Avatar:
-    id:         4453
     species:    carbuncle
     type:       [battlefield]
     skill_list: avatar_carbuncle
@@ -1574,7 +1519,6 @@ templates:
         type: [scripted]
 
   Yagudos_Elemental:
-    id:         4454
     species:    air_elemental
     spell_list: beastmen_blm
     attributes:
@@ -1595,7 +1539,6 @@ templates:
         type: [scripted]
 
   Zombie_war:
-    id:         4516
     species:    skeleton
     skill_list: skeleton
     attributes:
@@ -1622,7 +1565,6 @@ templates:
         bone_chip: 0
 
   Zu:
-    id:         4523
     species:    bird
     skill_list: bird
     attributes:

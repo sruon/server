@@ -3,7 +3,6 @@
 templates:
 
   Ace_of_Batons:
-    id:      30
     species: batons
     type:    [notorious, battlefield]
     # Ace of Batons (BLM) Windurst Mission 9-2
@@ -31,7 +30,6 @@ templates:
           item:   ace_of_batons_card
 
   Ace_of_Batons_Large:
-    id:           7263
     display_name: Ace_of_Batons
     species:      batons
     type:         [notorious, battlefield]
@@ -60,7 +58,6 @@ templates:
           item:   ace_of_batons_card
 
   Ace_of_Coins:
-    id:      31
     species: coins
     type:    [notorious, battlefield]
     # Ace of Coins (RDM) Windurst Mission 9-2
@@ -88,7 +85,6 @@ templates:
           item:   ace_of_coins_card
 
   Ace_of_Coins_Large:
-    id:           7265
     display_name: Ace_of_Coins
     species:      coins
     type:         [notorious, battlefield]
@@ -117,7 +113,6 @@ templates:
           item:   ace_of_coins_card
 
   Ace_of_Cups:
-    id:      32
     species: cups
     type:    [notorious, battlefield]
     # Ace of Cups (WHM) Windurst Mission 9-2
@@ -145,7 +140,6 @@ templates:
           item:   ace_of_cups_card
 
   Ace_of_Cups_Large:
-    id:           7262
     display_name: Ace_of_Cups
     species:      cups
     type:         [notorious, battlefield]
@@ -174,7 +168,6 @@ templates:
           item:   ace_of_cups_card
 
   Ace_of_Swords:
-    id:      33
     species: swords
     type:    [notorious, battlefield]
     # Ace of Cups (PLD) Windurst Mission 9-2
@@ -202,7 +195,6 @@ templates:
           item:   ace_of_swords_card
 
   Ace_of_Swords_Large:
-    id:           7264
     display_name: Ace_of_Swords
     species:      swords
     type:         [notorious, battlefield]
@@ -231,7 +223,6 @@ templates:
           item:   ace_of_swords_card
 
   Ajido-Marujido:
-    id:         75
     species:    tarutaru
     type:       [battlefield]
     level:      [75, 75]
@@ -261,7 +252,6 @@ templates:
     allegiance: player
 
   Carbuncle_Prime:
-    id:      636
     species: carbuncle
     type:    [notorious, battlefield]
     skills:
@@ -290,7 +280,6 @@ templates:
         hp: 20000
 
   Clone_of_Flames:
-    id:      8172
     species: fomor
     type:    [notorious, battlefield]
     spells:
@@ -333,7 +322,6 @@ templates:
     content: asa
 
   Clone_of_Torrents:
-    id:      8173
     species: fomor
     type:    [notorious, battlefield]
     spells:
@@ -377,7 +365,6 @@ templates:
     content: asa
 
   Clone_of_Boulders:
-    id:      8174
     species: fomor
     type:    [notorious, battlefield]
     spells:
@@ -422,7 +409,6 @@ templates:
     content: asa
 
   Clone_of_Gusts:
-    id:      8175
     species: fomor
     type:    [notorious, battlefield]
     spells:
@@ -463,7 +449,6 @@ templates:
     content: asa
 
   Clone_of_Sparks:
-    id:      8176
     species: fomor
     type:    [notorious, battlefield]
     spells:
@@ -508,7 +493,6 @@ templates:
     content: asa
 
   Clone_of_Glaciers:
-    id:      8177
     species: fomor
     type:    [notorious, battlefield]
     spells:
@@ -554,7 +538,6 @@ templates:
     content: asa
 
   Clone_of_Lights:
-    id:      8178
     species: fomor
     type:    [notorious, battlefield]
     spells:
@@ -602,7 +585,6 @@ templates:
     content: asa
 
   Clone_of_Shadows:
-    id:      8179
     species: fomor
     type:    [notorious, battlefield]
     spells:
@@ -651,7 +633,6 @@ templates:
     content: asa
 
   Fenrir_Prime:
-    id:      1322
     species: fenrir
     type:    [notorious, battlefield]
     skills:
@@ -688,7 +669,6 @@ templates:
         mp: 12500
 
   Garuda_Prime_WTB:
-    id:           1473
     display_name: Garuda_Prime
     species:      garuda
     type:         [notorious, battlefield]
@@ -727,7 +707,6 @@ templates:
         hp: 5000
 
   Ifrit_Prime_WTB:
-    id:           2050
     display_name: Ifrit_Prime
     species:      ifrit
     type:         [notorious, battlefield]
@@ -766,7 +745,6 @@ templates:
         hp: 5000
 
   Leviathan_Prime_WTB:
-    id:           2402
     display_name: Leviathan_Prime
     species:      leviathan
     type:         [notorious, battlefield]
@@ -809,7 +787,6 @@ templates:
         hp: 5000
 
   Pet_Prime_Ifrit:
-    id:           8180
     display_name: Pet_Prime
     species:      ifrit
     type:         [battlefield]
@@ -829,7 +806,6 @@ templates:
     content: asa
 
   Pet_Prime_Leviathan:
-    id:           8181
     display_name: Pet_Prime
     species:      leviathan
     type:         [battlefield]
@@ -849,7 +825,6 @@ templates:
     content: asa
 
   Pet_Prime_Titan:
-    id:           8182
     display_name: Pet_Prime
     species:      titan
     type:         [battlefield]
@@ -869,7 +844,6 @@ templates:
     content: asa
 
   Pet_Prime_Garuda:
-    id:           8183
     display_name: Pet_Prime
     species:      garuda
     type:         [battlefield]
@@ -889,7 +863,6 @@ templates:
     content: asa
 
   Pet_Prime_Ramuh:
-    id:           8184
     display_name: Pet_Prime
     species:      ramuh
     type:         [battlefield]
@@ -909,7 +882,6 @@ templates:
     content: asa
 
   Pet_Prime_Shiva:
-    id:           8185
     display_name: Pet_Prime
     species:      shiva
     type:         [battlefield]
@@ -929,7 +901,6 @@ templates:
     content: asa
 
   Pet_Prime_Carbuncle:
-    id:           8186
     display_name: Pet_Prime
     species:      carbuncle
     type:         [battlefield]
@@ -949,7 +920,6 @@ templates:
     content: asa
 
   Pet_Prime_Fenrir:
-    id:           8187
     display_name: Pet_Prime
     species:      fenrir
     type:         [battlefield]
@@ -969,7 +939,6 @@ templates:
     content: asa
 
   Ramuh_Prime_WTB:
-    id:           3317
     display_name: Ramuh_Prime
     species:      ramuh
     type:         [notorious, battlefield]
@@ -1010,7 +979,6 @@ templates:
         hp: 5000
 
   Shiva_Prime_WTB:
-    id:           3607
     display_name: Shiva_Prime
     species:      shiva
     type:         [notorious, battlefield]
@@ -1052,7 +1020,6 @@ templates:
         hp: 5000
 
   Tatzlwurm:
-    id:         3851
     species:    wyvern
     type:       [battlefield]
     skill_list: wyvern
@@ -1075,7 +1042,6 @@ templates:
         hp: 5000
 
   Titan_Prime_WTB:
-    id:           3931
     display_name: Titan_Prime
     species:      titan
     type:         [notorious, battlefield]
@@ -1117,7 +1083,6 @@ templates:
         hp: 5000
 
   Yali:
-    id:         4462
     species:    manticore
     type:       [battlefield]
     spell_list: yali

@@ -3,7 +3,6 @@
 templates:
 
   Aiatar:
-    id:         68
     species:    wyvern
     type:       [notorious]
     skill_list: wyvern
@@ -35,7 +34,6 @@ templates:
           item:   sable_cuisses
 
   Air_Elemental:
-    id:         71
     species:    air_elemental
     spell_list: elemental_air
     attributes:
@@ -67,7 +65,6 @@ templates:
           item:   wind_cluster
 
   Arcane_Phantasm:
-    id:         215
     species:    fomor
     type:       [notorious]
     spell_list: beastmen_brd
@@ -88,7 +85,6 @@ templates:
         type: [scripted]
 
   Atomic_Cluster:
-    id:         277
     species:    cluster
     skill_list: cluster_1
     attributes:
@@ -119,7 +115,6 @@ templates:
       steal: cluster_core
 
   Carmine_Dobsonfly:
-    id:      641
     species: fly
     type:    [notorious]
     spells:  [haste, aero_ii, slowga]
@@ -156,7 +151,6 @@ templates:
           item:   voyager_sallet
 
   Cloud_Hippogryph:
-    id:         747
     species:    hippogryph
     skill_list: hippogryph
     attributes:
@@ -192,7 +186,6 @@ templates:
         hippogryph_tailfeather: 0
 
   Darner:
-    id:         4532
     species:    fly
     skill_list: fly_1
     attributes:
@@ -216,7 +209,6 @@ templates:
     content: abyssea
 
   Earth_Elemental:
-    id:         1160
     species:    earth_elemental
     spell_list: elemental_earth
     attributes:
@@ -249,7 +241,6 @@ templates:
           item:   earth_cluster
 
   Firedrake:
-    id:         1340
     species:    wyvern
     skill_list: wyvern
     attributes:
@@ -277,7 +268,6 @@ templates:
         handful_of_wyvern_scales: 0
 
   Flamedrake:
-    id:         1355
     species:    wyvern
     skill_list: wyvern
     attributes:
@@ -306,7 +296,6 @@ templates:
         handful_of_wyvern_scales: 0
 
   Hawker:
-    id:         1901
     species:    fly
     skill_list: fly_1
     attributes:
@@ -331,7 +320,6 @@ templates:
         insect_wing: 0
 
   Hawkertrap_RSA:
-    id:           6962
     display_name: Hawkertrap
     species:      flytrap
     skill_list:   flytrap
@@ -357,7 +345,6 @@ templates:
         flytrap_leaf: 0
 
   Heliodromos:
-    id:         1918
     species:    hippogryph
     type:       [notorious]
     skill_list: hippogryph_nm
@@ -400,7 +387,6 @@ templates:
           item:   mountain_gaiters
 
   Hippogryph:
-    id:         1960
     species:    hippogryph
     skill_list: hippogryph
     attributes:
@@ -434,7 +420,6 @@ templates:
         hippogryph_tailfeather: 0
 
   Ouryu:
-    id:      3070
     species: earth_wyrm
     type:    [notorious, battlefield]
     # Ouryu (Ouryu from CoP 4-3 The Savage)
@@ -496,7 +481,6 @@ templates:
             vial_of_dragon_blood: 10
 
   Ouryu_Large:
-    id:           7286
     display_name: Ouryu
     species:      earth_wyrm
     type:         [notorious, battlefield]
@@ -560,7 +544,6 @@ templates:
             vial_of_dragon_blood: 10
 
   Riverne_Vulture:
-    id:         3370
     species:    bird
     skill_list: bird_expansion
     attributes:
@@ -589,7 +572,6 @@ templates:
         bird_egg:     0
 
   Shieldtrap:
-    id:         3596
     species:    flytrap
     type:       [notorious]
     spell_list: beastmen_rdm
@@ -617,7 +599,6 @@ templates:
           item:   flytrap_leaf
 
   Thunder_Elemental:
-    id:         3912
     species:    thunder_elemental
     spell_list: elemental_thunder
     attributes:
@@ -649,7 +630,6 @@ templates:
           item:   lightning_cluster
 
   Water_Elemental:
-    id:         4309
     species:    water_elemental
     spell_list: elemental_water
     attributes:
@@ -682,7 +662,6 @@ templates:
           item:   water_cluster
 
   Ziryu:
-    id:         4507
     species:    worm
     type:       [battlefield]
     roam:       [worm]

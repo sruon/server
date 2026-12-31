@@ -3,7 +3,6 @@
 templates:
 
   Avian_Roost:
-    id:      4911
     species: unclassified
     type:    [notorious]
     attributes:
@@ -22,7 +21,6 @@ templates:
         mp:  5000
 
   Canyon_Apkallu:
-    id:         4987
     species:    inguza
     skill_list: apkallu
     attributes:
@@ -42,7 +40,6 @@ templates:
         respawn: 300
 
   Cliffclinger_Toad:
-    id:      4989
     species: toad
     attributes:
       render:
@@ -55,7 +52,6 @@ templates:
         respawn: 300
 
   Crackling_Ungeweder:
-    id:         4767
     species:    ungeweder
     spell_list: elemental_fire
     attributes:
@@ -77,7 +73,6 @@ templates:
         mp: 9999
 
   Diffident_Heartwing:
-    id:         4963
     species:    heartwing
     spell_list: beastmen_blm
     skill_list: heartwing
@@ -95,7 +90,6 @@ templates:
         respawn: 300
 
   Dirtcaked_Jagil:
-    id:         4988
     species:    pugil
     skill_list: jagil
     attributes:
@@ -113,7 +107,6 @@ templates:
         respawn: 300
 
   Embattled_Roc:
-    id:         4908
     species:    roc
     skill_list: giant_bird
     attributes:
@@ -135,7 +128,6 @@ templates:
         mp:  5000
 
   Foraging_Apkallu:
-    id:         4912
     species:    inguza
     skill_list: apkallu
     attributes:
@@ -160,7 +152,6 @@ templates:
         mp:  5000
 
   Gerent_Apkallu:
-    id:         4797
     species:    inguza
     skill_list: apkallu
     attributes:
@@ -185,7 +176,6 @@ templates:
         mp:  5000
 
   Gorge_Vulture:
-    id:         4909
     species:    bird
     type:       [notorious]
     skill_list: bird
@@ -210,7 +200,6 @@ templates:
         mp:  5000
 
   Gramk-Droog:
-    id:         6130
     species:    blue_velkk
     type:       [notorious]
     skill_list: velkk
@@ -233,7 +222,6 @@ templates:
         type: [scripted]
 
   Gully_Toad:
-    id:         4947
     species:    toad
     type:       [fished]
     skill_list: poroggo
@@ -247,7 +235,6 @@ templates:
         type: [scripted]
 
   Hakawai:
-    id:         6934
     species:    tulfaire
     type:       [notorious]
     skill_list: tulfaire
@@ -273,7 +260,6 @@ templates:
         type: [scripted]
 
   Hurkan:
-    id:         4678
     species:    waktza
     skill_list: hurkan
     attributes:
@@ -293,7 +279,6 @@ templates:
         mp: 9999
 
   Ironbeak_Inguza:
-    id:         6935
     species:    apkallu
     type:       [notorious]
     skill_list: apkallu
@@ -316,7 +301,6 @@ templates:
         type: [scripted]
 
   Lapinion:
-    id:         4961
     species:    rabbit
     skill_list: rabbit
     attributes:
@@ -333,7 +317,6 @@ templates:
         respawn: 300
 
   Lapiniontrap:
-    id:         4998
     species:    flytrap
     skill_list: flytrap
     attributes:
@@ -353,7 +336,6 @@ templates:
         respawn: 300
 
   Longface_Colibri:
-    id:         4990
     species:    colibri
     skill_list: colibri
     attributes:
@@ -373,7 +355,6 @@ templates:
         respawn: 300
 
   Mligni-Vorgut:
-    id:         6937
     species:    blue_velkk
     type:       [notorious]
     spell_list: beastmen_blm
@@ -399,7 +380,6 @@ templates:
         type: [scripted]
 
   Monolithic_Boulder:
-    id:      4905
     species: unclassified
     attributes:
       combat:
@@ -418,7 +398,6 @@ templates:
         mp:  5000
 
   Playful_Leafkin:
-    id:         4962
     species:    leafkin
     skill_list: leafkin
     attributes:
@@ -435,7 +414,6 @@ templates:
         respawn: 300
 
   Podarge:
-    id:         6936
     species:    harpeia
     type:       [notorious]
     spell_list: beastmen_blm
@@ -464,7 +442,6 @@ templates:
         type: [scripted]
 
   Precipice_Vulture:
-    id:         4907
     species:    bird
     type:       [notorious]
     skill_list: bird
@@ -489,7 +466,6 @@ templates:
         mp:  5000
 
   Preening_Tulfaire:
-    id:         4796
     species:    tulfaire
     type:       [notorious]
     skill_list: tulfaire
@@ -517,7 +493,6 @@ templates:
         mp:  5000
 
   Resilient_Colibri:
-    id:         4906
     species:    colibri
     type:       [notorious]
     skill_list: chamrosh
@@ -543,7 +518,6 @@ templates:
         mp:  5000
 
   Riverscum:
-    id:         4986
     species:    clot
     skill_list: clot
     attributes:
@@ -561,7 +535,6 @@ templates:
         respawn: 300
 
   Soulwrenching_Umbril:
-    id:         6932
     species:    umbril
     skill_list: umbril
     attributes:
@@ -582,7 +555,6 @@ templates:
         type:    [at_night]
 
   Spinescent_Protuberance:
-    id:      4991
     species: unclassified
     attributes:
       combat:
@@ -601,7 +573,6 @@ templates:
         respawn: 300
 
   Stryx:
-    id:         4997
     species:    roc
     skill_list: giant_bird
     attributes:
@@ -621,7 +592,6 @@ templates:
         respawn: 300
 
   Trembling_Tulfaire:
-    id:         4913
     species:    tulfaire
     skill_list: tulfaire
     attributes:
@@ -644,7 +614,6 @@ templates:
         mp: 9999
 
   Tulfaire:
-    id:         4999
     species:    tulfaire
     skill_list: tulfaire
     attributes:
@@ -664,7 +633,6 @@ templates:
         respawn: 300
 
   Undaunted_Colibri:
-    id:         4910
     species:    colibri
     type:       [notorious]
     skill_list: chamrosh
@@ -690,7 +658,6 @@ templates:
         mp:  5000
 
   Velkk_Defiler:
-    id:         4993
     species:    red_velkk
     skill_list: velkk
     attributes:
@@ -711,7 +678,6 @@ templates:
         respawn: 300
 
   Velkk_Defiler_TVR:
-    id:           7070
     display_name: Velkk_Defiler
     species:      red_velkk
     type:         [notorious]
@@ -734,7 +700,6 @@ templates:
         type: [scripted]
 
   Velkk_Inquisitor:
-    id:         4992
     species:    blue_velkk
     spell_list: beastmen_blm
     skill_list: velkk
@@ -756,7 +721,6 @@ templates:
         respawn: 300
 
   Velkk_Inquisitor_TVR:
-    id:           5550
     display_name: Velkk_Inquisitor
     species:      blue_velkk
     type:         [notorious]
@@ -780,7 +744,6 @@ templates:
         type: [scripted]
 
   Velkk_Jaguar:
-    id:         4994
     species:    red_velkk
     skill_list: velkk
     attributes:
@@ -801,7 +764,6 @@ templates:
         respawn: 300
 
   Velkk_Sentinel:
-    id:         6933
     species:    blue_velkk
     type:       [notorious]
     skill_list: velkk
@@ -823,7 +785,6 @@ templates:
         type: [scripted]
 
   Velkk_Shadowmancer:
-    id:         4995
     species:    blue_velkk
     skill_list: velkk
     attributes:
@@ -844,7 +805,6 @@ templates:
         respawn: 300
 
   Vinelash_Vulture:
-    id:         4928
     species:    bird
     skill_list: bird
     attributes:
@@ -866,7 +826,6 @@ templates:
         mp:  5000
 
   Whispering_Twitherym:
-    id:         4996
     species:    twitherym
     skill_list: twitherym
     attributes:

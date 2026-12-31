@@ -3,7 +3,6 @@
 templates:
 
   Archer_Pugil:
-    id:         222
     species:    pugil
     type:       [battlefield]
     skill_list: shooting_fish
@@ -26,7 +25,6 @@ templates:
         hp: 500
 
   Aries:
-    id:      230
     species: ram
     type:    [battlefield]
     # Aries (KS30 Today's Horoscope Ram)
@@ -57,7 +55,6 @@ templates:
         mp: 12600
 
   Armsmaster_Dekbuk:
-    id:         249
     species:    orc
     type:       [notorious, battlefield]
     skill_list: orc
@@ -81,7 +78,6 @@ templates:
         hp: 5800
 
   Armsmaster_Dekbuk_2:
-    id:           249
     display_name: Armsmaster_Dekbuk
     species:      orc
     type:         [notorious, battlefield]
@@ -104,7 +100,6 @@ templates:
         type: [scripted]
 
   Atori-Tutori_qm:
-    id:           6642
     display_name: Atori-Tutori_???
     species:      tarutaru
     type:         [notorious, battlefield]
@@ -139,7 +134,6 @@ templates:
         hp: 27000
 
   Bisan:
-    id:         422
     species:    beetle
     type:       [notorious, battlefield]
     skill_list: beetle
@@ -164,7 +158,6 @@ templates:
         hp: 1350
 
   Bonesetter_Medokvok:
-    id:         6866
     species:    orc
     type:       [notorious, battlefield]
     spell_list: beastmen_whm
@@ -188,7 +181,6 @@ templates:
         type: [scripted]
 
   Bruteborn_Krushkosh:
-    id:         6863
     species:    orc
     type:       [notorious, battlefield]
     skill_list: orc
@@ -210,7 +202,6 @@ templates:
         type: [scripted]
 
   Chest_OPlenty:
-    id:      6868
     species: mimic
     type:    [notorious, battlefield]
     spells:
@@ -258,7 +249,6 @@ templates:
         hp: 2500000 # Capture needed
 
   Chlevnik:
-    id:         723
     species:    behemoth
     type:       [notorious, battlefield]
     spells:     [meteor]
@@ -286,7 +276,6 @@ templates:
         hp: 60000
 
   Coffer_OPlenty:
-    id:      6869
     species: mimic
     type:    [notorious, battlefield]
     spells:
@@ -334,7 +323,6 @@ templates:
         hp: 2500000 # Capture needed
 
   Compound_Eyes:
-    id:         773
     species:    hecteye
     type:       [notorious, battlefield]
     spell_list: default_no_buff
@@ -361,7 +349,6 @@ templates:
         mp: 1400
 
   Cottontail:
-    id:         804
     species:    rabbit
     type:       [battlefield]
     skill_list: rabbit
@@ -384,7 +371,6 @@ templates:
         hp: 2400
 
   Cottontail_2:
-    id:           804
     display_name: Cottontail
     species:      rabbit
     type:         [battlefield]
@@ -406,7 +392,6 @@ templates:
         type: [scripted]
 
   Crackshot_Zwogchog:
-    id:         6867
     species:    orc
     type:       [notorious, battlefield]
     skill_list: orc
@@ -429,7 +414,6 @@ templates:
         type: [scripted]
 
   Darokbok_of_Clan_Reaper:
-    id:         919
     species:    orc
     type:       [notorious, battlefield]
     spell_list: default_buff
@@ -455,7 +439,6 @@ templates:
         hp: 3950
 
   Derakbak_of_Clan_Wolf:
-    id:         1002
     species:    orc
     type:       [notorious, battlefield]
     skill_list: orc_drg
@@ -480,7 +463,6 @@ templates:
         hp: 3990
 
   Dragonian_Berzerker:
-    id:      1100
     species: dragon
     type:    [notorious, battlefield]
     skills:
@@ -506,7 +488,6 @@ templates:
         hp: 8250
 
   Dragonian_Minstrel:
-    id:         1101
     species:    dragon
     type:       [notorious, battlefield]
     spell_list: default_buff
@@ -535,7 +516,6 @@ templates:
         hp: 8250
 
   Dragzaggs_Wyvern:
-    id:         6865
     species:    blue_wyvern
     type:       [called, battlefield]
     skill_list: mob_wyvern
@@ -559,7 +539,6 @@ templates:
         type: [scripted]
 
   Dread_Dragon:
-    id:         1116
     species:    dragon
     type:       [notorious, battlefield]
     skill_list: flame_dragon
@@ -581,7 +560,6 @@ templates:
         type: [scripted]
 
   Evil_Oscar:
-    id:      1265
     species: morbol
     type:    [notorious, battlefield]
     skills:
@@ -613,7 +591,6 @@ templates:
         base_damage_multiplier: 150
 
   Fighting_Sheep:
-    id:      1337
     species: sheep
     type:    [notorious, battlefield]
     skills:
@@ -644,7 +621,6 @@ templates:
         hp: 5400
 
   Gerjis:
-    id:      1500
     species: tiger
     type:    [notorious, battlefield]
     skills:
@@ -674,7 +650,6 @@ templates:
         hp: 5200
 
   Helltail_Harry:
-    id:         1923
     species:    rabbit
     type:       [notorious, battlefield]
     spell_list: default_buff
@@ -701,7 +676,6 @@ templates:
         mp: 3700
 
   Helltail_Harry_2:
-    id:           1923
     display_name: Helltail_Harry
     species:      rabbit
     type:         [notorious, battlefield]
@@ -726,7 +700,6 @@ templates:
         type: [scripted]
 
   Houndfly:
-    id:      1993
     species: fly
     type:    [battlefield]
     skills:
@@ -749,7 +722,6 @@ templates:
         hp: 800
 
   Huntfly:
-    id:         2011
     species:    fly
     type:       [notorious, battlefield]
     spell_list: default_no_buff
@@ -777,7 +749,6 @@ templates:
         mp: 1500
 
   Invulnerable_Mazzgozz:
-    id:         2086
     species:    orc
     type:       [notorious, battlefield]
     spell_list: beastmen_pld
@@ -804,7 +775,6 @@ templates:
         mp: 4750
 
   Invulnerable_Mazzgozz_2:
-    id:           2086
     display_name: Invulnerable_Mazzgozz
     species:      orc
     type:         [notorious, battlefield]
@@ -829,7 +799,6 @@ templates:
         type: [scripted]
 
   Jagidbod_of_Clan_Reaper:
-    id:         2126
     species:    orc
     type:       [notorious, battlefield]
     skill_list: orc
@@ -854,7 +823,6 @@ templates:
         hp: 3675
 
   Keeneyed_Aufwuf:
-    id:         2202
     species:    orc
     type:       [notorious, battlefield]
     spell_list: beastmen_blm
@@ -881,7 +849,6 @@ templates:
         mp: 4700
 
   Keeneyed_Aufwuf_2:
-    id:           2202
     display_name: Keeneyed_Aufwuf
     species:      orc
     type:         [notorious, battlefield]
@@ -906,7 +873,6 @@ templates:
         type: [scripted]
 
   Longarmed_Gottditt:
-    id:         2436
     species:    orc
     type:       [notorious, battlefield]
     skill_list: orc
@@ -932,7 +898,6 @@ templates:
         hp: 6300
 
   Longarmed_Gottditt_2:
-    id:           2436
     display_name: Longarmed_Gottditt
     species:      orc
     type:         [notorious, battlefield]
@@ -957,7 +922,6 @@ templates:
         type: [scripted]
 
   Maat_blm:
-    id:           4836
     display_name: Maat
     species:      humes
     type:         [notorious, battlefield]
@@ -984,7 +948,6 @@ templates:
         mp: 3000
 
   Maat_rng:
-    id:           4837
     display_name: Maat
     species:      humes
     type:         [notorious, battlefield]
@@ -1009,7 +972,6 @@ templates:
         hp: 2400
 
   Maat_war:
-    id:           4835
     display_name: Maat
     species:      humes
     type:         [notorious, battlefield]
@@ -1034,7 +996,6 @@ templates:
         hp: 3650
 
   Malodorous_Mort:
-    id:         6861
     species:    funguar
     type:       [notorious, battlefield]
     skill_list: funguar
@@ -1057,7 +1018,6 @@ templates:
         type: [scripted]
 
   Minds-eyed_Klugwug:
-    id:         2670
     species:    orc
     type:       [notorious, battlefield]
     skill_list: orc
@@ -1082,7 +1042,6 @@ templates:
         hp: 5200
 
   Minds-eyed_Klugwug_2:
-    id:           2670
     display_name: Minds-eyed_Klugwug
     species:      orc
     type:         [notorious, battlefield]
@@ -1106,7 +1065,6 @@ templates:
         type: [scripted]
 
   Mortobello:
-    id:         6862
     species:    funguar
     type:       [battlefield]
     skill_list: funguar
@@ -1128,7 +1086,6 @@ templates:
         type: [scripted]
 
   Orcish_Onager:
-    id:         3026
     species:    orcish_warmachine
     type:       [notorious, battlefield]
     spells:     [bindga]
@@ -1155,7 +1112,6 @@ templates:
         hp: 5000
 
   Orcs_Wyvern_SW:
-    id:           8168
     display_name: Orcs_Wyvern
     species:      blue_wyvern
     type:         [battlefield]
@@ -1177,7 +1133,6 @@ templates:
         hp: 750
 
   Pilwiz:
-    id:         3136
     species:    beetle
     type:       [notorious, battlefield]
     spell_list: default_no_buff
@@ -1204,7 +1159,6 @@ templates:
         mp: 3000
 
   Reaper_Clan_Warmachine:
-    id:         3341
     species:    orcish_warmachine
     type:       [notorious, battlefield]
     skill_list: orcish_warmachine
@@ -1228,7 +1182,6 @@ templates:
         hp: 2030
 
   Sniper_Pugil:
-    id:         3681
     species:    pugil
     type:       [battlefield]
     skill_list: shooting_fish
@@ -1251,7 +1204,6 @@ templates:
         hp: 750
 
   Sobbing_Eyes:
-    id:         3693
     species:    hecteye
     type:       [notorious, battlefield]
     spell_list: default_no_buff
@@ -1278,7 +1230,6 @@ templates:
         mp: 2500
 
   Spotter:
-    id:         3740
     species:    ahriman
     type:       [notorious, battlefield]
     spell_list: ahriman
@@ -1301,7 +1252,6 @@ templates:
         type: [scripted]
 
   Undefeatable_Sappdapp:
-    id:         4097
     species:    orc
     type:       [notorious, battlefield]
     spell_list: beastmen_drk
@@ -1328,7 +1278,6 @@ templates:
         mp: 4300
 
   Undefeatable_Sappdapp_2:
-    id:           4097
     display_name: Undefeatable_Sappdapp
     species:      orc
     type:         [notorious, battlefield]
@@ -1353,7 +1302,6 @@ templates:
         type: [scripted]
 
   Wolf_Clan_Warmachine:
-    id:         4358
     species:    orcish_warmachine
     type:       [notorious, battlefield]
     skill_list: orcish_warmachine
@@ -1377,7 +1325,6 @@ templates:
         hp: 2030
 
   Wyvernkin_Dragzagg:
-    id:         6864
     species:    orc
     type:       [notorious, battlefield]
     skill_list: orc

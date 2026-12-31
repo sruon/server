@@ -3,7 +3,6 @@
 templates:
 
   Beady_Panopt:
-    id:         5027
     species:    panopt
     spell_list: worm
     skill_list: raptor_2
@@ -27,7 +26,6 @@ templates:
         mp: 999
 
   Bight_Uragnite:
-    id:         5002
     species:    uragnite
     skill_list: uragnite
     attributes:
@@ -47,7 +45,6 @@ templates:
         respawn: 300
 
   Bothersome_Chapuli:
-    id:         6908
     species:    chapuli
     type:       [notorious]
     skill_list: chapuli
@@ -70,7 +67,6 @@ templates:
         type: [scripted]
 
   Broad_Scarlet:
-    id:         5028
     species:    fly
     skill_list: fly_1
     attributes:
@@ -89,7 +85,6 @@ templates:
         respawn: 300
 
   Burning_Mantis:
-    id:         5023
     species:    red_mantid
     spell_list: beastmen_blm
     skill_list: mantis
@@ -110,7 +105,6 @@ templates:
         respawn: 300
 
   Calfcleaving_Chapuli:
-    id:         5021
     species:    chapuli
     skill_list: chapuli
     attributes:
@@ -128,7 +122,6 @@ templates:
         respawn: 300
 
   Canopycrusher_Beetle:
-    id:         5022
     species:    beetle
     skill_list: beetle
     attributes:
@@ -148,7 +141,6 @@ templates:
         respawn: 300
 
   Cerise_Wasp:
-    id:         4745
     species:    yellow_bee
     type:       [notorious]
     skill_list: bee
@@ -172,7 +164,6 @@ templates:
         mp: 999
 
   Edacious_Orobon:
-    id:         5024
     species:    orobon
     skill_list: orobon
     attributes:
@@ -192,7 +183,6 @@ templates:
         respawn: 300
 
   Fiery_Wasp:
-    id:         5036
     species:    yellow_bee
     skill_list: bee
     attributes:
@@ -212,7 +202,6 @@ templates:
         respawn: 300
 
   Frondescent_Leafkin:
-    id:         4747
     species:    leafkin
     skill_list: leafkin
     attributes:
@@ -232,7 +221,6 @@ templates:
         mp: 999
 
   Hinterland_Peiste:
-    id:         5033
     species:    peiste
     skill_list: peiste
     attributes:
@@ -252,7 +240,6 @@ templates:
         respawn: 300
 
   Jungle_Baelfyr:
-    id:         4861
     species:    baelfyr
     spell_list: elemental_fire
     attributes:
@@ -275,7 +262,6 @@ templates:
         mp: 5000
 
   Knotted_Root_YHG_CB:
-    id:           5064
     display_name: Knotted_Root
     species:      unclassified
     type:         [event]
@@ -295,7 +281,6 @@ templates:
         hp: 20000
 
   Lancing_Wasp:
-    id:         4739
     species:    yellow_bee
     skill_list: bee
     attributes:
@@ -319,7 +304,6 @@ templates:
         mp:   999
 
   Luckybug_Hoarder:
-    id:         5029
     species:    ladybug
     skill_list: ladybug_day
     attributes:
@@ -340,7 +324,6 @@ templates:
         respawn: 300
 
   Monstrosiraptor:
-    id:         5030
     species:    raptor
     skill_list: raptor_1
     attributes:
@@ -360,7 +343,6 @@ templates:
         respawn: 300
 
   Nettled_Wasp:
-    id:         5026
     species:    yellow_bee
     skill_list: bee
     attributes:
@@ -382,7 +364,6 @@ templates:
         mp: 9999
 
   Numbing_Blossom:
-    id:      5013
     species: unclassified
     type:    [notorious]
     attributes:
@@ -403,7 +384,6 @@ templates:
         respawn: 300
 
   Pinetorum:
-    id:         5025
     species:    korrigan
     skill_list: mandragora
     attributes:
@@ -421,7 +401,6 @@ templates:
         respawn: 300
 
   Quivering_Twitherym:
-    id:         4744
     species:    twitherym
     skill_list: twitherym
     attributes:
@@ -445,7 +424,6 @@ templates:
         mp:   999
 
   Red_Dropwing:
-    id:         4743
     species:    fly
     skill_list: fly_1
     attributes:
@@ -468,7 +446,6 @@ templates:
         mp: 999
 
   Shrubshredder_Chapuli:
-    id:         4742
     species:    chapuli
     skill_list: chapuli
     attributes:
@@ -492,7 +469,6 @@ templates:
         mp:   999
 
   Shy_Heartwing:
-    id:         4748
     species:    heartwing
     spell_list: beastmen_blm
     skill_list: heartwing
@@ -512,7 +488,6 @@ templates:
         mp: 999
 
   Startled_Uragnite:
-    id:         4746
     species:    uragnite
     type:       [notorious]
     skill_list: uragnite
@@ -536,7 +511,6 @@ templates:
         mp: 999
 
   Temblor_Beetle:
-    id:         4741
     species:    beetle
     skill_list: beetle
     attributes:
@@ -560,7 +534,6 @@ templates:
         mp:   999
 
   Thrashing_Mantis:
-    id:         4740
     species:    red_mantid
     skill_list: mantis
     attributes:
@@ -582,7 +555,6 @@ templates:
         mp: 999
 
   Twitherym_Infestation:
-    id:         5020
     species:    twitherym
     skill_list: twitherym
     attributes:
@@ -601,7 +573,6 @@ templates:
         respawn: 300
 
   Ulbukan_Sheep:
-    id:         5031
     species:    sheep
     skill_list: sheep
     attributes:
@@ -620,7 +591,6 @@ templates:
         respawn: 300
 
   Umbril:
-    id:         5032
     species:    umbril
     skill_list: quadav_nm
     attributes:
@@ -642,7 +612,6 @@ templates:
         type:    [at_night]
 
   Velkk_Marauder:
-    id:         5035
     species:    blue_velkk
     skill_list: velkk
     attributes:
@@ -663,7 +632,6 @@ templates:
         respawn: 300
 
   Verdant_Treant:
-    id:         5034
     species:    treant
     skill_list: treant
     attributes:
@@ -679,7 +647,6 @@ templates:
         respawn: 300
 
   Wasp_Nest:
-    id:      4798
     species: unclassified
     type:    [event]
     attributes:
@@ -698,7 +665,6 @@ templates:
         mp: 999
 
   Wooded_Ungeweder:
-    id:         4738
     species:    ungeweder
     spell_list: beastmen_rdm
     attributes:

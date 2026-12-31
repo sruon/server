@@ -3,7 +3,6 @@
 templates:
 
   Academics:
-    id:      7484
     species: fomor
     type:    [notorious]
     attributes:
@@ -18,7 +17,6 @@ templates:
         type: [scripted]
 
   Anchorites:
-    id:      7465
     species: fomor
     type:    [notorious]
     attributes:
@@ -33,7 +31,6 @@ templates:
         type: [scripted]
 
   Apollyon_Adamantoise:
-    id:      7460
     species: adamantoise
     attributes:
       combat:
@@ -48,7 +45,6 @@ templates:
         type: [scripted]
 
   Apollyon_Ahriman:
-    id:      7441
     species: ahriman
     attributes:
       combat:
@@ -63,7 +59,6 @@ templates:
         type: [scripted]
 
   Apollyon_Antlion:
-    id:      7448
     species: antlion
     attributes:
       combat:
@@ -78,7 +73,6 @@ templates:
         type: [scripted]
 
   Apollyon_Beetle:
-    id:      7447
     species: beetle
     attributes:
       combat:
@@ -93,7 +87,6 @@ templates:
         type: [scripted]
 
   Apollyon_Bugard:
-    id:      7461
     species: bugard
     attributes:
       combat:
@@ -108,7 +101,6 @@ templates:
         type: [scripted]
 
   Apollyon_Corse:
-    id:      7432
     species: corse
     attributes:
       combat:
@@ -123,7 +115,6 @@ templates:
         type: [scripted]
 
   Apollyon_Crawler:
-    id:      7450
     species: crawler
     attributes:
       combat:
@@ -138,7 +129,6 @@ templates:
         type: [scripted]
 
   Apollyon_Cyhiraeth:
-    id:      7442
     species: corpselight
     attributes:
       combat:
@@ -153,7 +143,6 @@ templates:
         type: [scripted]
 
   Apollyon_Damselfly:
-    id:      7451
     species: fly
     attributes:
       combat:
@@ -168,7 +157,6 @@ templates:
         type: [scripted]
 
   Apollyon_Demon:
-    id:      7439
     species: kindred
     attributes:
       combat:
@@ -185,7 +173,6 @@ templates:
         base_damage_multiplier: 150
 
   Apollyon_Diremite:
-    id:      7452
     species: diremite
     attributes:
       combat:
@@ -200,7 +187,6 @@ templates:
         type: [scripted]
 
   Apollyon_Doomed:
-    id:      7431
     species: doomed
     attributes:
       combat:
@@ -215,7 +201,6 @@ templates:
         type: [scripted]
 
   Apollyon_Eft:
-    id:      7456
     species: eft
     attributes:
       combat:
@@ -230,7 +215,6 @@ templates:
         type: [scripted]
 
   Apollyon_Elvaan_Shade:
-    id:      1223
     species: unclassified
     attributes:
       combat:
@@ -255,7 +239,6 @@ templates:
         type: [scripted]
 
   Apollyon_Galka_Shade:
-    id:      1227
     species: unclassified
     attributes:
       combat:
@@ -280,7 +263,6 @@ templates:
         type: [scripted]
 
   Apollyon_Gargouille:
-    id:      7445
     species: gargouille
     attributes:
       combat:
@@ -297,7 +279,6 @@ templates:
         type: [scripted]
 
   Apollyon_Ghost:
-    id:      7430
     species: ghost
     attributes:
       combat:
@@ -312,7 +293,6 @@ templates:
         type: [scripted]
 
   Apollyon_Gnat:
-    id:      7455
     species: gnat
     attributes:
       combat:
@@ -327,7 +307,6 @@ templates:
         type: [scripted]
 
   Apollyon_Hecteyes:
-    id:      7435
     species: hecteye
     attributes:
       combat:
@@ -342,7 +321,6 @@ templates:
         type: [scripted]
 
   Apollyon_Hound:
-    id:      7434
     species: hound
     attributes:
       combat:
@@ -357,7 +335,6 @@ templates:
         type: [scripted]
 
   Apollyon_Hume_Shade:
-    id:      1222
     species: unclassified
     attributes:
       combat:
@@ -382,7 +359,6 @@ templates:
         type: [scripted]
 
   Apollyon_Imp:
-    id:         7443
     species:    imp
     spell_list: imp
     attributes:
@@ -398,7 +374,6 @@ templates:
         type: [scripted]
 
   Apollyon_Ladybug:
-    id:      7454
     species: ladybug
     attributes:
       combat:
@@ -413,7 +388,6 @@ templates:
         type: [scripted]
 
   Apollyon_Leech:
-    id:      7437
     species: leech
     attributes:
       combat:
@@ -428,7 +402,6 @@ templates:
         type: [scripted]
 
   Apollyon_Lizard:
-    id:      7457
     species: hill_lizard
     attributes:
       combat:
@@ -443,7 +416,6 @@ templates:
         type: [scripted]
 
   Apollyon_Mithra_Shade:
-    id:      1225
     species: unclassified
     attributes:
       combat:
@@ -468,7 +440,6 @@ templates:
         type: [scripted]
 
   Apollyon_Peiste:
-    id:      7462
     species: peiste
     attributes:
       combat:
@@ -483,7 +454,6 @@ templates:
         type: [scripted]
 
   Apollyon_Raptor:
-    id:      7458
     species: raptor
     attributes:
       combat:
@@ -498,7 +468,6 @@ templates:
         type: [scripted]
 
   Apollyon_Scorpion:
-    id:      7449
     species: scorpion
     attributes:
       combat:
@@ -513,7 +482,6 @@ templates:
         type: [scripted]
 
   Apollyon_Shadow_Dragon:
-    id:      7459
     species: dragon
     attributes:
       combat:
@@ -528,7 +496,6 @@ templates:
         type: [scripted]
 
   Apollyon_Skeleton:
-    id:      7433
     species: skeleton
     attributes:
       combat:
@@ -543,7 +510,6 @@ templates:
         type: [scripted]
 
   Apollyon_Slime:
-    id:      7436
     species: slime
     attributes:
       combat:
@@ -558,7 +524,6 @@ templates:
         type: [scripted]
 
   Apollyon_Slug:
-    id:      7438
     species: slug
     attributes:
       combat:
@@ -573,7 +538,6 @@ templates:
         type: [scripted]
 
   Apollyon_Spider:
-    id:      7453
     species: spider
     attributes:
       combat:
@@ -588,7 +552,6 @@ templates:
         type: [scripted]
 
   Apollyon_Tarutaru_Shade:
-    id:      1224
     species: unclassified
     attributes:
       combat:
@@ -613,7 +576,6 @@ templates:
         type: [scripted]
 
   Apollyon_Taurus:
-    id:      7444
     species: taurus
     attributes:
       combat:
@@ -630,7 +592,6 @@ templates:
         base_damage_multiplier: 166
 
   Apollyon_Wasp:
-    id:      7446
     species: yellow_bee
     attributes:
       combat:
@@ -645,7 +606,6 @@ templates:
         type: [scripted]
 
   Apollyon_Wight:
-    id:      7429
     species: skeleton
     attributes:
       combat:
@@ -660,7 +620,6 @@ templates:
         type: [scripted]
 
   Apollyon_Wyvern:
-    id:      7463
     species: wyvern
     attributes:
       combat:
@@ -675,7 +634,6 @@ templates:
         type: [scripted]
 
   Assimilators:
-    id:      7480
     species: fomor
     type:    [notorious]
     attributes:
@@ -690,7 +648,6 @@ templates:
         type: [scripted]
 
   Atrophy:
-    id:      7468
     species: fomor
     type:    [notorious]
     attributes:
@@ -705,7 +662,6 @@ templates:
         type: [scripted]
 
   Brioso:
-    id:      7473
     species: fomor
     type:    [notorious]
     attributes:
@@ -720,7 +676,6 @@ templates:
         type: [scripted]
 
   Convokers:
-    id:      7478
     species: fomor
     type:    [notorious]
     attributes:
@@ -735,7 +690,6 @@ templates:
         type: [scripted]
 
   Convokers_Avatar:
-    id:      7479
     species: carbuncle
     type:    [notorious]
     attributes:
@@ -750,7 +704,6 @@ templates:
         type: [scripted]
 
   Demons_Elemental:
-    id:      7440
     species: fire_elemental
     attributes:
       combat:
@@ -765,7 +718,6 @@ templates:
         type: [scripted]
 
   Foire:
-    id:      7482
     species: fomor
     type:    [notorious]
     attributes:
@@ -780,7 +732,6 @@ templates:
         type: [scripted]
 
   Galkas_Wyvern:
-    id:      1228
     species: shadow_wyvern
     attributes:
       combat:
@@ -796,7 +747,6 @@ templates:
         type: [scripted]
 
   Geomancy:
-    id:      7485
     species: fomor
     type:    [notorious]
     attributes:
@@ -811,7 +761,6 @@ templates:
         type: [scripted]
 
   Geomancys_Luopan:
-    id:      7486
     species: unclassified
     type:    [notorious]
     attributes:
@@ -828,7 +777,6 @@ templates:
         type: [scripted]
 
   Hachiya:
-    id:      7476
     species: fomor
     type:    [notorious]
     attributes:
@@ -843,7 +791,6 @@ templates:
         type: [scripted]
 
   Ignominy:
-    id:      7471
     species: fomor
     type:    [notorious]
     attributes:
@@ -858,7 +805,6 @@ templates:
         type: [scripted]
 
   Ischyros_Adamantoise:
-    id:      7489
     species: adamantoise
     type:    [notorious]
     attributes:
@@ -875,7 +821,6 @@ templates:
         type: [scripted]
 
   Ischyros_Mantis:
-    id:      7488
     species: green_mantid
     type:    [notorious]
     attributes:
@@ -892,7 +837,6 @@ templates:
         type: [scripted]
 
   Ischyros_Sandworm:
-    id:      7490
     species: sandworm
     type:    [notorious]
     attributes:
@@ -909,7 +853,6 @@ templates:
         type: [scripted]
 
   Laksamanas:
-    id:      7481
     species: fomor
     type:    [notorious]
     attributes:
@@ -924,7 +867,6 @@ templates:
         type: [scripted]
 
   Maxixi:
-    id:      7483
     species: fomor
     type:    [notorious]
     attributes:
@@ -939,7 +881,6 @@ templates:
         type: [scripted]
 
   Mithras_Korrigan:
-    id:      1226
     species: korrigan
     attributes:
       combat:
@@ -957,7 +898,6 @@ templates:
         base_damage_multiplier: 166
 
   Omega_Forerunner:
-    id:      7494
     species: omega
     type:    [notorious]
     attributes:
@@ -974,7 +914,6 @@ templates:
         type: [scripted]
 
   Omegas_Bit:
-    id:      7495
     species: spheroid
     type:    [notorious]
     attributes:
@@ -991,7 +930,6 @@ templates:
         type: [scripted]
 
   Orion:
-    id:      7474
     species: fomor
     type:    [notorious]
     attributes:
@@ -1006,7 +944,6 @@ templates:
         type: [scripted]
 
   Pillagers:
-    id:      7469
     species: fomor
     type:    [notorious]
     attributes:
@@ -1021,7 +958,6 @@ templates:
         type: [scripted]
 
   Pummelers:
-    id:      7464
     species: fomor
     type:    [notorious]
     attributes:
@@ -1036,7 +972,6 @@ templates:
         type: [scripted]
 
   Reverence:
-    id:      7470
     species: fomor
     type:    [notorious]
     attributes:
@@ -1051,7 +986,6 @@ templates:
         type: [scripted]
 
   Runeist:
-    id:      7487
     species: fomor
     type:    [notorious]
     attributes:
@@ -1066,7 +1000,6 @@ templates:
         type: [scripted]
 
   Spaekonas:
-    id:      7467
     species: fomor
     type:    [notorious]
     attributes:
@@ -1081,7 +1014,6 @@ templates:
         type: [scripted]
 
   Theophany:
-    id:      7466
     species: fomor
     type:    [notorious]
     attributes:
@@ -1096,7 +1028,6 @@ templates:
         type: [scripted]
 
   Tolimi_Dvergr:
-    id:      7491
     species: dvergr
     type:    [notorious]
     attributes:
@@ -1113,7 +1044,6 @@ templates:
         type: [scripted]
 
   Tolimi_Vampyr:
-    id:      7492
     species: vampyr
     type:    [notorious]
     attributes:
@@ -1130,7 +1060,6 @@ templates:
         type: [scripted]
 
   Tolimi_Wyrm:
-    id:      7493
     species: blue_wyrm
     type:    [notorious]
     attributes:
@@ -1147,7 +1076,6 @@ templates:
         type: [scripted]
 
   Totemic:
-    id:      7472
     species: fomor
     type:    [notorious]
     attributes:
@@ -1162,7 +1090,6 @@ templates:
         type: [scripted]
 
   Vishap:
-    id:      7477
     species: fomor
     type:    [notorious]
     attributes:
@@ -1177,7 +1104,6 @@ templates:
         type: [scripted]
 
   Wakido:
-    id:      7475
     species: fomor
     type:    [notorious]
     attributes:

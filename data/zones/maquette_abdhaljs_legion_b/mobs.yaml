@@ -3,7 +3,6 @@
 templates:
 
   Lofty_Adamantoise:
-    id:         5746
     species:    adamantoise
     type:       [notorious]
     skill_list: adamantoise
@@ -28,7 +27,6 @@ templates:
         type: [scripted]
 
   Lofty_Behemoth:
-    id:         5744
     species:    behemoth
     type:       [notorious]
     skill_list: behemoth
@@ -52,7 +50,6 @@ templates:
         type: [scripted]
 
   Lofty_Elasmoth:
-    id:         5747
     species:    behemoth
     type:       [notorious]
     skill_list: behemoth
@@ -70,7 +67,6 @@ templates:
         type: [scripted]
 
   Lofty_Ferromantoise:
-    id:         5749
     species:    adamantoise
     type:       [notorious]
     spell_list: beastmen_blm
@@ -93,7 +89,6 @@ templates:
         type: [scripted]
 
   Lofty_Harpeia:
-    id:         5750
     species:    harpeia
     type:       [notorious]
     spell_list: beastmen_blm
@@ -122,7 +117,6 @@ templates:
         type: [scripted]
 
   Lofty_Wyrm:
-    id:         5745
     species:    black_wyrm
     type:       [notorious]
     skill_list: nidhogg_wyrm
@@ -143,7 +137,6 @@ templates:
         type: [scripted]
 
   Lofty_Zilant:
-    id:         5748
     species:    zilant
     type:       [notorious]
     skill_list: yilbegan
@@ -166,7 +159,6 @@ templates:
         type: [scripted]
 
   Mired_Alfard:
-    id:         5792
     species:    hydra
     type:       [notorious]
     skill_list: hydra
@@ -204,7 +196,6 @@ templates:
         type: [scripted]
 
   Mired_Cerberus:
-    id:         5791
     species:    cerberus
     type:       [notorious]
     skill_list: cerberus
@@ -237,7 +228,6 @@ templates:
         type: [scripted]
 
   Mired_Hydra:
-    id:         5789
     species:    hydra
     type:       [notorious]
     skill_list: hydra
@@ -278,7 +268,6 @@ templates:
         type: [scripted]
 
   Mired_Khimaira:
-    id:         5790
     species:    khimaira
     type:       [notorious]
     skill_list: khimaira
@@ -301,7 +290,6 @@ templates:
         type: [scripted]
 
   Mired_Khrysokhimaira:
-    id:         5793
     species:    khimaira
     type:       [notorious]
     skill_list: khimaira
@@ -320,7 +308,6 @@ templates:
         type: [scripted]
 
   Mired_Mantis:
-    id:         5783
     species:    green_mantid
     type:       [notorious]
     spell_list: beastmen_blm
@@ -341,7 +328,6 @@ templates:
         type: [scripted]
 
   Mired_Orthrus:
-    id:         5794
     species:    cerberus
     type:       [notorious]
     spell_list: beastmen_drk
@@ -370,7 +356,6 @@ templates:
         type: [scripted]
 
   Paramount_Botulus:
-    id:         5776
     species:    botulus
     type:       [notorious]
     spell_list: beastmen_blm
@@ -413,7 +398,6 @@ templates:
         type: [scripted]
 
   Paramount_Gallu:
-    id:         5777
     species:    gallu
     type:       [notorious]
     spell_list: beastmen_blm
@@ -433,7 +417,6 @@ templates:
         type: [scripted]
 
   Paramount_Harpeia:
-    id:         5780
     species:    harpeia
     type:       [notorious]
     spell_list: beastmen_blm
@@ -459,7 +442,6 @@ templates:
         type: [scripted]
 
   Paramount_Ironclad:
-    id:         5778
     species:    iron_giant
     type:       [notorious]
     skill_list: iron_giant
@@ -478,7 +460,6 @@ templates:
         type: [scripted]
 
   Paramount_Mantis:
-    id:         5779
     species:    red_mantid
     type:       [notorious]
     spell_list: beastmen_blm
@@ -499,7 +480,6 @@ templates:
         type: [scripted]
 
   Paramount_Naraka:
-    id:         5781
     species:    naraka
     type:       [notorious]
     skill_list: naraka
@@ -523,7 +503,6 @@ templates:
         type: [scripted]
 
   Soaring_Corse:
-    id:         5797
     species:    corse
     type:       [battlefield]
     spell_list: beastmen_blm
@@ -546,7 +525,6 @@ templates:
         type: [scripted]
 
   Soaring_Dvergr:
-    id:         5796
     species:    dvergr
     type:       [notorious]
     spell_list: beastmen_blm
@@ -583,7 +561,6 @@ templates:
         type: [scripted]
 
   Soaring_Dweorg:
-    id:         5799
     species:    dvergr
     type:       [notorious]
     spell_list: beastmen_blm
@@ -620,7 +597,6 @@ templates:
         type: [scripted]
 
   Soaring_Kumakatok:
-    id:         5800
     species:    kumakatok
     type:       [notorious]
     spell_list: beastmen_blm
@@ -641,7 +617,6 @@ templates:
         type: [scripted]
 
   Soaring_Naraka:
-    id:         5784
     species:    naraka
     type:       [notorious]
     spell_list: beastmen_blm
@@ -668,7 +643,6 @@ templates:
         type: [scripted]
 
   Soaring_Strigoi:
-    id:         5798
     species:    vampyr
     type:       [notorious]
     spell_list: beastmen_blm
@@ -688,7 +662,6 @@ templates:
         type: [scripted]
 
   Soaring_Vampyr:
-    id:         5795
     species:    vampyr
     spell_list: beastmen_drk
     skill_list: vampyr
@@ -709,7 +682,6 @@ templates:
         type: [scripted]
 
   Varanus:
-    id:      4203
     species: unclassified
     type:    [notorious, battlefield]
     attributes:
@@ -725,7 +697,6 @@ templates:
         type: [scripted]
 
   Veiled_Alicorn:
-    id:         5803
     species:    monoceros
     skill_list: ixion_melee
     attributes:
@@ -740,7 +711,6 @@ templates:
         type: [scripted]
 
   Veiled_Amphiptere:
-    id:         5805
     species:    amphiptere
     type:       [notorious]
     roam:       [stealth]
@@ -762,7 +732,6 @@ templates:
         type: [scripted]
 
   Veiled_Gigaworm:
-    id:         5804
     species:    sandworm
     type:       [notorious]
     spell_list: beastmen_drk
@@ -779,7 +748,6 @@ templates:
         type: [scripted]
 
   Veiled_Ironclad:
-    id:         5782
     species:    iron_giant
     type:       [notorious]
     skill_list: iron_giant
@@ -795,7 +763,6 @@ templates:
         type: [scripted]
 
   Veiled_Ixion:
-    id:         5806
     species:    monoceros
     type:       [notorious]
     skill_list: ixion_melee
@@ -813,7 +780,6 @@ templates:
         type: [scripted]
 
   Veiled_Sandworm:
-    id:         5801
     species:    sandworm
     skill_list: sandworm_1
     attributes:
@@ -830,7 +796,6 @@ templates:
         type: [scripted]
 
   Veiled_Sanguiptere:
-    id:         5802
     species:    amphiptere
     type:       [notorious]
     skill_list: amphiptere

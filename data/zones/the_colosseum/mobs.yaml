@@ -3,7 +3,6 @@
 templates:
 
   Pit_Monster:
-    id:      3145
     species: unclassified
     attributes:
       combat:

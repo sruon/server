@@ -3,7 +3,6 @@
 templates:
 
   Achuka:
-    id:         4677
     species:    gabbrath
     skill_list: achuka
     attributes:
@@ -22,7 +21,6 @@ templates:
         type: [scripted]
 
   Arciela:
-    id:         5496
     species:    humes
     type:       [battlefield]
     spell_list: beastmen_rdm
@@ -44,7 +42,6 @@ templates:
     allegiance: player
 
   Balamor:
-    id:         5505
     species:    defiant
     type:       [notorious]
     skill_list: sobbing_eyes
@@ -63,7 +60,6 @@ templates:
         type: [scripted]
 
   Balamors_Sycophant:
-    id:         5503
     species:    dullahan
     type:       [notorious]
     skill_list: dullahan
@@ -87,7 +83,6 @@ templates:
         type: [scripted]
 
   Colkhab:
-    id:         4927
     species:    bztavian
     type:       [notorious]
     skill_list: colkhab
@@ -107,7 +102,6 @@ templates:
         type: [scripted]
 
   Darrcuiln:
-    id:         5499
     species:    collared_lynx
     skill_list: darrcuiln
     attributes:
@@ -126,7 +120,6 @@ templates:
         type: [scripted]
 
   Hurkan:
-    id:         4678
     species:    waktza
     skill_list: hurkan
     attributes:
@@ -144,7 +137,6 @@ templates:
         type: [scripted]
 
   Ingrid:
-    id:         5512
     species:    humes
     type:       [battlefield]
     spell_list: beastmen_whm
@@ -166,7 +158,6 @@ templates:
         type: [scripted]
 
   Kumhau:
-    id:         4799
     species:    cehuetzi
     type:       [notorious]
     skill_list: kumhau
@@ -186,7 +177,6 @@ templates:
         type: [scripted]
 
   Mistdagger:
-    id:         5514
     species:    humes
     type:       [battlefield]
     spell_list: mistdagger
@@ -218,7 +208,6 @@ templates:
         hp: 9000
 
   Morimar:
-    id:         5501
     species:    humes
     type:       [battlefield]
     skill_list: morimar
@@ -238,7 +227,6 @@ templates:
         type: [scripted]
 
   Regicidal_Dullahan:
-    id:         5504
     species:    dullahan
     type:       [notorious]
     skill_list: dullahan
@@ -262,7 +250,6 @@ templates:
         type: [scripted]
 
   Tchakka:
-    id:         4925
     species:    rockfin
     skill_list: achuka
     attributes:
@@ -280,7 +267,6 @@ templates:
         type: [scripted]
 
   The_Briars_elv:
-    id:           5515
     display_name: The_Briars
     species:      humes
     type:         [battlefield]
@@ -312,7 +298,6 @@ templates:
         hp: 17000
 
   The_Briars_gal:
-    id:           5516
     display_name: The_Briars
     species:      humes
     type:         [battlefield]
@@ -343,7 +328,6 @@ templates:
         hp: 22000
 
   The_Keeper:
-    id:         5513
     species:    humes
     type:       [battlefield]
     spell_list: the_keeper
@@ -374,7 +358,6 @@ templates:
         hp: 24000
 
   Yumcax:
-    id:         4926
     species:    yggdreant
     skill_list: yumcax
     attributes:
@@ -390,7 +373,6 @@ templates:
         type: [scripted]
 
   Zurko-Bazurko:
-    id:      5507
     species: tarutaru
     type:    [notorious]
     attributes:

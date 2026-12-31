@@ -3,7 +3,6 @@
 templates:
 
   Blanched_Kraken:
-    id:         445
     species:    sea_monk
     type:       [fished]
     skill_list: sea_monk
@@ -31,7 +30,6 @@ templates:
         seashell: 0
 
   Gugru_Crab:
-    id:         1837
     species:    crab
     skill_list: crab_3
     attributes:
@@ -62,7 +60,6 @@ templates:
         crab_shell:              0
 
   Gugru_Jagil:
-    id:         1838
     species:    pugil
     type:       [fished]
     skill_list: jagil
@@ -90,7 +87,6 @@ templates:
         handful_of_fish_scales:  0
 
   Gugru_Orobon:
-    id:         1839
     species:    orobon
     type:       [fished]
     skill_list: orobon
@@ -120,7 +116,6 @@ templates:
         chunk_of_orobon_meat: 0
 
   Northern_Piranu:
-    id:         2906
     species:    orobon
     type:       [fished]
     skill_list: orobon
@@ -150,7 +145,6 @@ templates:
           item:   spagyric_nails
 
   Ocean_Jagil:
-    id:         2935
     species:    pugil
     skill_list: jagil
     attributes:
@@ -178,7 +172,6 @@ templates:
         handful_of_fish_scales:  0
 
   Ocean_Kraken:
-    id:         2936
     species:    sea_monk
     skill_list: sea_monk
     attributes:
@@ -205,7 +198,6 @@ templates:
         seashell: 0
 
   Passage_Crab:
-    id:         3102
     species:    crab
     type:       [fished]
     skill_list: crab_3
@@ -241,7 +233,6 @@ templates:
         crab_shell:              0
 
   Revenant_SoZ_ENS_FY:
-    id:         3358
     species:    ghost
     spell_list: undead
     skill_list: ghost
@@ -271,7 +262,6 @@ templates:
         square_of_cotton_cloth: 0
 
   Thunder_Elemental:
-    id:         3912
     species:    thunder_elemental
     spell_list: elemental_thunder
     attributes:
@@ -302,7 +292,6 @@ templates:
           item:   lightning_cluster
 
   Water_Elemental:
-    id:         4309
     species:    water_elemental
     spell_list: elemental_water
     attributes:

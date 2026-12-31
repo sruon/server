@@ -3,7 +3,6 @@
 templates:
 
   Adasaurus:
-    id:         48
     species:    raptor
     skill_list: raptor_1
     attributes:
@@ -28,7 +27,6 @@ templates:
         raptor_skin: 0
 
   Anemic_Aloysius:
-    id:      135
     species: worm
     roam:    [worm]
     spells:  [stone_v, stonega_ii, stonega_iii, stonega_iv, slowga, stoneja]
@@ -69,7 +67,6 @@ templates:
           item:   chunk_of_silver_ore
 
   Apademak:
-    id:      195
     species: khimaira
     type:    [notorious]
     spells:  [thunder_iv, thunder_v, thundaga_iii, thundaga_iv]
@@ -112,7 +109,6 @@ templates:
           item:   coin_of_ardor
 
   Audumbla:
-    id:      284
     species: buffalo
     type:    [notorious]
     skills:
@@ -146,7 +142,6 @@ templates:
           one_of: [tantra_seal_hands, charis_seal_hands, iga_seal_hands, raiders_seal_hands]
 
   Awahondo:
-    id:      296
     species: diremite
     type:    [notorious]
     skills:
@@ -176,7 +171,6 @@ templates:
           item:   callers_earring
 
   Baelfyr:
-    id:         323
     species:    baelfyr
     spell_list: beastmen_rdm
     attributes:
@@ -198,7 +192,6 @@ templates:
         mp: 900
 
   Benumbed_Vodoriga:
-    id:         392
     species:    gargouille
     skill_list: gargoyle_2
     attributes:
@@ -233,7 +226,6 @@ templates:
         gargouille_eye:   0
 
   Blanga:
-    id:      446
     species: gargouille
     type:    [notorious]
     skills:
@@ -265,7 +257,6 @@ templates:
           one_of: [creed_seal_body, raiders_seal_body, aoidos_seal_body, sylvan_seal_body]
 
   Bluffalo:
-    id:         480
     species:    buffalo
     skill_list: buffalo
     attributes:
@@ -296,7 +287,6 @@ templates:
         slice_of_buffalo_meat: 0
 
   Byrgen:
-    id:         593
     species:    byrgen
     spell_list: beastmen_blm
     attributes:
@@ -318,7 +308,6 @@ templates:
         mp: 900
 
   Chillwing_Hwitti:
-    id:      720
     species: imp
     type:    [notorious]
     skills:
@@ -353,7 +342,6 @@ templates:
           one_of: [ferine_seal_hands, callers_seal_hands, navarchs_seal_hands, cirque_seal_hands]
 
   Chione:
-    id:         722
     species:    shiva
     type:       [notorious]
     spell_list: beastmen_blm
@@ -382,7 +370,6 @@ templates:
           one_of: [goetia_seal_body, unkai_seal_body, lancers_seal_body, navarchs_seal_body]
 
   Crag_Limule:
-    id:         826
     species:    limule
     spell_list: beastmen_blm
     skill_list: limule
@@ -413,7 +400,6 @@ templates:
         limule_pincer: 0
 
   Dhorme_Khimaira:
-    id:         1025
     species:    khimaira
     type:       [notorious]
     spell_list: beastmen_rdm
@@ -446,7 +432,6 @@ templates:
           one_of: [ravagers_seal_body, bale_seal_body, mavi_seal_body, savants_seal_body]
 
   Ectozoon:
-    id:         1173
     species:    worm
     roam:       [worm]
     spell_list: worm
@@ -484,7 +469,6 @@ templates:
         chunk_of_zinc_ore:   0
 
   Empousa:
-    id:      1212
     species: gargouille
     type:    [notorious]
     spells:  [drain, dread_spikes, dispelga]
@@ -520,7 +504,6 @@ templates:
           item:   card_of_ardor
 
   Ermit_Imp:
-    id:         1256
     species:    imp
     spell_list: imp
     skill_list: imp
@@ -552,7 +535,6 @@ templates:
         imp_wing: 0
 
   Floe_Amoeban:
-    id:         1371
     species:    amoeban
     spell_list: beastmen_blm
     skill_list: amoeban
@@ -583,7 +565,6 @@ templates:
         amoeban_pseudopod: 0
 
   Frost_Bomb_Mk-II:
-    id:         1430
     species:    snoll
     type:       [notorious]
     skill_list: snoll
@@ -602,7 +583,6 @@ templates:
         type: [scripted]
 
   Gefyrst:
-    id:         1487
     species:    gefyrst
     spell_list: beastmen_rdm
     attributes:
@@ -623,7 +603,6 @@ templates:
         mp: 900
 
   Hoarmite:
-    id:         1966
     species:    diremite
     skill_list: diremite
     attributes:
@@ -651,7 +630,6 @@ templates:
         spool_of_bloodthread:   0
 
   Ice_Elemental:
-    id:         2043
     species:    ice_elemental
     spell_list: elemental_ice
     attributes:
@@ -674,7 +652,6 @@ templates:
         type: [scripted]
 
   Iceberg_Murex:
-    id:         2040
     species:    murex
     spell_list: beastmen_blm
     skill_list: murex
@@ -705,7 +682,6 @@ templates:
         murex_spicule: 0
 
   Impervious_Chariot:
-    id:      2069
     species: chariot
     type:    [notorious]
     skills:
@@ -755,7 +731,6 @@ templates:
           item:   aoidos_earring
 
   Indrik:
-    id:      2075
     species: monoceros
     type:    [notorious]
     skills:
@@ -789,7 +764,6 @@ templates:
           item:   coin_of_ardor
 
   Ironclad_Triturator:
-    id:         2098
     species:    iron_giant
     type:       [notorious]
     skill_list: ironclad_smiter
@@ -819,7 +793,6 @@ templates:
           one_of: [tantra_seal_body, ferine_seal_body, cirque_seal_body, charis_seal_body]
 
   Isgebind:
-    id:      2106
     species: black_wyrm
     type:    [notorious]
     spells:  [blizzard_iv, blizzard_v, blizzaga_iii, blizzaga_iv]
@@ -860,7 +833,6 @@ templates:
           item:   isador
 
   Koghatu:
-    id:      2277
     species: acrolith
     type:    [notorious]
     skills:
@@ -893,7 +865,6 @@ templates:
           one_of: [goetia_seal_hands, estoqueurs_seal_hands, orison_seal_hands, savants_seal_hands]
 
   Kur:
-    id:      2298
     species: dragon
     type:    [notorious]
     skills:
@@ -928,7 +899,6 @@ templates:
           item:   tantra_earring
 
   Mechanical_Menace:
-    id:         2603
     species:    acrolith
     skill_list: wulgaru
     attributes:
@@ -951,7 +921,6 @@ templates:
           item:   helical_gear
 
   Ogopogo:
-    id:         2952
     species:    leviathan
     type:       [notorious]
     spell_list: beastmen_blm
@@ -991,7 +960,6 @@ templates:
           item:   burattinaios
 
   Olyphant:
-    id:         2972
     species:    marid
     skill_list: marid_1
     attributes:
@@ -1021,7 +989,6 @@ templates:
         marid_hide: 0
 
   Pantokrator:
-    id:      3092
     species: omega
     type:    [notorious]
     spells:
@@ -1071,7 +1038,6 @@ templates:
           item:   zelus_tiara
 
   Range_Clionid:
-    id:         3322
     species:    clionid
     spell_list: beastmen_blm
     skill_list: clionid
@@ -1100,7 +1066,6 @@ templates:
         clionid_wing: 0
 
   Refitted_Chariot:
-    id:      3348
     species: chariot
     type:    [notorious]
     skills:
@@ -1153,7 +1118,6 @@ templates:
           item:   iga_mimikazari
 
   Resheph:
-    id:      3356
     species: diremite
     type:    [notorious]
     skills:
@@ -1187,7 +1151,6 @@ templates:
           item:   jewel_of_wieldance
 
   Sierra_Tiger:
-    id:         3623
     species:    tiger
     skill_list: tiger
     attributes:
@@ -1216,7 +1179,6 @@ templates:
         black_tiger_hide: 0
 
   Sisyphus:
-    id:         3636
     species:    golem
     type:       [notorious]
     skill_list: golem
@@ -1247,7 +1209,6 @@ templates:
           item:   golem_shard
 
   Snowflake:
-    id:         3686
     species:    snoll
     skill_list: snoll
     attributes:
@@ -1275,7 +1236,6 @@ templates:
         snoll_arm: 0
 
   Spectator:
-    id:         3722
     species:    spheroid
     skill_list: spheroid
     attributes:
@@ -1294,7 +1254,6 @@ templates:
         respawn: 300
 
   Sturdy_Pyxis:
-    id:      3798
     species: mimic
     attributes:
       combat:
@@ -1312,7 +1271,6 @@ templates:
         type: [scripted]
 
   Sub-zero_Gear:
-    id:         3804
     species:    gear
     skill_list: gear
     attributes:
@@ -1335,7 +1293,6 @@ templates:
           item:   vial_of_gear_fluid
 
   Svelldrake:
-    id:         3817
     species:    wyvern
     skill_list: wyvern
     attributes:
@@ -1363,7 +1320,6 @@ templates:
         handful_of_wyvern_scales: 0
 
   Ungeweder:
-    id:         4099
     species:    ungeweder
     spell_list: beastmen_rdm
     attributes:
@@ -1384,7 +1340,6 @@ templates:
         mp: 900
 
   Upas-Kamuy:
-    id:      4104
     species: snoll
     type:    [notorious]
     spells:  [blizzard_iv, blizzard_v, freeze, freeze_ii]
@@ -1418,7 +1373,6 @@ templates:
           one_of: [creed_seal_hands, aoidos_seal_hands, sylvan_seal_hands, mavi_seal_hands]
 
   Verglas_Golem:
-    id:         4222
     species:    golem
     skill_list: golem
     attributes:
@@ -1447,7 +1401,6 @@ templates:
         golem_shard:          0
 
   Veri_Selen:
-    id:      4223
     species: wyvern
     type:    [notorious]
     spells:  [aero_iv, aero_v, aeroga_ii, aeroga_iii, silencega]
@@ -1496,7 +1449,6 @@ templates:
           one_of: [ravagers_seal_hands, bale_seal_hands, unkai_seal_hands, lancers_seal_hands]
 
   Water_Elemental:
-    id:         4309
     species:    water_elemental
     spell_list: elemental_water
     attributes:
@@ -1519,7 +1471,6 @@ templates:
         type: [scripted]
 
   Yaguarogui:
-    id:      4403
     species: legendary_tigers
     type:    [notorious]
     skills:

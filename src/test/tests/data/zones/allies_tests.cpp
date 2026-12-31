@@ -55,7 +55,6 @@ TEST_CASE("allies: inline spells", "[data][mob]")
     const auto mobs = MobsDataset::decode(R"(
 templates:
   Helper:
-    id: 1
     species: humes
     level: [75, 75]
     spells: [cure]
@@ -73,7 +72,6 @@ TEST_CASE("allies: rejects bad levels", "[data][mob]")
     CHECK_THROWS(MobsDataset::decode(R"(
 templates:
   Helper:
-    id: 1
     species: humes
     level: [76, 75]
 spawns: {}
@@ -82,7 +80,6 @@ spawns: {}
     CHECK_THROWS(MobsDataset::decode(R"(
 templates:
   Helper:
-    id: 1
     species: humes
     level: [0, 75]
 spawns: {}

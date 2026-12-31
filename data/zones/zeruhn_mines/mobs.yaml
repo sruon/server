@@ -3,7 +3,6 @@
 templates:
 
   Brass_Quadav_TVR:
-    id:           6036
     display_name: Brass_Quadav
     species:      quadav
     type:         [notorious]
@@ -33,7 +32,6 @@ templates:
         type: [scripted]
 
   Burrower_Worm:
-    id:         6420
     species:    worm
     roam:       [worm]
     spell_list: worm
@@ -69,7 +67,6 @@ templates:
     content: abyssea
 
   Colliery_Bat:
-    id:         6469
     species:    bat
     skill_list: bat
     attributes:
@@ -95,7 +92,6 @@ templates:
     content: abyssea
 
   Copper_Quadav_TVR:
-    id:           6037
     display_name: Copper_Quadav
     species:      quadav
     type:         [notorious]
@@ -125,7 +121,6 @@ templates:
         type: [scripted]
 
   Ding_Bats:
-    id:         1038
     species:    flock_bat
     skill_list: bats
     attributes:
@@ -151,7 +146,6 @@ templates:
         bat_wing: 0
 
   DoBho_Venomtail:
-    id:           6079
     display_name: Do'Bho Venomtail
     species:      orc
     type:         [notorious]
@@ -174,7 +168,6 @@ templates:
         type: [scripted]
 
   Gloom_Phantom_Zeruhn:
-    id:           3862
     display_name: Gloom_Phantom
     species:      goblin
     type:         [notorious]
@@ -195,7 +188,6 @@ templates:
         type: [scripted]
 
   Old_Quadav_TVR:
-    id:           6038
     display_name: Old_Quadav
     species:      quadav
     type:         [notorious]
@@ -225,7 +217,6 @@ templates:
         type: [scripted]
 
   River_Crab:
-    id:         3371
     species:    crab
     skill_list: crab_3
     attributes:
@@ -253,7 +244,6 @@ templates:
         crab_shell:              0
 
   Soot_Crab:
-    id:         6365
     species:    crab
     skill_list: crab_3
     attributes:
@@ -286,7 +276,6 @@ templates:
     content: abyssea
 
   Veindigger_Leech:
-    id:         6399
     species:    leech
     skill_list: leech_1
     attributes:

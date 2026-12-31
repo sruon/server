@@ -3,7 +3,6 @@
 templates:
 
   Air_Elemental:
-    id:         71
     species:    air_elemental
     spell_list: elemental_air
     attributes:
@@ -35,7 +34,6 @@ templates:
           item:   wind_cluster
 
   Akbaba_TC:
-    id:         5079
     species:    bird
     skill_list: bird
     attributes:
@@ -65,7 +63,6 @@ templates:
         bird_egg:     0
 
   Allocamelus:
-    id:         92
     species:    dhalmel
     type:       [notorious]
     skill_list: dhalmel
@@ -85,7 +82,6 @@ templates:
         type: [scripted]
 
   Barghest:
-    id:         342
     species:    hound
     skill_list: hound_2
     attributes:
@@ -114,7 +110,6 @@ templates:
         revival_tree_root: 0
 
   Canyon_Crawler:
-    id:         624
     species:    crawler
     skill_list: crawler
     attributes:
@@ -140,7 +135,6 @@ templates:
         crawler_egg:             0
 
   Canyon_Rarab:
-    id:         626
     species:    rabbit
     skill_list: rabbit
     attributes:
@@ -171,7 +165,6 @@ templates:
         slice_of_hare_meat: 0
 
   Chesma:
-    id:         7018
     species:    coeurl
     type:       [notorious]
     skill_list: coeurl_cop
@@ -197,7 +190,6 @@ templates:
     content: wotg
 
   Dawon:
-    id:         7020
     species:    tiger
     type:       [notorious]
     spells:     [haste, aeroga_iii, silencega, graviga]
@@ -343,7 +335,6 @@ templates:
     content: wotg
 
   Earth_Elemental:
-    id:         1160
     species:    earth_elemental
     spell_list: elemental_earth
     attributes:
@@ -375,7 +366,6 @@ templates:
           item:   earth_cluster
 
   Ghost:
-    id:         1514
     species:    ghost
     spell_list: undead
     skill_list: ghost
@@ -408,7 +398,6 @@ templates:
         square_of_cotton_cloth: 0
 
   Goblin_Ambusher:
-    id:         1635
     species:    goblin
     skill_list: goblin
     attributes:
@@ -445,7 +434,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Archaeologist:
-    id:         1636
     species:    goblin
     type:       [notorious]
     skill_list: goblin
@@ -507,7 +495,6 @@ templates:
       steal: gold_beastcoin
 
   Goblin_Butcher:
-    id:         1643
     species:    armored_goblin
     skill_list: goblin
     attributes:
@@ -541,7 +528,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Digger_far:
-    id:           6658
     display_name: Goblin_Digger
     species:      goblin
     skill_list:   goblin
@@ -575,7 +561,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Thug:
-    id:         1737
     species:    goblin
     skill_list: goblin
     attributes:
@@ -611,7 +596,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Tinkerer:
-    id:         1738
     species:    armored_goblin
     spell_list: beastmen_drk
     skill_list: goblin
@@ -647,7 +631,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Weaver:
-    id:         1744
     species:    goblin
     spell_list: beastmen_rdm
     skill_list: goblin
@@ -690,7 +673,6 @@ templates:
         goblin_mushpot:            0
 
   Grenade:
-    id:         1812
     species:    bomb
     skill_list: bomb
     attributes:
@@ -719,7 +701,6 @@ templates:
         pinch_of_bomb_ash: 0
 
   Habrok:
-    id:         4570
     species:    bird
     type:       [notorious]
     skill_list: bird
@@ -749,7 +730,6 @@ templates:
     content: wotg
 
   Herbage_Hunter:
-    id:         4571
     species:    crawler
     type:       [notorious]
     skill_list: crawler
@@ -775,7 +755,6 @@ templates:
     content: wotg
 
   Killer_Bee:
-    id:         2228
     species:    yellow_bee
     skill_list: bee
     attributes:
@@ -808,7 +787,6 @@ templates:
         pot_of_honey:  0
 
   Otherworldly_Rimester:
-    id:         6827
     species:    ghost
     type:       [notorious]
     skill_list: ghost
@@ -829,7 +807,6 @@ templates:
         type: [scripted]
 
   Pixie:
-    id:         3148
     species:    pixie
     spell_list: beastmen_whm
     skill_list: pixie
@@ -852,7 +829,6 @@ templates:
           item:   pinch_of_stygian_ash
 
   Poltergeist:
-    id:         3170
     species:    evil_weapon
     skill_list: evil_weapon
     attributes:
@@ -871,7 +847,6 @@ templates:
         respawn: 300
 
   Prickly_Sheep:
-    id:         7016
     species:    sheep
     type:       [notorious]
     skill_list: sheep
@@ -892,7 +867,6 @@ templates:
     content: wotg
 
   Pygmaioi:
-    id:         3240
     species:    mandragora
     skill_list: mandragora
     attributes:
@@ -924,7 +898,6 @@ templates:
       steal: ball_of_saruta_cotton
 
   Serpopard_Ishtar:
-    id:         3550
     species:    dhalmel
     type:       [notorious]
     skill_list: dhalmel
@@ -964,7 +937,6 @@ templates:
           item:   sprig_of_papaka_grass
 
   Serpopard_Ninlil:
-    id:         4852
     species:    dhalmel
     type:       [notorious]
     skill_list: dhalmel
@@ -985,7 +957,6 @@ templates:
         type: [scripted]
 
   Skeleton_Sorcerer:
-    id:         3646
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -1014,7 +985,6 @@ templates:
         bone_chip: 0
 
   Skeleton_Warrior:
-    id:         3647
     species:    skeleton
     skill_list: skeleton
     attributes:
@@ -1041,7 +1011,6 @@ templates:
         bone_chip: 0
 
   Smierc:
-    id:         4735
     species:    skeleton
     type:       [notorious]
     spell_list: undead
@@ -1066,7 +1035,6 @@ templates:
         mp: 9999
 
   Strolling_Sapling:
-    id:         3792
     species:    sapling
     skill_list: sapling
     attributes:
@@ -1096,7 +1064,6 @@ templates:
         bag_of_wildgrass_seeds: 0
 
   Tammuz:
-    id:         7019
     species:    ram
     type:       [notorious]
     skill_list: ram
@@ -1124,7 +1091,6 @@ templates:
     content: wotg
 
   Void_Hare:
-    id:         7017
     species:    rabbit
     type:       [notorious]
     skill_list: rabbit
@@ -1143,7 +1109,6 @@ templates:
     content: wotg
 
   Wild_Dhalmel:
-    id:         4341
     species:    dhalmel
     skill_list: dhalmel
     attributes:
@@ -1182,7 +1147,6 @@ templates:
         giant_femur:           0
 
   Yagudo_Acolyte:
-    id:         4405
     species:    yagudo
     spell_list: beastmen_whm
     skill_list: yagudo
@@ -1228,7 +1192,6 @@ templates:
         boiled_tuna_head: 0
 
   Yagudo_Initiate:
-    id:         4426
     species:    yagudo
     skill_list: yagudo
     attributes:
@@ -1268,7 +1231,6 @@ templates:
         boiled_tuna_head: 0
 
   Yagudo_Mendicant:
-    id:         4432
     species:    yagudo
     spells:     [fire_spirit, air_spirit, earth_spirit]
     skill_list: yagudo
@@ -1309,7 +1271,6 @@ templates:
         boiled_tuna_head: 0
 
   Yagudo_Persecutor:
-    id:         4439
     species:    yagudo
     skill_list: yagudo
     attributes:
@@ -1349,7 +1310,6 @@ templates:
         boiled_tuna_head: 0
 
   Yagudo_Piper:
-    id:         4441
     species:    yagudo
     spell_list: beastmen_brd
     skill_list: yagudo
@@ -1392,7 +1352,6 @@ templates:
         boiled_tuna_head: 0
 
   Yagudo_Scribe:
-    id:         4448
     species:    yagudo
     spell_list: beastmen_blm
     skill_list: yagudo
@@ -1434,7 +1393,6 @@ templates:
         boiled_tuna_head: 0
 
   Yagudos_Elemental:
-    id:         4454
     species:    air_elemental
     spell_list: beastmen_blm
     attributes:
@@ -1455,7 +1413,6 @@ templates:
         type: [scripted]
 
   Yara_Ma_Yha_Who:
-    id:         4466
     species:    sapling
     type:       [notorious]
     skill_list: sapling
@@ -1491,7 +1448,6 @@ templates:
       steal: bag_of_grain_seeds
 
   Yilbegan:
-    id:      6999
     species: zilant
     type:    [notorious]
     spells:

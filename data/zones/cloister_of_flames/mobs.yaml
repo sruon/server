@@ -3,7 +3,6 @@
 templates:
 
   Fire_Elemental_T:
-    id:           6137
     display_name: Fire_Elemental
     species:      fire_elemental
     type:         [battlefield]
@@ -33,7 +32,6 @@ templates:
         hp: 3000
 
   Ifrit_Prime_ASA:
-    id:           7043
     display_name: Ifrit_Prime
     species:      ifrit
     type:         [notorious, battlefield]
@@ -62,7 +60,6 @@ templates:
     content: asa
 
   Ifrit_Prime_TBF:
-    id:           4645
     display_name: Ifrit_Prime
     species:      ifrit
     type:         [notorious, battlefield]
@@ -88,7 +85,6 @@ templates:
         hp: 8000
 
   Ifrit_Prime_TBF_2:
-    id:           4645
     display_name: Ifrit_Prime
     species:      ifrit
     type:         [notorious, battlefield]
@@ -112,7 +108,6 @@ templates:
         type: [scripted]
 
   Ifrit_Prime_TSTBF:
-    id:           7052
     display_name: Ifrit_Prime
     species:      ifrit
     type:         [notorious, battlefield]
@@ -139,7 +134,6 @@ templates:
         hp: 700
 
   Ifrit_Prime_WTB:
-    id:           2050
     display_name: Ifrit_Prime
     species:      ifrit
     type:         [notorious, battlefield]

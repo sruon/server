@@ -3,7 +3,6 @@
 templates:
 
   Akrab:
-    id:         78
     species:    scorpion
     skill_list: scorpion
     attributes:
@@ -33,7 +32,6 @@ templates:
         scorpion_claw:  0
 
   Amarok:
-    id:      102
     species: cerberus
     type:    [notorious]
     spells:  [fire_iv, firaga_iii, addle]
@@ -78,7 +76,6 @@ templates:
           one_of: [charis_seal_body, navarchs_seal_body, creed_seal_body, goetia_seal_body]
 
   Ansherekh:
-    id:         161
     species:    tiger
     type:       [notorious]
     spells:     [fire_iv, addle]
@@ -110,7 +107,6 @@ templates:
           item:   smilodon_liver
 
   Arid_Limule:
-    id:         229
     species:    limule
     spell_list: beastmen_blm
     skill_list: limule
@@ -141,7 +137,6 @@ templates:
         limule_pincer: 0
 
   Badlands_Crab:
-    id:         321
     species:    crab
     skill_list: crab_3
     attributes:
@@ -172,7 +167,6 @@ templates:
         crab_shell:              0
 
   Baelfyr:
-    id:         323
     species:    baelfyr
     spell_list: beastmen_rdm
     attributes:
@@ -194,7 +188,6 @@ templates:
         mp: 999
 
   Barrens_Treant:
-    id:         350
     species:    winter_treant
     skill_list: treant
     attributes:
@@ -230,7 +223,6 @@ templates:
         bag_of_wildgrass_seeds: 0
 
   Battlerigged_Chariot:
-    id:      368
     species: chariot
     type:    [notorious]
     spells:  [fire_iv, firaga_iii, flare, addle]
@@ -280,7 +272,6 @@ templates:
           item:   ferine_earring
 
   Bennu:
-    id:      391
     species: roc
     type:    [notorious]
     skills:
@@ -316,7 +307,6 @@ templates:
           item:   card_of_ardor
 
   Bonfire:
-    id:         499
     species:    bomb
     skill_list: bomb
     attributes:
@@ -346,7 +336,6 @@ templates:
         pinch_of_bomb_ash: 0
 
   Brulo:
-    id:         544
     species:    ifrit
     type:       [notorious]
     skill_list: avatar_ifrit_misc
@@ -373,7 +362,6 @@ templates:
           item:   maleficus
 
   Bugul_Noz:
-    id:         570
     species:    mandragora
     type:       [notorious]
     skill_list: nightshade
@@ -405,7 +393,6 @@ templates:
           one_of: [callers_seal_hands, ferine_seal_hands, sylvan_seal_hands, mavi_seal_hands]
 
   Byrgen:
-    id:         593
     species:    byrgen
     spell_list: beastmen_blm
     attributes:
@@ -427,7 +414,6 @@ templates:
         mp: 999
 
   Camelopardalis:
-    id:         615
     species:    dhalmel
     skill_list: dhalmel
     attributes:
@@ -463,7 +449,6 @@ templates:
         giant_femur:           0
 
   Chickcharney:
-    id:      713
     species: cockatrice
     type:    [notorious]
     skills:
@@ -497,7 +482,6 @@ templates:
           one_of: [unkai_seal_hands, estoqueurs_seal_hands, creed_seal_hands, raiders_seal_hands]
 
   Cuijatender:
-    id:      859
     species: sabotender
     type:    [notorious]
     spells:  [paralyga, silencega]
@@ -536,7 +520,6 @@ templates:
           item:   bag_of_cactus_stems
 
   Desert_Clionid:
-    id:         1005
     species:    clionid
     spell_list: beastmen_blm
     skill_list: clionid
@@ -565,7 +548,6 @@ templates:
         clionid_wing: 0
 
   Desert_Puk:
-    id:         1008
     species:    puk
     skill_list: puk
     attributes:
@@ -599,7 +581,6 @@ templates:
         puk_egg:               0
 
   Dragua:
-    id:      1106
     species: earth_wyrm
     type:    [notorious]
     spells:  [stoneskin, stone_v, stonega_iv, slowga, stoneja]
@@ -640,7 +621,6 @@ templates:
           item:   coin_of_wieldance
 
   Dune_Cockatrice:
-    id:         1136
     species:    cockatrice
     skill_list: cockatrice
     attributes:
@@ -672,7 +652,6 @@ templates:
         giant_bird_feather: 0
 
   Dune_Manticore:
-    id:         1137
     species:    manticore
     skill_list: manticore
     attributes:
@@ -704,7 +683,6 @@ templates:
         lock_of_manticore_hair: 0
 
   Earth_Elemental:
-    id:         1160
     species:    earth_elemental
     spell_list: elemental_earth
     attributes:
@@ -727,7 +705,6 @@ templates:
         type: [scripted]
 
   Emperador_de_Altepa:
-    id:      1210
     species: sabotender
     type:    [notorious]
     skills:
@@ -758,7 +735,6 @@ templates:
           one_of: [tantra_seal_body, estoqueurs_seal_body, aoidos_seal_body, mavi_seal_body]
 
   Ergdrake:
-    id:         1253
     species:    wyvern
     skill_list: wyvern
     attributes:
@@ -785,7 +761,6 @@ templates:
         handful_of_wyvern_scales: 0
 
   Fear_Dearg:
-    id:         1311
     species:    korrigan
     skill_list: mandragora
     attributes:
@@ -816,7 +791,6 @@ templates:
         ball_of_saruta_cotton:   0
 
   Fire_Elemental:
-    id:         1341
     species:    fire_elemental
     spell_list: elemental_fire
     attributes:
@@ -839,7 +813,6 @@ templates:
         type: [scripted]
 
   Gastornis:
-    id:         1476
     species:    roc
     skill_list: giant_bird
     attributes:
@@ -867,7 +840,6 @@ templates:
         giant_bird_feather: 0
 
   Gefyrst:
-    id:         1487
     species:    gefyrst
     spell_list: beastmen_rdm
     attributes:
@@ -888,7 +860,6 @@ templates:
         mp: 999
 
   Hazhdiha:
-    id:      1908
     species: dragon
     type:    [notorious]
     skills:
@@ -920,7 +891,6 @@ templates:
           item:   unkai_mimikazari
 
   Hedjedjet:
-    id:      1913
     species: scorpion
     type:    [notorious]
     spells:  [bindga]
@@ -957,7 +927,6 @@ templates:
           item:   jewel_of_ardor
 
   Ironclad_Smiter:
-    id:         2096
     species:    iron_giant
     type:       [notorious]
     skill_list: ironclad_smiter
@@ -988,7 +957,6 @@ templates:
           one_of: [bale_seal_body, unkai_seal_body, iga_seal_body, savants_seal_body]
 
   Koios:
-    id:      2278
     species: titan
     type:    [notorious]
     skills:
@@ -1022,7 +990,6 @@ templates:
           one_of: [ravagers_seal_body, ferine_seal_body, callers_seal_body, cirque_seal_body]
 
   Long-Barreled_Chariot:
-    id:      2432
     species: chariot
     type:    [notorious]
     skills:
@@ -1069,7 +1036,6 @@ templates:
           item:   orison_earring
 
   Manigordo:
-    id:         2551
     species:    tiger
     skill_list: tiger
     attributes:
@@ -1100,7 +1066,6 @@ templates:
         smilodon_liver: 0
 
   Nannakola:
-    id:         2805
     species:    ladybug
     skill_list: ladybug_day
     attributes:
@@ -1128,7 +1093,6 @@ templates:
         ladybug_wing: 0
 
   Oasis_Amoeban:
-    id:         2930
     species:    amoeban
     spell_list: beastmen_blm
     skill_list: amoeban
@@ -1159,7 +1123,6 @@ templates:
         amoeban_pseudopod: 0
 
   Orthrus:
-    id:      3061
     species: orthrus
     type:    [notorious]
     spells:  [fire_iii, fire_iv, fire_v, firaga_iii, firaga_iv, flare, blaze_spikes]
@@ -1202,7 +1165,6 @@ templates:
           item:   jewel_of_ardor
 
   Ouzelum:
-    id:         3071
     species:    gagana
     type:       [notorious]
     spells:     [fire_iv, fire_v, aero_iv, aero_v, addle, silencega]
@@ -1238,7 +1200,6 @@ templates:
           item:   giant_bird_plume
 
   Rani:
-    id:         3323
     species:    bishop
     type:       [notorious]
     spell_list: rani_hp_75to100
@@ -1277,7 +1238,6 @@ templates:
           item:   eponas_ring
 
   Sand_Murex:
-    id:         3457
     species:    murex
     spell_list: beastmen_blm
     skill_list: murex
@@ -1308,7 +1268,6 @@ templates:
         murex_spicule: 0
 
   Sand_Pugil:
-    id:         3458
     species:    pugil
     skill_list: pugil
     attributes:
@@ -1335,7 +1294,6 @@ templates:
         handful_of_fish_scales:  0
 
   Sand_Sweeper:
-    id:         3460
     species:    doll
     skill_list: doll_3
     attributes:
@@ -1365,7 +1323,6 @@ templates:
         doll_shard: 0
 
   Sharabha:
-    id:      3585
     species: manticore
     type:    [notorious]
     spells:  [stone_iv, stonega_iii]
@@ -1402,7 +1359,6 @@ templates:
           one_of: [bale_seal_hands, iga_seal_hands, cirque_seal_hands, goetia_seal_hands]
 
   Shaula:
-    id:         3589
     species:    scorpion
     type:       [notorious]
     skill_list: scorpion
@@ -1429,7 +1385,6 @@ templates:
           one_of: [orison_seal_body, sylvan_seal_body, raiders_seal_body, lancers_seal_body]
 
   Sturdy_Pyxis:
-    id:      3798
     species: mimic
     attributes:
       combat:
@@ -1447,7 +1402,6 @@ templates:
         type: [scripted]
 
   Surveyor:
-    id:         3813
     species:    spheroid
     skill_list: spheroid
     attributes:
@@ -1466,7 +1420,6 @@ templates:
         respawn: 300
 
   Tablilla:
-    id:      3832
     species: doll
     type:    [notorious]
     skills:
@@ -1497,7 +1450,6 @@ templates:
           one_of: [ravagers_seal_hands, orison_seal_hands, navarchs_seal_hands, charis_seal_hands]
 
   Ungeweder:
-    id:         4099
     species:    ungeweder
     spell_list: beastmen_rdm
     attributes:
@@ -1518,7 +1470,6 @@ templates:
         mp: 9999
 
   Vadleany:
-    id:      4116
     species: ladybug
     type:    [notorious]
     spells:  [aero_v, aeroga_iv, tornado, aeroja]
@@ -1555,7 +1506,6 @@ templates:
           one_of: [tantra_seal_hands, aoidos_seal_hands, lancers_seal_hands, savants_seal_hands]
 
   Waugyl:
-    id:      4316
     species: puk
     type:    [notorious]
     spells:

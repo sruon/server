@@ -3,7 +3,6 @@
 templates:
 
   Chaos:
-    id:      6136
     species: bahamut
     type:    [battlefield]
     attributes:
@@ -22,7 +21,6 @@ templates:
         type: [scripted]
 
   Dazbog_Gwora_Corridor:
-    id:           6693
     display_name: Dazbog
     species:      meeble
     type:         [notorious]
@@ -42,7 +40,6 @@ templates:
     allegiance: player
 
   Gloom_Phantom_Gwora_Corridor:
-    id:           3868
     display_name: Gloom_Phantom
     species:      goblin
     type:         [notorious]
@@ -63,7 +60,6 @@ templates:
     allegiance: player
 
   Magh_Bihu_Gwora_Corridor:
-    id:           3870
     display_name: Magh_Bihu
     species:      citrullus
     type:         [notorious]

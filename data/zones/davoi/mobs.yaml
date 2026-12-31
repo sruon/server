@@ -3,7 +3,6 @@
 templates:
 
   Barakbok:
-    id:         340
     species:    orc
     type:       [notorious]
     spell_list: beastmen_drk
@@ -30,7 +29,6 @@ templates:
         mp: 2000
 
   Bilopdop:
-    id:         419
     species:    orc
     type:       [notorious]
     skill_list: orc
@@ -55,7 +53,6 @@ templates:
         hp: 10800
 
   Blubbery_Bulge:
-    id:         475
     species:    slime
     type:       [notorious]
     skill_list: slime_2
@@ -85,7 +82,6 @@ templates:
         vial_of_slime_oil: 0
 
   Davoi_Hornet:
-    id:         924
     species:    yellow_bee
     skill_list: bee
     attributes:
@@ -119,7 +115,6 @@ templates:
         pot_of_honey:  0
 
   Davoi_Mush:
-    id:         925
     species:    slime
     skill_list: slime_2
     attributes:
@@ -146,7 +141,6 @@ templates:
         vial_of_slime_oil: 0
 
   Davoi_Pugil:
-    id:         926
     species:    pugil
     skill_list: pugil
     attributes:
@@ -173,7 +167,6 @@ templates:
         handful_of_fish_scales:  0
 
   Davoi_Wasp:
-    id:         927
     species:    yellow_bee
     skill_list: bee
     attributes:
@@ -209,7 +202,6 @@ templates:
         pot_of_honey:  0
 
   Deloknok:
-    id:         964
     species:    orc
     type:       [notorious]
     spell_list: beastmen_pld
@@ -236,7 +228,6 @@ templates:
         mp: 3000
 
   Dirtyhanded_Gochakzuk:
-    id:         1046
     species:    orc
     type:       [notorious]
     spell_list: beastmen_blm
@@ -270,7 +261,6 @@ templates:
       steal: beastcoin
 
   Ferocious_Pugil:
-    id:         1323
     species:    pugil
     type:       [fished]
     skill_list: pugil
@@ -295,7 +285,6 @@ templates:
         handful_of_fish_scales:  0
 
   Gavotvut:
-    id:         1478
     species:    orc
     type:       [notorious]
     skill_list: orc
@@ -321,7 +310,6 @@ templates:
       steal: beastcoin
 
   Geezard:
-    id:         1486
     species:    hill_lizard
     skill_list: lizard
     attributes:
@@ -358,7 +346,6 @@ templates:
         lizard_egg:  0
 
   Gloop_fished:
-    id:           6762
     display_name: Gloop
     species:      slime
     type:         [fished]
@@ -383,7 +370,6 @@ templates:
         vial_of_slime_oil: 0
 
   Greater_Pugil_fished:
-    id:           5868
     display_name: Greater_Pugil
     species:      pugil
     type:         [fished]
@@ -409,7 +395,6 @@ templates:
         handful_of_fish_scales:  0
 
   Hawkeyed_Dnatbat:
-    id:         1903
     species:    orc
     type:       [notorious]
     skill_list: orc
@@ -441,7 +426,6 @@ templates:
       steal: beastcoin
 
   Hematic_Cyst:
-    id:         1930
     species:    clot
     type:       [notorious]
     skill_list: clot
@@ -480,7 +464,6 @@ templates:
         hp: 2400
 
   Morbol:
-    id:         2741
     species:    morbol
     skill_list: morbol
     attributes:
@@ -513,7 +496,6 @@ templates:
       steal: malboro_vine
 
   Oil_Spill_fished:
-    id:           6763
     display_name: Oil_Spill
     species:      slime
     type:         [fished]
@@ -538,7 +520,6 @@ templates:
         vial_of_slime_oil: 0
 
   One-eyed_Gwajboj:
-    id:         2980
     species:    orc
     type:       [notorious]
     spell_list: beastmen_pld
@@ -570,7 +551,6 @@ templates:
       steal: beastcoin
 
   Orcish_Beastrider:
-    id:         2996
     species:    orc
     spell_list: beastmen_drk
     skill_list: orc
@@ -613,7 +593,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Bowshooter:
-    id:         2997
     species:    orc
     skill_list: orc
     attributes:
@@ -651,7 +630,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Brawler:
-    id:         2998
     species:    orc
     skill_list: orc
     attributes:
@@ -690,7 +668,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Champion:
-    id:         3000
     species:    orc
     skill_list: orc
     attributes:
@@ -731,7 +708,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Cursemaker:
-    id:         3004
     species:    orc
     spell_list: beastmen_blm
     skill_list: orc
@@ -768,7 +744,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Dragoon:
-    id:         3006
     species:    orc
     skill_list: orc_drg
     attributes:
@@ -800,7 +775,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Dreadnought:
-    id:         3007
     species:    orc
     skill_list: orc
     attributes:
@@ -839,7 +813,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Farkiller:
-    id:         3008
     species:    orc
     skill_list: orc
     attributes:
@@ -873,7 +846,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Fighter:
-    id:         3009
     species:    orc
     skill_list: orc
     attributes:
@@ -908,7 +880,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Firebelcher_D:
-    id:           3011
     display_name: Orcish_Firebelcher
     species:      orcish_warmachine
     skill_list:   orcish_warmachine
@@ -941,7 +912,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Footsoldier:
-    id:         3014
     species:    orc
     skill_list: orc
     attributes:
@@ -980,7 +950,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Gladiator:
-    id:         3015
     species:    orc
     skill_list: orc
     attributes:
@@ -1019,7 +988,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Impaler:
-    id:         3020
     species:    orc
     skill_list: orc_drg
     attributes:
@@ -1057,7 +1025,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Nightraider:
-    id:         3024
     species:    orc
     skill_list: orc
     attributes:
@@ -1095,7 +1062,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Predator:
-    id:         3029
     species:    orc
     skill_list: orc
     attributes:
@@ -1131,7 +1097,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Serjeant:
-    id:         3032
     species:    orc
     spell_list: beastmen_pld
     skill_list: orc
@@ -1170,7 +1135,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Trooper:
-    id:         3039
     species:    orc
     spell_list: beastmen_pld
     skill_list: orc
@@ -1213,7 +1177,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Veteran:
-    id:         3041
     species:    orc
     skill_list: orc
     attributes:
@@ -1248,7 +1211,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Warchief:
-    id:         3043
     species:    orc
     spell_list: beastmen_pld
     skill_list: orc
@@ -1287,7 +1249,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Zerker:
-    id:         3046
     species:    orc
     spell_list: beastmen_drk
     skill_list: orc
@@ -1332,7 +1293,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcs_Wyvern_D:
-    id:         5259
     species:    blue_wyvern
     type:       [called, battlefield]
     roam:       [scripted]
@@ -1354,7 +1314,6 @@ templates:
         hp: 475
 
   Poisonhand_Gnadgad:
-    id:         3162
     species:    orc
     type:       [notorious]
     skill_list: orc
@@ -1384,7 +1343,6 @@ templates:
       steal: beastcoin
 
   Purpleflash_Brukdok:
-    id:         3233
     species:    orc
     type:       [notorious]
     spell_list: beastmen_blm
@@ -1415,7 +1373,6 @@ templates:
       steal: beastcoin
 
   Steelbiter_Gudrud:
-    id:         3765
     species:    orc
     type:       [notorious]
     skill_list: orc_drg
@@ -1446,7 +1403,6 @@ templates:
             sentinels_mantle: 10
 
   Three-eyed_Prozpuz_D:
-    id:           6678
     display_name: Three-eyed_Prozpuz
     species:      orc
     type:         [notorious]
@@ -1475,7 +1431,6 @@ templates:
       steal: beastcoin
 
   Thunder_Elemental:
-    id:         3912
     species:    thunder_elemental
     spell_list: elemental_thunder
     attributes:
@@ -1507,7 +1462,6 @@ templates:
           item:   lightning_cluster
 
   Tigerbane_Bakdak:
-    id:         3919
     species:    orc
     type:       [notorious]
     spell_list: beastmen_drk
@@ -1546,7 +1500,6 @@ templates:
       steal: beastcoin
 
   War_Lizard:
-    id:         4297
     species:    hill_lizard
     skill_list: lizard
     attributes:
@@ -1582,7 +1535,6 @@ templates:
         lizard_egg:  0
 
   Water_Elemental:
-    id:         4309
     species:    water_elemental
     spell_list: elemental_water
     attributes:
@@ -1614,7 +1566,6 @@ templates:
           item:   water_cluster
 
   Wolf_Bat:
-    id:         4357
     species:    bat
     skill_list: bat
     attributes:
@@ -1643,7 +1594,6 @@ templates:
         bat_wing: 0
 
   Wood_Bats:
-    id:         4370
     species:    flock_bat
     skill_list: bats
     attributes:

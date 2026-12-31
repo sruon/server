@@ -3,7 +3,6 @@
 templates:
 
   Alexander_Strange_Happenings:
-    id:           7361
     display_name: Alexander
     species:      alexander
     type:         [notorious]
@@ -30,7 +29,6 @@ templates:
     content: tvr
 
   Apex_Archaic_Cog:
-    id:           7577
     display_name: Apex Archaic Cog
     species:      cog
     skill_list:   gear
@@ -57,7 +55,6 @@ templates:
     content: rov
 
   Apex_Archaic_Cogs:
-    id:           7578
     display_name: Apex Archaic Cogs
     species:      triple_cog
     skill_list:   gear
@@ -86,7 +83,6 @@ templates:
     content: rov
 
   Armed_Gears:
-    id:         243
     species:    triple_gear
     type:       [notorious]
     skill_list: gears3
@@ -125,7 +121,6 @@ templates:
           one_of: [tomoe, oracles_gloves, aurum_sabatons]
 
   Boompadu:
-    id:         504
     species:    acrolith
     type:       [notorious]
     skill_list: wulgaru
@@ -151,7 +146,6 @@ templates:
     content: wotg
 
   Cheese_Hoarder_Gigiroon:
-    id:      705
     species: qiqirn
     type:    [notorious]
     skills:
@@ -193,7 +187,6 @@ templates:
           item:   beast_slayer
 
   Cookieduster_Lipiroon:
-    id:         783
     species:    qiqirn
     type:       [notorious]
     skill_list: qiqirn
@@ -221,7 +214,6 @@ templates:
     content: wotg
 
   Nepionic_Soulflayer:
-    id:      2834
     species: soulflayer
     type:    [notorious]
     spells:
@@ -277,7 +269,6 @@ templates:
         mp: 9600
 
   Ob:
-    id:      2931
     species: automaton
     type:    [notorious]
     attributes:
@@ -335,7 +326,6 @@ templates:
           item:   tactical_processor
 
   Oupire:
-    id:      3069
     species: vampyr
     type:    [notorious]
     spells:
@@ -404,7 +394,6 @@ templates:
     content: wotg
 
   Panaiveriyamman:
-    id:         7579
     species:    acrolith
     type:       [notorious]
     skill_list: wulgaru
@@ -427,7 +416,6 @@ templates:
         type: [scripted]
 
   Qiqirn_Goldsmith:
-    id:         3254
     species:    qiqirn
     skill_list: qiqirn
     attributes:
@@ -470,7 +458,6 @@ templates:
         qiqirn_sandbag: 0
 
   Qiqirn_Mine_AUR:
-    id:           6713
     display_name: Qiqirn_Mine
     species:      unclassified
     attributes:
@@ -490,7 +477,6 @@ templates:
         type: [scripted]
 
   Qiqirn_Poulterer:
-    id:         3263
     species:    qiqirn
     skill_list: qiqirn
     attributes:
@@ -533,7 +519,6 @@ templates:
         qiqirn_sandbag: 0
 
   Vidmapire:
-    id:         6757
     species:    vampyr
     type:       [notorious]
     spell_list: beastmen_blm
@@ -558,7 +543,6 @@ templates:
         type: [scripted]
 
   Wulgaru:
-    id:         4594
     species:    acrolith
     type:       [notorious]
     spell_list: beastmen_drk

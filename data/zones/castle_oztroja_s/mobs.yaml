@@ -3,7 +3,6 @@
 templates:
 
   Aa_Xalmo_the_Savage:
-    id:         17
     species:    yagudo_s
     type:       [notorious]
     skill_list: yagudo_nm
@@ -36,7 +35,6 @@ templates:
           item:   deae_gratia
 
   Abenzio:
-    id:         18
     species:    goobbue
     skill_list: goobbue
     attributes:
@@ -52,7 +50,6 @@ templates:
         type: [scripted]
 
   Achtelle:
-    id:      37
     species: elvaan
     attributes:
       combat:
@@ -77,7 +74,6 @@ templates:
         type: [scripted]
 
   Alfons:
-    id:         84
     species:    humes
     skill_list: humanoid_hume
     attributes:
@@ -100,7 +96,6 @@ templates:
         type: [scripted]
 
   Allied_Armored_Belfry:
-    id:      89
     species: belfrys
     type:    [notorious]
     attributes:
@@ -116,7 +111,6 @@ templates:
         type: [scripted]
 
   Allied_Belfry:
-    id:      90
     species: belfrys
     attributes:
       combat:
@@ -133,7 +127,6 @@ templates:
         type: [scripted]
 
   Allied_Mantelet:
-    id:         91
     species:    belfrys
     skill_list: thunderclaw_thuban
     attributes:
@@ -149,7 +142,6 @@ templates:
         type: [scripted]
 
   Ancient_Royal_Knight:
-    id:         126
     species:    skeleton
     skill_list: skeleton
     attributes:
@@ -169,7 +161,6 @@ templates:
         type: [scripted]
 
   Antlion_Fly:
-    id:         193
     species:    fly
     skill_list: fly_1
     attributes:
@@ -195,7 +186,6 @@ templates:
         insect_wing: 0
 
   Aquarian_Caster:
-    id:      205
     species: tarutaru
     attributes:
       combat:
@@ -220,7 +210,6 @@ templates:
         type: [scripted]
 
   Areuhat:
-    id:         227
     species:    elvaan
     spell_list: beastmen_pld
     attributes:
@@ -247,7 +236,6 @@ templates:
         type: [scripted]
 
   Asterion:
-    id:         274
     species:    taurus
     type:       [notorious]
     skill_list: asterion_50
@@ -285,7 +273,6 @@ templates:
           item:   bediveres_hose
 
   Auroral_Alicorn:
-    id:         291
     species:    monoceros
     skill_list: ixion_melee
     attributes:
@@ -303,7 +290,6 @@ templates:
         type: [scripted]
 
   Azima:
-    id:         311
     species:    humes
     spell_list: beastmen_blm
     skill_list: humanoid_hume
@@ -330,7 +316,6 @@ templates:
         type: [scripted]
 
   Azo:
-    id:         312
     species:    spider
     skill_list: spider
     attributes:
@@ -346,7 +331,6 @@ templates:
         type: [scripted]
 
   Babban_Ny_Mheillea:
-    id:         320
     species:    mandragora
     skill_list: mandragora
     attributes:
@@ -362,7 +346,6 @@ templates:
         type: [scripted]
 
   Bastion_Bats_Castle_Oztroja_S:
-    id:           7340
     display_name: Bastion_Bats
     species:      flock_bat
     skill_list:   bats_cop
@@ -397,7 +380,6 @@ templates:
         bat_wing: 0
 
   Blooming_Rafflesia:
-    id:         474
     species:    rafflesia
     skill_list: rafflesia
     attributes:
@@ -427,7 +409,6 @@ templates:
         rafflesia_petal: 0
 
   Boodlix:
-    id:         502
     species:    goblin_s
     type:       [event]
     skill_list: goblin
@@ -450,7 +431,6 @@ templates:
         type: [scripted]
 
   Bravo_NV24:
-    id:           526
     display_name: Bravo
     species:      wyvern
     skill_list:   wyvern
@@ -468,7 +448,6 @@ templates:
         type: [scripted]
 
   Bryher:
-    id:         549
     species:    morbol
     skill_list: morbol
     attributes:
@@ -485,7 +464,6 @@ templates:
         type: [scripted]
 
   Bulwark_Bat_Castle_Oztroja_S:
-    id:           7315
     display_name: Bulwark_Bat
     species:      bat
     skill_list:   bat_cop
@@ -516,7 +494,6 @@ templates:
         bat_wing: 0
 
   Camlin:
-    id:         616
     species:    sabotender
     skill_list: sabotender
     attributes:
@@ -531,7 +508,6 @@ templates:
         type: [scripted]
 
   Cardian_Prototype:
-    id:         637
     species:    batons
     spell_list: beastmen_blm
     skill_list: cardian
@@ -552,7 +528,6 @@ templates:
         type: [scripted]
 
   Chigoe_past:
-    id:      6312
     species: chigoe
     roam:    [stealth]
     attributes:
@@ -574,7 +549,6 @@ templates:
         type: [scripted]
 
   Choh_Moui:
-    id:         725
     species:    mithra
     skill_list: gears2
     attributes:
@@ -599,7 +573,6 @@ templates:
         type: [scripted]
 
   Combat_Salvemixer:
-    id:      772
     species: tarutaru
     attributes:
       combat:
@@ -624,7 +597,6 @@ templates:
         type: [scripted]
 
   Confederate_Belfry:
-    id:      775
     species: belfrys
     attributes:
       combat:
@@ -641,7 +613,6 @@ templates:
         type: [scripted]
 
   Confederate_Mantelet:
-    id:         776
     species:    fortifications
     skill_list: thunderclaw_thuban
     attributes:
@@ -657,7 +628,6 @@ templates:
         type: [scripted]
 
   Dalzakk:
-    id:         896
     species:    galks
     skill_list: gowam
     attributes:
@@ -682,7 +652,6 @@ templates:
         type: [scripted]
 
   Darach:
-    id:         903
     species:    treant
     skill_list: treant
     attributes:
@@ -697,7 +666,6 @@ templates:
         type: [scripted]
 
   Dee_Xalmo_the_Grim:
-    id:         953
     species:    yagudo_s
     skill_list: yagudo_nm
     attributes:
@@ -721,7 +689,6 @@ templates:
         type: [scripted]
 
   Dee_Zelko_the_Esoteric:
-    id:         954
     species:    yagudo_s
     type:       [notorious]
     spell_list: dee_zelko_85
@@ -755,7 +722,6 @@ templates:
           item:   grandeur
 
   Degenhard:
-    id:         960
     species:    humes
     skill_list: humanoid_hume
     attributes:
@@ -773,7 +739,6 @@ templates:
         type: [scripted]
 
   Divine_Ascetic:
-    id:         1055
     species:    yagudo_s
     skill_list: yagudo_nm
     attributes:
@@ -795,7 +760,6 @@ templates:
         type: [scripted]
 
   Divine_Assassin:
-    id:         1056
     species:    yagudo_s
     spell_list: beastmen_nin
     skill_list: yagudo_nm
@@ -816,7 +780,6 @@ templates:
         type: [scripted]
 
   Divine_Disseminator:
-    id:         1057
     species:    yagudo_s
     skill_list: yagudo
     attributes:
@@ -837,7 +800,6 @@ templates:
         type: [scripted]
 
   Divine_Inciter:
-    id:         1058
     species:    yagudo_s
     skill_list: yagudo
     attributes:
@@ -858,7 +820,6 @@ templates:
         type: [scripted]
 
   Divine_Inspirer:
-    id:         1059
     species:    yagudo_s
     spell_list: beastmen_brd
     skill_list: yagudo
@@ -880,7 +841,6 @@ templates:
         type: [scripted]
 
   Divine_Liturgist:
-    id:         1060
     species:    yagudo_s
     spell_list: beastmen_blm
     skill_list: yagudo
@@ -902,7 +862,6 @@ templates:
         type: [scripted]
 
   Divine_Martyr:
-    id:         1061
     species:    yagudo_s
     skill_list: yagudo
     attributes:
@@ -923,7 +882,6 @@ templates:
         type: [scripted]
 
   Divine_Pilgrim:
-    id:         1062
     species:    yagudo_s
     skill_list: yagudo
     attributes:
@@ -945,7 +903,6 @@ templates:
         type: [scripted]
 
   Divine_Sentinel:
-    id:         1063
     species:    yagudo_s
     spell_list: beastmen_whm
     skill_list: yagudo
@@ -967,7 +924,6 @@ templates:
         type: [scripted]
 
   Divine_Templar:
-    id:         1064
     species:    yagudo_s
     skill_list: yagudo
     attributes:
@@ -988,7 +944,6 @@ templates:
         type: [scripted]
 
   Dusk_Raider:
-    id:         1143
     species:    humes
     spell_list: beastmen_drk
     skill_list: humanoid_hume
@@ -1015,7 +970,6 @@ templates:
         type: [scripted]
 
   Duskraven:
-    id:         1141
     species:    humes
     spell_list: beastmen_drk
     skill_list: humanoid_hume
@@ -1042,7 +996,6 @@ templates:
         type: [scripted]
 
   Duu_Masa_the_Onecut:
-    id:         1145
     species:    yagudo_s
     type:       [notorious]
     skill_list: yagudo_nm
@@ -1074,7 +1027,6 @@ templates:
           item:   yagudo_kote
 
   Duu_Nazo_the_Spryfooted:
-    id:         1146
     species:    yagudo_s
     type:       [notorious]
     skill_list: yagudo_nm
@@ -1103,7 +1055,6 @@ templates:
         hp: 2500
 
   Earth_Elemental:
-    id:         1160
     species:    earth_elemental
     spell_list: elemental_earth
     attributes:
@@ -1135,7 +1086,6 @@ templates:
           item:   earth_cluster
 
   Eurytos:
-    id:         1262
     species:    gigas
     type:       [notorious]
     skill_list: gigas_unarmed_lightning
@@ -1158,7 +1108,6 @@ templates:
         type: [scripted]
 
   Faerie:
-    id:         1279
     species:    pixie
     skill_list: pixie
     attributes:
@@ -1172,7 +1121,6 @@ templates:
         type: [scripted]
 
   Ferreous_Coffin:
-    id:         1324
     species:    galks
     spell_list: beastmen_whm
     skill_list: gowam
@@ -1200,7 +1148,6 @@ templates:
         type: [scripted]
 
   Fiendish_Leechkeeper:
-    id:         1333
     species:    imp
     skill_list: imp
     attributes:
@@ -1222,7 +1169,6 @@ templates:
         type: [scripted]
 
   Fire_Elemental:
-    id:         1341
     species:    fire_elemental
     spell_list: elemental_fire
     attributes:
@@ -1254,7 +1200,6 @@ templates:
           item:   fire_cluster
 
   Flame_Giant:
-    id:         1358
     species:    ifrit
     skill_list: avatar_ifrit_misc
     attributes:
@@ -1271,7 +1216,6 @@ templates:
         type: [scripted]
 
   Fleshgnasher:
-    id:         1368
     species:    gnat
     type:       [notorious]
     skill_list: gnat
@@ -1304,7 +1248,6 @@ templates:
           item:   basilisk
 
   Fortification_NV80:
-    id:           6880
     display_name: Fortification
     species:      fortifications
     type:         [event]
@@ -1324,7 +1267,6 @@ templates:
         type: [scripted]
 
   Gariri:
-    id:      1470
     species: tarutaru
     attributes:
       render:
@@ -1349,7 +1291,6 @@ templates:
         type: [scripted]
 
   Gigas_Mercenary:
-    id:         1574
     species:    gigas
     skill_list: gigas_armed_lightning
     attributes:
@@ -1370,7 +1311,6 @@ templates:
         type: [scripted]
 
   Gnat:
-    id:         1628
     species:    gnat
     skill_list: gnat
     attributes:
@@ -1397,7 +1337,6 @@ templates:
         gnat_wing: 0
 
   Goblin_Lansquenet:
-    id:         1681
     species:    goblin_s
     skill_list: goblin
     attributes:
@@ -1418,7 +1357,6 @@ templates:
         type: [scripted]
 
   Haja_Zhwan:
-    id:         1875
     species:    mithra
     skill_list: gears2
     attributes:
@@ -1444,7 +1382,6 @@ templates:
         type: [scripted]
 
   Ice_Fiend:
-    id:         2044
     species:    ice_elemental
     spell_list: beastmen_blm
     attributes:
@@ -1464,7 +1401,6 @@ templates:
         type: [scripted]
 
   Immolatory_Pugil:
-    id:         2062
     species:    pugil
     skill_list: pugil
     attributes:
@@ -1493,7 +1429,6 @@ templates:
         handful_of_fish_scales:  0
 
   Iron_Bomb:
-    id:      2100
     species: fortifications
     attributes:
       combat:
@@ -1510,7 +1445,6 @@ templates:
         type: [scripted]
 
   Jajaro:
-    id:         2137
     species:    buffalo
     skill_list: buffalo
     attributes:
@@ -1529,7 +1463,6 @@ templates:
         type: [scripted]
 
   Jii_Xai_the_Rimebladed:
-    id:         2150
     species:    yagudo_s
     skill_list: yagudo_nm
     attributes:
@@ -1546,7 +1479,6 @@ templates:
         type: [scripted]
 
   Kagetora:
-    id:         2179
     species:    humes
     spell_list: beastmen_nin
     skill_list: humanoid_hume
@@ -1573,7 +1505,6 @@ templates:
         type: [scripted]
 
   Kaiser_Behemoth_S:
-    id:           2180
     display_name: Kaiser_Behemoth
     species:      behemoth
     type:         [notorious, battlefield]
@@ -1602,7 +1533,6 @@ templates:
         type: [scripted]
 
   Kayeel-Payeel:
-    id:      2197
     species: tarutaru
     attributes:
       combat:
@@ -1628,7 +1558,6 @@ templates:
         type: [scripted]
 
   Kazan_the_Peerless:
-    id:         2198
     species:    yagudo_s
     spell_list: beastmen_nin
     skill_list: yagudo_nm
@@ -1651,7 +1580,6 @@ templates:
         type: [scripted]
 
   Kilhwch:
-    id:         2226
     species:    humes
     spell_list: beastmen_pld
     skill_list: humanoid_hume
@@ -1679,7 +1607,6 @@ templates:
         type: [scripted]
 
   Kyo:
-    id:         2306
     species:    roc
     skill_list: giant_bird
     attributes:
@@ -1700,7 +1627,6 @@ templates:
         type: [scripted]
 
   Lerren:
-    id:         2391
     species:    tiger
     skill_list: tiger
     attributes:
@@ -1715,7 +1641,6 @@ templates:
         type: [scripted]
 
   Lewenhart:
-    id:         2403
     species:    humes
     spell_list: beastmen_brd
     skill_list: humanoid_hume
@@ -1742,7 +1667,6 @@ templates:
         type: [scripted]
 
   Lhu_Mhakaracca:
-    id:         2405
     species:    mithra
     skill_list: gears2
     attributes:
@@ -1770,7 +1694,6 @@ templates:
         type: [scripted]
 
   Libran_Caster:
-    id:      2406
     species: tarutaru
     attributes:
       combat:
@@ -1795,7 +1718,6 @@ templates:
         type: [scripted]
 
   Loo_Kutto_the_Pensive:
-    id:         2438
     species:    yagudo_s
     type:       [notorious]
     skill_list: yagudo_nm
@@ -1830,7 +1752,6 @@ templates:
           item:   skirmishers_ring
 
   Maa_Illmu_the_Bestower:
-    id:         2465
     species:    yagudo_s
     type:       [notorious]
     spell_list: beastmen_whm
@@ -1869,7 +1790,6 @@ templates:
           item:   cruadin
 
   Maat_campaign:
-    id:           6823
     display_name: Maat
     species:      humes
     type:         [notorious, battlefield]
@@ -1891,7 +1811,6 @@ templates:
         type: [scripted]
 
   Marquis_Forneus:
-    id:      2574
     species: kindred
     type:    [notorious]
     spells:
@@ -1939,7 +1858,6 @@ templates:
           item:   shark_strap
 
   Momowa:
-    id:         2730
     species:    bird
     skill_list: bird
     attributes:
@@ -1956,7 +1874,6 @@ templates:
         type: [scripted]
 
   Moo_Ouzi_the_SwiftbladeS:
-    id:           1247
     display_name: Moo_Ouzi_the_Swiftblade
     species:      whitehead_yagudo_s
     type:         [notorious]
@@ -1980,7 +1897,6 @@ templates:
         type: [scripted]
 
   Muu_Buxu_the_Elusive:
-    id:         2776
     species:    yagudo_s
     spell_list: beastmen_nin
     skill_list: yagudo_nm
@@ -2003,7 +1919,6 @@ templates:
         type: [scripted]
 
   Nail_Bomb:
-    id:      2799
     species: fortifications
     attributes:
       combat:
@@ -2020,7 +1935,6 @@ templates:
         type: [scripted]
 
   Odontotyrannus:
-    id:         2944
     species:    pugil
     type:       [notorious, fished]
     skill_list: pugil
@@ -2041,7 +1955,6 @@ templates:
         hp: 2850
 
   Odzmanouk:
-    id:         2946
     species:    black_wyrm
     skill_list: fafnir_wyrm
     attributes:
@@ -2057,7 +1970,6 @@ templates:
         type: [scripted]
 
   Oggbi:
-    id:         2949
     species:    galks
     skill_list: gowam
     attributes:
@@ -2084,7 +1996,6 @@ templates:
         type: [scripted]
 
   Papako:
-    id:         3096
     species:    manticore
     skill_list: manticore
     attributes:
@@ -2102,7 +2013,6 @@ templates:
         type: [scripted]
 
   Piscean_Caster:
-    id:      3139
     species: tarutaru
     attributes:
       combat:
@@ -2127,7 +2037,6 @@ templates:
         type: [scripted]
 
   Plenilune_Ronin:
-    id:         3158
     species:    yagudo_s
     spell_list: beastmen_nin
     skill_list: yagudo_nm
@@ -2148,7 +2057,6 @@ templates:
         type: [scripted]
 
   Popochu:
-    id:         3176
     species:    dhalmel
     spell_list: beastmen_whm
     skill_list: dhalmel
@@ -2168,7 +2076,6 @@ templates:
         type: [scripted]
 
   Poroggo_Prince:
-    id:         3184
     species:    green_poroggo
     skill_list: poroggo
     attributes:
@@ -2181,7 +2088,6 @@ templates:
         type: [scripted]
 
   Poroggo_Servant:
-    id:         3186
     species:    toad
     skill_list: poroggo
     attributes:
@@ -2194,7 +2100,6 @@ templates:
         type: [scripted]
 
   Pya:
-    id:         3239
     species:    roc
     skill_list: giant_bird
     attributes:
@@ -2217,7 +2122,6 @@ templates:
         type: [scripted]
 
   Python_Mercenary:
-    id:         3243
     species:    mithra
     skill_list: gears2
     attributes:
@@ -2244,7 +2148,6 @@ templates:
         type: [scripted]
 
   Raigegue_R_dOraguille:
-    id:         3310
     species:    corse
     spell_list: beastmen_blm
     skill_list: corse
@@ -2269,7 +2172,6 @@ templates:
         type: [scripted]
 
   Rainemard:
-    id:         3312
     species:    elvaan
     spell_list: beastmen_rdm
     attributes:
@@ -2294,7 +2196,6 @@ templates:
         type: [scripted]
 
   Rikoh_Wahcondalo:
-    id:         3366
     species:    mithra
     skill_list: gears2
     attributes:
@@ -2309,7 +2210,6 @@ templates:
         type: [scripted]
 
   Rongo-Nango:
-    id:      3391
     species: tarutaru
     attributes:
       combat:
@@ -2333,7 +2233,6 @@ templates:
         type: [scripted]
 
   Roo_Beju_the_Eulogizer:
-    id:         3392
     species:    yagudo_s
     skill_list: yagudo_nm
     attributes:
@@ -2350,7 +2249,6 @@ templates:
         type: [scripted]
 
   Scorpion_Caster:
-    id:      3504
     species: tarutaru
     attributes:
       combat:
@@ -2375,7 +2273,6 @@ templates:
         type: [scripted]
 
   Seneschal_Imp:
-    id:         3541
     species:    imp
     spell_list: imp
     skill_list: imp
@@ -2407,7 +2304,6 @@ templates:
         imp_wing: 0
 
   Shadoweye:
-    id:         6608
     species:    ahriman
     spell_list: ahriman
     skill_list: ahriman
@@ -2431,7 +2327,6 @@ templates:
         type: [scripted]
 
   Shadoweye_Gnat:
-    id:         3562
     species:    gnat
     skill_list: gnat
     attributes:
@@ -2453,7 +2348,6 @@ templates:
         type: [scripted]
 
   Shadowfang:
-    id:         3563
     species:    kindred
     type:       [event]
     skill_list: kindred_2
@@ -2477,7 +2371,6 @@ templates:
         type: [scripted]
 
   Shadowfang_Void:
-    id:         3564
     species:    dark_elemental
     spell_list: beastmen_drk
     attributes:
@@ -2499,7 +2392,6 @@ templates:
         type: [scripted]
 
   Shadowhand:
-    id:         3565
     species:    fomor
     type:       [event]
     skill_list: fomor_1
@@ -2531,7 +2423,6 @@ templates:
         type: [scripted]
 
   Shadowhand_Cuirassier:
-    id:         3566
     species:    fomor
     skill_list: fomor_1
     attributes:
@@ -2560,7 +2451,6 @@ templates:
         type: [scripted]
 
   Shadowhorn:
-    id:         3569
     species:    taurus
     type:       [event]
     skill_list: tauri
@@ -2585,7 +2475,6 @@ templates:
         type: [scripted]
 
   Shadowhorn_Stormer:
-    id:         3570
     species:    gigas
     skill_list: gigas_unarmed_lightning
     attributes:
@@ -2607,7 +2496,6 @@ templates:
         type: [scripted]
 
   Soo_Luma_the_Ascended:
-    id:         3703
     species:    whitehead_yagudo_s
     skill_list: yagudo_nm
     attributes:
@@ -2625,7 +2513,6 @@ templates:
         type: [scripted]
 
   Suu_Xicu_the_Cantabile:
-    id:         3815
     species:    yagudo_s
     type:       [notorious]
     spell_list: beastmen_brd
@@ -2663,7 +2550,6 @@ templates:
           item:   failnaught
 
   Thunder_Fiend:
-    id:         3913
     species:    thunder_elemental
     spell_list: beastmen_blm
     attributes:
@@ -2683,7 +2569,6 @@ templates:
         type: [scripted]
 
   Titania:
-    id:         3926
     species:    pixie
     skill_list: pixie
     attributes:
@@ -2696,7 +2581,6 @@ templates:
         type: [scripted]
 
   Tzee_Xicu_the_Manifest:
-    id:         4072
     species:    manifest
     type:       [notorious]
     spells:     [fire_spirit, air_spirit, earth_spirit]
@@ -2723,7 +2607,6 @@ templates:
         type: [scripted]
 
   Tzee_Xicus_Elemental:
-    id:         4071
     species:    air_elemental
     type:       [battlefield]
     spell_list: beastmen_blm
@@ -2744,7 +2627,6 @@ templates:
         type: [scripted]
 
   Ulla:
-    id:         4081
     species:    humes
     skill_list: humanoid_hume
     attributes:
@@ -2771,7 +2653,6 @@ templates:
         type: [scripted]
 
   Vaa_Oozu_the_Redolent:
-    id:         4115
     species:    yagudo_s
     skill_list: yagudo_nm
     attributes:
@@ -2794,7 +2675,6 @@ templates:
         type: [scripted]
 
   Vaa_Oozus_Scolopendrid:
-    id:         4114
     species:    scorpion
     skill_list: scorpion
     attributes:
@@ -2817,7 +2697,6 @@ templates:
         type: [scripted]
 
   Vahi:
-    id:         4118
     species:    scorpion
     skill_list: scorpion
     attributes:
@@ -2834,7 +2713,6 @@ templates:
         type: [scripted]
 
   Vee_Ladu_the_Titterer:
-    id:         4210
     species:    yagudo_s
     type:       [notorious]
     spell_list: beastmen_nin
@@ -2869,7 +2747,6 @@ templates:
           item:   yagentoshiro
 
   Vee_Ladu_the_Titterer_2:
-    id:           4210
     display_name: Vee_Ladu_the_Titterer
     species:      yagudo_s
     type:         [notorious]
@@ -2899,7 +2776,6 @@ templates:
         hp: 200
 
   Vee_Qiqa_the_Decreer:
-    id:         4212
     species:    manifest
     skill_list: yagudo_nm
     attributes:
@@ -2922,7 +2798,6 @@ templates:
         type: [scripted]
 
   Vee_Qiqas_Elemental:
-    id:         4211
     species:    air_elemental
     type:       [battlefield]
     spell_list: beastmen_blm
@@ -2947,7 +2822,6 @@ templates:
         type: [scripted]
 
   Vee_Seju_the_Consumed:
-    id:         4214
     species:    yagudo_s
     skill_list: yagudo_nm
     attributes:
@@ -2971,7 +2845,6 @@ templates:
         type: [scripted]
 
   Vee_Sejus_Elemental:
-    id:         4213
     species:    air_elemental
     type:       [battlefield]
     spell_list: beastmen_blm
@@ -2996,7 +2869,6 @@ templates:
         type: [scripted]
 
   Vuu_Puqu_the_Beguiler_S:
-    id:           6731
     display_name: Vuu_Puqu_the_Beguiler
     species:      yagudo_s
     type:         [notorious]
@@ -3021,7 +2893,6 @@ templates:
         type: [scripted]
 
   War_Lynx_COS:
-    id:         5347
     species:    coeurl
     skill_list: coeurl_wotg
     attributes:
@@ -3048,7 +2919,6 @@ templates:
           item:   slice_of_lynx_meat
 
   Wildcat_Vanguard:
-    id:         4338
     species:    mithra
     skill_list: gears2
     attributes:
@@ -3074,7 +2944,6 @@ templates:
         type: [scripted]
 
   Wildcat_Volunteer:
-    id:         4339
     species:    mithra
     skill_list: gears2
     attributes:
@@ -3101,7 +2970,6 @@ templates:
         type: [scripted]
 
   Yaa_Haqa_the_Pious:
-    id:         4401
     species:    yagudo_s
     spell_list: beastmen_blm
     skill_list: yagudo_nm
@@ -3125,7 +2993,6 @@ templates:
         type: [scripted]
 
   Yagudo_Abbot_indoor_S:
-    id:         5479
     species:    yagudo_s
     spell_list: beastmen_whm
     skill_list: yagudo_nm
@@ -3159,7 +3026,6 @@ templates:
         plate_of_sole_sushi: 0
 
   Yagudo_Chanter_past:
-    id:         5493
     species:    yagudo_s
     spell_list: beastmen_brd
     skill_list: yagudo
@@ -3194,7 +3060,6 @@ templates:
         boiled_tuna_head: 0
 
   Yagudo_Conductor_past:
-    id:         5488
     species:    yagudo_s
     spell_list: beastmen_brd
     skill_list: yagudo
@@ -3229,7 +3094,6 @@ templates:
         boiled_tuna_head: 0
 
   Yagudo_Eradicator_past:
-    id:         4417
     species:    yagudo_s
     spell_list: beastmen_nin
     skill_list: yagudo
@@ -3262,7 +3126,6 @@ templates:
         boiled_tuna_head: 0
 
   Yagudo_Flagellant_past:
-    id:         5487
     species:    yagudo_s
     skill_list: yagudo
     attributes:
@@ -3303,7 +3166,6 @@ templates:
         boiled_tuna_head: 0
 
   Yagudo_Genja:
-    id:         4420
     species:    whitehead_yagudo_s
     spell_list: beastmen_nin
     skill_list: yagudo
@@ -3326,7 +3188,6 @@ templates:
         type: [scripted]
 
   Yagudo_Hierogrammat:
-    id:         4424
     species:    yagudo_s
     spell_list: beastmen_blm
     skill_list: yagudo
@@ -3362,7 +3223,6 @@ templates:
         boiled_tuna_head: 0
 
   Yagudo_High_Priest_past:
-    id:         5478
     species:    yagudo_s
     spell_list: beastmen_whm
     skill_list: yagudo
@@ -3401,7 +3261,6 @@ templates:
         boiled_tuna_head: 0
 
   Yagudo_Knight_Templar:
-    id:         4430
     species:    yagudo_s
     type:       [battlefield]
     skill_list: yagudo
@@ -3434,7 +3293,6 @@ templates:
         boiled_tuna_head: 0
 
   Yagudo_Nokizaru:
-    id:         4436
     species:    yagudo_s
     spell_list: beastmen_nin
     skill_list: yagudo
@@ -3469,7 +3327,6 @@ templates:
         boiled_tuna_head: 0
 
   Yagudo_Parasite:
-    id:         4438
     species:    leech
     skill_list: leech_1
     attributes:
@@ -3499,7 +3356,6 @@ templates:
         vial_of_bird_blood:     0
 
   Yagudo_Prelate_past:
-    id:         4442
     species:    yagudo_s
     spell_list: beastmen_blm
     skill_list: yagudo
@@ -3540,7 +3396,6 @@ templates:
         boiled_tuna_head: 0
 
   Yagudo_Prioress:
-    id:         4446
     species:    yagudo_s
     skill_list: yagudo
     attributes:
@@ -3573,7 +3428,6 @@ templates:
         boiled_tuna_head: 0
 
   Yagudo_Sentinel_past:
-    id:         5481
     species:    yagudo_s
     skill_list: yagudo
     attributes:
@@ -3612,7 +3466,6 @@ templates:
         boiled_tuna_head: 0
 
   Yagudo_Superior:
-    id:         4452
     species:    yagudo_s
     spells:     [fire_spirit, air_spirit, earth_spirit]
     skill_list: yagudo
@@ -3645,7 +3498,6 @@ templates:
         boiled_tuna_head: 0
 
   Yagudo_Turret:
-    id:         4458
     species:    yagudo_turret
     skill_list: uragnite_shell
     attributes:
@@ -3666,7 +3518,6 @@ templates:
         type: [scripted]
 
   Yagudo_Yojimbo:
-    id:         4460
     species:    yagudo_s
     skill_list: yagudo
     attributes:
@@ -3700,7 +3551,6 @@ templates:
         boiled_tuna_head: 0
 
   Yagudos_Elemental:
-    id:         4454
     species:    air_elemental
     spell_list: beastmen_blm
     attributes:
@@ -3721,7 +3571,6 @@ templates:
         type: [scripted]
 
   Yuu_Mjuu_the_Awakened:
-    id:         4486
     species:    yagudo_s
     type:       [notorious]
     spell_list: beastmen_whm
@@ -3746,7 +3595,6 @@ templates:
         type: [scripted]
 
   Yuu_Mjuus_Elemental:
-    id:         4485
     species:    light_elemental
     type:       [battlefield]
     spell_list: beastmen_whm
@@ -3771,7 +3619,6 @@ templates:
         type: [scripted]
 
   Zhuu_Buxu_the_Silent_COS:
-    id:           6687
     display_name: Zhuu_Buxu_the_Silent
     species:      yagudo_s
     type:         [notorious]
@@ -3804,7 +3651,6 @@ templates:
           item:   yagudo_kote
 
   Zjaa_Bao_the_Wrathherald:
-    id:         4512
     species:    yagudo_s
     skill_list: yagudo_nm
     attributes:
@@ -3821,7 +3667,6 @@ templates:
         type: [scripted]
 
   Zolku-Azolku:
-    id:      4515
     species: tarutaru
     attributes:
       combat:

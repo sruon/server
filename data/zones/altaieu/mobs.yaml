@@ -3,7 +3,6 @@
 templates:
 
   Absolute_Virtue:
-    id:         21
     species:    aern
     type:       [notorious]
     spells:     [haste, aero_ii, slowga]
@@ -47,7 +46,6 @@ templates:
           item:   sin_of_indulgence
 
   Aerns_Elemental:
-    id:         54
     species:    dark_elemental
     type:       [called]
     spell_list: beastmen_drk
@@ -69,7 +67,6 @@ templates:
         type: [scripted]
 
   Aerns_Wynav:
-    id:         56
     species:    wynav
     type:       [called]
     skill_list: mob_wyvern
@@ -94,7 +91,6 @@ templates:
         hp: 1500
 
   Aerns_Xzomit:
-    id:         57
     species:    xzomit
     skill_list: xzomit
     attributes:
@@ -113,7 +109,6 @@ templates:
         type: [scripted]
 
   Aweuvhi:
-    id:         299
     species:    euvhi
     skill_list: euvhi
     attributes:
@@ -145,7 +140,6 @@ templates:
         sample_of_luminian_tissue: 0
 
   Jailer_of_Hope:
-    id:         2132
     species:    phuabo
     type:       [notorious]
     skill_list: phuabo
@@ -183,7 +177,6 @@ templates:
           item:   hope_torque
 
   Jailer_of_Justice:
-    id:         2133
     species:    xzomit
     type:       [notorious]
     skill_list: xzomit
@@ -220,7 +213,6 @@ templates:
           item:   justice_torque
 
   Jailer_of_Love:
-    id:         2134
     species:    yovra
     type:       [notorious]
     skill_list: yovra
@@ -257,7 +249,6 @@ templates:
           item:   love_torque
 
   Jailer_of_Prudence:
-    id:         2135
     species:    hpemde
     type:       [notorious]
     skill_list: hpemde
@@ -292,7 +283,6 @@ templates:
           item:   prudence_torque
 
   Omaern_blm:
-    id:         6206
     species:    aern
     spell_list: beastmen_blm
     skill_list: aern_dagger
@@ -327,7 +317,6 @@ templates:
         aern_organ:                0
 
   Omaern_brd:
-    id:         6212
     species:    aern
     spell_list: beastmen_brd
     skill_list: aern_dagger
@@ -361,7 +350,6 @@ templates:
         aern_organ:                0
 
   Omaern_bst:
-    id:         6211
     species:    aern
     skill_list: aern_axe
     attributes:
@@ -394,7 +382,6 @@ templates:
         aern_organ:                0
 
   Omaern_drg:
-    id:         6216
     species:    aern
     skill_list: aern_polearm
     attributes:
@@ -427,7 +414,6 @@ templates:
         aern_organ:                0
 
   Omaern_drk:
-    id:         6210
     species:    aern
     spell_list: beastmen_drk
     skill_list: aern_sword
@@ -463,7 +449,6 @@ templates:
         aern_organ:                0
 
   Omaern_mnk:
-    id:         6204
     species:    aern
     skill_list: aern
     attributes:
@@ -496,7 +481,6 @@ templates:
         aern_organ:                0
 
   Omaern_nin:
-    id:         6215
     species:    aern
     spell_list: beastmen_nin
     skill_list: aern
@@ -529,7 +513,6 @@ templates:
         aern_organ:                0
 
   Omaern_pld:
-    id:         6209
     species:    aern
     spell_list: beastmen_pld
     skill_list: aern_sword
@@ -565,7 +548,6 @@ templates:
         aern_organ:                0
 
   Omaern_rdm:
-    id:         6207
     species:    aern
     spell_list: beastmen_rdm
     skill_list: aern_sword
@@ -601,7 +583,6 @@ templates:
         aern_organ:                0
 
   Omaern_rng:
-    id:         6213
     species:    aern
     skill_list: aern_axe
     attributes:
@@ -634,7 +615,6 @@ templates:
         aern_organ:                0
 
   Omaern_sam:
-    id:         6214
     species:    aern
     skill_list: aern_polearm
     attributes:
@@ -667,7 +647,6 @@ templates:
         aern_organ:                0
 
   Omaern_smn:
-    id:         6217
     species:    aern
     skill_list: aern_staff
     attributes:
@@ -702,7 +681,6 @@ templates:
         aern_organ:                0
 
   Omaern_thf:
-    id:         6208
     species:    aern
     skill_list: aern_dagger
     attributes:
@@ -736,7 +714,6 @@ templates:
         aern_organ:                0
 
   Omaern_war:
-    id:         6203
     species:    aern
     skill_list: aern_axe
     attributes:
@@ -768,7 +745,6 @@ templates:
         aern_organ:                0
 
   Omaern_whm:
-    id:         6205
     species:    aern
     spell_list: beastmen_whm
     skill_list: aern_staff
@@ -804,7 +780,6 @@ templates:
         aern_organ:                0
 
   Omhpemde:
-    id:         2976
     species:    hpemde
     skill_list: hpemde
     attributes:
@@ -842,7 +817,6 @@ templates:
         hpemde_organ:              0
 
   Omhpemde_nodive:
-    id:           7033
     display_name: Omhpemde
     species:      hpemde
     skill_list:   hpemde
@@ -880,7 +854,6 @@ templates:
         hpemde_organ:              0
 
   Omphuabo:
-    id:         2977
     species:    phuabo
     roam:       [stealth]
     skill_list: phuabo
@@ -918,7 +891,6 @@ templates:
         phuabo_organ:              0
 
   Omxzomit_2978:
-    id:           2978
     display_name: Omxzomit
     species:      xzomit
     skill_list:   xzomit
@@ -953,7 +925,6 @@ templates:
         xzomit_organ:              0
 
   Omxzomit_7094:
-    id:           7094
     display_name: Omxzomit
     species:      xzomit
     roam:         [scripted]
@@ -989,7 +960,6 @@ templates:
         xzomit_organ:              0
 
   Omyovra:
-    id:         2979
     species:    yovra
     type:       [notorious]
     roam:       [stealth]
@@ -1029,7 +999,6 @@ templates:
           one_of: [fire_cluster, ice_cluster, wind_cluster, earth_cluster, lightning_cluster, water_cluster, light_cluster, dark_cluster]
 
   Qnhpemde:
-    id:         3270
     species:    hpemde
     type:       [notorious]
     skill_list: hpemde
@@ -1052,7 +1021,6 @@ templates:
         hp: 2500
 
   Qnxzomit:
-    id:         3271
     species:    xzomit
     type:       [notorious]
     skill_list: xzomit
@@ -1074,7 +1042,6 @@ templates:
         hp: 2500
 
   Ruaern_blm:
-    id:         5886
     species:    aern
     type:       [notorious]
     spell_list: beastmen_blm
@@ -1099,7 +1066,6 @@ templates:
         type: [scripted]
 
   Ruaern_drk:
-    id:         5882
     species:    aern
     type:       [notorious]
     spell_list: beastmen_drk
@@ -1125,7 +1091,6 @@ templates:
         type: [scripted]
 
   Ruaern_mnk:
-    id:         5885
     species:    aern
     type:       [notorious]
     skill_list: aern_axe
@@ -1150,7 +1115,6 @@ templates:
         type: [scripted]
 
   Ruaern_pld:
-    id:         5887
     species:    aern
     type:       [notorious]
     spell_list: beastmen_pld
@@ -1176,7 +1140,6 @@ templates:
         type: [scripted]
 
   Ruaern_rdm:
-    id:         5883
     species:    aern
     type:       [notorious]
     spell_list: beastmen_rdm
@@ -1202,7 +1165,6 @@ templates:
         type: [scripted]
 
   Ruaern_rng:
-    id:         5884
     species:    aern
     type:       [notorious]
     skill_list: aern_axe
@@ -1227,7 +1189,6 @@ templates:
         type: [scripted]
 
   Ruaern_sam:
-    id:         5881
     species:    aern
     type:       [notorious]
     skill_list: aern_polearm
@@ -1252,7 +1213,6 @@ templates:
         type: [scripted]
 
   Ruaern_war:
-    id:         5880
     species:    aern
     type:       [notorious]
     skill_list: aern_axe
@@ -1276,7 +1236,6 @@ templates:
         type: [scripted]
 
   Ruaern_whm:
-    id:         5879
     species:    aern
     type:       [notorious]
     spell_list: beastmen_whm
@@ -1302,7 +1261,6 @@ templates:
         type: [scripted]
 
   Ruphuabo:
-    id:         3422
     species:    phuabo
     type:       [notorious]
     skill_list: phuabo
@@ -1329,7 +1287,6 @@ templates:
         hp: 2500
 
   Ulaern_blm:
-    id:         6191
     species:    aern
     spell_list: beastmen_blm
     skill_list: aern_dagger
@@ -1363,7 +1320,6 @@ templates:
         aern_organ:                0
 
   Ulaern_brd:
-    id:         6197
     species:    aern
     spell_list: beastmen_brd
     skill_list: aern_dagger
@@ -1396,7 +1352,6 @@ templates:
         aern_organ:                0
 
   Ulaern_bst:
-    id:         6196
     species:    aern
     skill_list: aern_axe
     attributes:
@@ -1428,7 +1383,6 @@ templates:
         aern_organ:                0
 
   Ulaern_drg:
-    id:         6201
     species:    aern
     skill_list: aern_polearm
     attributes:
@@ -1460,7 +1414,6 @@ templates:
         aern_organ:                0
 
   Ulaern_drk:
-    id:         6195
     species:    aern
     spell_list: beastmen_drk
     skill_list: aern_sword
@@ -1495,7 +1448,6 @@ templates:
         aern_organ:                0
 
   Ulaern_mnk:
-    id:         6189
     species:    aern
     skill_list: aern
     attributes:
@@ -1527,7 +1479,6 @@ templates:
         aern_organ:                0
 
   Ulaern_nin:
-    id:         6200
     species:    aern
     spell_list: beastmen_nin
     skill_list: aern
@@ -1559,7 +1510,6 @@ templates:
         aern_organ:                0
 
   Ulaern_pld:
-    id:         6194
     species:    aern
     spell_list: beastmen_pld
     skill_list: aern_sword
@@ -1592,7 +1542,6 @@ templates:
         aern_organ:                0
 
   Ulaern_rdm:
-    id:         6192
     species:    aern
     spell_list: beastmen_rdm
     skill_list: aern_sword
@@ -1627,7 +1576,6 @@ templates:
         aern_organ:                0
 
   Ulaern_rng:
-    id:         6198
     species:    aern
     skill_list: aern_axe
     attributes:
@@ -1659,7 +1607,6 @@ templates:
         aern_organ:                0
 
   Ulaern_sam:
-    id:         6199
     species:    aern
     skill_list: aern_polearm
     attributes:
@@ -1691,7 +1638,6 @@ templates:
         aern_organ:                0
 
   Ulaern_smn:
-    id:         6202
     species:    aern
     skill_list: aern_staff
     attributes:
@@ -1725,7 +1671,6 @@ templates:
         aern_organ:                0
 
   Ulaern_thf:
-    id:         6193
     species:    aern
     skill_list: aern_dagger
     attributes:
@@ -1756,7 +1701,6 @@ templates:
         aern_organ:                0
 
   Ulaern_war:
-    id:         6188
     species:    aern
     skill_list: aern_axe
     attributes:
@@ -1787,7 +1731,6 @@ templates:
         aern_organ:                0
 
   Ulaern_whm:
-    id:         6190
     species:    aern
     spell_list: beastmen_whm
     skill_list: aern_staff
@@ -1822,7 +1765,6 @@ templates:
         aern_organ:                0
 
   Ulhpemde:
-    id:         4086
     species:    hpemde
     skill_list: hpemde
     attributes:
@@ -1859,7 +1801,6 @@ templates:
         hpemde_organ:              0
 
   Ulphuabo:
-    id:         4087
     species:    phuabo
     roam:       [stealth]
     skill_list: phuabo
@@ -1899,7 +1840,6 @@ templates:
         phuabo_organ:              0
 
   Ulxzomit_2615:
-    id:           2615
     display_name: Ulxzomit
     species:      xzomit
     roam:         [scripted]
@@ -1929,7 +1869,6 @@ templates:
           one_of: [fire_cluster, ice_cluster, wind_cluster, earth_cluster, lightning_cluster, water_cluster, light_cluster, dark_cluster]
 
   Ulxzomit_4088:
-    id:           4088
     display_name: Ulxzomit
     species:      xzomit
     skill_list:   xzomit
@@ -1962,7 +1901,6 @@ templates:
         xzomit_organ:              0
 
   Ulyovra:
-    id:         4089
     species:    yovra
     type:       [notorious]
     roam:       [stealth]

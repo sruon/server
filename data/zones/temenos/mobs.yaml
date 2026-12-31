@@ -3,7 +3,6 @@
 templates:
 
   Agoge:
-    id:      7397
     species: fomor
     type:    [notorious]
     attributes:
@@ -18,7 +17,6 @@ templates:
         type: [scripted]
 
   Agrios_Aern:
-    id:      7421
     species: aern
     type:    [notorious]
     attributes:
@@ -35,7 +33,6 @@ templates:
         type: [scripted]
 
   Agrios_Alicorn:
-    id:      7423
     species: alicorn
     type:    [notorious]
     attributes:
@@ -52,7 +49,6 @@ templates:
         type: [scripted]
 
   Agrios_Ixion:
-    id:      7422
     species: monoceros
     type:    [notorious]
     attributes:
@@ -69,7 +65,6 @@ templates:
         type: [scripted]
 
   Ankusa:
-    id:      7405
     species: fomor
     type:    [notorious]
     attributes:
@@ -84,7 +79,6 @@ templates:
         type: [scripted]
 
   Arcadian:
-    id:      7407
     species: fomor
     type:    [notorious]
     attributes:
@@ -99,7 +93,6 @@ templates:
         type: [scripted]
 
   Archmages:
-    id:      7400
     species: fomor
     type:    [notorious]
     attributes:
@@ -114,7 +107,6 @@ templates:
         type: [scripted]
 
   Bagua:
-    id:      7418
     species: fomor
     type:    [notorious]
     attributes:
@@ -129,7 +121,6 @@ templates:
         type: [scripted]
 
   Baguas_Luopan:
-    id:      7419
     species: unclassified
     type:    [notorious]
     attributes:
@@ -146,7 +137,6 @@ templates:
         type: [scripted]
 
   Bihu:
-    id:      7406
     species: fomor
     type:    [notorious]
     attributes:
@@ -161,7 +151,6 @@ templates:
         type: [scripted]
 
   Caballarius:
-    id:      7403
     species: fomor
     type:    [notorious]
     attributes:
@@ -176,7 +165,6 @@ templates:
         type: [scripted]
 
   Cryptonberrys_Elemental:
-    id:      7389
     species: fire_elemental
     attributes:
       combat:
@@ -191,7 +179,6 @@ templates:
         type: [scripted]
 
   Fallens:
-    id:      7404
     species: fomor
     type:    [notorious]
     attributes:
@@ -206,7 +193,6 @@ templates:
         type: [scripted]
 
   Futhark:
-    id:      7420
     species: fomor
     type:    [notorious]
     attributes:
@@ -221,7 +207,6 @@ templates:
         type: [scripted]
 
   Glyphic:
-    id:      7411
     species: fomor
     type:    [notorious]
     attributes:
@@ -236,7 +221,6 @@ templates:
         type: [scripted]
 
   Glyphics_Avatar:
-    id:      7412
     species: carbuncle
     type:    [notorious]
     attributes:
@@ -251,7 +235,6 @@ templates:
         type: [scripted]
 
   Hesychasts:
-    id:      7398
     species: fomor
     type:    [notorious]
     attributes:
@@ -266,7 +249,6 @@ templates:
         type: [scripted]
 
   Horos:
-    id:      7416
     species: fomor
     type:    [notorious]
     attributes:
@@ -281,7 +263,6 @@ templates:
         type: [scripted]
 
   Lanun:
-    id:      7414
     species: fomor
     type:    [notorious]
     attributes:
@@ -296,7 +277,6 @@ templates:
         type: [scripted]
 
   Luhlaza:
-    id:      7413
     species: fomor
     type:    [notorious]
     attributes:
@@ -311,7 +291,6 @@ templates:
         type: [scripted]
 
   Mithras_Avatar:
-    id:      1220
     species: carbuncle
     attributes:
       combat:
@@ -328,7 +307,6 @@ templates:
         type: [scripted]
 
   Mochizuki:
-    id:      7409
     species: fomor
     type:    [notorious]
     attributes:
@@ -343,7 +321,6 @@ templates:
         type: [scripted]
 
   Pallikari_Ironclad:
-    id:      7426
     species: iron_giant
     type:    [notorious]
     attributes:
@@ -360,7 +337,6 @@ templates:
         type: [scripted]
 
   Pallikari_Khrysokhimaira:
-    id:      7425
     species: khrysokhimaira
     type:    [notorious]
     attributes:
@@ -377,7 +353,6 @@ templates:
         type: [scripted]
 
   Pallikari_Mammet:
-    id:      7424
     species: mammet
     type:    [notorious]
     attributes:
@@ -394,7 +369,6 @@ templates:
         type: [scripted]
 
   Pedagogy:
-    id:      7417
     species: fomor
     type:    [notorious]
     attributes:
@@ -409,7 +383,6 @@ templates:
         type: [scripted]
 
   Piety:
-    id:      7399
     species: fomor
     type:    [notorious]
     attributes:
@@ -424,7 +397,6 @@ templates:
         type: [scripted]
 
   Pitre:
-    id:      7415
     species: fomor
     type:    [notorious]
     attributes:
@@ -439,7 +411,6 @@ templates:
         type: [scripted]
 
   Plunderers:
-    id:      7402
     species: fomor
     type:    [notorious]
     attributes:
@@ -454,7 +425,6 @@ templates:
         type: [scripted]
 
   Pteroslaver:
-    id:      7410
     species: fomor
     type:    [notorious]
     attributes:
@@ -469,7 +439,6 @@ templates:
         type: [scripted]
 
   Sakonji:
-    id:      7408
     species: fomor
     type:    [notorious]
     attributes:
@@ -484,7 +453,6 @@ templates:
         type: [scripted]
 
   Temenos_Aern:
-    id:      7392
     species: aern
     attributes:
       combat:
@@ -499,7 +467,6 @@ templates:
         type: [scripted]
 
   Temenos_Antica:
-    id:      7386
     species: antica
     attributes:
       combat:
@@ -514,7 +481,6 @@ templates:
         type: [scripted]
 
   Temenos_Bomb:
-    id:      7384
     species: bomb
     attributes:
       combat:
@@ -529,7 +495,6 @@ templates:
         type: [scripted]
 
   Temenos_Cluster:
-    id:      7396
     species: cluster
     attributes:
       combat:
@@ -544,7 +509,6 @@ templates:
         type: [scripted]
 
   Temenos_Cryptonberry:
-    id:      7388
     species: cryptonberry
     attributes:
       combat:
@@ -559,7 +523,6 @@ templates:
         type: [scripted]
 
   Temenos_Djinn:
-    id:      7395
     species: djinn
     attributes:
       combat:
@@ -574,7 +537,6 @@ templates:
         type: [scripted]
 
   Temenos_Doll:
-    id:      7379
     species: doll
     attributes:
       combat:
@@ -589,7 +551,6 @@ templates:
         type: [scripted]
 
   Temenos_Elvaan_Echo:
-    id:      1217
     species: unclassified
     attributes:
       combat:
@@ -614,7 +575,6 @@ templates:
         type: [scripted]
 
   Temenos_Euvhi:
-    id:      7496
     species: euvhi
     attributes:
       combat:
@@ -629,7 +589,6 @@ templates:
         type: [scripted]
 
   Temenos_Evil_Weapon:
-    id:      7376
     species: evil_weapon
     attributes:
       combat:
@@ -644,7 +603,6 @@ templates:
         type: [scripted]
 
   Temenos_Galka_Echo:
-    id:      1221
     species: unclassified
     attributes:
       combat:
@@ -669,7 +627,6 @@ templates:
         type: [scripted]
 
   Temenos_Ghrah:
-    id:      7497
     species: bird_ghrah
     attributes:
       combat:
@@ -686,7 +643,6 @@ templates:
         type: [scripted]
 
   Temenos_Gigas:
-    id:      7380
     species: gigas
     attributes:
       combat:
@@ -702,7 +658,6 @@ templates:
         type: [scripted]
 
   Temenos_Goblin:
-    id:      7381
     species: goblin
     attributes:
       combat:
@@ -717,7 +672,6 @@ templates:
         type: [scripted]
 
   Temenos_Golem:
-    id:      7390
     species: golem
     attributes:
       combat:
@@ -734,7 +688,6 @@ templates:
         base_damage_multiplier: 150
 
   Temenos_Hume_Echo:
-    id:      1216
     species: unclassified
     attributes:
       combat:
@@ -759,7 +712,6 @@ templates:
         type: [scripted]
 
   Temenos_Magic_Pot:
-    id:      7387
     species: magic_pot
     attributes:
       combat:
@@ -774,7 +726,6 @@ templates:
         type: [scripted]
 
   Temenos_Meeble:
-    id:      7383
     species: meeble
     attributes:
       combat:
@@ -789,7 +740,6 @@ templates:
         type: [scripted]
 
   Temenos_Mithra_Echo:
-    id:      1219
     species: unclassified
     attributes:
       combat:
@@ -814,7 +764,6 @@ templates:
         type: [scripted]
 
   Temenos_Moblin:
-    id:      7382
     species: moblin
     attributes:
       combat:
@@ -829,7 +778,6 @@ templates:
         type: [scripted]
 
   Temenos_Orc:
-    id:      7374
     species: orc
     attributes:
       combat:
@@ -844,7 +792,6 @@ templates:
         type: [scripted]
 
   Temenos_Pixie:
-    id:      7393
     species: pixie
     attributes:
       combat:
@@ -859,7 +806,6 @@ templates:
         type: [scripted]
 
   Temenos_Quadav:
-    id:      7375
     species: quadav
     attributes:
       combat:
@@ -874,7 +820,6 @@ templates:
         type: [scripted]
 
   Temenos_Sahagin:
-    id:      7385
     species: blue_sahagin
     attributes:
       combat:
@@ -889,7 +834,6 @@ templates:
         type: [scripted]
 
   Temenos_Snoll:
-    id:      7391
     species: snoll
     attributes:
       combat:
@@ -904,7 +848,6 @@ templates:
         type: [scripted]
 
   Temenos_Tarutaru_Echo:
-    id:      1218
     species: unclassified
     attributes:
       combat:
@@ -929,7 +872,6 @@ templates:
         type: [scripted]
 
   Temenos_Unseelie:
-    id:      7394
     species: pixie
     attributes:
       combat:
@@ -944,7 +886,6 @@ templates:
         type: [scripted]
 
   Temenos_Yagudo:
-    id:      7377
     species: yagudo
     attributes:
       combat:
@@ -960,7 +901,6 @@ templates:
         type: [scripted]
 
   Ultima_Forerunner:
-    id:      7427
     species: ultima
     type:    [notorious]
     attributes:
@@ -977,7 +917,6 @@ templates:
         type: [scripted]
 
   Ultimas_Zisurru:
-    id:      7428
     species: gyre
     type:    [notorious]
     attributes:
@@ -994,7 +933,6 @@ templates:
         type: [scripted]
 
   Vitiation:
-    id:      7401
     species: fomor
     type:    [notorious]
     attributes:
@@ -1009,7 +947,6 @@ templates:
         type: [scripted]
 
   Yagudos_Elemental:
-    id:      7378
     species: fire_elemental
     attributes:
       combat:

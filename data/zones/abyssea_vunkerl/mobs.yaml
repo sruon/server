@@ -3,7 +3,6 @@
 templates:
 
   Aestutaur:
-    id:         58
     species:    taurus
     skill_list: tauri
     attributes:
@@ -35,7 +34,6 @@ templates:
         demon_horn:  0
 
   Armillaria:
-    id:      245
     species: funguar
     type:    [notorious]
     skills:
@@ -67,7 +65,6 @@ templates:
           one_of: [ravagers_seal_feet, lancers_seal_feet, raiders_seal_feet, charis_seal_feet]
 
   Ayravata:
-    id:      308
     species: marid
     type:    [notorious]
     skills:
@@ -95,7 +92,6 @@ templates:
           item:   vertex_bolt
 
   Bastion_Fighter:
-    id:      356
     species: humes
     attributes:
       combat:
@@ -118,7 +114,6 @@ templates:
         type: [scripted]
 
   Bastion_Mage:
-    id:         357
     species:    humes
     spell_list: beastmen_blm
     attributes:
@@ -143,7 +138,6 @@ templates:
         type: [scripted]
 
   Blademaw_Pugil:
-    id:         442
     species:    pugil
     skill_list: pugil
     attributes:
@@ -171,7 +165,6 @@ templates:
         handful_of_fish_scales:  0
 
   Bukhis:
-    id:      572
     species: taurus
     type:    [notorious]
     spells:  [blizzard_v, blizzaga_iv, paralyga, bindga]
@@ -221,7 +214,6 @@ templates:
           item:   jewel_of_ardor
 
   Chhir_Batti:
-    id:      712
     species: djinn
     type:    [notorious]
     spells:  [blink, stoneskin, haste, voidstorm, paralyga, slowga, silencega, bindga]
@@ -252,7 +244,6 @@ templates:
           one_of: [mavi_seal_feet, orison_seal_feet, unkai_seal_feet, bale_seal_feet]
 
   Clammy_Imp:
-    id:         734
     species:    imp
     spell_list: imp
     skill_list: imp
@@ -282,7 +273,6 @@ templates:
         imp_wing: 0
 
   Coccinelle:
-    id:         757
     species:    ladybug
     skill_list: ladybug_day
     attributes:
@@ -308,7 +298,6 @@ templates:
           item:   ladybug_wing
 
   Custodian:
-    id:      869
     species: gargoyles
     attributes:
       combat:
@@ -324,7 +313,6 @@ templates:
         type: [scripted]
 
   Daggertooth_Pugil:
-    id:         891
     species:    pugil
     skill_list: pugil
     attributes:
@@ -341,7 +329,6 @@ templates:
         type: [scripted]
 
   Decontaminator:
-    id:      945
     species: white_gallu
     attributes:
       combat:
@@ -357,7 +344,6 @@ templates:
         type: [scripted]
 
   Devegetator:
-    id:         1014
     species:    crawler
     skill_list: crawler
     attributes:
@@ -386,7 +372,6 @@ templates:
         crawler_egg:             0
 
   Disassembler:
-    id:      1048
     species: unclassified
     attributes:
       combat:
@@ -402,7 +387,6 @@ templates:
         type: [scripted]
 
   Div-e_Sepid:
-    id:      1053
     species: imp
     type:    [notorious]
     skills:
@@ -445,7 +429,6 @@ templates:
           one_of: [ravagers_seal_feet, orison_seal_feet, navarchs_seal_feet, charis_seal_feet]
 
   Durinn:
-    id:      1140
     species: warden
     type:    [notorious]
     spells:
@@ -517,7 +500,6 @@ templates:
           item:   card_of_wieldance
 
   Dvalinn:
-    id:      1148
     species: warden
     type:    [notorious]
     spells:
@@ -579,7 +561,6 @@ templates:
           one_of: [ferine_seal_feet, callers_seal_feet, navarchs_seal_feet, cirque_seal_feet]
 
   Earth_Mover:
-    id:         1162
     species:    acrolith
     skill_list: wulgaru
     attributes:
@@ -596,7 +577,6 @@ templates:
         type: [scripted]
 
   Edifier:
-    id:         1176
     species:    chariot
     type:       [notorious]
     skill_list: chariot
@@ -632,7 +612,6 @@ templates:
         type: [scripted]
 
   Ephemeral_Amoeban:
-    id:         1243
     species:    amoeban
     spell_list: beastmen_blm
     skill_list: amoeban
@@ -663,7 +642,6 @@ templates:
         amoeban_pseudopod: 0
 
   Ephemeral_Murex:
-    id:         1246
     species:    murex
     spell_list: beastmen_blm
     skill_list: murex
@@ -694,7 +672,6 @@ templates:
         murex_spicule: 0
 
   Fulmotondro:
-    id:         1436
     species:    ramuh
     type:       [notorious]
     spell_list: beastmen_blm
@@ -715,7 +692,6 @@ templates:
         type: [scripted]
 
   Gnawtooth_Gary:
-    id:         1629
     species:    rabbit
     type:       [notorious]
     skill_list: rabbit
@@ -743,7 +719,6 @@ templates:
           one_of: [goetia_seal_feet, cirque_seal_feet, callers_seal_feet, aoidos_seal_feet]
 
   Gruesome_Gargouille:
-    id:         1828
     species:    gargouille
     skill_list: gargoyle_1
     attributes:
@@ -778,7 +753,6 @@ templates:
         gargouille_eye:   0
 
   Hanuman:
-    id:      1890
     species: opo_opo
     type:    [notorious]
     spells:  [aeroga_iii, sleepga_ii, silencega, graviga]
@@ -813,7 +787,6 @@ templates:
           one_of: [tantra_seal_feet, aoidos_seal_feet, lancers_seal_feet, savants_seal_feet]
 
   Helter-skelter:
-    id:         1929
     species:    djinn
     skill_list: djinn
     attributes:
@@ -841,7 +814,6 @@ templates:
         pinch_of_bomb_ash: 0
 
   Hmzdei:
-    id:         1964
     species:    zdei
     skill_list: zdei
     attributes:
@@ -858,7 +830,6 @@ templates:
         type: [scripted]
 
   Hrosshvalur:
-    id:      1998
     species: pugil
     type:    [notorious]
     spells:  [waterja]
@@ -889,7 +860,6 @@ templates:
           one_of: [ferine_seal_feet, sylvan_seal_feet, callers_seal_feet, mavi_seal_feet]
 
   Iktomi:
-    id:         2056
     species:    spider
     type:       [notorious]
     skill_list: spider
@@ -916,7 +886,6 @@ templates:
           one_of: [estoqueurs_seal_feet, raiders_seal_feet, creed_seal_feet, unkai_seal_feet]
 
   Iku-Turso:
-    id:      2057
     species: sea_monk
     type:    [notorious]
     spells:  [water_v, waterga_iv, waterja]
@@ -946,7 +915,6 @@ templates:
           one_of: [tantra_seal_feet, iga_seal_feet, raiders_seal_feet, charis_seal_feet]
 
   Immobilizer:
-    id:         2061
     species:    chariot
     skill_list: chariot
     attributes:
@@ -961,7 +929,6 @@ templates:
         type: [scripted]
 
   Ironclad_Executioner:
-    id:         2092
     species:    iron_giant
     type:       [notorious]
     skill_list: iron_giant
@@ -995,7 +962,6 @@ templates:
           item:   coin_of_wieldance
 
   Jasconius:
-    id:         2142
     species:    sea_monk
     skill_list: sea_monk
     attributes:
@@ -1026,7 +992,6 @@ templates:
         seashell: 0
 
   Kadraeth_the_Hatespawn:
-    id:      2178
     species: soulflayer
     type:    [notorious]
     spells:  [thundaga_iv, stun]
@@ -1059,7 +1024,6 @@ templates:
           one_of: [creed_seal_feet, aoidos_seal_feet, sylvan_seal_feet, mavi_seal_feet]
 
   Karkadann:
-    id:      2194
     species: monoceros
     type:    [notorious]
     spells:  [thundaga_iv]
@@ -1093,7 +1057,6 @@ templates:
           item:   ambushers_hose
 
   Ketea:
-    id:         2212
     species:    hpemde
     type:       [notorious]
     spell_list: beastmen_blm
@@ -1124,7 +1087,6 @@ templates:
           item:   jewel_of_ardor
 
   Khalkotaur:
-    id:      2218
     species: taurus
     type:    [notorious]
     skills:
@@ -1160,7 +1122,6 @@ templates:
           one_of: [ravagers_seal_feet, bale_seal_feet, unkai_seal_feet, lancers_seal_feet]
 
   Lord_Varney:
-    id:      2440
     species: vampyr
     type:    [notorious]
     spells:  [blink, haste, aero_iv, aero_v, aeroga_iv, silencega, graviga]
@@ -1192,7 +1153,6 @@ templates:
           one_of: [bale_seal_feet, goetia_seal_feet, iga_seal_feet, cirque_seal_feet]
 
   Morose_Marid:
-    id:         2749
     species:    marid
     skill_list: marid_1
     attributes:
@@ -1219,7 +1179,6 @@ templates:
         marid_hide: 0
 
   Oppressor:
-    id:         2991
     species:    chariot
     skill_list: chariot
     attributes:
@@ -1236,7 +1195,6 @@ templates:
         type: [scripted]
 
   Overseer:
-    id:      3077
     species: iron_giant
     type:    [notorious]
     attributes:
@@ -1253,7 +1211,6 @@ templates:
         type: [scripted]
 
   Pascerpot:
-    id:         3101
     species:    crawler
     type:       [notorious]
     spells:     [holy, holy_ii, banishga_iii, paralyze, silence, paralyga, slowga, silencega]
@@ -1274,7 +1231,6 @@ templates:
         type: [scripted]
 
   Peapuk:
-    id:         3110
     species:    puk
     skill_list: puk
     attributes:
@@ -1306,7 +1262,6 @@ templates:
         puk_egg:               0
 
   Pneumaflayer:
-    id:         3161
     species:    soulflayer
     spell_list: undead
     skill_list: soulflayer
@@ -1340,7 +1295,6 @@ templates:
         soulflayer_robe:  0
 
   Qiqirn_Bewitcher:
-    id:         3247
     species:    qiqirn
     spell_list: beastmen_rdm
     skill_list: qiqirn
@@ -1361,7 +1315,6 @@ templates:
         type: [scripted]
 
   Qiqirn_Trapper:
-    id:         3266
     species:    qiqirn
     skill_list: qiqirn
     attributes:
@@ -1378,7 +1331,6 @@ templates:
         type: [scripted]
 
   Quasimodo:
-    id:      3278
     species: gargouille
     type:    [notorious]
     skills:
@@ -1410,7 +1362,6 @@ templates:
           one_of: [orison_seal_feet, goetia_seal_feet, estoqueurs_seal_feet, savants_seal_feet]
 
   Rakshas:
-    id:      3314
     species: tiger
     type:    [notorious]
     spells:  [firaga_iii, stonega_iii, break, addle, slowga]
@@ -1442,7 +1393,6 @@ templates:
           item:   fetter_lance
 
   Ravager_Chariot:
-    id:         3329
     species:    chariot
     type:       [notorious]
     skill_list: chariot
@@ -1478,7 +1428,6 @@ templates:
         type: [scripted]
 
   River_Murex:
-    id:         3372
     species:    murex
     spell_list: beastmen_blm
     skill_list: murex
@@ -1509,7 +1458,6 @@ templates:
         murex_spicule: 0
 
   Russet_Rarab:
-    id:         3417
     species:    rabbit
     skill_list: rabbit
     attributes:
@@ -1538,7 +1486,6 @@ templates:
         slice_of_hare_meat: 0
 
   Scrutinizer:
-    id:      3508
     species: spheroid
     type:    [notorious]
     attributes:
@@ -1554,7 +1501,6 @@ templates:
         type: [scripted]
 
   Scythemaw_Jagil:
-    id:         3513
     species:    pugil
     skill_list: jagil
     attributes:
@@ -1573,7 +1519,6 @@ templates:
         type: [scripted]
 
   Sedna:
-    id:      3528
     species: ruszor
     type:    [notorious]
     spells:  [aquaveil, water_v, waterga_iv, flood, dispelga, waterja]
@@ -1617,7 +1562,6 @@ templates:
           item:   card_of_ardor
 
   Seps:
-    id:      3547
     species: puk
     type:    [notorious]
     skills:
@@ -1652,7 +1596,6 @@ templates:
           one_of: [estoqueurs_seal_feet, ferine_seal_feet, sylvan_seal_feet, savants_seal_feet]
 
   Shewriwhile:
-    id:         3594
     species:    corpselight
     spell_list: beastmen_blm
     skill_list: pandemonium_lamp
@@ -1677,7 +1620,6 @@ templates:
           item:   dented_skull
 
   Sippoy:
-    id:         3632
     species:    pawn
     type:       [notorious]
     spell_list: sippoy_hp_50to100
@@ -1724,7 +1666,6 @@ templates:
           item:   veloce_zuchetto
 
   Slaughterous_Smilodon:
-    id:         3665
     species:    tiger
     skill_list: tiger
     attributes:
@@ -1755,7 +1696,6 @@ templates:
         smilodon_liver: 0
 
   Slough_Bats:
-    id:         3673
     species:    flock_bat
     skill_list: bats
     attributes:
@@ -1788,7 +1728,6 @@ templates:
         bat_wing: 0
 
   Speltercap:
-    id:         3726
     species:    funguar
     skill_list: funguar
     attributes:
@@ -1820,7 +1759,6 @@ templates:
         agaricus_mushroom: 0
 
   Spitting_Spider:
-    id:         3735
     species:    spider
     skill_list: spider
     attributes:
@@ -1849,7 +1787,6 @@ templates:
         spider_web:              0
 
   Stream_Amoeban:
-    id:         3786
     species:    amoeban
     spell_list: beastmen_blm
     skill_list: amoeban
@@ -1879,7 +1816,6 @@ templates:
         amoeban_pseudopod: 0
 
   Sturdy_Pyxis:
-    id:      3798
     species: mimic
     attributes:
       combat:
@@ -1897,7 +1833,6 @@ templates:
         type: [scripted]
 
   Sturdy_Pyxis_Small:
-    id:           7102
     display_name: Sturdy_Pyxis
     species:      mimic
     attributes:
@@ -1915,7 +1850,6 @@ templates:
         type: [scripted]
 
   Surveyor:
-    id:         3813
     species:    spheroid
     skill_list: spheroid
     attributes:
@@ -1934,7 +1868,6 @@ templates:
         type: [scripted]
 
   Surveyor_Small:
-    id:           7101
     display_name: Surveyor
     species:      spheroid
     skill_list:   spheroid
@@ -1953,7 +1886,6 @@ templates:
         type: [scripted]
 
   Vigilant_Gear:
-    id:         4229
     species:    gear
     type:       [notorious]
     skill_list: gear
@@ -1971,7 +1903,6 @@ templates:
         type: [scripted]
 
   Vigilant_Gears:
-    id:         4230
     species:    triple_gear
     type:       [notorious]
     skill_list: gear
@@ -1990,7 +1921,6 @@ templates:
         type: [scripted]
 
   Vuzdei:
-    id:         4268
     species:    zdei
     skill_list: zdei
     attributes:
@@ -2007,7 +1937,6 @@ templates:
         type: [scripted]
 
   Wily_Opo-opo:
-    id:         4347
     species:    opo_opo
     skill_list: opo_opo
     attributes:
@@ -2040,7 +1969,6 @@ templates:
         bunch_of_pamamas: 0
 
   Xan:
-    id:         4392
     species:    ladybug
     type:       [notorious]
     spell_list: beastmen_blm

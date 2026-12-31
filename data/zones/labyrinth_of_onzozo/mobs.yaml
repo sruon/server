@@ -3,7 +3,6 @@
 templates:
 
   Air_Elemental:
-    id:         71
     species:    air_elemental
     spell_list: elemental_air
     attributes:
@@ -35,7 +34,6 @@ templates:
           item:   wind_cluster
 
   Babaulas:
-    id:         6542
     species:    skeleton
     skill_list: skeleton
     attributes:
@@ -67,7 +65,6 @@ templates:
     content: abyssea
 
   Boribaba:
-    id:         6538
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -101,7 +98,6 @@ templates:
     content: abyssea
 
   Cockatrice:
-    id:         758
     species:    cockatrice
     skill_list: cockatrice
     attributes:
@@ -131,7 +127,6 @@ templates:
         giant_bird_feather: 0
 
   Flying_Manta:
-    id:         1373
     species:    sea_monk
     skill_list: sea_monk
     attributes:
@@ -164,7 +159,6 @@ templates:
         seashell: 0
 
   Goblin_Alchemist:
-    id:         1634
     species:    goblin
     spell_list: beastmen_whm
     skill_list: goblin
@@ -208,7 +202,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Bandit:
-    id:         1637
     species:    goblin
     skill_list: goblin
     attributes:
@@ -243,7 +236,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Bouncer:
-    id:         1641
     species:    goblin
     skill_list: goblin
     attributes:
@@ -281,7 +273,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Enchanter:
-    id:         1654
     species:    goblin
     spell_list: beastmen_rdm
     skill_list: goblin
@@ -327,7 +318,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Hunter:
-    id:         1677
     species:    goblin
     skill_list: goblin
     attributes:
@@ -366,7 +356,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Mercenary:
-    id:         1687
     species:    armored_goblin
     skill_list: goblin
     attributes:
@@ -400,7 +389,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Miner:
-    id:         1689
     species:    goblin
     skill_list: goblin
     attributes:
@@ -437,7 +425,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Poacher:
-    id:         1701
     species:    goblin
     skill_list: goblin
     attributes:
@@ -474,7 +461,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Reaper:
-    id:         1705
     species:    armored_goblin
     spell_list: beastmen_drk
     skill_list: goblin
@@ -512,7 +498,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Robber:
-    id:         1709
     species:    goblin
     skill_list: goblin
     attributes:
@@ -549,7 +534,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Shepherd:
-    id:         1711
     species:    goblin
     skill_list: goblin
     attributes:
@@ -586,7 +570,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Trader:
-    id:         1741
     species:    goblin
     skill_list: goblin
     attributes:
@@ -625,7 +608,6 @@ templates:
         goblin_mushpot:            0
 
   Goblins_Leech:
-    id:         1728
     species:    leech
     skill_list: leech_1
     attributes:
@@ -644,7 +626,6 @@ templates:
         type: [scripted]
 
   Hellion:
-    id:         1920
     species:    doomed
     type:       [notorious]
     skill_list: doomed
@@ -679,7 +660,6 @@ templates:
           item:   revival_tree_root
 
   Labyrinth_Leech:
-    id:         2310
     species:    leech
     skill_list: leech_1
     attributes:
@@ -714,7 +694,6 @@ templates:
         vial_of_bird_blood:     0
 
   Labyrinth_Manticore:
-    id:         2312
     species:    manticore
     skill_list: manticore
     attributes:
@@ -744,7 +723,6 @@ templates:
         lock_of_manticore_hair: 0
 
   Lord_of_Onzozo:
-    id:         2439
     species:    sea_monk
     type:       [notorious]
     spell_list: lord_of_onzozo
@@ -781,7 +759,6 @@ templates:
           item:   octave_club
 
   Megapod_Megalops:
-    id:         2612
     species:    crab
     type:       [notorious]
     skill_list: crab_3
@@ -804,7 +781,6 @@ templates:
         hp: 9800
 
   Mushussu_LO:
-    id:         2775
     species:    scorpion
     skill_list: scorpion
     attributes:
@@ -835,7 +811,6 @@ templates:
         scorpion_claw:  0
 
   Mysticmaker_Profblix:
-    id:         2790
     species:    goblin
     type:       [notorious]
     spell_list: beastmen_blm
@@ -876,7 +851,6 @@ templates:
             scroll_of_burst:        10
 
   Narasimha:
-    id:         2809
     species:    manticore
     type:       [notorious]
     skill_list: manticore
@@ -923,7 +897,6 @@ templates:
           item:   lock_of_manticore_hair
 
   Ose:
-    id:         3063
     species:    coeurl
     type:       [notorious]
     skill_list: coeurl
@@ -957,7 +930,6 @@ templates:
           item:   assault_jerkin
 
   Peg_Powler:
-    id:         3113
     species:    sea_monk
     type:       [notorious]
     skill_list: sea_monk
@@ -989,7 +961,6 @@ templates:
           item:   pearl
 
   Soulstealer_Skullnix:
-    id:         3706
     species:    goblin
     type:       [notorious]
     skill_list: goblin
@@ -1024,7 +995,6 @@ templates:
           item:   kard
 
   Tainted_Flesh_LoO:
-    id:         3835
     species:    doomed
     skill_list: doomed
     attributes:
@@ -1050,7 +1020,6 @@ templates:
         undead_skin: 0
 
   Torama:
-    id:         3976
     species:    coeurl
     skill_list: coeurl
     attributes:
@@ -1081,7 +1050,6 @@ templates:
         slice_of_coeurl_meat: 0
 
   Ubume:
-    id:         4074
     species:    roc
     type:       [notorious]
     spell_list: default_no_buff
@@ -1104,7 +1072,6 @@ templates:
         hp: 5600
 
   Voso:
-    id:         6907
     species:    coeurl
     type:       [notorious]
     skill_list: coeurl
@@ -1125,7 +1092,6 @@ templates:
         type: [scripted]
 
   Water_Elemental:
-    id:         4309
     species:    water_elemental
     spell_list: elemental_water
     attributes:
@@ -1157,7 +1123,6 @@ templates:
           item:   water_cluster
 
   Wyvern:
-    id:         4389
     species:    wyvern
     skill_list: wyvern
     attributes:

@@ -3,7 +3,6 @@
 templates:
 
   Apex_Eft:
-    id:         5397
     species:    eft
     skill_list: eft
     attributes:
@@ -20,7 +19,6 @@ templates:
         respawn: 180
 
   Apex_Eruca:
-    id:         5398
     species:    eruca
     skill_list: eruca_1
     attributes:
@@ -42,7 +40,6 @@ templates:
         respawn: 180
 
   Apex_Matamata:
-    id:      5396
     species: matamata
     attributes:
       combat:
@@ -60,7 +57,6 @@ templates:
         respawn: 180
 
   Apex_Raptor:
-    id:         5395
     species:    raptor
     skill_list: raptor_1
     attributes:
@@ -81,7 +77,6 @@ templates:
         respawn: 180
 
   Blustering_Twitherym:
-    id:         4922
     species:    twitherym
     skill_list: twitherym
     attributes:
@@ -100,7 +95,6 @@ templates:
         respawn: 300
 
   Cave_Panopt:
-    id:         5082
     species:    panopt
     spell_list: worm
     skill_list: raptor_2
@@ -124,7 +118,6 @@ templates:
         mp: 999
 
   Conflagrant_Eruca:
-    id:         5088
     species:    eruca
     type:       [notorious]
     spell_list: beastmen_blm
@@ -144,7 +137,6 @@ templates:
         respawn: 300
 
   Consecrated_Baelfyr:
-    id:         4818
     species:    baelfyr
     spell_list: beastmen_rdm
     attributes:
@@ -165,7 +157,6 @@ templates:
         mp: 9999
 
   Crestfallen_Baelfyr:
-    id:         4920
     species:    baelfyr
     spell_list: beastmen_rdm
     attributes:
@@ -185,7 +176,6 @@ templates:
         mp: 9999
 
   Cthonic_Chapuli_MG:
-    id:         6311
     species:    chapuli
     skill_list: chapuli
     attributes:
@@ -203,7 +193,6 @@ templates:
         respawn: 300
 
   Disturbed_Matamata:
-    id:      5086
     species: matamata
     attributes:
       combat:
@@ -221,7 +210,6 @@ templates:
         respawn: 300
 
   Dullahan_generic:
-    id:         5250
     species:    dullahan
     skill_list: dullahan
     attributes:
@@ -240,7 +228,6 @@ templates:
         respawn: 300
 
   Erupting_Geyser:
-    id:         5090
     species:    unclassified
     type:       [notorious]
     skill_list: geyser
@@ -260,7 +247,6 @@ templates:
         respawn: 300
 
   Erythemic_Eft:
-    id:         5087
     species:    eft
     skill_list: eft
     attributes:
@@ -276,7 +262,6 @@ templates:
         respawn: 300
 
   Ferocious_Funguar:
-    id:         5063
     species:    funguar
     skill_list: funguar
     attributes:
@@ -295,7 +280,6 @@ templates:
         respawn: 300
 
   Gelatinous_Clot:
-    id:      6805
     species: clot
     attributes:
       combat:
@@ -312,7 +296,6 @@ templates:
         respawn: 300
 
   Gleeful_Ungeweder:
-    id:         5092
     species:    ungeweder
     spell_list: elemental_fire
     attributes:
@@ -333,7 +316,6 @@ templates:
         type:    [weather]
 
   Groundstomp_Matamata:
-    id:      4892
     species: matamata
     attributes:
       combat:
@@ -351,7 +333,6 @@ templates:
         respawn: 300
 
   Highwing_Chapuli:
-    id:         4921
     species:    chapuli
     skill_list: chapuli
     attributes:
@@ -370,7 +351,6 @@ templates:
         respawn: 300
 
   Incandescent_Baelfyr:
-    id:         5473
     species:    baelfyr
     type:       [notorious]
     spell_list: beastmen_rdm
@@ -394,7 +374,6 @@ templates:
         mp: 9999
 
   Knotted_Root_SG_MG:
-    id:           6709
     display_name: Knotted_Root
     species:      unclassified
     type:         [event]
@@ -412,7 +391,6 @@ templates:
         type: [scripted]
 
   Liquidbone_Leech:
-    id:         6405
     species:    leech
     type:       [notorious]
     skill_list: leech_1
@@ -429,7 +407,6 @@ templates:
         respawn: 300
 
   Menacing_Mantis:
-    id:         4924
     species:    red_mantid
     skill_list: mantis
     attributes:
@@ -449,7 +426,6 @@ templates:
         respawn: 300
 
   Murkmoan_Umbril:
-    id:         6705
     species:    umbril
     type:       [notorious]
     skill_list: umbril
@@ -479,7 +455,6 @@ templates:
         mp: 9999
 
   Nachtschatten:
-    id:         5084
     species:    korrigan
     skill_list: mandragora
     attributes:
@@ -500,7 +475,6 @@ templates:
         respawn: 300
 
   Pepper_Hare:
-    id:         5089
     species:    rabbit
     skill_list: rabbit
     attributes:
@@ -519,7 +493,6 @@ templates:
         respawn: 300
 
   Praying_Chapuli:
-    id:         6804
     species:    chapuli
     skill_list: chapuli
     attributes:
@@ -538,7 +511,6 @@ templates:
         respawn: 300
 
   Pungent_Fungus:
-    id:      5060
     species: funguar
     type:    [notorious]
     attributes:
@@ -558,7 +530,6 @@ templates:
         respawn: 300
 
   Rank_Eft:
-    id:         6803
     species:    eft
     skill_list: eft
     attributes:
@@ -574,7 +545,6 @@ templates:
         respawn: 300
 
   Repugnant_Twitherym:
-    id:         5083
     species:    twitherym
     skill_list: twitherym
     attributes:
@@ -593,7 +563,6 @@ templates:
         respawn: 300
 
   Ruby_Raptor:
-    id:         5085
     species:    ruby_raptors
     skill_list: raptor_1
     attributes:
@@ -614,7 +583,6 @@ templates:
         type: [scripted]
 
   Ruby_Raptor_Small:
-    id:           7285
     display_name: Ruby_Raptor
     species:      ruby_raptors
     skill_list:   raptor_1
@@ -635,7 +603,6 @@ templates:
         type: [scripted]
 
   Scoriaceous_Clot:
-    id:         5091
     species:    clot
     skill_list: clot
     attributes:
@@ -653,7 +620,6 @@ templates:
         type: [scripted]
 
   Skittish_Matamata:
-    id:      4766
     species: matamata
     attributes:
       combat:
@@ -672,7 +638,6 @@ templates:
         type: [scripted]
 
   Splotched_Acuex:
-    id:         5211
     species:    acuex
     skill_list: bloated_acuex
     attributes:
@@ -691,7 +656,6 @@ templates:
         respawn: 300
 
   Staumarth:
-    id:         4817
     species:    gefyrst
     type:       [notorious]
     spell_list: elemental_ice
@@ -714,7 +678,6 @@ templates:
         mp: 9999
 
   Steelclaw_Raptor:
-    id:         5645
     species:    ruby_raptors
     skill_list: raptor_1
     attributes:
@@ -734,7 +697,6 @@ templates:
         respawn: 300
 
   Thirsting_Obdella:
-    id:         4923
     species:    leech
     skill_list: leech_1
     attributes:
@@ -754,7 +716,6 @@ templates:
         respawn: 300
 
   Writhing_Obdella:
-    id:         4891
     species:    leech
     skill_list: leech_1
     attributes:

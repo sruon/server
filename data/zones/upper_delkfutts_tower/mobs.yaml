@@ -3,7 +3,6 @@
 templates:
 
   Alkyoneus:
-    id:         87
     species:    gigas
     type:       [notorious]
     skill_list: gigas_unarmed_lightning
@@ -37,7 +36,6 @@ templates:
           item:   alkyoneuss_bracelets
 
   Autarch:
-    id:      5428
     species: doll
     type:    [notorious]
     attributes:
@@ -65,7 +63,6 @@ templates:
     content: wotg
 
   Demonic_Doll:
-    id:         974
     species:    doll
     skill_list: doll_3
     attributes:
@@ -91,7 +88,6 @@ templates:
           item:   vial_of_mercury
 
   Dire_Bat_UDT_TC_SSG:
-    id:         6456
     species:    bat
     skill_list: bat
     attributes:
@@ -124,7 +120,6 @@ templates:
         bat_wing: 0
 
   Enkelados:
-    id:         1233
     species:    gigas
     type:       [notorious]
     skill_list: gigas_armed_lightning
@@ -159,7 +154,6 @@ templates:
           item:   enkeladoss_bracelets
 
   Gigas_Bonecutter:
-    id:         1552
     species:    gigas
     skill_list: gigas_armed_lightning
     attributes:
@@ -187,7 +181,6 @@ templates:
         square_of_wool_cloth: 0
 
   Gigas_Spirekeeper:
-    id:         1585
     species:    gigas
     skill_list: gigas_armed_lightning
     attributes:
@@ -214,7 +207,6 @@ templates:
         square_of_wool_cloth: 0
 
   Gigas_Stonemason:
-    id:         1588
     species:    gigas
     skill_list: gigas_unarmed_lightning
     attributes:
@@ -242,7 +234,6 @@ templates:
         square_of_wool_cloth: 0
 
   Gigas_Torturer:
-    id:         1595
     species:    gigas
     skill_list: gigas_unarmed_lightning
     attributes:
@@ -271,7 +262,6 @@ templates:
         square_of_wool_cloth: 0
 
   Gigass_Bat:
-    id:         1589
     species:    bat
     skill_list: bat
     attributes:
@@ -293,7 +283,6 @@ templates:
         hp: 1100
 
   Gigass_Bat_2:
-    id:           1589
     display_name: Gigass_Bat
     species:      bat
     skill_list:   bat
@@ -314,7 +303,6 @@ templates:
         type: [scripted]
 
   Gigass_Bats:
-    id:         1590
     species:    flock_bat
     skill_list: bats
     attributes:
@@ -335,7 +323,6 @@ templates:
         type: [scripted]
 
   Incubus_Bats_UDT:
-    id:         6427
     species:    flock_bat
     skill_list: bats
     attributes:
@@ -369,7 +356,6 @@ templates:
         bat_wing: 0
 
   Ixtab:
-    id:         2111
     species:    ghost
     type:       [notorious]
     spell_list: undead
@@ -400,7 +386,6 @@ templates:
           item:   square_of_cheviot_cloth
 
   Jotunn_Gatekeeper:
-    id:         2158
     species:    jotunn
     skill_list: gigas_armed_lightning
     attributes:
@@ -435,7 +420,6 @@ templates:
         square_of_wool_cloth: 0
 
   Jotunn_Hallkeeper:
-    id:         2159
     species:    jotunn
     skill_list: gigas_unarmed_lightning
     attributes:
@@ -472,7 +456,6 @@ templates:
         square_of_wool_cloth: 0
 
   Jotunn_Wallkeeper:
-    id:         2161
     species:    jotunn
     skill_list: gigas_armed_lightning
     attributes:
@@ -510,7 +493,6 @@ templates:
         square_of_wool_cloth: 0
 
   Jotunn_Wildkeeper:
-    id:         2162
     species:    jotunn
     skill_list: gigas_armed_lightning
     attributes:
@@ -546,7 +528,6 @@ templates:
         square_of_wool_cloth: 0
 
   Light_Elemental:
-    id:         2413
     species:    light_elemental
     spell_list: elemental_light
     attributes:
@@ -576,7 +557,6 @@ templates:
           item:   light_cluster
 
   Magic_Pot_UDT:
-    id:         6600
     species:    magic_pot
     spell_list: beastmen_rdm
     skill_list: magic_pot
@@ -614,7 +594,6 @@ templates:
         magic_pot_shard: 0
 
   Magic_Urn:
-    id:         2483
     species:    magic_pot
     spell_list: magicpot
     skill_list: magic_pot
@@ -646,7 +625,6 @@ templates:
         magic_pot_shard: 0
 
   Mimas:
-    id:         2663
     species:    gigas
     type:       [notorious]
     skill_list: gigas_unarmed_lightning
@@ -673,7 +651,6 @@ templates:
           item:   huge_moth_axe
 
   Pallas:
-    id:         3085
     species:    gigas
     type:       [notorious]
     skill_list: gigas_armed_lightning
@@ -708,7 +685,6 @@ templates:
           item:   pallass_bracelets
 
   Phasma_UDT:
-    id:         6510
     species:    ghost
     spell_list: undead
     skill_list: ghost
@@ -737,7 +713,6 @@ templates:
         square_of_cotton_cloth: 0
 
   Porphyrion:
-    id:         3188
     species:    gigas
     type:       [notorious]
     skill_list: gigas_unarmed_lightning
@@ -774,7 +749,6 @@ templates:
           item:   delkfutt_key
 
   Thunder_Elemental:
-    id:         3912
     species:    thunder_elemental
     spell_list: elemental_thunder
     attributes:

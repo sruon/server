@@ -3,7 +3,6 @@
 templates:
 
   Air_Elemental:
-    id:         71
     species:    air_elemental
     spell_list: elemental_air
     attributes:
@@ -35,7 +34,6 @@ templates:
           item:   wind_cluster
 
   Alsha:
-    id:         98
     species:    elvaan
     type:       [notorious]
     spell_list: beastmen_blm
@@ -59,7 +57,6 @@ templates:
         mp: 5000
 
   Atomic_Cluster:
-    id:         277
     species:    cluster
     skill_list: cluster_1
     attributes:
@@ -89,7 +86,6 @@ templates:
       steal: cluster_core
 
   Bigclaw_noaggro_MC:
-    id:           4814
     display_name: Bigclaw
     species:      crab
     skill_list:   crab_3
@@ -122,7 +118,6 @@ templates:
         crab_shell:              0
 
   Bloodswiller_Fly:
-    id:         6740
     species:    fly
     type:       [notorious]
     skill_list: fly_1
@@ -144,7 +139,6 @@ templates:
         type: [scripted]
 
   Bloody_Coffin:
-    id:      466
     species: crab
     type:    [notorious]
     # Bloody Coffin (RDM)
@@ -179,7 +173,6 @@ templates:
         hp: 3500
 
   Boggelmann:
-    id:         484
     species:    bugard
     type:       [notorious]
     spell_list: beastmen_drk
@@ -206,7 +199,6 @@ templates:
         base_damage_multiplier: 150
 
   Bugard:
-    id:         557
     species:    bugard
     skill_list: bugard
     attributes:
@@ -240,7 +232,6 @@ templates:
         bugard_tusk: 0
 
   Clipper_fished:
-    id:           6765
     display_name: Clipper
     species:      crab
     type:         [fished]
@@ -274,7 +265,6 @@ templates:
         crab_shell:              0
 
   Crimson_Knight_Crab:
-    id:         839
     species:    crab
     skill_list: crab_3
     attributes:
@@ -305,7 +295,6 @@ templates:
         crab_shell:              0
 
   Dark_Elemental:
-    id:         913
     species:    dark_elemental
     spell_list: elemental_dark
     attributes:
@@ -337,7 +326,6 @@ templates:
           item:   dark_cluster
 
   Death_Jacket_LM_MC:
-    id:         940
     species:    yellow_bee
     skill_list: bee
     attributes:
@@ -372,7 +360,6 @@ templates:
         pot_of_honey:  0
 
   Diatryma_MC:
-    id:           1035
     display_name: Diatryma
     species:      roc
     skill_list:   giant_bird
@@ -402,7 +389,6 @@ templates:
         giant_bird_feather: 0
 
   Fomor_Bard:
-    id:         1380
     species:    fomor
     spell_list: beastmen_brd
     skill_list: fomor_1
@@ -430,7 +416,6 @@ templates:
           item:   revival_tree_root
 
   Fomor_Black_Mage:
-    id:         1382
     species:    fomor
     spell_list: beastmen_blm
     skill_list: fomor_1
@@ -452,7 +437,6 @@ templates:
         type:    [at_night]
 
   Fomor_Dark_Knight:
-    id:         1383
     species:    fomor
     spell_list: beastmen_drk
     skill_list: fomor_1
@@ -474,7 +458,6 @@ templates:
         type:    [at_night]
 
   Fomor_Dragoon:
-    id:         1384
     species:    fomor
     skill_list: fomor_1
     attributes:
@@ -495,7 +478,6 @@ templates:
         type:    [at_night]
 
   Fomor_Monk:
-    id:         1385
     species:    fomor
     skill_list: fomor_1
     attributes:
@@ -517,7 +499,6 @@ templates:
         type:    [at_night]
 
   Fomor_Ninja:
-    id:         1386
     species:    fomor
     spell_list: beastmen_nin
     skill_list: fomor_1
@@ -539,7 +520,6 @@ templates:
         type:    [at_night]
 
   Fomor_Paladin:
-    id:         1387
     species:    fomor
     spell_list: beastmen_pld
     skill_list: fomor_1
@@ -567,7 +547,6 @@ templates:
           item:   revival_tree_root
 
   Fomor_Ranger:
-    id:         1388
     species:    fomor
     skill_list: fomor_1
     attributes:
@@ -588,7 +567,6 @@ templates:
         type:    [at_night]
 
   Fomor_Ranger_Large:
-    id:           7284
     display_name: Fomor_Ranger
     species:      fomor
     skill_list:   fomor_1
@@ -611,7 +589,6 @@ templates:
         type:    [at_night]
 
   Fomor_Red_Mage:
-    id:         1389
     species:    fomor
     spell_list: beastmen_rdm
     skill_list: fomor_1
@@ -639,7 +616,6 @@ templates:
           item:   revival_tree_root
 
   Fomor_Samurai:
-    id:         1390
     species:    fomor
     skill_list: fomor_1
     attributes:
@@ -660,7 +636,6 @@ templates:
         type:    [at_night]
 
   Fomor_Summoner:
-    id:         1391
     species:    fomor
     spells:     [fire_spirit, ice_spirit, air_spirit, earth_spirit, thunder_spirit]
     skill_list: fomor_1
@@ -686,7 +661,6 @@ templates:
           item:   revival_tree_root
 
   Fomor_Thief:
-    id:         1397
     species:    fomor
     skill_list: fomor_1
     attributes:
@@ -708,7 +682,6 @@ templates:
         type:    [at_night]
 
   Fomor_Warrior:
-    id:         1398
     species:    fomor
     skill_list: fomor_1
     attributes:
@@ -729,7 +702,6 @@ templates:
         type:    [at_night]
 
   Fomors_Elemental:
-    id:         1395
     species:    earth_elemental
     spell_list: beastmen_blm
     attributes:
@@ -750,7 +722,6 @@ templates:
         type: [scripted]
 
   Fomors_Wyvern:
-    id:         1396
     species:    blue_wyvern
     skill_list: mob_wyvern
     attributes:
@@ -770,7 +741,6 @@ templates:
         type: [scripted]
 
   Gigantobugard:
-    id:         1549
     species:    bugard
     skill_list: bugard
     attributes:
@@ -804,7 +774,6 @@ templates:
         bugard_tusk: 0
 
   Gigas_Braver:
-    id:         1553
     species:    gigas
     skill_list: gigas_armed_lightning
     attributes:
@@ -835,7 +804,6 @@ templates:
         square_of_wool_cloth: 0
 
   Gigas_Catapulter:
-    id:         1555
     species:    gigas
     skill_list: gigas_unarmed_lightning
     attributes:
@@ -869,7 +837,6 @@ templates:
         square_of_wool_cloth: 0
 
   Gigas_Martialist:
-    id:         1573
     species:    gigas
     skill_list: gigas_unarmed_lightning
     attributes:
@@ -902,7 +869,6 @@ templates:
         square_of_wool_cloth: 0
 
   Gigas_Warwolf:
-    id:         1599
     species:    gigas
     skill_list: gigas_armed_lightning
     attributes:
@@ -934,7 +900,6 @@ templates:
         square_of_wool_cloth: 0
 
   Gigass_Sheep:
-    id:         1592
     species:    sheep
     skill_list: sheep
     attributes:
@@ -954,7 +919,6 @@ templates:
         type: [scripted]
 
   Goaftrap:
-    id:      5877
     species: flytrap
     type:    [notorious]
     skills:
@@ -984,7 +948,6 @@ templates:
     content: wotg
 
   Gration:
-    id:         1792
     species:    gigas
     type:       [notorious]
     spell_list: default_buff
@@ -1011,7 +974,6 @@ templates:
         mp: 32000
 
   Greater_Pugil_fished:
-    id:           5868
     display_name: Greater_Pugil
     species:      pugil
     type:         [fished]
@@ -1037,7 +999,6 @@ templates:
         handful_of_fish_scales:  0
 
   Grindylow:
-    id:         1817
     species:    crab
     type:       [fished]
     skill_list: crab_3
@@ -1067,7 +1028,6 @@ templates:
         crab_shell:              0
 
   Makara:
-    id:         2491
     species:    pugil
     skill_list: pugil
     attributes:
@@ -1096,7 +1056,6 @@ templates:
         handful_of_fish_scales:  0
 
   Mantrap:
-    id:         2556
     species:    flytrap
     skill_list: flytrap
     attributes:
@@ -1121,7 +1080,6 @@ templates:
         flytrap_leaf: 0
 
   Mantrap_fished:
-    id:           5866
     display_name: Mantrap
     species:      flytrap
     type:         [fished]
@@ -1141,7 +1099,6 @@ templates:
         type: [scripted]
 
   Miner_Bee:
-    id:         2672
     species:    yellow_bee
     skill_list: bee
     attributes:
@@ -1176,7 +1133,6 @@ templates:
         pot_of_honey:  0
 
   Odqan:
-    id:         2945
     species:    cluster
     type:       [notorious]
     skill_list: cluster_1
@@ -1211,7 +1167,6 @@ templates:
           item:   bravos_subligar
 
   Okyupete:
-    id:         5773
     species:    roc
     type:       [notorious]
     skill_list: giant_bird
@@ -1242,7 +1197,6 @@ templates:
     content: wotg
 
   Orcish_Bowshooter_MC:
-    id:         6277
     species:    orc
     skill_list: orc
     attributes:
@@ -1274,7 +1228,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Footsoldier_MC:
-    id:         6279
     species:    orc
     skill_list: orc
     attributes:
@@ -1300,7 +1253,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Gladiator_MC:
-    id:         6281
     species:    orc
     skill_list: orc
     attributes:
@@ -1331,7 +1283,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Stonelauncher:
-    id:         3034
     species:    orcish_warmachine
     skill_list: orcish_warmachine
     attributes:
@@ -1359,7 +1310,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Trooper_MC:
-    id:         6283
     species:    orc
     spell_list: beastmen_pld
     skill_list: orc
@@ -1390,7 +1340,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Overgrown_Rose_MC:
-    id:           3112
     display_name: Overgrown_Rose
     species:      morbol
     skill_list:   morbol
@@ -1424,7 +1373,6 @@ templates:
       steal: malboro_vine
 
   Seaboard_Vulture:
-    id:         6028
     species:    bird
     skill_list: bird_expansion
     attributes:
@@ -1453,7 +1401,6 @@ templates:
     content: abyssea
 
   Tavnazian_Sheep:
-    id:         3854
     species:    sheep
     skill_list: sheep
     attributes:
@@ -1488,7 +1435,6 @@ templates:
         sheep_tooth: 0
 
   Thunder_Elemental:
-    id:         3912
     species:    thunder_elemental
     spell_list: elemental_thunder
     attributes:
@@ -1520,7 +1466,6 @@ templates:
           item:   lightning_cluster
 
   Tiyanak:
-    id:         6741
     species:    bat
     skill_list: bat
     attributes:
@@ -1540,7 +1485,6 @@ templates:
         type: [scripted]
 
   Tsui-Goab:
-    id:         6739
     species:    golden_mantid
     type:       [notorious]
     skill_list: mantis
@@ -1574,7 +1518,6 @@ templates:
         type: [scripted]
 
   Upyri:
-    id:         4105
     species:    bat
     type:       [notorious]
     skill_list: bat_cop
@@ -1608,7 +1551,6 @@ templates:
           item:   vampire_earring
 
   Vampire_Bat_Misareaux_Coast:
-    id:           7333
     display_name: Vampire_Bat
     species:      bat
     skill_list:   bat_cop
@@ -1639,7 +1581,6 @@ templates:
         bat_wing: 0
 
   Volatile_Cluster:
-    id:         6742
     species:    cluster
     type:       [notorious]
     skill_list: abyssic_cluster
@@ -1661,7 +1602,6 @@ templates:
         type: [scripted]
 
   Warder_Aglaia:
-    id:         4291
     species:    spheroid
     type:       [notorious, event]
     skill_list: cop_wardens
@@ -1685,7 +1625,6 @@ templates:
         hp: 5000
 
   Warder_Euphrosyne:
-    id:         4292
     species:    spheroid
     type:       [notorious, event]
     skill_list: cop_wardens
@@ -1709,7 +1648,6 @@ templates:
         hp: 5000
 
   Warder_Thalia:
-    id:         4293
     species:    spheroid
     type:       [notorious, event]
     skill_list: cop_wardens
@@ -1733,7 +1671,6 @@ templates:
         hp: 5000
 
   Wingrats_Misareaux_Coast:
-    id:           7344
     display_name: Wingrats
     species:      flock_bat
     skill_list:   bats_cop
@@ -1765,7 +1702,6 @@ templates:
         bat_wing: 0
 
   Ziphius:
-    id:         4505
     species:    pugil
     type:       [notorious]
     skill_list: pugil

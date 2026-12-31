@@ -3,7 +3,6 @@
 templates:
 
   Agloolik:
-    id:         62
     species:    snoll
     skill_list: snoll
     attributes:
@@ -26,7 +25,6 @@ templates:
           item:   snoll_arm
 
   Akselloak:
-    id:         79
     species:    snoll
     skill_list: snoll
     attributes:
@@ -49,7 +47,6 @@ templates:
           item:   snoll_arm
 
   Black_Coney:
-    id:         434
     species:    rabbit
     type:       [notorious]
     skill_list: snow_rabbit
@@ -81,7 +78,6 @@ templates:
           item:   frost_turnip
 
   Bonnacon:
-    id:         500
     species:    buffalo
     type:       [notorious]
     skill_list: buffalo
@@ -115,7 +111,6 @@ templates:
           item:   cure_clogs
 
   Brontotaur:
-    id:         537
     species:    taurus
     skill_list: tauri
     attributes:
@@ -146,7 +141,6 @@ templates:
           item:   taurus_wing
 
   Buffalo:
-    id:         553
     species:    buffalo
     skill_list: buffalo
     attributes:
@@ -178,7 +172,6 @@ templates:
         slice_of_buffalo_meat: 0
 
   Camahueto:
-    id:         6813
     species:    buffalo
     type:       [notorious]
     skill_list: buffalo
@@ -199,7 +192,6 @@ templates:
         type: [scripted]
 
   Cwn_Annwn:
-    id:         875
     species:    hound
     skill_list: hound_2
     attributes:
@@ -227,7 +219,6 @@ templates:
           item:   revival_tree_root
 
   Demons_Elemental:
-    id:         994
     species:    dark_elemental
     spell_list: beastmen_drk
     attributes:
@@ -248,7 +239,6 @@ templates:
         type: [scripted]
 
   Doom_Mage:
-    id:         1083
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -280,7 +270,6 @@ templates:
         bone_chip: 0
 
   Doom_Soldier:
-    id:         1085
     species:    skeleton
     spell_list: beastmen_drk
     skill_list: skeleton
@@ -314,7 +303,6 @@ templates:
         bone_chip: 0
 
   Dread_Demon_UR:
-    id:         1115
     species:    kindred
     spell_list: beastmen_blm
     skill_list: kindred_1
@@ -357,7 +345,6 @@ templates:
         demon_skull: 0
 
   Esbat:
-    id:         1257
     species:    bat
     skill_list: bat_cop
     attributes:
@@ -389,7 +376,6 @@ templates:
         bat_wing: 0
 
   Fachan:
-    id:         1278
     species:    ahriman
     spell_list: ahriman
     skill_list: ahriman
@@ -422,7 +408,6 @@ templates:
         ahriman_wing:            0
 
   Father_Frost:
-    id:         1303
     species:    snoll
     type:       [notorious]
     skill_list: snoll
@@ -451,7 +436,6 @@ templates:
           item:   purgatory_collar
 
   Frost_Flambeau:
-    id:         6096
     species:    snoll
     type:       [notorious]
     spells:     [blizzaga_ii]
@@ -484,7 +468,6 @@ templates:
     content: wotg
 
   Geush_Urvan:
-    id:         1507
     species:    buffalo
     type:       [notorious]
     spell_list: default_no_buff
@@ -517,7 +500,6 @@ templates:
           item:   toreadors_cape
 
   Giant_Buffalo:
-    id:         1525
     species:    buffalo
     skill_list: buffalo
     attributes:
@@ -552,7 +534,6 @@ templates:
         slice_of_buffalo_meat: 0
 
   Glacier_Eater:
-    id:         1618
     species:    worm
     roam:       [worm]
     spell_list: worm
@@ -588,7 +569,6 @@ templates:
         chunk_of_zinc_ore:   0
 
   Gore_Demon_UR:
-    id:         1767
     species:    kindred
     skill_list: kindred_1
     attributes:
@@ -619,7 +599,6 @@ templates:
         demon_skull: 0
 
   Ice_Elemental:
-    id:         2043
     species:    ice_elemental
     spell_list: elemental_ice
     attributes:
@@ -651,7 +630,6 @@ templates:
           item:   ice_cluster
 
   Isarukitsck:
-    id:         6811
     species:    apkallu
     type:       [notorious]
     skill_list: apkallu
@@ -676,7 +654,6 @@ templates:
         type: [scripted]
 
   Jormungand:
-    id:         2156
     species:    blue_wyrm
     type:       [notorious]
     spells:     [blizzaga_iii, ice_spikes, paralyga, bindga]
@@ -729,7 +706,6 @@ templates:
           one_of: [adaman_ingot, damascus_ingot, divine_log, square_of_damascene_cloth, spool_of_malboro_fiber, behemoth_hide, vial_of_black_beetle_blood, piece_of_oxblood, lock_of_sirens_hair]
 
   Judicator_Demon_UR:
-    id:         2164
     species:    kindred
     spell_list: beastmen_drk
     skill_list: kindred_1
@@ -764,7 +740,6 @@ templates:
         demon_skull: 0
 
   Kindred_Black_Mage_UR:
-    id:         6617
     species:    kindred
     spell_list: beastmen_blm
     skill_list: kindred_2
@@ -800,7 +775,6 @@ templates:
         demon_skull: 0
 
   Kindred_Dark_Knight_UR:
-    id:         6619
     species:    kindred
     spell_list: beastmen_drk
     skill_list: kindred_2
@@ -833,7 +807,6 @@ templates:
         demon_skull: 0
 
   Kindred_Summoner_UR:
-    id:         6628
     species:    kindred
     spell_list: kindred_smn
     skill_list: kindred_2
@@ -869,7 +842,6 @@ templates:
         demon_skull: 0
 
   Kindred_Warrior_UR:
-    id:         6631
     species:    kindred
     skill_list: kindred_2
     attributes:
@@ -900,7 +872,6 @@ templates:
         demon_skull: 0
 
   King_Buffalo:
-    id:         2256
     species:    buffalo
     skill_list: buffalo
     attributes:
@@ -935,7 +906,6 @@ templates:
         slice_of_buffalo_meat: 0
 
   Little_Wingman:
-    id:         6812
     species:    apkallu
     type:       [notorious]
     skill_list: apkallu
@@ -958,7 +928,6 @@ templates:
         type: [scripted]
 
   Magnotaur:
-    id:      5861
     species: taurus
     type:    [notorious]
     skills:
@@ -996,7 +965,6 @@ templates:
     content: wotg
 
   Mindgazer:
-    id:         2669
     species:    hecteye
     spell_list: hecteyes
     skill_list: hecteyes_expansion
@@ -1026,7 +994,6 @@ templates:
         hecteyes_eye: 0
 
   Molech:
-    id:         2721
     species:    taurus
     skill_list: tauri
     attributes:
@@ -1057,7 +1024,6 @@ templates:
           item:   taurus_wing
 
   Morozko:
-    id:         2750
     species:    snoll
     skill_list: snoll
     attributes:
@@ -1080,7 +1046,6 @@ templates:
           item:   snoll_arm
 
   Mountain_Worm:
-    id:         2761
     species:    worm
     roam:       [worm]
     spell_list: worm
@@ -1115,7 +1080,6 @@ templates:
         chunk_of_zinc_ore:   0
 
   Mountain_Worm_NM:
-    id:      6095
     species: worm
     type:    [notorious]
     roam:    [worm]
@@ -1152,7 +1116,6 @@ templates:
           item:   chunk_of_zincite
 
   Nightmare_Bats_Uleguerand_Range:
-    id:           7353
     display_name: Nightmare_Bats
     species:      flock_bat
     skill_list:   bats_cop
@@ -1186,7 +1149,6 @@ templates:
         bat_wing: 0
 
   Nival_Raptor:
-    id:      2892
     species: nival_raptor
     skills:
       - ripper_fang
@@ -1216,7 +1178,6 @@ templates:
         raptor_skin: 0
 
   Phasma:
-    id:         3130
     species:    ghost
     spell_list: undead
     skill_list: ghost
@@ -1246,7 +1207,6 @@ templates:
         square_of_cotton_cloth: 0
 
   Polar_Hare:
-    id:         3168
     species:    alabaster_rabbit
     skill_list: snow_rabbit
     attributes:
@@ -1277,7 +1237,6 @@ templates:
         slice_of_hare_meat: 0
 
   Scowlenkos:
-    id:         5325
     species:    ahriman
     spell_list: ahriman
     skill_list: ahriman
@@ -1311,7 +1270,6 @@ templates:
     content: abyssea
 
   Skvader:
-    id:         5860
     species:    rabbit
     type:       [notorious]
     spell_list: beastmen_whm
@@ -1339,7 +1297,6 @@ templates:
     content: wotg
 
   Smolenkos:
-    id:         3679
     species:    ahriman
     spell_list: ahriman
     skill_list: ahriman
@@ -1372,7 +1329,6 @@ templates:
         ahriman_wing:            0
 
   Snoll:
-    id:         3683
     species:    snoll
     skill_list: snoll
     attributes:
@@ -1397,7 +1353,6 @@ templates:
         snoll_arm: 0
 
   Snow_Maiden:
-    id:         3690
     species:    snoll
     type:       [notorious]
     skill_list: snoll
@@ -1425,7 +1380,6 @@ templates:
           item:   purgatory_collar
 
   Srei_Ap:
-    id:         3749
     species:    ghost
     spell_list: undead
     skill_list: ghost
@@ -1457,7 +1411,6 @@ templates:
         square_of_cotton_cloth: 0
 
   Stygian_Demon_UR:
-    id:         3801
     species:    kindred
     spell_list: kindred_smn
     skill_list: kindred_1
@@ -1492,7 +1445,6 @@ templates:
         demon_skull: 0
 
   Succubus_Bats_Uleguerand_Range:
-    id:           7351
     display_name: Succubus_Bats
     species:      flock_bat
     skill_list:   bats_cop
@@ -1526,7 +1478,6 @@ templates:
         bat_wing: 0
 
   Tyrannotaur:
-    id:         4068
     species:    taurus
     skill_list: tauri
     attributes:
@@ -1557,7 +1508,6 @@ templates:
           item:   taurus_wing
 
   Uleguerand_Tiger:
-    id:         4079
     species:    tiger
     skill_list: tiger
     attributes:
@@ -1589,7 +1539,6 @@ templates:
         black_tiger_hide: 0
 
   Variable_Hare:
-    id:         4204
     species:    rabbit
     skill_list: snow_rabbit
     attributes:
@@ -1620,7 +1569,6 @@ templates:
         slice_of_hare_meat: 0
 
   White_Coney:
-    id:      4333
     species: rabbit
     type:    [notorious]
     skills:

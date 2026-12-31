@@ -187,7 +187,6 @@ instances:
     const auto mobs = MobsDataset::decode(R"(
 templates:
   Bomb:
-    id: 1
     species: bomb
 spawns:
   20873217: { template: Bomb, at: [1, 2, 3], level: [75, 75] }

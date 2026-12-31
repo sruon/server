@@ -89,7 +89,6 @@ struct Loot
 
 struct Template
 {
-    uint32                                                    id{};
     std::optional<std::string>                                display_name;
     yaml::EnumToken<xi::Species>                              species;
     std::optional<std::vector<yaml::EnumToken<xi::MobType>>>  type;
@@ -185,7 +184,6 @@ struct glz::json_schema<xi::data::datasets::zones::mobs::wire::Slot>
 template <>
 struct glz::json_schema<xi::data::datasets::zones::mobs::wire::Template>
 {
-    glz::schema id{ .description = "Pool id this template came from. To be deprecated." };
     glz::schema display_name{ .description = "Name sent to the client when it differs from the label." };
     glz::schema species{ .description = "Species in data/ecosystems.yaml. Its attributes, and its family's and ecosystem's, are the base this template overrides." };
     glz::schema type{ .description = "Mob classification flags, such as notorious. Defaults to an empty list.", .uniqueItems = true };

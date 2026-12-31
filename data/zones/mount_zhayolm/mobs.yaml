@@ -3,7 +3,6 @@
 templates:
 
   Anantaboga:
-    id:         118
     species:    dragon
     type:       [notorious]
     spell_list: beastmen_brd
@@ -41,7 +40,6 @@ templates:
           item:   hacchonenbutsu_dangozashi
 
   Ancient_Bombs:
-    id:         122
     species:    cluster
     type:       [notorious]
     skill_list: cluster_1
@@ -65,7 +63,6 @@ templates:
           item:   chunk_of_mythril_ore
 
   Assassin_Fly:
-    id:         271
     species:    fly
     skill_list: fly_1
     attributes:
@@ -90,7 +87,6 @@ templates:
         insect_wing: 0
 
   Assassin_Fly_Large:
-    id:           7287
     display_name: Assassin_Fly
     species:      fly
     skill_list:   fly_1
@@ -117,7 +113,6 @@ templates:
         insect_wing: 0
 
   Awoken_Mokkuralfi:
-    id:         6098
     species:    flan
     type:       [notorious]
     spell_list: default_buff
@@ -145,7 +140,6 @@ templates:
         type: [scripted]
 
   Brass_Borer:
-    id:      524
     species: wamouracampa
     type:    [notorious]
     skills:
@@ -195,7 +189,6 @@ templates:
           item:   lion_tamer
 
   Cerberus:
-    id:         680
     species:    cerberus
     type:       [notorious]
     skill_list: cerberus
@@ -245,7 +238,6 @@ templates:
           item:   algol
 
   Chary_Apkallu:
-    id:         5190
     species:    apkallu
     type:       [notorious]
     skill_list: apkallu
@@ -272,7 +264,6 @@ templates:
     content: wotg
 
   Claret:
-    id:      738
     species: scum
     type:    [notorious]
     skills:
@@ -315,7 +306,6 @@ templates:
           item:   almah_torque
 
   Dahak:
-    id:         894
     species:    dahak
     skill_list: dahak
     attributes:
@@ -334,7 +324,6 @@ templates:
         respawn: 1800
 
   Dark_Bugler:
-    id:         910
     species:    imp
     spell_list: imp
     skill_list: imp
@@ -358,7 +347,6 @@ templates:
         type: [scripted]
 
   Dark_Esquire:
-    id:         914
     species:    kindred
     skill_list: kindred_1
     attributes:
@@ -386,7 +374,6 @@ templates:
         pinch_of_bomb_ash: 0
 
   Dark_Rider:
-    id:         916
     species:    odin
     type:       [notorious]
     roam:       [scripted]
@@ -409,7 +396,6 @@ templates:
         type: [scripted]
 
   Earth_Elemental:
-    id:         1160
     species:    earth_elemental
     spell_list: elemental_earth
     attributes:
@@ -441,7 +427,6 @@ templates:
           item:   earth_cluster
 
   Ebony_Pudding:
-    id:         1170
     species:    flan
     spell_list: ebony_pudding
     skill_list: flan
@@ -472,7 +457,6 @@ templates:
         chunk_of_flan_meat: 0
 
   Elders_Imp:
-    id:         6751
     species:    imp
     spell_list: imp
     skill_list: imp
@@ -494,7 +478,6 @@ templates:
         type: [scripted]
 
   Energetic_Eruca:
-    id:         1215
     species:    eruca
     type:       [notorious]
     skill_list: eruca_2
@@ -528,7 +511,6 @@ templates:
           item:   hanzo_tekko
 
   Fahrafahr_the_Bloodied:
-    id:      6750
     species: destroyer
     type:    [notorious]
     skills:
@@ -560,7 +542,6 @@ templates:
     content: wotg
 
   Fire_Elemental:
-    id:         1341
     species:    fire_elemental
     spell_list: elemental_fire
     attributes:
@@ -592,7 +573,6 @@ templates:
           item:   fire_cluster
 
   Garfurlar_the_Rabid:
-    id:         1460
     species:    light_troll
     type:       [notorious]
     spell_list: beastmen_rdm
@@ -618,7 +598,6 @@ templates:
         type: [scripted]
 
   Garharlor_the_Unruly:
-    id:         1468
     species:    light_troll
     type:       [notorious]
     skill_list: troll
@@ -649,7 +628,6 @@ templates:
           item:   trance_belt
 
   Garhorlur_the_Brutal:
-    id:         1469
     species:    heavy_troll
     type:       [notorious]
     spell_list: beastmen_pld
@@ -675,7 +653,6 @@ templates:
         type: [scripted]
 
   Giant_Orobon:
-    id:         1534
     species:    orobon
     type:       [fished, battlefield]
     skill_list: orobon
@@ -705,7 +682,6 @@ templates:
         chunk_of_orobon_meat: 0
 
   Grand_Grenade:
-    id:         6752
     species:    bomb
     skill_list: bomb
     attributes:
@@ -726,7 +702,6 @@ templates:
         type: [scripted]
 
   Hilltroll_Dark_Knight:
-    id:         1946
     species:    heavy_troll
     spell_list: beastmen_drk
     skill_list: armored_troll
@@ -757,7 +732,6 @@ templates:
         jadagna_m1: 0
 
   Hilltroll_Monk:
-    id:         1949
     species:    light_troll
     skill_list: troll
     attributes:
@@ -788,7 +762,6 @@ templates:
         jadagna_m1: 0
 
   Hilltroll_Paladin:
-    id:         1950
     species:    heavy_troll
     spell_list: beastmen_pld
     skill_list: armored_troll
@@ -821,7 +794,6 @@ templates:
         jadagna_m1: 0
 
   Hilltroll_Puppetmaster:
-    id:         1951
     species:    light_troll
     skill_list: troll
     attributes:
@@ -854,7 +826,6 @@ templates:
         jadagna_m1: 0
 
   Hilltroll_Ranger:
-    id:         1952
     species:    light_troll
     skill_list: troll
     attributes:
@@ -884,7 +855,6 @@ templates:
         jadagna_m1: 0
 
   Hilltroll_Red_Mage:
-    id:         1953
     species:    light_troll
     spell_list: beastmen_rdm
     skill_list: troll
@@ -915,7 +885,6 @@ templates:
         jadagna_m1: 0
 
   Hilltroll_Warrior:
-    id:         1954
     species:    heavy_troll
     skill_list: armored_troll
     attributes:
@@ -946,7 +915,6 @@ templates:
         jadagna_m1: 0
 
   Ignamoth:
-    id:      5843
     species: wamoura
     type:    [notorious]
     skills:
@@ -978,7 +946,6 @@ templates:
     content: wotg
 
   Khromasoul_Bhurborlor:
-    id:         2223
     species:    plated_troll
     type:       [notorious]
     spell_list: beastmen_pld
@@ -1025,7 +992,6 @@ templates:
           one_of: [simba_buckler, oracles_gloves, enkidus_subligar]
 
   King_Apkallu:
-    id:         2253
     species:    apkallu
     skill_list: apkallu
     attributes:
@@ -1055,7 +1021,6 @@ templates:
         apkallu_egg:     0
 
   Magmatic_Eruca:
-    id:         2485
     species:    eruca
     skill_list: eruca_1
     attributes:
@@ -1087,7 +1052,6 @@ templates:
         crawler_egg:             0
 
   Mountain_Clot:
-    id:         2758
     species:    clot
     skill_list: clot
     attributes:
@@ -1106,7 +1070,6 @@ templates:
         respawn: 300
 
   Orichalcumshell:
-    id:         5331
     species:    crab
     skill_list: crab_3
     attributes:
@@ -1141,7 +1104,6 @@ templates:
     content: abyssea
 
   Phasma:
-    id:         3130
     species:    ghost
     spell_list: undead
     skill_list: ghost
@@ -1171,7 +1133,6 @@ templates:
         square_of_cotton_cloth: 0
 
   Sarama:
-    id:         6753
     species:    cerberus
     type:       [notorious]
     skill_list: cerberus
@@ -1206,7 +1167,6 @@ templates:
         type: [scripted]
 
   Sarameya:
-    id:      3465
     species: cerberus
     type:    [notorious]
     spells:  [fire_iii, fire_iv, firaga_ii, firaga_iii, flare, flare_ii, burn, blaze_spikes]
@@ -1256,7 +1216,6 @@ templates:
           one_of: [pachipachio, foolkiller, hachiryu_haidate]
 
   Scoriaceous_Eruca:
-    id:         5332
     species:    eruca
     skill_list: eruca_1
     attributes:
@@ -1289,7 +1248,6 @@ templates:
     content: abyssea
 
   Sicklemoon_Crab:
-    id:         3615
     species:    crab
     type:       [fished]
     skill_list: crab_3
@@ -1321,7 +1279,6 @@ templates:
         crab_shell:              0
 
   Sicklemoon_Jagil:
-    id:         3616
     species:    pugil
     skill_list: jagil
     attributes:
@@ -1349,7 +1306,6 @@ templates:
         handful_of_fish_scales:  0
 
   Sulphuric_Jagil:
-    id:         5330
     species:    pugil
     skill_list: jagil
     attributes:
@@ -1378,7 +1334,6 @@ templates:
     content: abyssea
 
   Sweeping_Cluster:
-    id:         3825
     species:    cluster
     skill_list: cluster_1
     attributes:
@@ -1404,7 +1359,6 @@ templates:
           item:   cluster_arm
 
   Troll_Artilleryman_MZ:
-    id:           6684
     display_name: Troll_Artilleryman
     species:      light_troll
     skill_list:   troll
@@ -1428,7 +1382,6 @@ templates:
         type: [scripted]
 
   Troll_Cuirasser_MZ:
-    id:           6685
     display_name: Troll_Cuirasser
     species:      heavy_troll
     spell_list:   beastmen_rdm
@@ -1452,7 +1405,6 @@ templates:
         type: [scripted]
 
   Troll_Grenadier_MZ:
-    id:           6686
     display_name: Troll_Grenadier
     species:      light_troll
     skill_list:   troll
@@ -1476,7 +1428,6 @@ templates:
         type: [scripted]
 
   Troll_Hammersmith:
-    id:         4019
     species:    destroyer
     skill_list: armored_troll
     attributes:
@@ -1496,7 +1447,6 @@ templates:
         type: [scripted]
 
   Troll_Speculator_MtZhayolm:
-    id:           7307
     display_name: Troll_Speculator
     species:      light_troll
     skill_list:   troll
@@ -1518,7 +1468,6 @@ templates:
         type: [scripted]
 
   Trolls_Automaton:
-    id:         4035
     species:    automaton
     spell_list: harlequin_frame
     skill_list: automaton_harlequin
@@ -1540,7 +1489,6 @@ templates:
         type: [scripted]
 
   Vanasarvik:
-    id:         5191
     species:    imp
     spell_list: imp
     type:       [notorious]
@@ -1571,7 +1519,6 @@ templates:
         mp: 25000
 
   Volcanic_Leech:
-    id:         4247
     species:    leech
     skill_list: leech_1
     attributes:
@@ -1602,7 +1549,6 @@ templates:
         vial_of_bird_blood:     0
 
   Vozold_Clot:
-    id:         4259
     species:    clot
     type:       [fished]
     skill_list: clot
@@ -1620,7 +1566,6 @@ templates:
         type: [scripted]
 
   Vozold_Jagil:
-    id:         4260
     species:    pugil
     type:       [fished]
     skill_list: jagil
@@ -1643,7 +1588,6 @@ templates:
         handful_of_fish_scales:  0
 
   Wamoura:
-    id:         4280
     species:    wamoura
     skill_list: wamoura
     attributes:
@@ -1671,7 +1615,6 @@ templates:
         wamoura_scale: 0
 
   Wamoura_Eclosion:
-    id:           4280
     display_name: Wamoura
     species:      wamoura
     skill_list:   wamoura
@@ -1702,7 +1645,6 @@ templates:
         wamoura_scale: 0
 
   Wamoura_Prince:
-    id:         4282
     species:    wamouracampa
     skill_list: wamouracampa_strech
     attributes:
@@ -1729,7 +1671,6 @@ templates:
         wamoura_scale: 0
 
   Wootzshell:
-    id:         4371
     species:    crab
     skill_list: crab_3
     attributes:
@@ -1762,7 +1703,6 @@ templates:
         crab_shell:              0
 
   Zazalda_Clot:
-    id:         4491
     species:    clot
     type:       [fished]
     skill_list: clot
@@ -1780,7 +1720,6 @@ templates:
         type: [scripted]
 
   Zazalda_Jagil:
-    id:         4492
     species:    pugil
     type:       [fished]
     skill_list: jagil
@@ -1808,7 +1747,6 @@ templates:
         handful_of_fish_scales:  0
 
   Zhayolm_Apkallu:
-    id:         4501
     species:    apkallu
     skill_list: apkallu
     attributes:

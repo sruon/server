@@ -3,7 +3,6 @@
 templates:
 
   Earth_Elemental_T:
-    id:           6140
     display_name: Earth_Elemental
     species:      earth_elemental
     type:         [battlefield]
@@ -33,7 +32,6 @@ templates:
         hp: 3000
 
   Galgalim:
-    id:         1451
     species:    hecteye
     type:       [battlefield]
     spell_list: default_buff
@@ -60,7 +58,6 @@ templates:
         mp: 6000
 
   Titan_Prime_ASA:
-    id:           7042
     display_name: Titan_Prime
     species:      titan
     type:         [notorious, battlefield]
@@ -90,7 +87,6 @@ templates:
     content: asa
 
   Titan_Prime_HTBF:
-    id:           6954
     display_name: Titan_Prime
     species:      titan
     type:         [notorious, battlefield]
@@ -117,7 +113,6 @@ templates:
         type: [scripted]
 
   Titan_Prime_TBE:
-    id:           4644
     display_name: Titan_Prime
     species:      titan
     type:         [notorious, battlefield]
@@ -146,7 +141,6 @@ templates:
         hp: 8000
 
   Titan_Prime_TSTBE:
-    id:           7053
     display_name: Titan_Prime
     species:      titan
     type:         [notorious, battlefield]
@@ -181,7 +175,6 @@ templates:
         hp: 700
 
   Titan_Prime_WTB:
-    id:           3931
     display_name: Titan_Prime
     species:      titan
     type:         [notorious, battlefield]

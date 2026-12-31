@@ -3,7 +3,6 @@
 templates:
 
   Ashmaker_Gotblut:
-    id:         259
     species:    orc
     type:       [notorious]
     spell_list: beastmen_blm
@@ -36,7 +35,6 @@ templates:
       steal: beastcoin
 
   Grotto_Bats:
-    id:         1825
     species:    flock_bat
     skill_list: bats
     attributes:
@@ -64,7 +62,6 @@ templates:
         bat_wing: 0
 
   Orcish_Cursemaker:
-    id:         3004
     species:    orc
     spell_list: beastmen_blm
     skill_list: orc
@@ -103,7 +100,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Fighter:
-    id:         3009
     species:    orc
     skill_list: orc
     attributes:
@@ -146,7 +142,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Grunt:
-    id:         3017
     species:    orc
     skill_list: orc_drg
     attributes:
@@ -184,7 +179,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Neckchopper:
-    id:         3023
     species:    orc
     spell_list: beastmen_drk
     skill_list: orc
@@ -223,7 +217,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Serjeant:
-    id:         3032
     species:    orc
     spell_list: beastmen_pld
     skill_list: orc
@@ -258,7 +251,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Orcish_Stonechucker:
-    id:         3033
     species:    orc
     skill_list: orc
     attributes:
@@ -296,7 +288,6 @@ templates:
         strip_of_buffalo_jerky: 0
 
   Riding_Lizard:
-    id:         3363
     species:    hill_lizard
     skill_list: lizard
     attributes:
@@ -325,7 +316,6 @@ templates:
         lizard_egg:  0
 
   Stealth_Bat:
-    id:         3761
     species:    bat
     skill_list: bat
     attributes:

@@ -3,7 +3,6 @@
 templates:
 
   Anemone:
-    id:         136
     species:    morbol
     skill_list: morbol
     attributes:
@@ -37,7 +36,6 @@ templates:
       steal: malboro_vine
 
   Azer:
-    id:         310
     species:    bomb
     skill_list: bomb
     attributes:
@@ -64,7 +62,6 @@ templates:
           item:   bomb_arm
 
   Blood_Soul:
-    id:         473
     species:    ghost
     spell_list: undead
     skill_list: ghost
@@ -99,7 +96,6 @@ templates:
         square_of_cotton_cloth: 0
 
   Cwn_Cyrff:
-    id:         876
     species:    hound
     type:       [notorious]
     spell_list: cwn_cyrff
@@ -127,7 +123,6 @@ templates:
           item:   swan_bilbo
 
   Dark_Stalker_blm:
-    id:         5410
     species:    shadow
     spell_list: beastmen_blm
     skill_list: shadow_1
@@ -164,7 +159,6 @@ templates:
           item:   revival_tree_root
 
   Dark_Stalker_rng:
-    id:         5411
     species:    shadow
     skill_list: shadow_1
     attributes:
@@ -198,7 +192,6 @@ templates:
           item:   revival_tree_root
 
   Dark_Stalker_thf:
-    id:         5412
     species:    shadow
     skill_list: shadow_1
     attributes:
@@ -226,7 +219,6 @@ templates:
           item:   revival_tree_root
 
   Dark_Stalker_war:
-    id:           918
     display_name: Dark_Stalker
     species:      shadow
     skill_list:   shadow_1
@@ -260,7 +252,6 @@ templates:
           item:   revival_tree_root
 
   Dog_Guardian:
-    id:         1075
     species:    skeleton
     type:       [notorious]
     skill_list: skeleton
@@ -283,7 +274,6 @@ templates:
         hp: 5500
 
   Earth_Elemental:
-    id:         1160
     species:    earth_elemental
     spell_list: elemental_earth
     attributes:
@@ -315,7 +305,6 @@ templates:
           item:   earth_cluster
 
   Fallen_Knight_EN:
-    id:         6545
     species:    skeleton
     spell_list: beastmen_drk
     skill_list: skeleton
@@ -351,7 +340,6 @@ templates:
         bone_chip: 0
 
   Gasha-1stform:
-    id:         5179
     species:    skeleton
     skill_list: skeleton
     attributes:
@@ -373,7 +361,6 @@ templates:
         type: [scripted]
 
   Gazer:
-    id:         1481
     species:    hecteye
     spell_list: hecteyes
     skill_list: hecteyes
@@ -405,7 +392,6 @@ templates:
         hecteyes_eye: 0
 
   Haunt_EN:
-    id:         6508
     species:    ghost
     spell_list: undead
     skill_list: ghost
@@ -439,7 +425,6 @@ templates:
         square_of_cotton_cloth: 0
 
   Hell_Hound:
-    id:         1926
     species:    hound
     skill_list: hound_2
     attributes:
@@ -467,7 +452,6 @@ templates:
         revival_tree_root: 0
 
   Hellbound_Warlock:
-    id:         6536
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -496,7 +480,6 @@ templates:
     content: abyssea
 
   Hellbound_Warrior:
-    id:         6531
     species:    skeleton
     skill_list: skeleton
     attributes:
@@ -516,7 +499,6 @@ templates:
     content: abyssea
 
   Ice_Elemental:
-    id:         2043
     species:    ice_elemental
     spell_list: elemental_ice
     attributes:
@@ -548,7 +530,6 @@ templates:
           item:   ice_cluster
 
   Ice_Elemental_SA:
-    id:           5535
     display_name: Ice_Elemental
     species:      ice_elemental
     type:         [notorious]
@@ -578,7 +559,6 @@ templates:
           item:   ice_cluster
 
   Ka_blm:
-    id:         5405
     species:    shadow
     spell_list: beastmen_blm
     skill_list: shadow_1
@@ -615,7 +595,6 @@ templates:
           item:   scroll_of_absorb_agi
 
   Ka_rng:
-    id:         5406
     species:    shadow
     skill_list: shadow_1
     attributes:
@@ -649,7 +628,6 @@ templates:
           item:   scroll_of_absorb_agi
 
   Ka_thf:
-    id:         5407
     species:    shadow
     skill_list: shadow_1
     attributes:
@@ -683,7 +661,6 @@ templates:
           item:   scroll_of_absorb_agi
 
   Ka_war:
-    id:         2176
     species:    shadow
     skill_list: shadow_1
     attributes:
@@ -716,7 +693,6 @@ templates:
           item:   scroll_of_absorb_agi
 
   Lich:
-    id:         2407
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -748,7 +724,6 @@ templates:
         bone_chip: 0
 
   Lich_C_Magnus:
-    id:         2408
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -777,7 +752,6 @@ templates:
           item:   liliths_rod
 
   Lost_Soul_blm_EN:
-    id:         6560
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -805,7 +779,6 @@ templates:
         bone_chip: 0
 
   Lost_Soul_war_EN:
-    id:         6561
     species:    skeleton
     skill_list: skeleton
     attributes:
@@ -831,7 +804,6 @@ templates:
         bone_chip: 0
 
   Marchosias:
-    id:         2559
     species:    hound
     skill_list: hound_2
     attributes:
@@ -858,7 +830,6 @@ templates:
         revival_tree_root: 0
 
   Mimic:
-    id:         2664
     species:    mimic
     type:       [notorious]
     skill_list: mimic
@@ -890,7 +861,6 @@ templates:
           item:   eldieme_coffer_key
 
   Mummy:
-    id:         2770
     species:    skeleton
     skill_list: skeleton
     attributes:
@@ -927,7 +897,6 @@ templates:
         bone_chip: 0
 
   Namorodo:
-    id:         2802
     species:    skeleton
     type:       [notorious]
     spell_list: undead
@@ -949,7 +918,6 @@ templates:
         type: [scripted]
 
   Nekros_Hound:
-    id:         6171
     species:    hound
     skill_list: hound_2
     attributes:
@@ -978,7 +946,6 @@ templates:
     content: abyssea
 
   Owl_Guardian:
-    id:         3081
     species:    skeleton
     type:       [notorious]
     skill_list: skeleton
@@ -1001,7 +968,6 @@ templates:
         hp: 5500
 
   Puroboros_EN_GC:
-    id:         6589
     species:    bomb
     skill_list: bomb
     attributes:
@@ -1028,7 +994,6 @@ templates:
         pinch_of_bomb_ash: 0
 
   Revenant_NGS_EN_GC:
-    id:         6511
     species:    ghost
     spell_list: undead
     skill_list: ghost
@@ -1059,7 +1024,6 @@ templates:
         square_of_silk_cloth: 0
 
   Shade_drk:
-    id:         5400
     species:    shadow
     spell_list: beastmen_drk
     skill_list: shadow_1
@@ -1093,7 +1057,6 @@ templates:
           item:   scroll_of_absorb_agi
 
   Shade_rng:
-    id:         5402
     species:    shadow
     skill_list: shadow_1
     attributes:
@@ -1126,7 +1089,6 @@ templates:
           item:   scroll_of_absorb_agi
 
   Shade_thf:
-    id:         5401
     species:    shadow
     skill_list: shadow_1
     attributes:
@@ -1161,7 +1123,6 @@ templates:
           item:   scroll_of_absorb_agi
 
   Shade_war:
-    id:         3559
     species:    shadow
     skill_list: shadow_1
     attributes:
@@ -1193,7 +1154,6 @@ templates:
           item:   scroll_of_absorb_agi
 
   Skull_of_Envy:
-    id:         3654
     species:    skeleton
     type:       [notorious]
     skill_list: skeleton
@@ -1223,7 +1183,6 @@ templates:
           item:   envy_spear
 
   Skull_of_Gluttony:
-    id:         3655
     species:    skeleton
     type:       [notorious]
     skill_list: skeleton
@@ -1252,7 +1211,6 @@ templates:
           item:   gluttony_sword
 
   Skull_of_Greed:
-    id:         3656
     species:    skeleton
     type:       [notorious]
     skill_list: skeleton
@@ -1282,7 +1240,6 @@ templates:
           item:   greed_scimitar
 
   Skull_of_Lust:
-    id:         3657
     species:    skeleton
     type:       [notorious]
     skill_list: skeleton
@@ -1312,7 +1269,6 @@ templates:
           item:   lust_dagger
 
   Skull_of_Pride:
-    id:         3658
     species:    skeleton
     type:       [notorious]
     spell_list: undead
@@ -1344,7 +1300,6 @@ templates:
           item:   pride_staff
 
   Skull_of_Sloth:
-    id:         3659
     species:    skeleton
     type:       [notorious]
     spell_list: undead
@@ -1376,7 +1331,6 @@ templates:
           item:   sloth_wand
 
   Skull_of_Wrath:
-    id:         3660
     species:    skeleton
     type:       [notorious]
     skill_list: skeleton
@@ -1406,7 +1360,6 @@ templates:
           item:   wrath_tabar
 
   Spriggan_blm:
-    id:         5415
     species:    shadow
     spell_list: beastmen_blm
     skill_list: shadow_1
@@ -1437,7 +1390,6 @@ templates:
           item:   revival_tree_root
 
   Spriggan_rng:
-    id:         5414
     species:    shadow
     skill_list: shadow_1
     attributes:
@@ -1465,7 +1417,6 @@ templates:
           item:   revival_tree_root
 
   Spriggan_thf:
-    id:         5416
     species:    shadow
     skill_list: shadow_1
     attributes:
@@ -1493,7 +1444,6 @@ templates:
           item:   revival_tree_root
 
   Spriggan_war:
-    id:         3741
     species:    shadow
     skill_list: shadow_1
     attributes:
@@ -1520,7 +1470,6 @@ templates:
           item:   revival_tree_root
 
   Sturm:
-    id:         3799
     species:    hound
     type:       [notorious]
     skill_list: hound_2
@@ -1543,7 +1492,6 @@ templates:
         hp: 14200
 
   Taifun:
-    id:         3834
     species:    tiger
     skill_list: tiger
     attributes:
@@ -1564,7 +1512,6 @@ templates:
         hp: 3250
 
   Tomb_Mage:
-    id:         3943
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -1596,7 +1543,6 @@ templates:
         bone_chip: 0
 
   Tomb_Warrior:
-    id:         3944
     species:    skeleton
     skill_list: skeleton
     attributes:
@@ -1624,7 +1570,6 @@ templates:
         bone_chip: 0
 
   Tomb_Wolf:
-    id:         3945
     species:    hound
     skill_list: hound_2
     attributes:
@@ -1654,7 +1599,6 @@ templates:
         revival_tree_root: 0
 
   Trombe:
-    id:         4038
     species:    tiger
     skill_list: tiger
     attributes:
@@ -1675,7 +1619,6 @@ templates:
         hp: 3250
 
   Utukku_EN_FY:
-    id:         6512
     species:    ghost
     spell_list: undead
     skill_list: ghost
@@ -1709,7 +1652,6 @@ templates:
         square_of_cotton_cloth: 0
 
   Yum_Kimil:
-    id:         4484
     species:    skeleton
     type:       [notorious]
     spell_list: undead

@@ -3,7 +3,6 @@
 templates:
 
   Antican_Auxiliarius:
-    id:         167
     species:    antica
     skill_list: antica
     attributes:
@@ -34,7 +33,6 @@ templates:
         chunk_of_iron_ore: 0
 
   Antican_Centurio:
-    id:         168
     species:    antica
     spell_list: beastmen_pld
     skill_list: antica
@@ -70,7 +68,6 @@ templates:
         chunk_of_iron_ore: 0
 
   Antican_Decurio:
-    id:         170
     species:    antica
     spell_list: beastmen_pld
     skill_list: antica
@@ -106,7 +103,6 @@ templates:
         chunk_of_iron_ore: 0
 
   Antican_Decurio_2:
-    id:           170
     display_name: Antican_Decurio
     species:      antica
     spell_list:   beastmen_pld
@@ -143,7 +139,6 @@ templates:
         chunk_of_iron_ore: 0
 
   Antican_Faber:
-    id:         173
     species:    antica
     spell_list: beastmen_blm
     skill_list: antica
@@ -182,7 +177,6 @@ templates:
         chunk_of_iron_ore: 0
 
   Antican_Funditor:
-    id:         174
     species:    antica
     skill_list: antica
     attributes:
@@ -222,7 +216,6 @@ templates:
         chunk_of_iron_ore: 0
 
   Antican_Sagittarius:
-    id:         186
     species:    antica
     skill_list: antica
     attributes:
@@ -257,7 +250,6 @@ templates:
         chunk_of_iron_ore: 0
 
   Antican_Speculator:
-    id:         189
     species:    antica
     spell_list: beastmen_blm
     skill_list: antica
@@ -291,7 +283,6 @@ templates:
         chunk_of_iron_ore: 0
 
   Antican_Speculator_2:
-    id:           189
     display_name: Antican_Speculator
     species:      antica
     spell_list:   beastmen_blm
@@ -326,7 +317,6 @@ templates:
         chunk_of_iron_ore: 0
 
   Antican_Veles:
-    id:         192
     species:    antica
     skill_list: antica
     attributes:
@@ -360,7 +350,6 @@ templates:
         chunk_of_iron_ore: 0
 
   Bigclaw_fished:
-    id:           1268
     display_name: Bigclaw
     species:      crab
     type:         [fished]
@@ -393,7 +382,6 @@ templates:
         crab_shell:              0
 
   Cactrot_Rapido:
-    id:         595
     species:    sabotender
     type:       [notorious]
     roam:       [ignore]
@@ -444,7 +432,6 @@ templates:
           item:   cactus_arm
 
   Cactrot_Veloz:
-    id:         6838
     species:    sabotender
     type:       [notorious]
     skill_list: cactrot_rapido
@@ -470,7 +457,6 @@ templates:
         type: [scripted]
 
   Centurio_XII-I:
-    id:         676
     species:    antica
     type:       [notorious]
     skill_list: antica
@@ -500,7 +486,6 @@ templates:
           item:   intruder_earring
 
   Centurio_XIII-V:
-    id:         677
     species:    antica
     type:       [notorious]
     spell_list: beastmen_pld
@@ -528,7 +513,6 @@ templates:
           item:   mannequin_feet
 
   Contantican_Black_Mage:
-    id:         778
     species:    antica
     type:       [notorious]
     spell_list: beastmen_blm
@@ -552,7 +536,6 @@ templates:
         type: [scripted]
 
   Contantican_Paladin:
-    id:         779
     species:    antica
     type:       [notorious]
     spell_list: beastmen_pld
@@ -576,7 +559,6 @@ templates:
         type: [scripted]
 
   Contantican_Ranger:
-    id:         780
     species:    antica
     type:       [notorious]
     skill_list: antica
@@ -599,7 +581,6 @@ templates:
         type: [scripted]
 
   Contantican_Warrior:
-    id:         781
     species:    antica
     type:       [notorious]
     skill_list: antica
@@ -621,7 +602,6 @@ templates:
         type: [scripted]
 
   Cutter_fished:
-    id:           5864
     display_name: Cutter
     species:      crab
     type:         [fished]
@@ -655,7 +635,6 @@ templates:
         crab_shell:              0
 
   Decurio_I-III:
-    id:         948
     species:    antica
     type:       [notorious]
     spell_list: beastmen_pld
@@ -682,7 +661,6 @@ templates:
         mp: 4000
 
   Decurio_XIII-LV:
-    id:         949
     species:    antica
     type:       [notorious]
     spell_list: beastmen_blm
@@ -710,7 +688,6 @@ templates:
           item:   mannequin_feet
 
   Desert_Dhalmel:
-    id:         1006
     species:    dhalmel
     skill_list: dhalmel
     attributes:
@@ -749,7 +726,6 @@ templates:
         giant_femur:           0
 
   Diatryma_Altepa:
-    id:           952
     display_name: Diatryma
     species:      roc
     skill_list:   giant_bird
@@ -779,7 +755,6 @@ templates:
         giant_bird_feather: 0
 
   Donnergugi:
-    id:         5764
     species:    beetle
     type:       [notorious]
     spell_list: elemental_earth
@@ -810,7 +785,6 @@ templates:
     content: wotg
 
   Doom_Scorpion:
-    id:         1084
     species:    scorpion
     skill_list: scorpion
     attributes:
@@ -841,7 +815,6 @@ templates:
         scorpion_claw:  0
 
   Dune_Widow:
-    id:         1138
     species:    spider
     type:       [notorious]
     skill_list: spider
@@ -876,7 +849,6 @@ templates:
       steal: spider_web
 
   Earth_Elemental:
-    id:         1160
     species:    earth_elemental
     spell_list: elemental_earth
     attributes:
@@ -908,7 +880,6 @@ templates:
           item:   earth_cluster
 
   Fire_Elemental:
-    id:         1341
     species:    fire_elemental
     spell_list: elemental_fire
     attributes:
@@ -940,7 +911,6 @@ templates:
           item:   fire_cluster
 
   Flesh_Eater_EAD:
-    id:         1239
     species:    worm
     roam:       [worm]
     spell_list: worm
@@ -980,7 +950,6 @@ templates:
         chunk_of_zinc_ore:   0
 
   Giant_Spider:
-    id:         1539
     species:    spider
     skill_list: spider
     attributes:
@@ -1007,7 +976,6 @@ templates:
         spider_web:              0
 
   Goblin_Digger_far:
-    id:           6658
     display_name: Goblin_Digger
     species:      goblin
     skill_list:   goblin
@@ -1041,7 +1009,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Poacher:
-    id:         1701
     species:    goblin
     skill_list: goblin
     attributes:
@@ -1076,7 +1043,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Reaper:
-    id:         1705
     species:    armored_goblin
     spell_list: beastmen_drk
     skill_list: goblin
@@ -1118,7 +1084,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Robber:
-    id:         1709
     species:    goblin
     skill_list: goblin
     attributes:
@@ -1153,7 +1118,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Trader:
-    id:         1741
     species:    goblin
     skill_list: goblin
     attributes:
@@ -1188,7 +1152,6 @@ templates:
         goblin_mushpot:            0
 
   Goblins_Spider:
-    id:         1732
     species:    spider
     skill_list: spider
     attributes:
@@ -1207,7 +1170,6 @@ templates:
         type: [scripted]
 
   Greater_Pugil_fished:
-    id:           5868
     display_name: Greater_Pugil
     species:      pugil
     type:         [fished]
@@ -1233,7 +1195,6 @@ templates:
         handful_of_fish_scales:  0
 
   Hastatus_XIII-CXXVIII:
-    id:         1895
     species:    antica
     skill_list: antica
     attributes:
@@ -1258,7 +1219,6 @@ templates:
           item:   mannequin_feet
 
   Hastatus_XIII-LXXV:
-    id:         1896
     species:    antica
     skill_list: antica
     attributes:
@@ -1283,7 +1243,6 @@ templates:
           item:   mannequin_feet
 
   Hastatus_XIII-XCVI:
-    id:         1897
     species:    antica
     skill_list: antica
     attributes:
@@ -1308,7 +1267,6 @@ templates:
           item:   mannequin_feet
 
   Hastatus_XIII-XXV:
-    id:         7040
     species:    antica
     skill_list: antica
     attributes:
@@ -1333,7 +1291,6 @@ templates:
           item:   mannequin_feet
 
   Hobgoblin_Beastmaster:
-    id:         1971
     species:    goblin
     type:       [notorious]
     skill_list: goblin
@@ -1355,7 +1312,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Black_Mage:
-    id:         1972
     species:    goblin
     type:       [notorious]
     spell_list: beastmen_blm
@@ -1378,7 +1334,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Dark_Knight:
-    id:         1974
     species:    goblin
     type:       [notorious]
     spell_list: beastmen_drk
@@ -1400,7 +1355,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Ranger:
-    id:         1978
     species:    goblin
     type:       [notorious]
     skill_list: goblin
@@ -1422,7 +1376,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Red_Mage:
-    id:         1979
     species:    goblin
     type:       [notorious]
     spell_list: beastmen_rdm
@@ -1444,7 +1397,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Thief:
-    id:         1980
     species:    goblin
     type:       [notorious]
     skill_list: goblin
@@ -1466,7 +1418,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_Warrior:
-    id:         1983
     species:    goblin
     type:       [notorious]
     skill_list: goblin
@@ -1487,7 +1438,6 @@ templates:
         type: [scripted]
 
   Hobgoblin_White_Mage:
-    id:         1984
     species:    goblin
     type:       [notorious]
     spell_list: beastmen_whm
@@ -1510,7 +1460,6 @@ templates:
         type: [scripted]
 
   Ironshell_fished:
-    id:           5865
     display_name: Ironshell
     species:      crab
     type:         [fished]
@@ -1544,7 +1493,6 @@ templates:
         crab_shell:              0
 
   Lesser_Manticore:
-    id:         2398
     species:    manticore
     skill_list: manticore
     attributes:
@@ -1574,7 +1522,6 @@ templates:
         lock_of_manticore_hair: 0
 
   Lost_Soul_blm:
-    id:         2442
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -1606,7 +1553,6 @@ templates:
         bone_chip: 0
 
   Lost_Soul_war:
-    id:         6558
     species:    skeleton
     skill_list: skeleton
     attributes:
@@ -1636,7 +1582,6 @@ templates:
         bone_chip: 0
 
   Makara_fished:
-    id:           6779
     display_name: Makara
     species:      pugil
     type:         [fished]
@@ -1662,7 +1607,6 @@ templates:
         handful_of_fish_scales:  0
 
   Nandi:
-    id:      5855
     species: dhalmel
     type:    [notorious]
     skills:
@@ -1693,7 +1637,6 @@ templates:
     content: wotg
 
   Princeps_XIII-LXXXIX:
-    id:         3195
     species:    antica
     type:       [notorious]
     skill_list: antica
@@ -1720,7 +1663,6 @@ templates:
           item:   mannequin_feet
 
   Sabotender:
-    id:         3426
     species:    sabotender
     skill_list: sabotender
     attributes:
@@ -1754,7 +1696,6 @@ templates:
         cactuar_needle: 0
 
   Sabotender_Corrido:
-    id:      5891
     species: sabotender
     type:    [notorious]
     attributes:
@@ -1786,7 +1727,6 @@ templates:
     content: wotg
 
   Sagittarius_XIII-XXVI:
-    id:         3439
     species:    antica
     skill_list: antica
     attributes:
@@ -1812,7 +1752,6 @@ templates:
           item:   mannequin_feet
 
   Sand_Beetle:
-    id:         3450
     species:    beetle
     skill_list: beetle
     attributes:
@@ -1844,7 +1783,6 @@ templates:
         beetle_jaw:   0
 
   Satyral:
-    id:         3484
     species:    manticore
     skill_list: manticore
     attributes:
@@ -1863,7 +1801,6 @@ templates:
         type: [scripted]
 
   Triarius_XIII-LIX:
-    id:         4002
     species:    antica
     type:       [notorious]
     spell_list: beastmen_blm
@@ -1891,7 +1828,6 @@ templates:
           item:   mannequin_feet
 
   Tsuchigumo:
-    id:         4045
     species:    spider
     type:       [notorious]
     skill_list: spider

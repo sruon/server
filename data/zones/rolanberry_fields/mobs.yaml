@@ -3,7 +3,6 @@
 templates:
 
   Aither:
-    id:      7021
     species: air_elemental
     type:    [notorious]
     spells:  [silence, enaero, aero_iv, aeroga_iii, tornado, gravity, choke]
@@ -23,7 +22,6 @@ templates:
     content: wotg
 
   Beorht:
-    id:      7024
     species: light_elemental
     type:    [notorious]
     spells:
@@ -58,7 +56,6 @@ templates:
     content: wotg
 
   Berry_Grub:
-    id:         394
     species:    crawler
     skill_list: crawler
     attributes:
@@ -84,7 +81,6 @@ templates:
         crawler_egg:             0
 
   Big_Jaw_fished:
-    id:           417
     display_name: Big_Jaw
     species:      pugil
     type:         [fished]
@@ -110,7 +106,6 @@ templates:
         handful_of_fish_scales:  0
 
   Big_Leech:
-    id:         418
     species:    leech
     type:       [fished]
     skill_list: leech_1
@@ -138,7 +133,6 @@ templates:
         vial_of_bird_blood:     0
 
   Black_Triple_Stars:
-    id:         440
     species:    flock_bat
     type:       [notorious]
     skill_list: bats
@@ -169,7 +163,6 @@ templates:
           item:   bat_fang
 
   Brass_Quadav:
-    id:         525
     species:    quadav
     spell_list: beastmen_drk
     skill_list: quadav_3
@@ -202,7 +195,6 @@ templates:
         serving_of_herb_crawler_eggs: 0
 
   Bronze_Quadav:
-    id:         538
     species:    quadav
     spell_list: beastmen_pld
     skill_list: quadav_3
@@ -230,7 +222,6 @@ templates:
         serving_of_herb_crawler_eggs: 0
 
   Chuglix_Berrypaws:
-    id:         726
     species:    goblin
     type:       [notorious]
     skill_list: goblin
@@ -253,7 +244,6 @@ templates:
         type: [scripted]
 
   Clipper:
-    id:         743
     species:    crab
     skill_list: crab_3
     attributes:
@@ -283,7 +273,6 @@ templates:
         crab_shell:              0
 
   Copper_Quadav:
-    id:         791
     species:    quadav
     skill_list: quadav_3
     attributes:
@@ -310,7 +299,6 @@ templates:
         serving_of_herb_crawler_eggs: 0
 
   Death_Wasp:
-    id:         941
     species:    yellow_bee
     skill_list: bee
     attributes:
@@ -345,7 +333,6 @@ templates:
         pot_of_honey:  0
 
   Deorc:
-    id:      7023
     species: dark_elemental
     type:    [notorious]
     spells:
@@ -375,7 +362,6 @@ templates:
     content: wotg
 
   Drooling_Daisy:
-    id:         1124
     species:    morbol
     type:       [notorious]
     skill_list: morbol
@@ -413,7 +399,6 @@ templates:
       steal: malboro_vine
 
   Eldritch_Edge:
-    id:      5729
     species: evil_weapon
     type:    [notorious]
     skills:
@@ -442,7 +427,6 @@ templates:
     content: wotg
 
   Eorthe:
-    id:      7025
     species: earth_elemental
     type:    [notorious]
     spells:  [stoneskin, enstone, stone_iv, stonega_iii, quake, rasp]
@@ -462,7 +446,6 @@ templates:
     content: wotg
 
   Evil_Spirit:
-    id:         1266
     species:    ghost
     spell_list: undead
     skill_list: ghost
@@ -495,7 +478,6 @@ templates:
         square_of_cotton_cloth: 0
 
   Evil_Weapon:
-    id:         1267
     species:    evil_weapon
     skill_list: evil_weapon
     attributes:
@@ -515,7 +497,6 @@ templates:
         respawn: 300
 
   Fire_Elemental:
-    id:         1341
     species:    fire_elemental
     spell_list: elemental_fire
     attributes:
@@ -547,7 +528,6 @@ templates:
           item:   fire_cluster
 
   Garnet_Quadav:
-    id:         1472
     species:    quadav
     spell_list: beastmen_whm
     skill_list: quadav_3
@@ -586,7 +566,6 @@ templates:
         serving_of_herb_crawler_eggs: 0
 
   Goblin_Digger_far:
-    id:           6658
     display_name: Goblin_Digger
     species:      goblin
     skill_list:   goblin
@@ -620,7 +599,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Furrier:
-    id:         1665
     species:    goblin
     skill_list: goblin
     attributes:
@@ -663,7 +641,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Gambler:
-    id:         1666
     species:    goblin
     spell_list: beastmen_blm
     skill_list: goblin
@@ -699,7 +676,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Leecher:
-    id:         1683
     species:    goblin
     spell_list: beastmen_whm
     skill_list: goblin
@@ -751,7 +727,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Mugger:
-    id:         1690
     species:    goblin
     skill_list: goblin
     attributes:
@@ -786,7 +761,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Pathfinder:
-    id:         1694
     species:    goblin
     skill_list: goblin
     attributes:
@@ -823,7 +797,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Shaman:
-    id:         1710
     species:    goblin
     spell_list: beastmen_blm
     skill_list: goblin
@@ -859,7 +832,6 @@ templates:
         goblin_mushpot:            0
 
   Goblin_Smithy:
-    id:         1715
     species:    armored_goblin
     skill_list: goblin
     attributes:
@@ -891,7 +863,6 @@ templates:
         goblin_mushpot:            0
 
   Goblins_Bee:
-    id:         1722
     species:    yellow_bee
     skill_list: bee
     attributes:
@@ -910,7 +881,6 @@ templates:
         type: [scripted]
 
   Goobbue_Farmer:
-    id:         1757
     species:    goobbue
     skill_list: goobbue
     attributes:
@@ -943,7 +913,6 @@ templates:
         bag_of_tree_cuttings:  0
 
   Greater_Pugil_fished:
-    id:           5868
     display_name: Greater_Pugil
     species:      pugil
     type:         [fished]
@@ -969,7 +938,6 @@ templates:
         handful_of_fish_scales:  0
 
   Horrid_Fluke:
-    id:         1991
     species:    leech
     type:       [fished]
     skill_list: leech_1
@@ -999,7 +967,6 @@ templates:
         vial_of_bird_blood:     0
 
   Ignis_Fatuus:
-    id:         2054
     species:    bomb
     skill_list: bomb
     attributes:
@@ -1027,7 +994,6 @@ templates:
         pinch_of_bomb_ash: 0
 
   Lacus:
-    id:      7029
     species: water_elemental
     type:    [notorious]
     spells:  [aquaveil, enwater, water_iv, waterga_iii, flood, poisonga_ii]
@@ -1047,7 +1013,6 @@ templates:
     content: wotg
 
   Macro_Test:
-    id:      7354
     species: batons
     type:    [notorious]
     attributes:
@@ -1062,7 +1027,6 @@ templates:
     content: tvr
 
   Midnight_Wings:
-    id:         2649
     species:    flock_bat
     skill_list: bats
     attributes:
@@ -1089,7 +1053,6 @@ templates:
         bat_wing: 0
 
   Moon_Bat:
-    id:         2735
     species:    bat
     skill_list: bat
     attributes:
@@ -1118,7 +1081,6 @@ templates:
         bat_wing: 0
 
   Ochu:
-    id:         2940
     species:    morbol
     skill_list: morbol
     attributes:
@@ -1151,7 +1113,6 @@ templates:
       steal: malboro_vine
 
   Old_Quadav:
-    id:         2965
     species:    quadav
     skill_list: quadav_3
     attributes:
@@ -1180,7 +1141,6 @@ templates:
         serving_of_herb_crawler_eggs: 0
 
   Poison_Leech:
-    id:         3165
     species:    leech
     skill_list: leech_1
     attributes:
@@ -1209,7 +1169,6 @@ templates:
         vial_of_bird_blood:     0
 
   Pruina:
-    id:      7022
     species: ice_elemental
     type:    [notorious]
     spells:  [paralyze, blizzard_iv, blizzaga_iii, freeze, frost, ice_spikes, bind, enblizzard_ii]
@@ -1231,7 +1190,6 @@ templates:
     content: wotg
 
   Puretos:
-    id:      7028
     species: fire_elemental
     type:    [notorious]
     spells:  [enfire, fire_iv, firaga_iii, flare, burn, blaze_spikes]
@@ -1251,7 +1209,6 @@ templates:
     content: wotg
 
   Ravenous_Crawler:
-    id:      6025
     species: crawler
     type:    [notorious]
     skills:
@@ -1281,7 +1238,6 @@ templates:
     content: wotg
 
   Silk_Caterpillar:
-    id:         3625
     species:    crawler
     type:       [notorious]
     skill_list: crawler
@@ -1310,7 +1266,6 @@ templates:
           item:   spool_of_silk_thread
 
   Silver_Quadav:
-    id:         3628
     species:    quadav
     skill_list: quadav_3
     attributes:
@@ -1337,7 +1292,6 @@ templates:
         serving_of_herb_crawler_eggs: 0
 
   Simurgh:
-    id:         3630
     species:    legendary_roc
     type:       [notorious]
     spell_list: roc_brd
@@ -1377,7 +1331,6 @@ templates:
           item:   damascus_ingot
 
   Skuld:
-    id:      7030
     species: pixie
     type:    [notorious]
     spells:
@@ -1427,7 +1380,6 @@ templates:
     content: wotg
 
   Snipper_fished:
-    id:           3682
     display_name: Snipper
     species:      crab
     type:         [fished]
@@ -1461,7 +1413,6 @@ templates:
         crab_shell:              0
 
   Sprite:
-    id:         3745
     species:    pixie
     spell_list: beastmen_whm
     skill_list: pixie
@@ -1485,7 +1436,6 @@ templates:
           item:   pinch_of_stygian_ash
 
   Strix:
-    id:         6833
     species:    roc
     type:       [notorious]
     skill_list: giant_bird
@@ -1507,7 +1457,6 @@ templates:
         type: [scripted]
 
   Thunor:
-    id:      7027
     species: thunder_elemental
     type:    [notorious]
     spells:  [enthunder, thunder_iv, thundaga_iii, burst, shock, shock_spikes]
@@ -1527,7 +1476,6 @@ templates:
     content: wotg
 
   Urayuli:
-    id:         4107
     species:    goobbue
     type:       [notorious]
     spell_list: beastmen_whm
@@ -1550,7 +1498,6 @@ templates:
         base_damage_multiplier: 150
 
   Urd:
-    id:         7031
     species:    pixie
     type:       [notorious]
     spells:     [cure_iv, protect_iv, shell_iv, stoneskin, regen]
@@ -1581,7 +1528,6 @@ templates:
     content: wotg
 
   Verthandi:
-    id:         7032
     species:    pixie
     type:       [notorious]
     spells:     [holy_ii, protect_v, shell_v, stoneskin, regen]
@@ -1735,7 +1681,6 @@ templates:
     content: wotg
 
   Water_Elemental:
-    id:         4309
     species:    water_elemental
     spell_list: elemental_water
     attributes:
@@ -1767,7 +1712,6 @@ templates:
           item:   water_cluster
 
   Wight_blm:
-    id:         6570
     species:    skeleton
     spell_list: undead
     skill_list: skeleton
@@ -1798,7 +1742,6 @@ templates:
         bone_chip: 0
 
   Wight_war:
-    id:         4337
     species:    skeleton
     skill_list: skeleton
     attributes:
@@ -1827,7 +1770,6 @@ templates:
         bone_chip: 0
 
   Yatagarasu:
-    id:         4703
     species:    gagana
     type:       [notorious]
     skill_list: giant_bird
@@ -1855,7 +1797,6 @@ templates:
         type: [scripted]
 
   Yilbegan:
-    id:      6999
     species: zilant
     type:    [notorious]
     spells:
@@ -2018,7 +1959,6 @@ templates:
     content: wotg
 
   Zircon_Quadav:
-    id:         4506
     species:    quadav
     spell_list: beastmen_blm
     skill_list: quadav_3
