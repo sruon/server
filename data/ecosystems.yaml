@@ -5825,7 +5825,7 @@ ecosystems:
             - sight
           speed: 32
           mods:
-            hpp: 50
+            hpp: 20
           mob_mods:
             roam_cool:  45
             roam_rate:  15
