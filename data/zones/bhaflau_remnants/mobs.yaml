@@ -1009,6 +1009,8 @@ templates:
       behaviors:
         aggressive: true
         links:      true
+      mods:
+        hpp: 0
       spawn:
         type: [scripted]
       stats:
@@ -1145,6 +1147,8 @@ templates:
       behaviors:
         aggressive: true
         links:      true
+      mods:
+        hpp: 0
       spawn:
         type: [scripted]
       stats:
@@ -1202,6 +1206,8 @@ templates:
       behaviors:
         aggressive: true
         links:      true
+      mods:
+        hpp: 0
       spawn:
         type: [scripted]
       stats:
@@ -1230,6 +1236,8 @@ templates:
       behaviors:
         aggressive: true
         links:      true
+      mods:
+        hpp: 0
       spawn:
         type: [scripted]
       stats:
@@ -1339,6 +1347,8 @@ templates:
       behaviors:
         aggressive: true
         links:      true
+      mods:
+        hpp: 0
       spawn:
         type: [scripted]
       stats:
@@ -1369,6 +1379,8 @@ templates:
       behaviors:
         aggressive: true
         links:      true
+      mods:
+        hpp: 0
       spawn:
         type: [scripted]
       stats:
@@ -1420,6 +1432,8 @@ templates:
       behaviors:
         aggressive: true
         links:      true
+      mods:
+        hpp: 0
       spawn:
         type: [scripted]
       stats:
@@ -1449,6 +1463,8 @@ templates:
       behaviors:
         aggressive: true
         links:      true
+      mods:
+        hpp: 0
       spawn:
         type: [scripted]
       stats:
@@ -1532,6 +1548,8 @@ templates:
       behaviors:
         aggressive: true
         links:      true
+      mods:
+        hpp: 0
       spawn:
         type: [scripted]
       stats:

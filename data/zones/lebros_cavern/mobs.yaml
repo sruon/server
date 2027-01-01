@@ -478,6 +478,8 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
+      mods:
+        hpp: -5
       spawn:
         type: [scripted]
 

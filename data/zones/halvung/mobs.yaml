@@ -723,6 +723,8 @@ templates:
       behaviors:
         aggressive: true
         links:      true
+      mods:
+        hpp: 70
       spawn:
         type: [scripted]
 
@@ -1778,6 +1780,8 @@ templates:
       behaviors:
         aggressive: true
         links:      true
+      mods:
+        hpp: 70
       spawn:
         type: [scripted]
 
