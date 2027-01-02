@@ -11,7 +11,7 @@ local entity = {}
 entity.onTrade = function(player, npc, trade)
     if
         npcUtil.tradeHas(trade, xi.item.POT_OF_CLUSTERED_TAR) and
-        npcUtil.popFromQM(player, npc, ID.mob.UNSTABLE_CLUSTER)
+        npcUtil.popFromQM(player, npc, ID.mob.UNSTABLE_CLUSTER, { hide = utils.minutes(15) })
     then
         player:confirmTrade()
     end

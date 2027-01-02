@@ -10,7 +10,7 @@ local entity = {}
 entity.onTrade = function(player, npc, trade)
     if
         npcUtil.tradeHas(trade, xi.item.HAUNTED_MULETA) and
-        npcUtil.popFromQM(player, npc, ID.mob.GEUSH_URVAN)
+        npcUtil.popFromQM(player, npc, ID.mob.GEUSH_URVAN, { hide = utils.minutes(15) })
     then
         player:confirmTrade()
     end

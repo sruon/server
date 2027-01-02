@@ -13,7 +13,7 @@ local entity = {}
 entity.onTrade = function(player, npc, trade)
     if
         npcUtil.tradeHasExactly(trade, xi.item.PICAROONS_SHIELD) and
-        npcUtil.popFromQM(player, npc, ID.mob.GRATION)
+        npcUtil.popFromQM(player, npc, ID.mob.GRATION, { hide = utils.minutes(15) })
     then
         player:confirmTrade()
         player:messageSpecial(ID.text.SNATCHED_AWAY, xi.item.PICAROONS_SHIELD)
@@ -22,7 +22,7 @@ entity.onTrade = function(player, npc, trade)
 
     if
         npcUtil.tradeHasExactly(trade, xi.item.HICKORY_SHIELD) and
-        npcUtil.popFromQM(player, npc, ID.mob.GRATION)
+        npcUtil.popFromQM(player, npc, ID.mob.GRATION, { hide = utils.minutes(15) })
     then
         player:confirmTrade()
         player:messageSpecial(ID.text.SNATCHED_AWAY, xi.item.HICKORY_SHIELD)

@@ -20,7 +20,7 @@ entity.onTrade = function(player, npc, trade)
 
     if
         pendantChance > 0 and
-        npcUtil.popFromQM(player, npc, ID.mob.GOLDEN_TONGUED_CULBERRY)
+        npcUtil.popFromQM(player, npc, ID.mob.GOLDEN_TONGUED_CULBERRY, { hide = utils.minutes(15) })
     then
         player:confirmTrade()
         GetMobByID(ID.mob.GOLDEN_TONGUED_CULBERRY):setLocalVar('DropRate', pendantChance)
