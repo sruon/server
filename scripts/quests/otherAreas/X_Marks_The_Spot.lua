@@ -31,11 +31,11 @@ quest.sections =
 
         [xi.zone.TAVNAZIAN_SAFEHOLD] =
         {
-            ['Despachiaire'] = quest:progressEvent(144),
+            ['Despachiaire'] = quest:progressEvent(139),
 
             onEventFinish =
             {
-                [144] = function(player, csid, option, npc)
+                [139] = function(player, csid, option, npc)
                     quest:begin(player)
                 end,
             },
@@ -55,8 +55,12 @@ quest.sections =
             ['Parelbriaux'] =
             {
                 onTrigger = function(player, npc)
-                    if quest:getVar(player, 'Prog') <= 1 then
-                        return quest:progressEvent(145)
+                    local progress = quest:getVar(player, 'Prog')
+
+                    if progress == 0 then
+                        return quest:progressEvent(140)
+                    elseif progress == 1 then
+                        return quest:event(145)
                     end
                 end,
             },
@@ -104,7 +108,7 @@ quest.sections =
                     end
                 end,
 
-                [145] = function(player, csid, option, npc)
+                [140] = function(player, csid, option, npc)
                     quest:setVar(player, 'Prog', 1)
                 end,
             },
