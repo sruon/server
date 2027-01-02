@@ -83,7 +83,7 @@ local pTable =
 
     -- Deodorize / Invisible / Sneak
     [xi.magic.spell.DEODORIZE    ] = { 1, xi.effect.DEODORIZE,     15,    0,  450, true,  false, 10 },
-    [xi.magic.spell.INVISIBLE    ] = { 1, xi.effect.INVISIBLE,     20,    0,  450, true,  false, 10 },
+    [xi.magic.spell.INVISIBLE    ] = { 1, xi.effect.INVISIBLE,     25,    0,  450, true,  false, 10 },
     [xi.magic.spell.SNEAK        ] = { 1, xi.effect.SNEAK,         20,    0,  450, true,  false, 10 },
 
     -- Embrava
@@ -158,12 +158,12 @@ local pTable =
     [xi.magic.spell.REPRISAL     ] = { 1, xi.effect.REPRISAL,       1,   33,   60, true,  false, 0 },
 
     -- Shell / Shellra
-    [xi.magic.spell.SHELL        ] = { 1, xi.effect.SHELL,         18, 1055, 1800, false, false, 0 },
+    [xi.magic.spell.SHELL        ] = { 1, xi.effect.SHELL,         17, 1055, 1800, false, false, 0 },
     [xi.magic.spell.SHELL_II     ] = { 2, xi.effect.SHELL,         37, 1641, 1800, false, false, 0 },
     [xi.magic.spell.SHELL_III    ] = { 3, xi.effect.SHELL,         57, 2188, 1800, false, false, 0 },
     [xi.magic.spell.SHELL_IV     ] = { 4, xi.effect.SHELL,         68, 2617, 1800, false, false, 0 },
     [xi.magic.spell.SHELL_V      ] = { 5, xi.effect.SHELL,         76, 2930, 1800, false, false, 0 },
-    [xi.magic.spell.SHELLRA      ] = { 1, xi.effect.SHELL,         18, 1055, 1800, false, false, 0 },
+    [xi.magic.spell.SHELLRA      ] = { 1, xi.effect.SHELL,         17, 1055, 1800, false, false, 0 },
     [xi.magic.spell.SHELLRA_II   ] = { 2, xi.effect.SHELL,         37, 1641, 1800, false, false, 0 },
     [xi.magic.spell.SHELLRA_III  ] = { 3, xi.effect.SHELL,         57, 2188, 1800, false, false, 0 },
     [xi.magic.spell.SHELLRA_IV   ] = { 4, xi.effect.SHELL,         68, 2617, 1800, false, false, 0 },
