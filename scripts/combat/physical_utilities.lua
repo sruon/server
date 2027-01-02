@@ -168,7 +168,7 @@ xi.combat.physical.calculateAttackDamage = function(actor, target, slot, physica
     elseif slot == xi.slot.MAIN then
         baseDamage = actor:getWeaponDmg() + bonusBasePhysicalDamage + xi.combat.physical.calculateMeleeStatFactor(actor, target)
     elseif slot == xi.slot.SUB then
-        baseDamage = actor:getOffhandDmg() + bonusBasePhysicalDamage + xi.combat.physical.calculateMeleeStatFactor(actor, target)
+        baseDamage = actor:getOffhandDmg() + bonusBasePhysicalDamage + xi.combat.physical.calculateMeleeStatFactor(actor, target, slot)
     elseif slot == xi.slot.AMMO then
         baseDamage = actor:getRangedDmg() + xi.combat.physical.calculateRangedStatFactor(actor, target)
     end
@@ -261,7 +261,7 @@ end
 -- BG wiki: https://www.bg-wiki.com/ffxi/FSTR
 -- Gobli Wiki: https://w-atwiki-jp.translate.goog/studiogobli/pages/14.html?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en&_x_tr_pto=wapp
 -- Mob calculation: https://docs.google.com/spreadsheets/d/1YBoveP-weMdidrirY-vPDzHyxbEI2ryECINlfCnFkLI/edit?gid=224123492#gid=224123492&range=C50
-xi.combat.physical.calculateMeleeStatFactor = function(actor, target)
+xi.combat.physical.calculateMeleeStatFactor = function(actor, target, slot)
     local fSTR = 0 -- The variable we want to calculate.
     local mLvl = actor:getMainLvl()
 
@@ -310,7 +310,7 @@ xi.combat.physical.calculateMeleeStatFactor = function(actor, target)
     end
 
     -- Players and Trusts
-    local weaponRank   = actor:getWeaponDmgRank()
+    local weaponRank   = slot == xi.slot.SUB and actor:getOffhandDmgRank() or actor:getWeaponDmgRank()
     local statLowerCap = (7 + weaponRank * 2) * -2
     local statUpperCap = (14 + weaponRank * 2) * 2
 

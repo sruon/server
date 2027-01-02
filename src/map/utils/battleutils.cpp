@@ -2859,7 +2859,7 @@ auto GetFSTR(CBattleEntity* PAttacker, CBattleEntity* PDefender, uint8 SlotID) -
     }
     else if (SlotID == SLOT_MAIN || SlotID == SLOT_SUB)
     {
-        fSTR = luautils::callGlobal<int32>("xi.combat.physical.calculateMeleeStatFactor", PAttacker, PDefender);
+        fSTR = luautils::callGlobal<int32>("xi.combat.physical.calculateMeleeStatFactor", PAttacker, PDefender, SlotID);
     }
     else
     {

@@ -15761,7 +15761,7 @@ auto CLuaBaseEntity::getOffhandDmg() -> uint16
  *  Function: getOffhandDmgRank()
  *  Purpose : Returns the damage rank for the weapon in the Offhand slot
  *  Example : player:getOffhandDmgRank()
- *  Notes   : Not currently being used in any script calculation
+ *  Notes   : Used in off-hand fSTR calculation in scripts/combat/physical_utilities.lua
  ************************************************************************/
 
 auto CLuaBaseEntity::getOffhandDmgRank() -> uint16
