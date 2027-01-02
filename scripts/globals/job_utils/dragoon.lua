@@ -393,7 +393,7 @@ xi.job_utils.dragoon.useSpiritLink = function(player, target, ability, action)
     end
 
     -- Handle master damage and pet healing.
-    player:takeDamage(drainamount - stoneskinPower)
+    player:takeDamage(math.max(0, drainamount - stoneskinPower))
 
     local healPet = drainamount * 2
 
