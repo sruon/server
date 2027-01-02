@@ -623,6 +623,7 @@ status_effects:
   souleater:
     id: 63
     flags:
+      - dispelable
       - empathy
       - death
       - on_zone
@@ -1715,6 +1716,7 @@ status_effects:
   regain:
     id: 170
     flags:
+      - dispelable
       - empathy
       - death
       - on_zone
@@ -1732,6 +1734,7 @@ status_effects:
   intension:
     id: 172
     flags:
+      - dispelable
       - empathy
       - death
 
@@ -2177,6 +2180,7 @@ status_effects:
   aria:
     id: 213
     flags:
+      - dispelable
       - empathy
       - death
       - on_zone
@@ -2314,6 +2318,7 @@ status_effects:
   store_tp:
     id: 227
     flags:
+      - dispelable
       - death
       - on_zone
       - on_level_sync
@@ -3015,6 +3020,7 @@ status_effects:
     id:   308
     name: double-up_chance
     flags:
+      - dispelable
       - death
       - on_zone
       - on_jobchange
@@ -3547,6 +3553,7 @@ status_effects:
   nightingale:
     id: 347
     flags:
+      - dispelable
       - death
       - on_zone
       - on_jobchange
@@ -3721,6 +3728,7 @@ status_effects:
   drain_samba:
     id: 368
     flags:
+      - dispelable
       - empathy
       - death
       - on_zone
@@ -3741,6 +3749,7 @@ status_effects:
   haste_samba:
     id: 370
     flags:
+      - dispelable
       - empathy
       - death
       - on_zone
@@ -3991,6 +4000,7 @@ status_effects:
   footwork:
     id: 406
     flags:
+      - dispelable
       - death
       - on_zone
       - on_jobchange
@@ -4213,6 +4223,7 @@ status_effects:
   multi_strikes:
     id: 432
     flags:
+      - dispelable
       - death
       - on_zone
       - on_level_sync
@@ -4259,6 +4270,7 @@ status_effects:
   divine_emblem:
     id: 438
     flags:
+      - dispelable
       - death
       - on_zone
       - on_jobchange
@@ -4427,6 +4439,7 @@ status_effects:
   blood_rage:
     id: 460
     flags:
+      - dispelable
       - death
       - on_jobchange
       - on_level_sync
@@ -4435,6 +4448,7 @@ status_effects:
   impetus:
     id: 461
     flags:
+      - dispelable
       - death
       - on_zone
       - on_jobchange
@@ -4475,6 +4489,7 @@ status_effects:
   triple_shot:
     id: 467
     flags:
+      - dispelable
       - death
       - on_zone
       - on_jobchange
@@ -4507,6 +4522,7 @@ status_effects:
   migawari:
     id: 471
     flags:
+      - dispelable
       - death
       - on_zone
       - on_jobchange
@@ -4567,6 +4583,7 @@ status_effects:
   palisade:
     id: 478
     flags:
+      - dispelable
       - death
       - on_zone
       - on_jobchange
@@ -5029,6 +5046,7 @@ status_effects:
     id:   534
     name: embolden
     flags:
+      - dispelable
       - death
       - on_zone
       - on_jobchange
@@ -5302,6 +5320,7 @@ status_effects:
   foil:
     id: 568
     flags:
+      - dispelable
       - death
       - on_zone
       - on_jobchange
@@ -5353,6 +5372,7 @@ status_effects:
   fast_cast:
     id: 574
     flags:
+      - dispelable
       - death
       - on_zone
       - on_level_sync
@@ -5402,6 +5422,7 @@ status_effects:
   flurry_ii:
     id: 581
     flags:
+      - dispelable
       - death
       - on_jobchange
       - on_level_sync
@@ -5477,6 +5498,7 @@ status_effects:
   hailstorm_ii:
     id: 590
     flags:
+      - dispelable
       - death
       - on_zone
       - on_jobchange
@@ -5593,6 +5615,7 @@ status_effects:
   mighty_guard:
     id: 604
     flags:
+      - dispelable
       - death
       - on_zone
       - on_jobchange
@@ -5659,6 +5682,7 @@ status_effects:
     id:   611
     name: magic_evasion_boost
     flags:
+      - dispelable
       - death
 
   colure_active:
