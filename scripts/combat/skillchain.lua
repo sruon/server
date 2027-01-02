@@ -133,7 +133,7 @@ xi.combat.skillchain.calculateSkillchainDamage = function(actor, target, baseDam
     local absorb = xi.spells.damage.calculateAbsorption(target, skillchainElement, false, true, false, false) < 0
     if absorb then
         target:addHP(finalDamage)
-        return finalDamage
+        return -finalDamage
     end
 
     -- Handle other damage alterations.

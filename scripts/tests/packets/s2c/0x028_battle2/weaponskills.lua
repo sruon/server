@@ -364,6 +364,56 @@ local packets =
             },
         },
     },
+    ['Skillchain absorbed'] =
+    {
+        unkillable = true,
+        test = function(player, mob)
+            stub('xi.combat.physicalHitRate.getPhysicalHitRate', 1)
+            player:changeJob(xi.job.SAM)
+            player:setLevel(99)
+            player:addItem(xi.item.MASAMUNE_99)
+            player:equipItem(xi.item.MASAMUNE_99, nil, xi.slot.MAIN)
+            mob:setMod(xi.mod.MAGIC_ABSORB, 100)
+
+            player.actions:skillchain(mob, xi.weaponskill.TACHI_FUDO, xi.weaponskill.TACHI_FUDO)
+        end,
+
+        expected =
+        {
+            m_uID   = ph.TEST_CHAR,
+            trg_sum = 1,
+            res_sum = 0,
+            cmd_no  = xi.action.category.WEAPONSKILL_FINISH,
+            cmd_arg = xi.weaponskill.TACHI_FUDO,
+            info    = 0,
+            target  =
+            {
+                {
+                    m_uID      = ph.TEST_MOB,
+                    result_sum = 1,
+                    result     =
+                    {
+                        {
+                            miss         = 0,
+                            kind         = 3,
+                            sub_kind     = 178,
+                            info         = ph.IGNORE,
+                            scale        = ph.IGNORE,
+                            value        = ph.IGNORE,
+                            message      = xi.msg.basic.DAMAGE,
+                            bit          = 0,
+                            has_proc     = true,
+                            proc_kind    = xi.action.skillchain.LIGHT,
+                            proc_info    = 0,
+                            proc_value   = ph.IGNORE,
+                            proc_message = xi.msg.basic.SKILLCHAIN_LIGHT_TARGET_RECOVERS_NUMBER_HIT_POINTS,
+                            has_react    = false,
+                        },
+                    },
+                },
+            },
+        },
+    },
     ['Guaranteed critical WS'] =
     {
         unkillable = true,
