@@ -16,13 +16,6 @@ describe('Experience scrolls', function()
         { id = xi.item.PAGE_FROM_BALRAHNS_REFLECTIONS,  level = 60, min = 200, max = 500  },
     }
 
-    local function setMeritMode(enabled)
-        local packet = ffi.new('uint8_t[12]')
-        packet[4] = 2
-        packet[5] = enabled and 1 or 0
-        player.packets:send(0x0BE, packet, ffi.sizeof(packet) or 0)
-    end
-
     local function readPoints()
         -- Request the current EXP and merit totals.
         -- Scrolls do not always send a merit update.
@@ -128,7 +121,7 @@ describe('Experience scrolls', function()
                                 player:delExp(state.loss)
                             end
 
-                            setMeritMode(meritMode)
+                            player.actions:setMeritMode(meritMode)
                             local before = readPoints()
                             assert(before.mode == meritMode, 'merit mode was not set')
                             assert(before.exp == before.next - 1 - state.loss, 'EXP setup failed')
@@ -157,7 +150,7 @@ describe('Experience scrolls', function()
             it('works at its minimum level', function()
                 player:setLevel(scroll.level)
                 player:setLevelCap(scroll.level)
-                setMeritMode(false)
+                player.actions:setMeritMode(false)
                 local before = readPoints()
                 useScroll(scroll, scroll.min)
                 checkGainMessage(scroll, scroll.min)
@@ -185,7 +178,7 @@ describe('Experience scrolls', function()
                     xi.test.world:setSetting('main.EXP_RATE', rate)
                     xi.test.world:setSetting('map.EXP_RATE', 3)
                     player:delExp(3000)
-                    setMeritMode(true)
+                    player.actions:setMeritMode(true)
                     local before = readPoints()
                     local roll   = scroll.min + 1
                     -- The EXP award and message both round to the nearest whole number.
@@ -200,7 +193,7 @@ describe('Experience scrolls', function()
 
             it('keeps EXP and merit state after zoning', function()
                 player:delExp(2000)
-                setMeritMode(true)
+                player.actions:setMeritMode(true)
                 useScroll(scroll, scroll.max)
                 checkGainMessage(scroll, scroll.max)
                 local before = readPoints()
@@ -213,7 +206,7 @@ describe('Experience scrolls', function()
 
             it('does not grant LP to a level-synced participant', function()
                 xi.test.world:setSetting('map.LEVEL_SYNC_ENABLE', true)
-                setMeritMode(true)
+                player.actions:setMeritMode(true)
                 local target = xi.test.world:spawnPlayer({ level = 65, zone = xi.zone.GM_HOME })
                 target:setLevelCap(99)
                 player.actions:inviteToParty(target)
@@ -244,7 +237,7 @@ describe('Experience scrolls', function()
             it('still grants EXP when merits and LP are capped', function()
                 xi.test.world:setSetting('map.MAX_MERIT_POINTS', 2)
                 player:delExp(2000)
-                setMeritMode(true)
+                player.actions:setMeritMode(true)
                 local before = readPoints()
                 useScroll(scroll, scroll.max)
                 checkGainMessage(scroll, scroll.max)
@@ -257,7 +250,7 @@ describe('Experience scrolls', function()
                 xi.test.world:setSetting('map.LEVEL_SYNC_ENABLE', true)
                 player:setLevel(75)
                 player:setLevelCap(75)
-                setMeritMode(true)
+                player.actions:setMeritMode(true)
                 local member = xi.test.world:spawnPlayer({ level = 99, zone = xi.zone.GM_HOME })
                 player.actions:inviteToParty(member)
                 member.actions:acceptPartyInvite()
@@ -275,7 +268,7 @@ describe('Experience scrolls', function()
 
     for _, meritMode in ipairs({ false, true }) do
         it('ordinary addExp still grants LP in ' .. (meritMode and 'merit mode' or 'capped EXP mode'), function()
-            setMeritMode(meritMode)
+            player.actions:setMeritMode(meritMode)
             local before = readPoints()
             player:addExp(546)
             local after = readPoints()

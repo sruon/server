@@ -2,7 +2,6 @@
 -- The gladiator menu the Suspicious NPCs open after the Monstrosity quest. Option values are
 -- read from the client's event 887.
 -----------------------------------
-local ffi = require('ffi')
 
 describe('Monstrosity gladiator menu', function()
     local writ = xi.keyItem.GLADIATORIAL_WRIT_OF_SUMMONS
@@ -230,10 +229,7 @@ describe('Monstrosity gladiator menu', function()
         -- Retail paid a level 99 capped to 30 a tenth of its limit points.
         it('pays a tenth of limit points to a capped level 99', function()
             player:setLevel(99)
-            local meritMode = ffi.new('uint8_t[12]')
-            meritMode[4] = 2
-            meritMode[5] = 1
-            player.packets:send(0x0BE, meritMode, assert(ffi.sizeof(meritMode)))
+            player.actions:setMeritMode(true)
             player:addKeyItem(writ)
             player:gotoZone(xi.zone.BUBURIMU_PENINSULA)
             assert(player:getMainLvl() == 30, string.format('precondition: level is %d', player:getMainLvl()))

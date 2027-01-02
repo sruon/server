@@ -387,6 +387,18 @@ end
 function CClientEntityPairActions:changeJob(mainJob, subJob)
 end
 
+---Send a merit packet to raise a merit by one rank (requires a mog house and merit points)
+---@param merit xi.merit Merit to raise
+---@return nil
+function CClientEntityPairActions:raiseMerit(merit)
+end
+
+---Send a merit packet to switch between EXP and limit point mode
+---@param limitPoints boolean true to earn limit points, false to earn EXP
+---@return nil
+function CClientEntityPairActions:setMeritMode(limitPoints)
+end
+
 ---Start a synthesis. Inventory slots are resolved automatically.
 ---@param crystal xi.item Crystal item ID
 ---@param ingredients xi.item[] Ingredient item IDs (1..8)

@@ -1,5 +1,3 @@
-local ffi = require('ffi')
-
 describe('Bard song abilities', function()
     ---@type CClientEntityPair
     local bard
@@ -16,13 +14,7 @@ describe('Bard song abilities', function()
 
         for _ = 1, ranks do
             player:setMerits(5)
-
-            local packet = ffi.new('uint8_t[12]')
-            packet[4] = 3 -- Edit mode
-            packet[5] = 1 -- Raise
-            packet[6] = bit.band(bit.rshift(merit, 1), 0xFF)
-            packet[7] = bit.rshift(merit, 9)
-            player.packets:send(0x0BE, packet, ffi.sizeof(packet))
+            player.actions:raiseMerit(merit)
         end
 
         player:gotoZone(xi.zone.GM_HOME)

@@ -23,6 +23,7 @@
 
 #include "ability.h"
 #include "common/cbasetypes.h"
+#include "data/enums/merit.h"
 #include "data/enums/spell.h"
 #include "sol/forward.hpp"
 #include <sol/sol.hpp>
@@ -94,6 +95,8 @@ public:
     void setLockstyle(uint8 mode, sol::optional<sol::table> items) const;
     void equipSet(const sol::table& entries) const;
     void changeJob(uint8 mainJob, sol::optional<uint8> subJob) const;
+    void raiseMerit(xi::Merit merit) const;
+    void setMeritMode(bool limitPoints) const;
     void craft(uint16 crystalItemId, const sol::table& ingredients) const;
 
     void plantAdd(uint8 potContainer, uint8 potSlot, uint8 addContainer, uint8 addSlot, sol::optional<uint16> addItemNo = sol::nullopt) const;

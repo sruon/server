@@ -65,6 +65,7 @@
 #include "map/packets/c2s/0x0ab_guild_buylist.h"
 #include "map/packets/c2s/0x0ac_guild_sell.h"
 #include "map/packets/c2s/0x0ad_guild_selllist.h"
+#include "map/packets/c2s/0x0be_merits.h"
 #include "map/packets/c2s/0x0c4_group_comlink_active.h"
 #include "map/packets/c2s/0x0dc_config.h"
 #include "map/packets/c2s/0x0e0_set_usermsg.h"
@@ -1344,6 +1345,45 @@ void CLuaClientEntityPairActions::changeJob(const uint8 mainJob, sol::optional<u
 }
 
 /************************************************************************
+ *  Function: raiseMerit()
+ *  Purpose : Emits the 0x0BE packet to raise a merit by one rank.
+ *  Example : player.actions:raiseMerit(xi.merit.NIGHTINGALE)
+ *  Notes   : Requires the player to be in a mog house with merit points to spend.
+ ************************************************************************/
+
+void CLuaClientEntityPairActions::raiseMerit(const xi::Merit merit) const
+{
+    const auto packet = parent_->packets().createPacket<GP_CLI_COMMAND_MERITS>();
+    auto*      p      = packet->as<GP_CLI_COMMAND_MERITS>();
+    p->Kind           = static_cast<uint8_t>(GP_CLI_COMMAND_MERITS_KIND::EditMode);
+    p->Param1         = static_cast<uint8_t>(GP_CLI_COMMAND_MERITS_PARAM1::Raise);
+    p->Param2         = static_cast<uint16_t>(merit) >> 1;
+
+    parent_->packets().sendBasicPacket(*packet);
+}
+
+/************************************************************************
+ *  Function: setMeritMode()
+ *  Purpose : Emits the 0x0BE packet to switch between EXP and limit point mode.
+ *  Example : player.actions:setMeritMode(true)
+ *  Notes   : true earns limit points, false earns EXP.
+ ************************************************************************/
+
+void CLuaClientEntityPairActions::setMeritMode(const bool limitPoints) const
+{
+    const auto packet = parent_->packets().createPacket<GP_CLI_COMMAND_MERITS>();
+    auto*      p      = packet->as<GP_CLI_COMMAND_MERITS>();
+    p->Kind           = static_cast<uint8_t>(GP_CLI_COMMAND_MERITS_KIND::ChangeMode);
+    p->Param1         = static_cast<uint8_t>(GP_CLI_COMMAND_MERITS_PARAM1::Lower);
+    if (limitPoints)
+    {
+        p->Param1 = static_cast<uint8_t>(GP_CLI_COMMAND_MERITS_PARAM1::Raise);
+    }
+
+    parent_->packets().sendBasicPacket(*packet);
+}
+
+/************************************************************************
  *  Function: craft()
  *  Purpose : Emits packet to start a synthesis with the given crystal +
  *            ingredient item IDs (looked up in the player's inventory).
@@ -1582,6 +1622,8 @@ void CLuaClientEntityPairActions::Register()
     SOL_REGISTER("setLockstyle", CLuaClientEntityPairActions::setLockstyle);
     SOL_REGISTER("equipSet", CLuaClientEntityPairActions::equipSet);
     SOL_REGISTER("changeJob", CLuaClientEntityPairActions::changeJob);
+    SOL_REGISTER("raiseMerit", CLuaClientEntityPairActions::raiseMerit);
+    SOL_REGISTER("setMeritMode", CLuaClientEntityPairActions::setMeritMode);
     SOL_REGISTER("craft", CLuaClientEntityPairActions::craft);
     SOL_REGISTER("plantAdd", CLuaClientEntityPairActions::plantAdd);
     SOL_REGISTER("plantCheck", CLuaClientEntityPairActions::plantCheck);
