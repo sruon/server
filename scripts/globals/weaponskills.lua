@@ -379,7 +379,7 @@ xi.weaponskills.calculateRawWSDmg = function(attacker, target, wsID, tp, action,
         end
     end
 
-    if calcParams.melee then
+    if calcParams.melee and calcParams.hitsLanded > 0 then
         hitdmg = modifyMeleeHitDamage(attacker, target, calcParams.attackInfo, wsParams, hitdmg)
     end
 
@@ -455,9 +455,10 @@ xi.weaponskills.calculateRawWSDmg = function(attacker, target, wsID, tp, action,
 
     -- Use up any remaining hits in the WS's numhits
     while hitsDone < 8 and mainhandHitsDone < mainhandHits and finaldmg < targetHp do
+        local hitsLanded      = calcParams.hitsLanded
         hitdmg, calcParams    = getSingleHitDamage(attacker, target, dmg, ftp, wsParams, calcParams)
 
-        if calcParams.melee then
+        if calcParams.melee and calcParams.hitsLanded > hitsLanded then
             hitdmg = modifyMeleeHitDamage(attacker, target, calcParams.attackInfo, wsParams, hitdmg)
         end
 
@@ -504,9 +505,10 @@ xi.weaponskills.calculateRawWSDmg = function(attacker, target, wsID, tp, action,
     local mainhandMultiHitsDone = 0
 
     while hitsDone < 8 and mainhandMultiHitsDone < numMainHandMultis and finaldmg < targetHp do
+        local hitsLanded      = calcParams.hitsLanded
         hitdmg, calcParams    = getSingleHitDamage(attacker, target, dmg, ftp, wsParams, calcParams)
 
-        if calcParams.melee then
+        if calcParams.melee and calcParams.hitsLanded > hitsLanded then
             hitdmg = modifyMeleeHitDamage(attacker, target, calcParams.attackInfo, wsParams, hitdmg)
         end
 
@@ -559,9 +561,10 @@ xi.weaponskills.calculateRawWSDmg = function(attacker, target, wsID, tp, action,
     -- Do the extra hit for our offhand if applicable
     if calcParams.extraOffhandHit and hitsDone < 8 and finaldmg < targetHp then
         local offhandDmg      = calcParams.weaponDamage[2] + calcParams.fSTR + wsc
+        local hitsLanded      = calcParams.hitsLanded
         hitdmg, calcParams    = getSingleHitDamage(attacker, target, offhandDmg, ftp, wsParams, calcParams)
 
-        if calcParams.melee then
+        if calcParams.melee and calcParams.hitsLanded > hitsLanded then
             hitdmg = modifyMeleeHitDamage(attacker, target, calcParams.attackInfo, wsParams, hitdmg)
         end
 
@@ -593,9 +596,10 @@ xi.weaponskills.calculateRawWSDmg = function(attacker, target, wsID, tp, action,
 
     while hitsDone < 8 and offhandMultiHitsDone < numOffhandMultis and finaldmg < targetHp do
         local offhandDmg      = calcParams.weaponDamage[2] + calcParams.fSTR + wsc
+        local hitsLanded      = calcParams.hitsLanded
         hitdmg, calcParams    = getSingleHitDamage(attacker, target, offhandDmg, ftp, wsParams, calcParams)
 
-        if calcParams.melee then
+        if calcParams.melee and calcParams.hitsLanded > hitsLanded then
             hitdmg = modifyMeleeHitDamage(attacker, target, calcParams.attackInfo, wsParams, hitdmg)
         end
 
