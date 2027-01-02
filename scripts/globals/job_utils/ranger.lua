@@ -180,6 +180,7 @@ xi.job_utils.ranger.useEagleEyeShot = function(player, target, ability, action)
     player:addMod(xi.mod.ALL_WSDMG_ALL_HITS, jpValue * 3)
 
     local damage, _, tpHits, extraHits = xi.weaponskills.doRangedWeaponskill(player, target, 0, params, tp, action, true)
+    player:delMod(xi.mod.ALL_WSDMG_ALL_HITS, jpValue * 3)
 
     -- Set the message id ourselves
     if tpHits + extraHits > 0 then
