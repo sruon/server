@@ -287,8 +287,8 @@ local function getAnimationEffusion(weaponSkillType, offset) -- verified via ret
     return weaponAnimationMap[weaponSkillType] + offset
 end
 
-local function applyVallationValianceSDTMods(target, SDTTypes, power, effect, duration) -- Vallation/Valiance can apply up to N where N is total rune different elemental resistances, or power*N for singular element, or any combination thereof.
-    local effectAdded = target:addStatusEffect(effect, { power = power, duration = duration, origin = target })
+local function applyVallationValianceSDTMods(target, SDTTypes, power, effect, duration, flag) -- Vallation/Valiance can apply up to N where N is total rune different elemental resistances, or power*N for singular element, or any combination thereof.
+    local effectAdded = target:addStatusEffect(effect, { power = power, duration = duration, origin = target, flag = flag })
 
     if effectAdded then
         local newEffect = target:getStatusEffect(effect)
@@ -420,6 +420,7 @@ xi.job_utils.rune_fencer.useVallationValiance = function(player, target, ability
     local inspirationMerits     = player:getMerit(xi.merit.INSPIRATION)
     local inspirationFCBonus    = inspirationMerits + inspirationMerits / 10 * player:getMod(xi.mod.ENHANCES_INSPIRATION)  -- 10 FC per merit level, plus 2% per level from AF2 leg aug
     local jobPointBonusDuration = player:getJobPointLevel(xi.jp.VALLATION_DURATION)
+    local dispelFlag            = player:getActiveRuneCount() < 3 and xi.effectFlag.DISPELABLE or 0 -- Wards used with three runes resist dispel since the June 2014 update.
 
     sdtPower = (sdtPower + meritBonus) * 100
 
@@ -443,7 +444,7 @@ xi.job_utils.rune_fencer.useVallationValiance = function(player, target, ability
             then
                 -- Valiance has no effect if Vallation is up, or no effect if Liement is up
                 member:delStatusEffectSilent(xi.effect.VALIANCE) -- Remove Valiance if it's already up. The new one will overwrite.
-                applyVallationValianceSDTMods(member, sdtTypes, sdtPower, xi.effect.VALIANCE, duration)
+                applyVallationValianceSDTMods(member, sdtTypes, sdtPower, xi.effect.VALIANCE, duration, dispelFlag)
 
                 if inspirationFCBonus > 0 then -- Inspiration FC is not applied unless Valiance is applied, tested on retail with 2 RUN in a party
                     member:addStatusEffect(xi.effect.FAST_CAST, { power = inspirationFCBonus, duration = duration, origin = player })
@@ -459,7 +460,7 @@ xi.job_utils.rune_fencer.useVallationValiance = function(player, target, ability
             local duration = 120 + jobPointBonusDuration
 
             target:delStatusEffectSilent(xi.effect.VALIANCE) -- Vallation overwrites Valiance
-            applyVallationValianceSDTMods(target, sdtTypes, sdtPower, xi.effect.VALLATION, duration)
+            applyVallationValianceSDTMods(target, sdtTypes, sdtPower, xi.effect.VALLATION, duration, dispelFlag)
 
             if inspirationFCBonus > 0 then
                 target:addStatusEffect(xi.effect.FAST_CAST, { power = inspirationFCBonus, duration = duration, origin = player })
@@ -485,13 +486,14 @@ xi.job_utils.rune_fencer.useBattuta = function(player, target, ability, action)
     local inquartataPower = 36 + meritPower -- base 36% + merit power of 4% each = max of 56%
     local spikesPower     = 6 + meritPower  -- damage is static 26 per rune barring SDT/MDT at 5/5 Battuta merits. 6 + 4*5 = 26.
     local runeCount       = target:getActiveRuneCount()
+    local dispelFlag      = runeCount < 3 and xi.effectFlag.DISPELABLE or 0
 
     spikesPower = spikesPower * runeCount
 
     local highestRune = target:getHighestRuneEffect()
     action:info(target:getID(), getSpecEffectElementWard(highestRune)) -- set element color for animation.
 
-    target:addStatusEffect(xi.effect.BATTUTA, { power = inquartataPower, duration = 90, origin = player, subPower = math.floor(spikesPower * modBonus) })
+    target:addStatusEffect(xi.effect.BATTUTA, { power = inquartataPower, duration = 90, origin = player, subPower = math.floor(spikesPower * modBonus), flag = dispelFlag })
 
     return xi.effect.BATTUTA
 end
@@ -718,6 +720,7 @@ xi.job_utils.rune_fencer.usePflug = function(player, target, ability, action)
     local highestRune  = player:getHighestRuneEffect()
     local baseStrength = 10
     local meritBonus   = player:getMerit(xi.merit.PFLUG_EFFECT)
+    local dispelFlag   = player:getActiveRuneCount() < 3 and xi.effectFlag.DISPELABLE or 0
 
     if player:getMainJob() == xi.job.RUN then
         baseStrength = 15
@@ -725,7 +728,7 @@ xi.job_utils.rune_fencer.usePflug = function(player, target, ability, action)
 
     action:info(target:getID(), getSpecEffectElementWard(highestRune))
 
-    player:addStatusEffect(xi.effect.PFLUG, { power = baseStrength, duration = 120, origin = player, subPower = meritBonus })
+    player:addStatusEffect(xi.effect.PFLUG, { power = baseStrength, duration = 120, origin = player, subPower = meritBonus, flag = dispelFlag })
 
     return xi.effect.PFLUG
 end
@@ -821,7 +824,7 @@ xi.job_utils.rune_fencer.useOneForAll = function(player, target, ability, action
     end
 end
 
-local function applyLiementEffect(target, absorbTypes, absorbPower, duration, caster)
+local function applyLiementEffect(target, absorbTypes, absorbPower, duration, caster, flag)
     local absorbBits = 0
     local i          = 0
 
@@ -838,7 +841,7 @@ local function applyLiementEffect(target, absorbTypes, absorbPower, duration, ca
     target:delStatusEffectSilent(xi.effect.VALIANCE)  -- Liement overwrites Valiance
     target:delStatusEffectSilent(xi.effect.LIEMENT)   -- Remove Liement if it's already up. The new one will overwrite regardless of strength.
 
-    target:addStatusEffect(xi.effect.LIEMENT, { power = absorbPower, duration = duration, origin = caster, subPower = absorbBits })
+    target:addStatusEffect(xi.effect.LIEMENT, { power = absorbPower, duration = duration, origin = caster, subPower = absorbBits, flag = flag })
 
     return xi.effect.LIEMENT
 end
@@ -856,6 +859,7 @@ xi.job_utils.rune_fencer.useLiement = function(player, target, ability, action)
     local runeEffects = target:getAllRuneEffects()
     local absorbPower = 15 -- in core -> 85 + 15 * (1, 2, or 3) = 100, 115, 130
     local duration    = 10 + player:getMod(xi.mod.LIEMENT_DURATION)
+    local dispelFlag  = player:getActiveRuneCount() < 3 and xi.effectFlag.DISPELABLE or 0
     local absorbTypes = {} -- one absorb type per rune which can be additive
     local i           = 0
 
@@ -869,10 +873,10 @@ xi.job_utils.rune_fencer.useLiement = function(player, target, ability, action)
         local party = player:getParty()
 
         for _, member in pairs(party) do
-            applyLiementEffect(member, absorbTypes, absorbPower, duration, player)
+            applyLiementEffect(member, absorbTypes, absorbPower, duration, player, dispelFlag)
         end
     else -- apply effects to self only
-        applyLiementEffect(target, absorbTypes, absorbPower, duration, player)
+        applyLiementEffect(target, absorbTypes, absorbPower, duration, player, dispelFlag)
     end
 
     return xi.effect.LIEMENT
