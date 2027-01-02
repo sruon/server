@@ -772,6 +772,8 @@ xi.job_utils.beastmaster.useFeralHowl = function(player, target, ability, action
 
         if xi.data.statusEffect.isResistRateSuccessfull(xi.effect.TERROR, resistanceRate, 0) then
             target:addStatusEffect(xi.effect.TERROR, { power = 1, duration = duration * resistanceRate, origin = player })
+        else
+            ability:setMsg(xi.msg.basic.JA_MISS_2)
         end
     end
 
