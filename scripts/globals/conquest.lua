@@ -726,24 +726,26 @@ local overseerOffsets =
     },
 }
 
+local maxRankPoints = 4095
+
 local crystals =
 {
-    [xi.item.FIRE_CRYSTAL     ] = 12,
-    [xi.item.ICE_CRYSTAL      ] = 12,
-    [xi.item.WIND_CRYSTAL     ] = 12,
-    [xi.item.EARTH_CRYSTAL    ] = 12,
-    [xi.item.LIGHTNING_CRYSTAL] = 12,
-    [xi.item.WATER_CRYSTAL    ] = 12,
-    [xi.item.LIGHT_CRYSTAL    ] = 16,
-    [xi.item.DARK_CRYSTAL     ] = 16,
-    [xi.item.INFERNO_CRYSTAL  ] = 12,
-    [xi.item.GLACIER_CRYSTAL  ] = 12,
-    [xi.item.CYCLONE_CRYSTAL  ] = 12,
-    [xi.item.TERRA_CRYSTAL    ] = 12,
-    [xi.item.PLASMA_CRYSTAL   ] = 12,
-    [xi.item.TORRENT_CRYSTAL  ] = 12,
-    [xi.item.AURORA_CRYSTAL   ] = 16,
-    [xi.item.TWILIGHT_CRYSTAL ] = 16,
+    [xi.item.FIRE_CRYSTAL     ] = 1,
+    [xi.item.ICE_CRYSTAL      ] = 1,
+    [xi.item.WIND_CRYSTAL     ] = 1,
+    [xi.item.EARTH_CRYSTAL    ] = 1,
+    [xi.item.LIGHTNING_CRYSTAL] = 1,
+    [xi.item.WATER_CRYSTAL    ] = 1,
+    [xi.item.LIGHT_CRYSTAL    ] = 2,
+    [xi.item.DARK_CRYSTAL     ] = 2,
+    [xi.item.INFERNO_CRYSTAL  ] = 1,
+    [xi.item.GLACIER_CRYSTAL  ] = 1,
+    [xi.item.CYCLONE_CRYSTAL  ] = 1,
+    [xi.item.TERRA_CRYSTAL    ] = 1,
+    [xi.item.PLASMA_CRYSTAL   ] = 1,
+    [xi.item.TORRENT_CRYSTAL  ] = 1,
+    [xi.item.AURORA_CRYSTAL   ] = 2,
+    [xi.item.TWILIGHT_CRYSTAL ] = 2,
 }
 
 local expRings =
@@ -1180,6 +1182,12 @@ xi.conquest.guard =
     BORDER  = 4,
 }
 
+-- Rank points for one crystal, set by the May 14, 2015 version update.
+-- Light and dark crystals are worth double.
+xi.conquest.crystalRankPoints = function(rank, crystalId)
+    return 70 * (11 - rank) * crystals[crystalId]
+end
+
 xi.conquest.areAllies = function(nationA, nationB)
     return IsConquestAlliance() and
         GetNationRank(nationA) > 1 and
@@ -1265,27 +1273,27 @@ xi.conquest.overseerOnTrade = function(player, npc, trade, guardNation, guardTyp
             local pRankPoints = player:getRankPoints()
             local addPoints   = 0
 
-            for crystalId, crystalWorth in pairs(crystals) do
+            for crystalId in pairs(crystals) do
                 local count = trade:getItemQty(crystalId)
 
                 if count > 0 then
                     if pRank == 1 then
                         player:showText(npc, mOffset - 7) -- 'I cannot accept crystals from someone whose rank is still 1.'
                         break
-                    elseif pRankPoints == 4000 then
+                    elseif pRankPoints >= maxRankPoints then
                         player:showText(npc, mOffset + 43) -- 'You do not need to donate any more crystals at your current rank.'
                         break
                     else
                         trade:confirmItem(crystalId, count)
-                        addPoints = addPoints + count * math.floor(4000 / (player:getRank(player:getNation()) * 12 - crystalWorth))
+                        addPoints = addPoints + count * xi.conquest.crystalRankPoints(pRank, crystalId)
                     end
                 end
             end
 
-            if addPoints > 0 and pRank ~= 1 and pRankPoints < 4000 then
-                if pRankPoints + addPoints >= 4000 then
-                    player:setRankPoints(4000)
-                    player:addCP(utils.clamp(pRankPoints + addPoints - 4000, 0, 1000))
+            if addPoints > 0 and pRank ~= 1 and pRankPoints < maxRankPoints then
+                if pRankPoints + addPoints >= maxRankPoints then
+                    player:setRankPoints(maxRankPoints)
+                    player:addCP(utils.clamp(pRankPoints + addPoints - maxRankPoints, 0, 1000))
                     player:showText(npc, mOffset + 44) -- 'Your rank points are full. We've added the excess to your conquest points.'
                 else
                     player:addRankPoints(addPoints)

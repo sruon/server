@@ -8356,7 +8356,7 @@ void CLuaBaseEntity::addRankPoints(uint16 rankPoints)
 
     auto* PChar = static_cast<CCharEntity*>(m_PBaseEntity);
 
-    PChar->profile.rankpoints = std::min<uint16>(PChar->profile.rankpoints + rankPoints, 4000);
+    PChar->profile.rankpoints = std::min<uint16>(PChar->profile.rankpoints + rankPoints, 4095);
 
     charutils::SaveMissionsList(PChar);
 }
@@ -8378,9 +8378,8 @@ void CLuaBaseEntity::setRankPoints(uint16 rankPoints)
 
     auto* PChar = static_cast<CCharEntity*>(m_PBaseEntity);
 
-    // NOTE: Any value over 4000 currently causes visual defects in the client; therefore, is
-    // hard-coded here and in the above function to limit values.
-    PChar->profile.rankpoints = std::min<uint16>(rankPoints, 4000);
+    // Retail fills the rank bar at 4095, here and in the above function.
+    PChar->profile.rankpoints = std::min<uint16>(rankPoints, 4095);
     charutils::SaveMissionsList(PChar);
 }
 

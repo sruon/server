@@ -792,8 +792,7 @@ function npcUtil.completeMission(player, logId, missionId, params)
     -- Set Rank points before potentially increasing rank; Allows for repeatable missions
     -- that provide rank up on the first completion to not interfere.
     if params['rankPoints'] ~= nil and type(params['rankPoints']) == 'number' then
-        -- TODO: Verify 4000 cap, this was taken from missions.lua
-        player:setRankPoints(math.min(player:getRankPoints() + params['rankPoints'], 4000))
+        player:setRankPoints(math.min(player:getRankPoints() + params['rankPoints'], 4095))
     end
 
     -- Add some safety for rank, and only set rank if it increases
