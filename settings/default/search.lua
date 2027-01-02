@@ -17,8 +17,9 @@ xi.settings.search =
     -- After EXPIRE_DAYS, will listed auctions expire?
     EXPIRE_AUCTIONS = true,
 
-    -- Expire items older than this number of days
-    EXPIRE_DAYS = 3,
+    -- Expire items older than this number of days. Whole days only.
+    -- Current retail is 30 Vana'diel weeks, about 9.6 days, since the November 2015 update. Older eras used 3.
+    EXPIRE_DAYS = 10,
 
     -- Interval is in seconds, default is one hour
     EXPIRE_INTERVAL = 3600,
