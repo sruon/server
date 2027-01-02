@@ -29,7 +29,7 @@ quest.sections =
                 onTrigger = function(player, npc)
                     if
                         player:getMainLvl() >= 5 and
-                        player:getFameLevel(xi.fameArea.WINDURST) >= 5 and
+                        player:getFameLevel(xi.fameArea.WINDURST) >= 6 and
                         not quest:getMustZone(player)
                     then
                         return quest:progressEvent(780) -- Quest starting event.
