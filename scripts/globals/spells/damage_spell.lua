@@ -366,6 +366,11 @@ xi.spells.damage.calculateBaseDamage = function(caster, target, spellId, spellGr
             statDiffBonus = statDiffBonus + math.floor(utils.clamp(statDiff - mTable[i][1], 0, mTable[i][2]) * xi.spells.damage.pTable[spellId][column.INFLEXION_POINT + i])
         end
 
+        -- A negative stat difference costs half of the first multiplier per point.
+        if statDiff < 0 then
+            statDiffBonus = math.floor(statDiff * xi.spells.damage.pTable[spellId][column.MULTIPLIER_0] / 2)
+        end
+
     -- Old system
     else
         local spellMultiplier = xi.spells.damage.pTable[spellId][column.NPC_MULTIPLIER]  -- M
