@@ -15,6 +15,7 @@ describe('Additional effect damage', function()
 
         mob:setUnkillable(true)
         mob:setMod(xi.mod.RECEIVED_DAMAGE_CAP, 0)
+        mob:setMod(xi.mod.FIRE_ABSORB, 0)
     end)
 
     it('stops at the damage cap of a mob', function()
@@ -26,6 +27,32 @@ describe('Additional effect damage', function()
     it('has no limit when the mob has no cap', function()
         local damage = xi.additionalEffect.calcDamage(player, xi.element.FIRE, mob, 500)
         assert(damage > cap, string.format('%d damage', damage))
+    end)
+
+    it('takes the logged damage once', function()
+        local hpBefore = mob:getHP()
+        local params   = { subEffect = xi.subEffect.FIRE_DAMAGE, element = xi.element.FIRE, damage = 100 }
+
+        local _, msgID, damage = xi.additionalEffect.procFunctions[xi.additionalEffect.procType.DAMAGE](player, mob, nil, params)
+        local hpLost = hpBefore - mob:getHP()
+
+        assert(msgID == xi.msg.basic.ADD_EFFECT_DAMAGE and damage > 0, string.format('message %d, %d damage', msgID, damage))
+        assert(hpLost == damage, string.format('%d damage logged, %d HP lost', damage, hpLost))
+    end)
+
+    it('heals a target that absorbs the element', function()
+        mob:setMod(xi.mod.FIRE_ABSORB, 100)
+        local damage = xi.additionalEffect.calcDamage(player, xi.element.FIRE, mob, 100)
+        assert(damage < 0, string.format('%d damage', damage))
+    end)
+
+    it('takes no HP with an MP drain', function()
+        local hpBefore = mob:getHP()
+        local params   = { subEffect = xi.subEffect.MP_DRAIN, element = xi.element.DARK, damage = 100 }
+
+        xi.additionalEffect.procFunctions[xi.additionalEffect.procType.MP_DRAIN](player, mob, nil, params)
+
+        assert(mob:getHP() == hpBefore, string.format('%d HP lost', hpBefore - mob:getHP()))
     end)
 
     -- Attacks until an enspell does damage, and returns how much.

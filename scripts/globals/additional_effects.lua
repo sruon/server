@@ -87,20 +87,12 @@ xi.additionalEffect.calcDamage = function(attacker, element, defender, damage)
     damage            = math.floor(damage * xi.spells.damage.calculateAbsorption(defender, element, false, true, false, false))
     damage            = math.floor(damage * xi.spells.damage.calculateNullification(defender, element, false, true, false, false))
     damage            = math.floor(damage * xi.combat.damage.calculateDamageAdjustment(defender, false, true, false, false))
-    damage            = math.floor(damage * xi.spells.damage.calculateAbsorption(defender, element, false, true, false, false))
-    damage            = math.floor(damage * xi.spells.damage.calculateNullification(defender, element, false, true, false, false))
     damage            = math.floor(defender:handleSevereDamage(damage, false))
     damage            = utils.handlePhalanx(defender, damage)
     damage            = utils.handleOneForAll(defender, damage)
     damage            = utils.handleStoneskin(defender, damage, xi.attackType.MAGICAL)
     damage            = utils.clamp(damage, -99999, 99999)
     damage            = defender:checkDamageCap(damage)
-
-    if damage < 0 then
-        damage = -(defender:addHP(-damage))
-    else
-        defender:takeDamage(damage, attacker, xi.attackType.MAGICAL, xi.damageType.ELEMENTAL + element)
-    end
 
     return damage
 end
@@ -140,7 +132,7 @@ xi.additionalEffect.procFunctions[xi.additionalEffect.procType.DAMAGE] = functio
 
         defender:addHP(damage)
     else
-        defender:delHP(damage)
+        defender:takeDamage(damage, attacker, xi.attackType.MAGICAL, xi.damageType.ELEMENTAL + params.element)
     end
 
     msgParam = damage
@@ -241,12 +233,13 @@ xi.additionalEffect.procFunctions[xi.additionalEffect.procType.HP_DRAIN] =  func
 
     -- Hardcoded for now
     params.element = xi.element.DARK
-    local damage = xi.additionalEffect.calcDamage(attacker, params.element, defender, params.damage)
 
     -- Undead cannot be drained
     if defender:isUndead() then
         return 0, 0, 0
     end
+
+    local damage = xi.additionalEffect.calcDamage(attacker, params.element, defender, params.damage)
 
     if damage > defender:getHP() then
         damage = defender:getHP()
@@ -254,6 +247,7 @@ xi.additionalEffect.procFunctions[xi.additionalEffect.procType.HP_DRAIN] =  func
 
     msgID    = xi.msg.basic.ADD_EFFECT_HP_DRAIN
     msgParam = damage
+    defender:takeDamage(damage, attacker, xi.attackType.MAGICAL, xi.damageType.ELEMENTAL + params.element)
     attacker:addHP(damage)
 
     return subEffect, msgID, msgParam
@@ -267,12 +261,13 @@ xi.additionalEffect.procFunctions[xi.additionalEffect.procType.MP_DRAIN] =  func
 
     -- Hardcoded for now
     params.element = xi.element.DARK
-    local damage = xi.additionalEffect.calcDamage(attacker, params.element, defender, params.damage)
 
     -- Undead cannot be drained
     if defender:isUndead() then
         return 0, 0, 0
     end
+
+    local damage = xi.additionalEffect.calcDamage(attacker, params.element, defender, params.damage)
 
     if damage > defender:getMP() then
         damage = defender:getMP()
@@ -484,6 +479,12 @@ xi.additionalEffect.procFunctions[xi.additionalEffect.procType.NM_SPECIFIC] = fu
     then
         -- Calculate damage
         local damage = xi.additionalEffect.calcDamage(attacker, params.element, defender, params.damage)
+        if damage < 0 then
+            damage = -(defender:addHP(-damage))
+        else
+            defender:takeDamage(damage, attacker, xi.attackType.MAGICAL, xi.damageType.ELEMENTAL + params.element)
+        end
+
         msgID = xi.msg.basic.ADD_EFFECT_DAMAGE
         msgParam = damage
 
