@@ -1542,7 +1542,9 @@ templates:
         hp: 20000
         mp: 20000
       mob_mods:
-        base_damage_multiplier: 150
+        base_damage_multiplier:   150
+        gil_min:                18000
+        gil_max:                18000
     loot:
       drops:
         - chance: always

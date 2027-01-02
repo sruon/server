@@ -24,6 +24,9 @@ templates:
       behaviors:
         aggressive:     true
         true_detection: true
+      mob_mods:
+        gil_min: 6000
+        gil_max: 6000
       spawn:
         type: [scripted]
       stats:
@@ -1062,6 +1065,9 @@ templates:
         hitbox:         13
       behaviors:
         aggressive: true
+      mob_mods:
+        gil_min: 4500
+        gil_max: 4500
       spawn:
         type: [scripted]
       stats:

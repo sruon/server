@@ -3065,6 +3065,9 @@ templates:
         hitbox:       13
       behaviors:
         aggressive: true
+      mob_mods:
+        gil_min: 3000
+        gil_max: 3000
       spawn:
         type: [scripted]
       stats:

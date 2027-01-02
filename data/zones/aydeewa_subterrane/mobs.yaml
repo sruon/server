@@ -670,6 +670,9 @@ templates:
       behaviors:
         aggressive:     true
         true_detection: true
+      mob_mods:
+        gil_min: 6000
+        gil_max: 6000
       spawn:
         type: [scripted]
       stats:

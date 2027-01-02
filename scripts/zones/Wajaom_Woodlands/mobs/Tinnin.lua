@@ -45,8 +45,6 @@ local function regenerateHead(mob, animationSub)
 end
 
 entity.onMobInitialize = function(mob)
-    mob:setMobMod(xi.mobMod.GIL_MIN, 12000)
-    mob:setMobMod(xi.mobMod.GIL_MAX, 30000)
     mob:setMobMod(xi.mobMod.MUG_GIL, 8000)
     mob:setMobMod(xi.mobMod.IDLE_DESPAWN, 300)
 end

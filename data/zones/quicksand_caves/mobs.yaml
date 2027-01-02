@@ -1122,6 +1122,9 @@ templates:
       behaviors:
         aggressive: true
         links:      true
+      mob_mods:
+        gil_min: 18000
+        gil_max: 18000
       spawn:
         respawn: 300
       stats:

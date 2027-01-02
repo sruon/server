@@ -463,6 +463,9 @@ templates:
       behaviors:
         aggressive: true
         links:      true
+      mob_mods:
+        gil_min: 1000
+        gil_max: 1000
       spawn:
         type: [scripted]
     loot:

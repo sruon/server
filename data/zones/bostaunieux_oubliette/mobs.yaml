@@ -47,6 +47,9 @@ templates:
         hitbox:         12
       behaviors:
         aggressive: true
+      mob_mods:
+        gil_min: 1200
+        gil_max: 1200
       spawn:
         respawn: 300
     loot:
@@ -769,6 +772,9 @@ templates:
         hitbox:        28
       behaviors:
         aggressive: true
+      mob_mods:
+        gil_min: 9000
+        gil_max: 9000
       spawn:
         respawn: 300
       stats:

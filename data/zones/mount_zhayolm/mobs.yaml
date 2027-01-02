@@ -1007,6 +1007,9 @@ templates:
         aggressive:     true
         links:          true
         true_detection: true
+      mob_mods:
+        gil_min: 6000
+        gil_max: 6000
       spawn:
         type: [scripted]
       stats:
@@ -1236,6 +1239,9 @@ templates:
         flags:          [no_turn]
         aggressive:     true
         true_detection: true
+      mob_mods:
+        gil_min: 9000
+        gil_max: 9000
       spawn:
         type: [scripted]
       stats:
