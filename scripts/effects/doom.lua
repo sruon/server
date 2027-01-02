@@ -11,7 +11,7 @@ effectObject.onEffectTick = function(target, effect)
     local remainingTicks = math.floor(effect:getTimeRemaining() / 1000 - 0.5) / 3
 
     -- doom counter
-    target:messagePublic(xi.msg.basic.DOOM_COUNTER, target, remainingTicks, remainingTicks)
+    target:messageBasic(xi.msg.basic.DOOM_COUNTER, remainingTicks)
 end
 
 effectObject.onEffectLose = function(target, effect)
