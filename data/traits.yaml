@@ -789,7 +789,7 @@ traits:
       5: {virusres: 30}
     jobs:
       war:
-        1: 5
+        1: 15
         2: 35
         3: 55
         4: 70
