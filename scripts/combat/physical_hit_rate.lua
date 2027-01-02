@@ -104,7 +104,7 @@ xi.combat.physicalHitRate.getHitRateModifiers = function(attacker, target, isWea
             attacker:hasStatusEffect(xi.effect.INNIN) and
             attacker:isBehind(target, 23) -- angle needs confirmation
         then
-            local jpValue = target:getJobPointLevel(xi.jp.INNIN_EFFECT)
+            local jpValue = attacker:getJobPointLevel(xi.jp.INNIN_EFFECT)
 
             -- Innin acc boost if attacker is behind target
             accBonus = accBonus + attacker:getStatusEffect(xi.effect.INNIN):getPower() + jpValue
@@ -122,12 +122,12 @@ xi.combat.physicalHitRate.getHitRateModifiers = function(attacker, target, isWea
 
     -- Yonin evasion is likely agnostic to ranged or melee but needs confirmation
     if
-        attacker:hasStatusEffect(xi.effect.YONIN) and
-        attacker:isFacing(target, 64) -- angle needs confirmation
+        target:hasStatusEffect(xi.effect.YONIN) and
+        target:isInfront(attacker, 64) -- angle needs confirmation
     then
         local jpValue = target:getJobPointLevel(xi.jp.YONIN_EFFECT)
 
-        evaBonus = evaBonus + attacker:getStatusEffect(xi.effect.YONIN):getPower() + 2 * jpValue
+        evaBonus = evaBonus + target:getStatusEffect(xi.effect.YONIN):getPower() + 2 * jpValue
     end
 
     -- target modifiers
