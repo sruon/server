@@ -386,11 +386,11 @@ xi.additionalEffect.procFunctions[xi.additionalEffect.procType.DEATH] = function
         defender:isNM() or
         defender:isUndead() or
         -- Todo: DeathRes has no place in the resistance functions so far..
-        math.randomInt(1, 100) > defender:getMod(xi.mod.DEATHRES) -- We are checking for a fail, not a success.
+        math.randomInt(1, 100) <= defender:getMod(xi.mod.DEATHRES) -- We are checking for a fail, not a success.
     then
         return 0, 0, 0 -- NMs immune or roll failed so return out
     else
-        msgID = xi.msg.basic.ADD_EFFECT_STATUS
+        msgID = xi.msg.basic.ADDITIONAL_EFFECT_TARGET_FALLS_GROUND
         msgParam = xi.effect.KO
         defender:setHP(0)
     end

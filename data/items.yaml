@@ -220518,7 +220518,7 @@ items:
         str:                    8
         item_addeffect_type:   13 # DAMAGE3
         item_subeffect:        12
-        item_addeffect_chance: 10
+        item_addeffect_chance:  1
         item_addeffect_status: 19
     weapon:
       skill:       scythe
@@ -220832,7 +220832,7 @@ items:
         macc:                  40
         item_addeffect_type:   13 # DAMAGE3
         item_subeffect:        12
-        item_addeffect_chance: 10
+        item_addeffect_chance:  1
         item_addeffect_status: 19
         dread_spikes_effect:   50
     weapon: # TODO: Not implemented
