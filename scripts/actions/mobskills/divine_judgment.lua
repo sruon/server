@@ -14,7 +14,7 @@ mobskillObject.onMobWeaponSkill = function(mob, target, skill, action)
     local params = {}
 
     params.baseDamage     = mob:getMainLvl() + 2
-    params.fTP            = { 20, 20, 20 } -- TODO: Capture fTPs
+    params.fTP            = { 11, 11, 11 }
     params.element        = xi.element.LIGHT
     params.attackType     = xi.attackType.MAGICAL
     params.damageType     = xi.damageType.LIGHT
