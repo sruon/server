@@ -988,12 +988,8 @@ auto CBattleEntity::GetRangedWeaponRank() -> uint16
 
 auto CBattleEntity::addTP(int16 tp) -> int16
 {
-    // When adding TP, we must adjust for Inhibit TP effect, which reduces TP gain.
     if (tp > 0)
     {
-        float tpReducePercent = this->getMod(xi::Mod::INHIBIT_TP) / 100.0f;
-        tp                    = (int16)(tp - (tp * tpReducePercent));
-
         float TPMulti = 1.0;
 
         if (dynamic_cast<const CCharEntity*>(this) != nullptr)

@@ -140,7 +140,7 @@ xi.combat.tp.getSingleMeleeHitTPReturn = function(actor, isZanshin)
         tpReturn = tpReturn + actor:getMerit(xi.merit.IKISHOTEN) -- https://www.bg-wiki.com/ffxi/Ikishoten
     end
 
-    local storeTPModifier = 1 + (actor:getMod(xi.mod.STORETP) + actor:getMerit(xi.merit.STORE_TP_EFFECT)) / 100
+    local storeTPModifier = 1 + (actor:getMod(xi.mod.STORETP) + actor:getMerit(xi.merit.STORE_TP_EFFECT) - actor:getMod(xi.mod.INHIBIT_TP)) / 100 -- Inhibit TP is negative Store TP: https://wiki.ffo.jp/html/8311.html
 
     return math.floor(tpReturn * storeTPModifier)
 end
@@ -159,7 +159,7 @@ xi.combat.tp.getSingleWeaponTPReturn = function(actor, slot)
     local delay           = actor:getBaseWeaponDelay(slot)
     local attackOutput    = xi.combat.tp.getModifiedDelayAndCanZanshin(actor, delay)
     local tpReturn        = xi.combat.tp.calculateTPReturn(actor, attackOutput.modifiedDelay)
-    local storeTPModifier = 1 + actor:getMod(xi.mod.STORETP) / 100
+    local storeTPModifier = 1 + (actor:getMod(xi.mod.STORETP) - actor:getMod(xi.mod.INHIBIT_TP)) / 100
 
     return math.floor(tpReturn * storeTPModifier)
 end
@@ -175,7 +175,7 @@ xi.combat.tp.getSingleRangedHitTPReturn = function(actor)
         return 0
     end
 
-    local storeTPModifier = 1 + actor:getMod(xi.mod.STORETP) / 100
+    local storeTPModifier = 1 + (actor:getMod(xi.mod.STORETP) - actor:getMod(xi.mod.INHIBIT_TP)) / 100
 
     return math.floor(xi.combat.tp.calculateTPReturn(actor, delay) * storeTPModifier)
 end
