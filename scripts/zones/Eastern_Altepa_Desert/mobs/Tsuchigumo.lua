@@ -20,7 +20,7 @@ entity.onMobSpawn = function(mob)
 end
 
 entity.onAdditionalEffect = function(mob, target, damage)
-    return xi.mob.onAddEffect(mob, target, damage, xi.mob.ae.POISON, { { chance = 30, power = 25 } })
+    return xi.mob.onAddEffect(mob, target, damage, xi.mob.ae.POISON, { chance = 30, power = 25 })
 end
 
 entity.onMobDeath = function(mob, player, optParams)
