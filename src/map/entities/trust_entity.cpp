@@ -247,7 +247,12 @@ void CTrustEntity::OnWeaponSkillFinished(CWeaponSkillState& state, action_t& act
     }
 
     int16 tp = state.GetSpentTP();
-    tp       = battleutils::CalculateWeaponSkillTP(this, PWeaponSkill, tp);
+
+    // A Sekkanoki weapon skill is worth 1000 TP, and TP Bonus does not apply to it.
+    if (!state.UsedSekkanoki())
+    {
+        tp = battleutils::CalculateWeaponSkillTP(this, PWeaponSkill, tp);
+    }
 
     if (distance(loc.p, PBattleTarget->loc.p) <= PWeaponSkill->getRange() + PBattleTarget->modelHitboxSize + modelHitboxSize)
     {

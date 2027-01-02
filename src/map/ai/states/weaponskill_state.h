@@ -38,6 +38,7 @@ public:
 
     auto GetSkill() const -> CWeaponSkill*;
     auto GetSpentTP() const -> int16;
+    auto UsedSekkanoki() const -> bool;
 
 protected:
     auto Update(timer::time_point tick) -> bool override;
@@ -51,4 +52,5 @@ private:
     std::unique_ptr<CWeaponSkill> m_PSkill;
     timer::time_point             m_finishTime;
     int16                         m_spent{ 0 };
+    bool                          m_sekkanoki{ false };
 };

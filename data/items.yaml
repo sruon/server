@@ -276086,12 +276086,10 @@ items:
         hp:   130
         acc:   30
         macc:  30
-      latents:
-        # - {condition: ??, mods: {acc: 10}} # Dynamis (D): Accuracy+10
-        # - {condition: ??, mods: {macc: 10}} # Dynamis (D): Magic Accuracy+10
-        - condition: status_effect_active
-          param:     sekkanoki
-          mods:      {tp_bonus: 50}       # TP Bonus +50% of remaining TP
+      # latents:
+      #   - {condition: ??, mods: {acc: 10}} # Dynamis (D): Accuracy+10
+      #   - {condition: ??, mods: {macc: 10}} # Dynamis (D): Magic Accuracy+10
+      #   - {condition: status_effect_active, param: sekkanoki, mods: {??: 50}} # Sekkanoki: TP Bonus +50% based on remaining TP
     weapon:
       skill:             great_katana
       damage_type:       slashing

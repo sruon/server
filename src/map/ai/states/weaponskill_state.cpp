@@ -106,7 +106,8 @@ void CWeaponSkillState::SpendCost()
     else if (m_PEntity->StatusEffectContainer->HasStatusEffect(xi::StatusEffect::Sekkanoki))
     {
         // Sekkanoki counts as a 1000 TP weaponskill.
-        tp = 1000;
+        tp          = 1000;
+        m_sekkanoki = true;
         m_PEntity->addTP(-1000);
         m_PEntity->StatusEffectContainer->DelStatusEffect(xi::StatusEffect::Sekkanoki);
     }
@@ -222,6 +223,11 @@ void CWeaponSkillState::Cleanup(const timer::time_point tick)
 auto CWeaponSkillState::GetSpentTP() const -> int16
 {
     return m_spent;
+}
+
+auto CWeaponSkillState::UsedSekkanoki() const -> bool
+{
+    return m_sekkanoki;
 }
 
 auto CWeaponSkillState::CanChangeState() -> bool
