@@ -669,7 +669,7 @@ templates:
       mob_mods:
         exp_bonus: 6
       spawn:
-        respawn: 300
+        respawn: 960
     loot:
       drops:
         - chance: uncommon
@@ -701,7 +701,7 @@ templates:
       mob_mods:
         exp_bonus: 6
       spawn:
-        respawn: 300
+        respawn: 960
     loot:
       drops:
         - chance: uncommon
@@ -861,7 +861,7 @@ templates:
       mob_mods:
         exp_bonus: 6
       spawn:
-        respawn: 300
+        respawn: 960
     loot:
       drops:
         - chance: uncommon
@@ -895,7 +895,7 @@ templates:
       mob_mods:
         exp_bonus: 6
       spawn:
-        respawn: 300
+        respawn: 960
     loot:
       drops:
         - chance: very_common
@@ -967,7 +967,7 @@ templates:
       mob_mods:
         exp_bonus: 6
       spawn:
-        respawn: 300
+        respawn: 960
     loot:
       drops:
         - chance: uncommon
@@ -1028,7 +1028,7 @@ templates:
       mob_mods:
         exp_bonus: 6
       spawn:
-        respawn: 300
+        respawn: 960
     loot:
       drops:
         - chance: uncommon
@@ -1095,7 +1095,7 @@ templates:
       mob_mods:
         exp_bonus: 6
       spawn:
-        respawn: 300
+        respawn: 960
     loot:
       drops:
         - chance: uncommon
@@ -1130,7 +1130,7 @@ templates:
       mob_mods:
         exp_bonus: 6
       spawn:
-        respawn: 300
+        respawn: 960
     loot:
       drops:
         - chance: uncommon
@@ -1164,7 +1164,7 @@ templates:
       mob_mods:
         exp_bonus: 6
       spawn:
-        respawn: 300
+        respawn: 960
     loot:
       drops:
         - chance: uncommon
@@ -1234,7 +1234,7 @@ templates:
       mob_mods:
         exp_bonus: 6
       spawn:
-        respawn: 300
+        respawn: 960
     loot:
       drops:
         - chance: uncommon
@@ -1294,7 +1294,7 @@ templates:
       mob_mods:
         exp_bonus: 6
       spawn:
-        respawn: 300
+        respawn: 960
     loot:
       drops:
         - chance: uncommon

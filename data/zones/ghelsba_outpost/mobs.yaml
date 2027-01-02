@@ -63,7 +63,7 @@ templates:
       behaviors:
         aggressive: true
       spawn:
-        respawn: 300
+        respawn: 480
     loot:
       drops:
         - chance: common
@@ -223,7 +223,7 @@ templates:
       behaviors:
         aggressive: true
       spawn:
-        respawn: 300
+        respawn: 480
     loot:
       drops:
         - chance: uncommon
@@ -356,7 +356,7 @@ templates:
         aggressive: true
         links:      true
       spawn:
-        respawn: 300
+        respawn: 480
     loot:
       drops:
         - chance: uncommon
@@ -394,7 +394,7 @@ templates:
         aggressive: true
         links:      true
       spawn:
-        respawn: 300
+        respawn: 480
     loot:
       drops:
         - chance: very_rare
@@ -430,7 +430,7 @@ templates:
         aggressive: true
         links:      true
       spawn:
-        respawn: 300
+        respawn: 480
     loot:
       drops:
         - chance: very_rare
@@ -466,7 +466,7 @@ templates:
         aggressive: true
         links:      true
       spawn:
-        respawn: 300
+        respawn: 480
     loot:
       drops:
         - chance: rare
@@ -507,7 +507,7 @@ templates:
         aggressive: true
         links:      true
       spawn:
-        respawn: 300
+        respawn: 480
     loot:
       drops:
         - chance: very_rare
@@ -543,7 +543,7 @@ templates:
         aggressive: true
         links:      true
       spawn:
-        respawn: 300
+        respawn: 480
     loot:
       drops:
         - chance: very_rare
@@ -578,7 +578,7 @@ templates:
         aggressive: true
         links:      true
       spawn:
-        respawn: 300
+        respawn: 480
     loot:
       drops:
         - chance: very_rare
@@ -719,7 +719,7 @@ templates:
         name_prefix:    64
         hitbox:         13
       spawn:
-        respawn: 300
+        respawn: 480
         type:    [at_evening]
     loot:
       drops:
@@ -939,7 +939,7 @@ templates:
       behaviors:
         links: true
       spawn:
-        respawn: 300
+        respawn: 480
     loot:
       drops:
         - chance: common
@@ -994,7 +994,7 @@ templates:
       behaviors:
         links: true
       spawn:
-        respawn: 300
+        respawn: 480
     loot:
       drops:
         - chance: common

@@ -21,7 +21,7 @@ templates:
         aggressive: true
         links:      true
       spawn:
-        respawn: 300
+        respawn: 960
 
   Cannonball:
     id:         623
@@ -70,7 +70,7 @@ templates:
       behaviors:
         aggressive: true
       spawn:
-        respawn: 300
+        respawn: 960
     loot:
       drops:
         - chance: common
@@ -103,7 +103,7 @@ templates:
         base_damage_multiplier: 150
         sight_range:              4
       spawn:
-        respawn: 300
+        respawn: 960
     loot:
       drops:
         - chance: rare
@@ -209,7 +209,7 @@ templates:
         aggressive: true
         links:      true
       spawn:
-        respawn: 300
+        respawn: 960
       stats:
         hp: 9600
 
@@ -273,7 +273,7 @@ templates:
         aggressive: true
         links:      true
       spawn:
-        respawn: 300
+        respawn: 960
 
   Lode_Golem:
     id:         4722
@@ -319,7 +319,7 @@ templates:
       behaviors:
         aggressive: true
       spawn:
-        respawn: 300
+        respawn: 960
     loot:
       drops:
         - chance: common
@@ -515,7 +515,7 @@ templates:
         base_damage_multiplier: 150
         sight_range:              4
       spawn:
-        respawn: 300
+        respawn: 960
     loot:
       drops:
         - chance: rare
@@ -628,7 +628,7 @@ templates:
         aggressive: true
         links:      true
       spawn:
-        respawn: 300
+        respawn: 960
 
   Rogue_Receptacle:
     id:         3420

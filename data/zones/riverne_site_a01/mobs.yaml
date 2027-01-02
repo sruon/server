@@ -107,7 +107,7 @@ templates:
       behaviors:
         aggressive: true
       spawn:
-        respawn: 300
+        respawn: 840
     loot:
       drops:
         - chance: always
@@ -178,7 +178,7 @@ templates:
       mob_mods:
         exp_bonus: 15
       spawn:
-        respawn: 300
+        respawn: 840
     loot:
       drops:
         - chance: common
@@ -208,7 +208,7 @@ templates:
         model_size:     1
         hitbox:        15
       spawn:
-        respawn: 300
+        respawn: 840
     loot:
       drops:
         - chance: rare
@@ -266,7 +266,7 @@ templates:
       behaviors:
         aggressive: true
       spawn:
-        respawn: 300
+        respawn: 840
     loot:
       drops:
         - chance: very_common
@@ -295,7 +295,7 @@ templates:
       behaviors:
         aggressive: true
       spawn:
-        respawn: 300
+        respawn: 840
     loot:
       drops:
         - chance: very_common
@@ -324,7 +324,7 @@ templates:
       behaviors:
         links: true
       spawn:
-        respawn: 300
+        respawn: 840
     loot:
       drops:
         - chance: common
@@ -350,7 +350,7 @@ templates:
         model_size:       1
         hitbox:          12
       spawn:
-        respawn: 300
+        respawn: 840
     loot:
       drops:
         - chance: rare
@@ -576,7 +576,7 @@ templates:
         model_size:     1
         hitbox:        20
       spawn:
-        respawn: 300
+        respawn: 840
     loot:
       drops:
         - chance: uncommon

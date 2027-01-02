@@ -1367,7 +1367,7 @@ templates:
       behaviors:
         aggressive: true
       spawn:
-        respawn: 300
+        respawn: 960
       stats:
         hp: 9000
         mp: 5000
@@ -1848,7 +1848,7 @@ templates:
       behaviors:
         links: true
       spawn:
-        respawn: 300
+        respawn: 960
       stats:
         hp: 8000
         mp: 4500
@@ -1952,7 +1952,7 @@ templates:
         aggressive: true
         links:      true
       spawn:
-        respawn: 300
+        respawn: 960
       stats:
         hp: 6500
         mp: 6500
@@ -2024,7 +2024,7 @@ templates:
       behaviors:
         aggressive: true
       spawn:
-        respawn: 300
+        respawn: 960
       stats:
         hp: 8000
         mp: 5000
@@ -2274,7 +2274,7 @@ templates:
         aggressive: true
         links:      true
       spawn:
-        respawn: 300
+        respawn: 960
       stats:
         hp: 5500
         mp: 5000
@@ -2298,7 +2298,7 @@ templates:
         aggressive: true
         links:      true
       spawn:
-        respawn: 300
+        respawn: 960
       stats:
         hp: 7500
         mp: 5000
@@ -2323,7 +2323,7 @@ templates:
         aggressive: true
         links:      true
       spawn:
-        respawn: 300
+        respawn: 960
       stats:
         hp: 9000
         mp: 5000
@@ -2383,7 +2383,7 @@ templates:
         aggressive: true
         links:      true
       spawn:
-        respawn: 300
+        respawn: 960
       stats:
         hp: 8000
         mp: 5000
@@ -2415,7 +2415,7 @@ templates:
         aggressive: true
         links:      true
       spawn:
-        respawn: 300
+        respawn: 960
       stats:
         hp: 10000
         mp:  9000
@@ -2508,7 +2508,7 @@ templates:
         aggressive: true
         links:      true
       spawn:
-        respawn: 300
+        respawn: 960
       stats:
         hp: 9500
         mp: 6500
@@ -2545,7 +2545,7 @@ templates:
         aggressive: true
         links:      true
       spawn:
-        respawn: 300
+        respawn: 960
       stats:
         hp: 6500
         mp: 7000
@@ -2691,7 +2691,7 @@ templates:
         aggressive: true
         links:      true
       spawn:
-        respawn: 300
+        respawn: 960
       stats:
         hp: 8500
         mp: 5000
@@ -2758,7 +2758,7 @@ templates:
         aggressive: true
         links:      true
       spawn:
-        respawn: 300
+        respawn: 960
       stats:
         hp: 8000
         mp: 6500
@@ -3181,7 +3181,7 @@ templates:
         links:          true
         true_detection: true
       spawn:
-        respawn: 300
+        respawn: 960
       stats:
         hp: 9000
         mp: 5000
@@ -3711,7 +3711,7 @@ templates:
       behaviors:
         links: true
       spawn:
-        respawn: 300
+        respawn: 960
       stats:
         hp: 8000
         mp: 5000
