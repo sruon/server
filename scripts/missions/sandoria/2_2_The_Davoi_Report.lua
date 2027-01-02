@@ -64,10 +64,20 @@ mission.sections =
             ['Zantaviat'] =
             {
                 onTrigger = function(player, npc)
+                    local hasCompleted = player:hasCompletedMission(mission.areaId, mission.missionId)
+
                     if player:getMissionStatus(mission.areaId) == 0 then
-                        return mission:progressEvent(100)
+                        if hasCompleted then
+                            return mission:progressEvent(100)
+                        end
+
+                        return mission:progressEvent(114, xi.keyItem.TEMPLE_KNIGHTS_DAVOI_REPORT)
                     elseif player:hasKeyItem(xi.keyItem.LOST_DOCUMENT) then
-                        return mission:progressEvent(104)
+                        if hasCompleted then
+                            return mission:progressEvent(104)
+                        end
+
+                        return mission:progressEvent(115, xi.keyItem.TEMPLE_KNIGHTS_DAVOI_REPORT)
                     end
                 end,
             },
@@ -95,6 +105,16 @@ mission.sections =
                 end,
 
                 [104] = function(player, csid, option, npc)
+                    player:setMissionStatus(mission.areaId, 3)
+                    player:delKeyItem(xi.keyItem.LOST_DOCUMENT)
+                    npcUtil.giveKeyItem(player, xi.keyItem.TEMPLE_KNIGHTS_DAVOI_REPORT)
+                end,
+
+                [114] = function(player, csid, option, npc)
+                    player:setMissionStatus(mission.areaId, 1)
+                end,
+
+                [115] = function(player, csid, option, npc)
                     player:setMissionStatus(mission.areaId, 3)
                     player:delKeyItem(xi.keyItem.LOST_DOCUMENT)
                     npcUtil.giveKeyItem(player, xi.keyItem.TEMPLE_KNIGHTS_DAVOI_REPORT)
