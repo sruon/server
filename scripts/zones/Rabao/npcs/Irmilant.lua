@@ -13,7 +13,7 @@ entity.onTrade = function(player, npc, trade)
 
     if
         (ImmortalLuShang == xi.questStatus.QUEST_ACCEPTED or ImmortalLuShang == xi.questStatus.QUEST_COMPLETED) and
-        npcUtil.tradeHas(trade, { 720, xi.item.BROKEN_LU_SHANGS_FISHING_ROD, xi.item.LIGHT_CRYSTAL })
+        npcUtil.tradeHas(trade, { 720, xi.item.BROKEN_LU_SHANGS_FISHING_ROD, { xi.item.LIGHT_CRYSTAL, 2 } })
     then
         player:startEvent(78)
     elseif
